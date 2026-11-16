@@ -3626,10 +3626,20 @@ const AYT_DEFAULT_SECTIONS = [
             { id: "biyoloji", test: "Fen Bilimleri", ders: "Biyoloji", title: "Biyoloji", start: 148, end: 160, secStart: 28, secEnd: 40, count: 13, icon: "fa-dna", color: "emerald", advice: "Genden proteine, nükleik asitler, genetik materyal organizasyonu ve biyoteknolojiye odaklanmalısın." }
         ];
 
+        const LGS_DEFAULT_SECTIONS = [
+            { id: "turkce", test: "LGS Sözel", ders: "Türkçe", title: "Türkçe", start: 1, end: 20, secStart: 1, secEnd: 20, count: 20, icon: "fa-book-open", color: "blue", advice: "Paragraf yorumlama, sözel mantık ve fiilimsiler konularında düzenli soru çözmelisin." },
+            { id: "inkilap", test: "LGS Sözel", ders: "İnkılap Tarihi", title: "T.C. İnkılap Tarihi ve Atatürkçülük", start: 21, end: 30, secStart: 1, secEnd: 10, count: 10, icon: "fa-landmark", color: "amber", advice: "Uyanan Avrupa, Sarsılan Osmanlı ve Milli Mücadele kavramlarını tekrar etmelisin." },
+            { id: "din", test: "LGS Sözel", ders: "Din Kültürü", title: "Din Kültürü ve Ahlak Bilgisi", start: 31, end: 40, secStart: 1, secEnd: 10, count: 10, icon: "fa-moon", color: "emerald", advice: "Kader ve kaza inancı ile temel kavramları örnek sorular üzerinden pekiştirmelisin." },
+            { id: "ingilizce", test: "LGS Sözel", ders: "İngilizce", title: "İngilizce", start: 41, end: 50, secStart: 1, secEnd: 10, count: 10, icon: "fa-language", color: "purple", advice: "Ünite kelimelerini ve diyalog (Making simple inquiries, Accepting/Refusing) kalıplarını tekrar etmelisin." },
+            { id: "matematik", test: "LGS Sayısal", ders: "Matematik", title: "Matematik", start: 51, end: 70, secStart: 1, secEnd: 20, count: 20, icon: "fa-calculator", color: "indigo", advice: "Çarpanlar ve katlar ile üslü ifadelerde yeni nesil beceri temelli sorulara odaklanmalısın." },
+            { id: "fen", test: "LGS Sayısal", ders: "Fen Bilimleri", title: "Fen Bilimleri", start: 71, end: 90, secStart: 1, secEnd: 20, count: 20, icon: "fa-flask-vial", color: "rose", advice: "Mevsimlerin oluşumu, iklim ve hava hareketleri konularında deney ve grafik sorularına ağırlık vermelisin." }
+        ];
+
 function formatDersName(ders) {
             if (!ders) return '';
             const d = String(ders).trim();
             if (d.toLowerCase().startsWith('din')) return 'Din Kültürü';
+            if (d.toLowerCase().includes('inkılap') || d.toLowerCase().includes('inkilap')) return 'İnkılap Tarihi';
             return d.replace(/[-\s]*[12]$/, '').trim();
         }
 
@@ -3639,12 +3649,15 @@ function formatDersName(ders) {
                 'Türkçe': 'bg-blue-50/90 text-blue-700 border border-blue-200/70 hover:bg-blue-100',
                 'Edebiyat': 'bg-fuchsia-50/90 text-fuchsia-700 border border-fuchsia-200/70 hover:bg-fuchsia-100',
                 'Tarih': 'bg-amber-50/90 text-amber-700 border border-amber-200/70 hover:bg-amber-100',
+                'İnkılap Tarihi': 'bg-amber-50/90 text-amber-700 border border-amber-200/70 hover:bg-amber-100',
                 'Coğrafya': 'bg-teal-50/90 text-teal-700 border border-teal-200/70 hover:bg-teal-100',
                 'Felsefe': 'bg-purple-50/90 text-purple-700 border border-purple-200/70 hover:bg-purple-100',
                 'Felsefe Grubu': 'bg-violet-50/90 text-violet-700 border border-violet-200/70 hover:bg-violet-100',
                 'Din Kültürü': 'bg-emerald-50/90 text-emerald-700 border border-emerald-200/70 hover:bg-emerald-100',
+                'İngilizce': 'bg-purple-50/90 text-purple-700 border border-purple-200/70 hover:bg-purple-100',
                 'Matematik': 'bg-indigo-50/90 text-indigo-700 border border-indigo-200/70 hover:bg-indigo-100',
                 'Geometri': 'bg-cyan-50/90 text-cyan-700 border border-cyan-200/70 hover:bg-cyan-100',
+                'Fen Bilimleri': 'bg-rose-50/90 text-rose-700 border border-rose-200/70 hover:bg-rose-100',
                 'Fizik': 'bg-sky-50/90 text-sky-700 border border-sky-200/70 hover:bg-sky-100',
                 'Kimya': 'bg-rose-50/90 text-rose-700 border border-rose-200/70 hover:bg-rose-100',
                 'Biyoloji': 'bg-emerald-50/90 text-emerald-700 border border-emerald-200/70 hover:bg-emerald-100'
@@ -4331,6 +4344,7 @@ function formatDersName(ders) {
             const hasBookletB = answersB.length > 0;
             const isTyt = (found.sinavTuru === 'tyt');
             const isAyt = (found.sinavTuru === 'ayt');
+            const isLgs = (found.sinavTuru === 'lgs');
 
             currentExamObj = {
                 rawItem: found,
@@ -4357,9 +4371,9 @@ function formatDersName(ders) {
 
             document.getElementById('exam-modal-title').innerText = currentExamObj.name;
             const qCountEl = document.getElementById('exam-modal-qcount');
-            if (qCountEl) qCountEl.innerText = isTyt ? 'TYT' : (isAyt ? 'AYT' : (currentExamObj.sinavTuru ? currentExamObj.sinavTuru.toUpperCase() : 'YDT'));
+            if (qCountEl) qCountEl.innerText = isTyt ? 'TYT' : (isAyt ? 'AYT' : (isLgs ? 'LGS' : (currentExamObj.sinavTuru ? currentExamObj.sinavTuru.toUpperCase() : 'YDT')));
             const subtitleEl = document.getElementById('exam-modal-subtitle');
-            if (subtitleEl) subtitleEl.innerText = `Uygulama Tarihi: ${currentExamObj.date} • ` + (isTyt ? 'TYT Kurumsal Deneme' : (isAyt ? 'AYT Kurumsal Deneme' : 'YKS-Dil Hazırlık'));
+            if (subtitleEl) subtitleEl.innerText = `Uygulama Tarihi: ${currentExamObj.date} • ` + (isTyt ? 'TYT Kurumsal Deneme' : (isAyt ? 'AYT Kurumsal Deneme' : (isLgs ? '8. Sınıf LGS Deneme (90 Soru)' : 'YKS-Dil Hazırlık')));
 
             const multiBtns = document.getElementById('multi-booklet-btns');
             const singleBadge = document.getElementById('single-booklet-badge');
@@ -4375,15 +4389,15 @@ function formatDersName(ders) {
 
             const tytNets = document.getElementById('tyt-calc-branch-nets');
             if (tytNets) {
-                tytNets.classList.toggle('hidden', !isTyt && !isAyt);
+                tytNets.classList.toggle('hidden', !isTyt && !isAyt && !isLgs);
                 const l1 = document.getElementById('tyt-lbl-1');
                 const l2 = document.getElementById('tyt-lbl-2');
                 const l3 = document.getElementById('tyt-lbl-3');
                 const l4 = document.getElementById('tyt-lbl-4');
                 if (l1) l1.innerText = isAyt ? 'Ed-Sos:' : 'Tr:';
-                if (l2) l2.innerText = isAyt ? 'Sos-2:' : 'Sos:';
-                if (l3) l3.innerText = isAyt ? 'Mat:' : 'Mat:';
-                if (l4) l4.innerText = isAyt ? 'Fen:' : 'Fen:';
+                if (l2) l2.innerText = isAyt ? 'Sos-2:' : (isLgs ? 'İnk/Din/İng:' : 'Sos:');
+                if (l3) l3.innerText = 'Mat:';
+                if (l4) l4.innerText = 'Fen:';
             }
 
             updateCalcStats();
@@ -4738,6 +4752,49 @@ function formatDersName(ders) {
             const container = document.getElementById('view-all-container');
             if (!container || !currentExamObj) return;
 
+            // LGS Görünümü (90 Soru - 6 Branş)
+            if (currentExamObj.sinavTuru === 'lgs') {
+                const questions = (currentBooklet === 'A' || !currentExamObj.hasBookletB)
+                    ? currentExamObj.sorularA
+                    : currentExamObj.sorularB;
+
+                const branchMeta = {
+                    turkce: { title: "Türkçe", range: "1 - 20", icon: "fa-book-open", bg: "bg-blue-900" },
+                    inkilap: { title: "T.C. İnkılap Tarihi ve Atatürkçülük", range: "1 - 10", icon: "fa-landmark", bg: "bg-amber-800" },
+                    din: { title: "Din Kültürü ve Ahlak Bilgisi", range: "1 - 10", icon: "fa-moon", bg: "bg-emerald-800" },
+                    ingilizce: { title: "İngilizce", range: "1 - 10", icon: "fa-language", bg: "bg-purple-800" },
+                    matematik: { title: "Matematik", range: "1 - 20", icon: "fa-calculator", bg: "bg-indigo-900" },
+                    fen: { title: "Fen Bilimleri", range: "1 - 20", icon: "fa-flask", bg: "bg-rose-900" }
+                };
+
+                let html = '<div class="space-y-4">';
+                html += '<p class="text-[11px] text-gray-500 font-medium text-center">💡 Soru kazanımını görmek için satıra dokunabilirsiniz</p>';
+
+                const branchKeys = ['turkce', 'inkilap', 'din', 'ingilizce', 'matematik', 'fen'];
+
+                branchKeys.forEach(brKey => {
+                    const brQuestions = questions.filter(q => q.secId === brKey);
+                    if (brQuestions.length === 0) return;
+                    const meta = branchMeta[brKey];
+
+                    html += `
+                    <div class="space-y-2">
+                        <div class="max-w-md mx-auto ${meta.bg} text-white px-3.5 py-1.5 rounded-xl flex items-center justify-between text-xs font-bold shadow-2xs">
+                            <div class="flex items-center gap-2 min-w-0">
+                                <i class="fa-solid ${meta.icon} text-amber-300 text-[11px] shrink-0"></i>
+                                <span class="truncate">${meta.title}</span>
+                            </div>
+                            <span class="text-[10px] bg-white/20 px-2.5 py-0.5 rounded-md font-medium shrink-0 ml-2">${brQuestions.length} Soru (${currentBooklet} Kitapçığı)</span>
+                        </div>
+                        ${renderTwoColumnTable(brQuestions)}
+                    </div>`;
+                });
+
+                html += '</div>';
+                container.innerHTML = html;
+                return;
+            }
+
                         // AYT Görünümü
             if (currentExamObj.sinavTuru === 'ayt') {
                 const questions = (currentBooklet === 'A' || !currentExamObj.hasBookletB)
@@ -4857,6 +4914,46 @@ function formatDersName(ders) {
         function renderBlockView() {
             const container = document.getElementById('view-block-container');
             if (!container || !currentExamObj) return;
+
+            // LGS Blok Görünümü (Ders bazlı 6 Blok)
+            if (currentExamObj.sinavTuru === 'lgs') {
+                const questions = (currentBooklet === 'A' || !currentExamObj.hasBookletB)
+                    ? currentExamObj.sorularA
+                    : currentExamObj.sorularB;
+
+                let html = '<div class="space-y-3.5">';
+                html += '<p class="text-[11px] text-gray-500 font-medium text-center">💡 Soru kazanımını görmek için satıra dokunabilirsiniz</p>';
+
+                LGS_DEFAULT_SECTIONS.forEach((sec, idx) => {
+                    const isOpen = openBlockIndices.has(idx);
+                    const secQuestions = questions.slice(sec.start - 1, sec.end);
+
+                    html += `
+                    <div class="bg-gray-50 rounded-2xl border border-gray-200/80 overflow-hidden transition-all">
+                        <button type="button" onclick="toggleBlockAccordion(${idx})" class="w-full flex items-center justify-between p-3 sm:p-3.5 text-left hover:bg-gray-100/70 transition-colors cursor-pointer gap-2">
+                            <div class="flex items-center gap-2.5 min-w-0">
+                                <div class="w-7 h-7 rounded-lg bg-primary-900 text-white flex items-center justify-center text-xs shrink-0">
+                                    <i class="fa-solid ${sec.icon}"></i>
+                                </div>
+                                <h4 class="text-xs sm:text-sm font-bold text-gray-900 truncate">${sec.title}</h4>
+                            </div>
+                            <div class="flex items-center gap-2 shrink-0 ml-auto">
+                                <span class="text-[11px] text-gray-500 font-medium">${sec.count} Soru (${sec.secStart}-${sec.secEnd})</span>
+                                <div class="w-6 h-6 rounded-full bg-white border border-gray-200 flex items-center justify-center text-gray-500">
+                                    <i id="block-chevron-${idx}" class="fa-solid fa-chevron-down text-[10px] transition-transform duration-200 ${isOpen ? 'rotate-180' : ''}"></i>
+                                </div>
+                            </div>
+                        </button>
+                        <div id="block-body-${idx}" class="${isOpen ? '' : 'hidden'} p-3 sm:p-4 border-t border-gray-200/80 bg-white">
+                            ${renderTwoColumnTable(secQuestions)}
+                        </div>
+                    </div>`;
+                });
+
+                html += '</div>';
+                container.innerHTML = html;
+                return;
+            }
 
                         // AYT Blok Görünümü (Ders bazlı 14 Blok)
             if (currentExamObj.sinavTuru === 'ayt') {
@@ -4984,8 +5081,8 @@ function formatDersName(ders) {
             const container = document.getElementById('view-calc-container');
             if (!container || !currentExamObj) return;
 
-                        // AYT Kendin Doldur Modu
-            if (currentExamObj.sinavTuru === 'ayt') {
+                        // AYT / LGS Kendin Doldur Modu
+            if (currentExamObj.sinavTuru === 'ayt' || currentExamObj.sinavTuru === 'lgs') {
                 const questions = (currentBooklet === 'A' || !currentExamObj.hasBookletB)
                     ? currentExamObj.sorularA
                     : currentExamObj.sorularB;
@@ -5012,9 +5109,9 @@ function formatDersName(ders) {
                             <span class="font-bold text-gray-800 w-5 sm:w-6 text-right">${q.secNo}</span>
                             <span class="text-gray-300 font-semibold">-</span>
                             <span class="font-black text-primary-900 w-4 text-left">${q.cevap}</span>
-                            <span onclick="openKazanimPopup('${safeDers}', '${safeKod}', '${safeKazanim}', ${q.secNo})" class="cursor-pointer ${badgeColor} px-1.5 py-0.5 rounded text-[10px] font-bold truncate max-w-[85px] sm:max-w-[105px] transition-transform active:scale-95" title="${q.ders}: ${q.kazanim}">
+                            <button type="button" onclick="showKazanimPopup('${safeDers}', '${q.secNo}', '${safeKazanim}')" class="px-2.5 py-0.5 rounded-full text-[10px] font-semibold ${badgeColor} hover:scale-105 transition-all cursor-pointer shrink-0 shadow-2xs" title="Kazanımı görmek için tıkla">
                                 ${formatDersName(q.ders)}
-                            </span>
+                            </button>
                         </div>
                         <div class="flex items-center gap-1 sm:gap-1.5 shrink-0">
                             <button type="button" onclick="setCalcAnswer(${gIdx}, 'D')" 
@@ -5171,7 +5268,9 @@ function formatDersName(ders) {
                 else empty++;
             }
 
-            const net = Math.max(0, correct - (wrong * 0.25)).toFixed(2);
+            const isLgs = (currentExamObj && currentExamObj.sinavTuru === 'lgs');
+            const penalty = isLgs ? (1 / 3) : 0.25;
+            const net = Math.max(0, correct - (wrong * penalty)).toFixed(2);
 
             const cEl = document.getElementById('calc-correct-count');
             const wEl = document.getElementById('calc-wrong-count');
@@ -5183,8 +5282,8 @@ function formatDersName(ders) {
             if (eEl) eEl.innerText = empty;
             if (nEl) nEl.innerText = net;
 
-            // TYT / AYT Branş Bazlı Netler
-            if (currentExamObj && (currentExamObj.sinavTuru === 'tyt' || currentExamObj.sinavTuru === 'ayt')) {
+            // TYT / AYT / LGS Branş Bazlı Netler
+            if (currentExamObj && (currentExamObj.sinavTuru === 'tyt' || currentExamObj.sinavTuru === 'ayt' || currentExamObj.sinavTuru === 'lgs')) {
                 const isAyt = (currentExamObj.sinavTuru === 'ayt');
                 const branchCounts = {
                     b1: { d: 0, y: 0 },
@@ -5195,7 +5294,7 @@ function formatDersName(ders) {
 
                 const limits = isAyt
                     ? [40, 80, 120, 160]
-                    : [40, 60, 100, 120];
+                    : (isLgs ? [20, 50, 70, 90] : [40, 60, 100, 120]);
 
                 for (let i = 0; i < limits[0] && i < total; i++) {
                     if (userCalcAnswers[i] === 'D') branchCounts.b1.d++;
@@ -5214,10 +5313,10 @@ function formatDersName(ders) {
                     else if (userCalcAnswers[i] === 'Y') branchCounts.b4.y++;
                 }
 
-                const net1 = Math.max(0, branchCounts.b1.d - (branchCounts.b1.y * 0.25)).toFixed(2);
-                const net2 = Math.max(0, branchCounts.b2.d - (branchCounts.b2.y * 0.25)).toFixed(2);
-                const net3 = Math.max(0, branchCounts.b3.d - (branchCounts.b3.y * 0.25)).toFixed(2);
-                const net4 = Math.max(0, branchCounts.b4.d - (branchCounts.b4.y * 0.25)).toFixed(2);
+                const net1 = Math.max(0, branchCounts.b1.d - (branchCounts.b1.y * penalty)).toFixed(2);
+                const net2 = Math.max(0, branchCounts.b2.d - (branchCounts.b2.y * penalty)).toFixed(2);
+                const net3 = Math.max(0, branchCounts.b3.d - (branchCounts.b3.y * penalty)).toFixed(2);
+                const net4 = Math.max(0, branchCounts.b4.d - (branchCounts.b4.y * penalty)).toFixed(2);
 
                 const elTr = document.getElementById('tyt-net-tr');
                 const elSos = document.getElementById('tyt-net-sos');
@@ -5249,6 +5348,16 @@ function formatDersName(ders) {
             sosyal: { d: 0, y: 0, max: 20, title: "Sosyal", icon: "fa-landmark", color: "amber" },
             matematik: { d: 0, y: 0, max: 40, title: "Matematik", icon: "fa-calculator", color: "emerald" },
             fen: { d: 0, y: 0, max: 20, title: "Fen", icon: "fa-flask", color: "purple" }
+        };
+
+        // LGS Branş Hızlı Net State (90 Soru)
+        let quickLgsBranches = {
+            turkce: { d: 0, y: 0, max: 20, title: "Türkçe", icon: "fa-book-open", color: "blue" },
+            inkilap: { d: 0, y: 0, max: 10, title: "T.C. İnkılap Tarihi", icon: "fa-landmark", color: "amber" },
+            din: { d: 0, y: 0, max: 10, title: "Din Kültürü", icon: "fa-moon", color: "emerald" },
+            ingilizce: { d: 0, y: 0, max: 10, title: "İngilizce", icon: "fa-language", color: "purple" },
+            matematik: { d: 0, y: 0, max: 20, title: "Matematik", icon: "fa-calculator", color: "blue" },
+            fen: { d: 0, y: 0, max: 20, title: "Fen Bilimleri", icon: "fa-flask", color: "amber" }
         };
 
         function showQuickWarningToast(msg) {
@@ -5443,11 +5552,13 @@ function formatDersName(ders) {
 
         function updateQuickOutputs(syncInputs = false) {
             const isTyt = currentExamObj && currentExamObj.sinavTuru === 'tyt';
-            const total = currentExamObj ? (currentExamObj.bookletA.length || (isTyt ? 120 : 80)) : 80;
+            const isLgs = currentExamObj && currentExamObj.sinavTuru === 'lgs';
+            const penalty = isLgs ? (1 / 3) : 0.25;
+            const total = currentExamObj ? (currentExamObj.bookletA.length || (isTyt ? 120 : (isLgs ? 90 : 80))) : 80;
             const emptyCount = Math.max(0, total - quickTotalD - quickTotalY);
-            const net = Math.max(0, quickTotalD - (quickTotalY * 0.25));
+            const net = Math.max(0, quickTotalD - (quickTotalY * penalty));
             const pct = Math.round((net / total) * 100);
-            const badge = getQuickScoreBadge(net, isTyt);
+            const badge = isLgs ? null : getQuickScoreBadge(net, isTyt);
 
             if (syncInputs) {
                 const dIn = document.getElementById('quick-d-input');
@@ -5539,17 +5650,23 @@ function formatDersName(ders) {
                 quickTytBranches[k].d = 0;
                 quickTytBranches[k].y = 0;
             });
+            Object.keys(quickLgsBranches).forEach(k => {
+                quickLgsBranches[k].d = 0;
+                quickLgsBranches[k].y = 0;
+            });
             renderQuickView();
         }
 
         function shareQuickWhatsApp() {
             const isTyt = currentExamObj && currentExamObj.sinavTuru === 'tyt';
-            const total = currentExamObj ? (currentExamObj.bookletA.length || (isTyt ? 120 : 80)) : 80;
-            const net = Math.max(0, quickTotalD - (quickTotalY * 0.25)).toFixed(2);
+            const isLgs = currentExamObj && currentExamObj.sinavTuru === 'lgs';
+            const penalty = isLgs ? (1 / 3) : 0.25;
+            const total = currentExamObj ? (currentExamObj.bookletA.length || (isTyt ? 120 : (isLgs ? 90 : 80))) : 80;
+            const net = Math.max(0, quickTotalD - (quickTotalY * penalty)).toFixed(2);
             const empty = Math.max(0, total - quickTotalD - quickTotalY);
             const examName = currentExamObj ? currentExamObj.name : 'Prodil Deneme Sınavı';
             const examId = currentExamObj ? currentExamObj.id : '1';
-            const badge = getQuickScoreBadge(parseFloat(net), isTyt);
+            const badge = isLgs ? null : getQuickScoreBadge(parseFloat(net), isTyt);
             const badgeText = badge ? `\n🏆 *Seviye Rozetim:* ${badge.title}` : '';
             const text = encodeURIComponent(
                 `Merhaba, ${examName} Sonucum: ${quickTotalD} Doğru, ${quickTotalY} Yanlış, ${empty} Boş ile *${net} Net!*` +
@@ -5559,9 +5676,12 @@ function formatDersName(ders) {
             window.open(`https://wa.me/?text=${text}`, '_blank');
         }
 
-        // TYT Branş Hızlı Net Yardımcıları
+        // TYT / LGS Branş Hızlı Net Yardımcıları
         function onTytQuickBranchChange(brKey, type, val, inputEl) {
-            const br = quickTytBranches[brKey];
+            const isLgs = currentExamObj && currentExamObj.sinavTuru === 'lgs';
+            const branchesObj = isLgs ? quickLgsBranches : quickTytBranches;
+            const penalty = isLgs ? (1 / 3) : 0.25;
+            const br = branchesObj[brKey];
             if (!br) return;
 
             let num = parseInt(val, 10);
@@ -5586,11 +5706,11 @@ function formatDersName(ders) {
             }
 
             // Toplamları güncelle
-            quickTotalD = Object.values(quickTytBranches).reduce((acc, x) => acc + x.d, 0);
-            quickTotalY = Object.values(quickTytBranches).reduce((acc, x) => acc + x.y, 0);
+            quickTotalD = Object.values(branchesObj).reduce((acc, x) => acc + x.d, 0);
+            quickTotalY = Object.values(branchesObj).reduce((acc, x) => acc + x.y, 0);
 
             // Branş Netini Güncelle
-            const brNet = Math.max(0, br.d - (br.y * 0.25)).toFixed(2);
+            const brNet = Math.max(0, br.d - (br.y * penalty)).toFixed(2);
             const brNetEl = document.getElementById(`tyt-quick-net-${brKey}`);
             if (brNetEl) brNetEl.innerText = brNet;
 
@@ -5598,7 +5718,10 @@ function formatDersName(ders) {
         }
 
         function adjustTytQuickBranch(brKey, type, delta) {
-            const br = quickTytBranches[brKey];
+            const isLgs = currentExamObj && currentExamObj.sinavTuru === 'lgs';
+            const branchesObj = isLgs ? quickLgsBranches : quickTytBranches;
+            const penalty = isLgs ? (1 / 3) : 0.25;
+            const br = branchesObj[brKey];
             if (!br) return;
 
             if (type === 'd') {
@@ -5620,10 +5743,10 @@ function formatDersName(ders) {
             if (inD) inD.value = br.d;
             if (inY) inY.value = br.y;
 
-            quickTotalD = Object.values(quickTytBranches).reduce((acc, x) => acc + x.d, 0);
-            quickTotalY = Object.values(quickTytBranches).reduce((acc, x) => acc + x.y, 0);
+            quickTotalD = Object.values(branchesObj).reduce((acc, x) => acc + x.d, 0);
+            quickTotalY = Object.values(branchesObj).reduce((acc, x) => acc + x.y, 0);
 
-            const brNet = Math.max(0, br.d - (br.y * 0.25)).toFixed(2);
+            const brNet = Math.max(0, br.d - (br.y * penalty)).toFixed(2);
             const brNetEl = document.getElementById(`tyt-quick-net-${brKey}`);
             if (brNetEl) brNetEl.innerText = brNet;
 
@@ -5636,35 +5759,38 @@ function formatDersName(ders) {
             if (!container || !currentExamObj) return;
 
             const isTyt = (currentExamObj.sinavTuru === 'tyt');
-            const total = currentExamObj.bookletA.length || (isTyt ? 120 : 80);
+            const isLgs = (currentExamObj.sinavTuru === 'lgs');
+            const penalty = isLgs ? (1 / 3) : 0.25;
+            const total = currentExamObj.bookletA.length || (isTyt ? 120 : (isLgs ? 90 : 80));
+            const branchesObj = isLgs ? quickLgsBranches : quickTytBranches;
 
-            if (isTyt) {
+            if (isTyt || isLgs) {
                 // Toplamları eşitle
-                quickTotalD = Object.values(quickTytBranches).reduce((acc, x) => acc + x.d, 0);
-                quickTotalY = Object.values(quickTytBranches).reduce((acc, x) => acc + x.y, 0);
+                quickTotalD = Object.values(branchesObj).reduce((acc, x) => acc + x.d, 0);
+                quickTotalY = Object.values(branchesObj).reduce((acc, x) => acc + x.y, 0);
             }
 
             const emptyCount = Math.max(0, total - quickTotalD - quickTotalY);
-            const net = Math.max(0, quickTotalD - (quickTotalY * 0.25));
+            const net = Math.max(0, quickTotalD - (quickTotalY * penalty));
             const pct = Math.round((net / total) * 100);
-            const badge = getQuickScoreBadge(net, isTyt);
+            const badge = isLgs ? null : getQuickScoreBadge(net, isTyt);
 
             let html = `
             <div class="max-w-xl mx-auto space-y-4 select-none">`;
 
-            if (isTyt) {
-                // TYT 4 Branş Kartı
+            if (isTyt || isLgs) {
+                // TYT 4 Branş veya LGS 6 Branş Kartı
                 html += `
                 <div class="bg-white rounded-2xl p-4 sm:p-5 border border-gray-200/80 shadow-2xs space-y-3.5">
                     <div class="text-center">
-                        <h4 class="text-xs sm:text-sm font-extrabold text-gray-900">TYT Doğru ve Yanlış Sayılarınızı Girin</h4>
+                        <h4 class="text-xs sm:text-sm font-extrabold text-gray-900">${isLgs ? 'LGS (90 Soru)' : 'TYT'} Doğru ve Yanlış Sayılarınızı Girin</h4>
                     </div>
 
                     <div class="space-y-2.5">`;
 
-                Object.keys(quickTytBranches).forEach(brKey => {
-                    const br = quickTytBranches[brKey];
-                    const brNet = Math.max(0, br.d - (br.y * 0.25)).toFixed(2);
+                Object.keys(branchesObj).forEach(brKey => {
+                    const br = branchesObj[brKey];
+                    const brNet = Math.max(0, br.d - (br.y * penalty)).toFixed(2);
                     const colorMap = {
                         blue: 'bg-blue-50/70 border-blue-200 text-blue-900',
                         amber: 'bg-amber-50/70 border-amber-200 text-amber-900',
@@ -5791,11 +5917,13 @@ function formatDersName(ders) {
         function computeKarneAnalytics() {
             const isTyt = currentExamObj && currentExamObj.sinavTuru === 'tyt';
             const isAyt = currentExamObj && currentExamObj.sinavTuru === 'ayt';
-            const total = currentExamObj ? (currentExamObj.bookletA.length || (isTyt ? 120 : (isAyt ? 160 : 80))) : 80;
+            const isLgs = currentExamObj && currentExamObj.sinavTuru === 'lgs';
+            const penalty = isLgs ? (1 / 3) : 0.25;
+            const total = currentExamObj ? (currentExamObj.bookletA.length || (isTyt ? 120 : (isAyt ? 160 : (isLgs ? 90 : 80)))) : 80;
             let totalD = 0, totalY = 0, totalB = 0;
 
-            if (isTyt || isAyt) {
-                const defaultSections = isAyt ? AYT_DEFAULT_SECTIONS : TYT_DEFAULT_SECTIONS;
+            if (isTyt || isAyt || isLgs) {
+                const defaultSections = isAyt ? AYT_DEFAULT_SECTIONS : (isLgs ? LGS_DEFAULT_SECTIONS : TYT_DEFAULT_SECTIONS);
                 const currentQuestions = (currentBooklet === 'A' || !currentExamObj.hasBookletB)
                     ? currentExamObj.sorularA
                     : currentExamObj.sorularB;
@@ -5808,7 +5936,7 @@ function formatDersName(ders) {
                         else if (st === 'Y') { y++; totalY++; }
                         else { b++; totalB++; }
                     }
-                    const net = Math.max(0, d - (y * 0.25));
+                    const net = Math.max(0, d - (y * penalty));
                     const pct = Math.round((net / sec.count) * 100);
                     return {
                         idx,
@@ -5825,7 +5953,7 @@ function formatDersName(ders) {
                     };
                 });
 
-                const totalNet = Math.max(0, totalD - (totalY * 0.25));
+                const totalNet = Math.max(0, totalD - (totalY * penalty));
                 const totalPct = Math.round((totalNet / total) * 100);
 
                 const sortedByPct = [...sections].sort((a, b) => b.pct - a.pct);
@@ -5849,6 +5977,7 @@ function formatDersName(ders) {
                 return {
                     isTyt,
                     isAyt,
+                    isLgs,
                     total,
                     totalD,
                     totalY,
@@ -6006,11 +6135,11 @@ function formatDersName(ders) {
                 </div>
             `;
 
-            // TYT Eksik Kazanımlar Kutusu
+            // TYT / AYT / LGS Eksik Kazanımlar Kutusu
             const kazanimBox = document.getElementById('karne-kazanim-analysis');
             const kazanimList = document.getElementById('karne-kazanim-list');
             if (kazanimBox && kazanimList) {
-                if (stats.isTyt || stats.isAyt) {
+                if (stats.isTyt || stats.isAyt || stats.isLgs) {
                     kazanimBox.classList.remove('hidden');
                     if (stats.missedTopics.length > 0) {
                         let kHtml = '';
@@ -6212,7 +6341,19 @@ function formatDersName(ders) {
                 `✅ Doğru: ${stats.totalD} | ❌ Yanlış: ${stats.totalY} | ⚪ Boş: ${stats.totalB}\n` +
                 `⭐ *Toplam Net: ${stats.totalNet}* (Başarı: %${stats.totalPct})\n\n`;
 
-            if (stats.isTyt || stats.isAyt) {
+            if (stats.isLgs) {
+                text += `📘 Türkçe: ${stats.sections[0].net} Net\n` +
+                    `🏛️ T.C. İnkılap: ${stats.sections[1].net} Net\n` +
+                    `🌙 Din Kültürü: ${stats.sections[2].net} Net\n` +
+                    `🇬🇧 İngilizce: ${stats.sections[3].net} Net\n` +
+                    `📐 Matematik: ${stats.sections[4].net} Net\n` +
+                    `🔬 Fen Bilimleri: ${stats.sections[5].net} Net\n\n`;
+            } else if (stats.isAyt) {
+                text += `📘 Ed-Sos-1: ${(parseFloat(stats.sections[0].net) + parseFloat(stats.sections[1].net) + parseFloat(stats.sections[2].net) + parseFloat(stats.sections[3].net)).toFixed(2)} Net\n` +
+                    `🏛️ Sosyal-2: ${(parseFloat(stats.sections[4].net) + parseFloat(stats.sections[5].net) + parseFloat(stats.sections[6].net) + parseFloat(stats.sections[7].net) + parseFloat(stats.sections[8].net)).toFixed(2)} Net\n` +
+                    `📐 Matematik: ${(parseFloat(stats.sections[9].net) + parseFloat(stats.sections[10].net)).toFixed(2)} Net\n` +
+                    `🔬 Fen: ${(parseFloat(stats.sections[11].net) + parseFloat(stats.sections[12].net) + parseFloat(stats.sections[13].net)).toFixed(2)} Net\n\n`;
+            } else if (stats.isTyt) {
                 text += `📘 Türkçe: ${stats.sections[0].net} Net\n` +
                     `🏛️ Sosyal: ${(parseFloat(stats.sections[1].net) + parseFloat(stats.sections[2].net) + parseFloat(stats.sections[3].net) + parseFloat(stats.sections[4].net)).toFixed(2)} Net\n` +
                     `📐 Matematik: ${(parseFloat(stats.sections[5].net) + parseFloat(stats.sections[6].net)).toFixed(2)} Net\n` +
