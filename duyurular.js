@@ -24,6 +24,19 @@
 
 const PRODIL_DUYURULAR = [
     {
+        "id": "impact-practice-test-05",
+        "tur": "sinav",
+        "sinavTuru": "ydt",
+        "baslik": "YDT (Impact - Practice Test 05)",
+        "tarih": "30.11.2026",
+        "yayinZamani": "30.11.2026 20:00",
+        "kilitliGoster": true,
+        "kategori": "YDT Deneme",
+        "aciklama": "Cevap anahtarı 30.11.2026 20:00 tarihinde erişime açılacaktır.",
+        "cevaplarA": "BDDCAEBACAECBDDADDCECDBACDCBBCCDBEBEAACDCABCBEADBCADCDAECBCBCDEEABCDDECADABDCABD",
+        "cevaplarB": ""
+    },
+    {
         "id": "esen-11-sinif-1",
         "tur": "sinav",
         "sinavTuru": "sinif11",
