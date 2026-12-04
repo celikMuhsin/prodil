@@ -1,4 +1,4 @@
-// PRODİL Kazanan Öğrenciler Verisi (2020 - 2026)
+// PRODİL Kazanan Öğrenciler Verisi (Tüm Dönemler)
 // Yeni öğrenci eklemek için listeye aynı formatta yeni bir obje eklemeniz yeterlidir.
 window.PRODIL_BASARILAR = [
   {
@@ -1121,7 +1121,7 @@ window.PRODIL_BASARILAR = [
     "department": "Turizm Rehberliği"
   },
   {
-    "name": "Şevval Erdğan",
+    "name": "Şevval Erdoğan",
     "year": 2020,
     "university": "Anadolu Üniversitesi",
     "department": "İngilizce Öğretmenliği"
@@ -1355,5 +1355,1102 @@ window.PRODIL_BASARILAR = [
     "year": 2020,
     "university": "Sivas Cumhuriyet Üniversitesi",
     "department": "Fransız Dili ve Edebiyatı"
+  },
+  {
+    "name": "Tuğçe İbrahimoğlu",
+    "year": 2019,
+    "score": 460.41,
+    "rank": 4126,
+    "university": "ODTÜ (Orta Doğu Teknik Üniversitesi)",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Göksu Ender Savaş",
+    "year": 2019,
+    "score": 419.11,
+    "rank": 10347,
+    "university": "Alanya Alaaddin Keykubat Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Ceren Yılmaz",
+    "year": 2019,
+    "score": 417.98,
+    "rank": 10579,
+    "university": "Bursa Uludağ Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Furkan Özdemir",
+    "year": 2019,
+    "score": 416.72,
+    "rank": 10872,
+    "university": "Çanakkale Onsekiz Mart Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Gurur Şen",
+    "year": 2019,
+    "score": 415.81,
+    "rank": 11070,
+    "university": "Çanakkale Onsekiz Mart Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Sedanur Ersoy",
+    "year": 2019,
+    "score": 413.58,
+    "rank": 11545,
+    "university": "Çanakkale Onsekiz Mart Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Zeynep Kastanbolu",
+    "year": 2019,
+    "score": 411.92,
+    "rank": 11934,
+    "university": "Dokuz Eylül Üniversitesi",
+    "department": "Amerikan Kültürü ve Edebiyatı"
+  },
+  {
+    "name": "Şevval Ayaz",
+    "year": 2019,
+    "score": 410.6,
+    "rank": 12247,
+    "university": "Sakarya Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Rümeysa Türkyılmaz",
+    "year": 2019,
+    "score": 395.09,
+    "rank": 16027,
+    "university": "Düzce Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Buse Turhan",
+    "year": 2019,
+    "score": 385.02,
+    "rank": 18662,
+    "university": "Kocaeli Üniversitesi",
+    "department": "İngiliz Dili ve Edebiyatı",
+    "programType": "İ.Ö."
+  },
+  {
+    "name": "Şevval Baygın",
+    "year": 2019,
+    "score": 379.27,
+    "rank": 20141,
+    "university": "Kocaeli Üniversitesi",
+    "department": "İngiliz Dili ve Edebiyatı",
+    "programType": "İ.Ö."
+  },
+  {
+    "name": "Ömer Faruk Kara",
+    "year": 2019,
+    "score": 370.43,
+    "rank": 22546,
+    "university": "Kütahya Dumlupınar Üniversitesi",
+    "department": "İngiliz Dili ve Edebiyatı",
+    "badge": "OBP Kırık • 2. Yerleşme"
+  },
+  {
+    "name": "Zeynep Tiryaki",
+    "year": 2019,
+    "score": 368.38,
+    "rank": 23116,
+    "university": "Süleyman Demirel Üniversitesi",
+    "department": "İngiliz Dili ve Edebiyatı"
+  },
+  {
+    "name": "Alp Eren Turgut",
+    "year": 2019,
+    "score": 361.39,
+    "rank": 25113,
+    "university": "Sivas Cumhuriyet Üniversitesi",
+    "department": "İngilizce Mütercim ve Tercümanlık"
+  },
+  {
+    "name": "İlayda Buse Sevindik",
+    "year": 2019,
+    "score": 358.12,
+    "rank": 26095,
+    "university": "Selçuk Üniversitesi",
+    "department": "İngiliz Dili ve Edebiyatı",
+    "programType": "İ.Ö."
+  },
+  {
+    "name": "Ceren Ceyhan",
+    "year": 2019,
+    "score": 352.49,
+    "rank": 27841,
+    "university": "Karabük Üniversitesi",
+    "department": "İngiliz Dili ve Edebiyatı"
+  },
+  {
+    "name": "Zeynep Şenol",
+    "year": 2019,
+    "score": 351.24,
+    "rank": 28230,
+    "university": "Karabük Üniversitesi",
+    "department": "İngiliz Dili ve Edebiyatı"
+  },
+  {
+    "name": "Ebrar İncekara",
+    "year": 2019,
+    "score": 350.26,
+    "rank": 28531,
+    "university": "Sivas Cumhuriyet Üniversitesi",
+    "department": "İngiliz Dili ve Edebiyatı"
+  },
+  {
+    "name": "Tarık Buğra Cebeci",
+    "year": 2019,
+    "score": 348.9,
+    "rank": 28947,
+    "university": "Atatürk Üniversitesi",
+    "department": "İngiliz Dili ve Edebiyatı"
+  },
+  {
+    "name": "Doğancan Erdoğan",
+    "year": 2019,
+    "score": 347.75,
+    "rank": 29289,
+    "university": "Kütahya Dumlupınar Üniversitesi",
+    "department": "İngiliz Dili ve Edebiyatı",
+    "programType": "İ.Ö."
+  },
+  {
+    "name": "Gizem Kahyacık",
+    "year": 2019,
+    "score": 346.11,
+    "rank": 29569,
+    "university": "Kütahya Dumlupınar Üniversitesi",
+    "department": "İngiliz Dili ve Edebiyatı",
+    "programType": "İ.Ö."
+  },
+  {
+    "name": "Rüya Yıldırım",
+    "year": 2019,
+    "score": 342.42,
+    "rank": 30881,
+    "university": "Ufuk Üniversitesi",
+    "department": "İngilizce Öğretmenliği",
+    "scholarship": "%50 Burslu"
+  },
+  {
+    "name": "Aybüke Çiçek",
+    "year": 2019,
+    "score": 337.6,
+    "rank": 32418,
+    "university": "Zonguldak Bülent Ecevit Üniversitesi",
+    "department": "İngiliz Dili ve Edebiyatı",
+    "programType": "İ.Ö."
+  },
+  {
+    "name": "Miray Bayram",
+    "year": 2019,
+    "score": 327.42,
+    "rank": 35709,
+    "university": "Tokat Gaziosmanpaşa Üniversitesi",
+    "department": "İngiliz Dili ve Edebiyatı",
+    "programType": "İ.Ö."
+  },
+  {
+    "name": "Melisa Aksakal",
+    "year": 2019,
+    "score": 327.07,
+    "rank": 35822,
+    "university": "Yozgat Bozok Üniversitesi",
+    "department": "İngiliz Dili ve Edebiyatı"
+  },
+  {
+    "name": "Kübra Sivri",
+    "year": 2019,
+    "score": 326.68,
+    "rank": 35972,
+    "university": "Yozgat Bozok Üniversitesi",
+    "department": "İngiliz Dili ve Edebiyatı"
+  },
+  {
+    "name": "Umutcan Şişman",
+    "year": 2019,
+    "score": 323.25,
+    "rank": 37113,
+    "university": "Tokat Gaziosmanpaşa Üniversitesi",
+    "department": "İngiliz Dili ve Edebiyatı",
+    "programType": "İ.Ö."
+  },
+  {
+    "name": "Tuana Eraslan",
+    "year": 2019,
+    "score": 293.01,
+    "rank": 47291,
+    "university": "Ağrı İbrahim Çeçen Üniversitesi",
+    "department": "İngilizce Mütercim ve Tercümanlık",
+    "programType": "İ.Ö."
+  },
+  {
+    "name": "Melda Kansız",
+    "year": 2018,
+    "score": 449.57,
+    "rank": 4103,
+    "university": "İstanbul Medipol Üniversitesi",
+    "department": "İngilizce Öğretmenliği",
+    "scholarship": "Tam Burslu"
+  },
+  {
+    "name": "Pınar Hüdaverdi",
+    "year": 2018,
+    "score": 447.86,
+    "rank": 4306,
+    "university": "Hacettepe Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Alper Akif Üstün",
+    "year": 2018,
+    "score": 445.59,
+    "rank": 4541,
+    "university": "İstanbul Üniversitesi",
+    "department": "İngiliz Dili ve Edebiyatı"
+  },
+  {
+    "name": "Taner Yıldırım",
+    "year": 2018,
+    "score": 438.59,
+    "rank": 5363,
+    "university": "Sakarya Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Bilge Koç",
+    "year": 2018,
+    "score": 437.24,
+    "rank": 5526,
+    "university": "Hacettepe Üniversitesi",
+    "department": "İngiliz Dili ve Edebiyatı"
+  },
+  {
+    "name": "Derya Aydın",
+    "year": 2018,
+    "score": 424.77,
+    "rank": 7354,
+    "university": "Ege Üniversitesi",
+    "department": "İngiliz Dili ve Edebiyatı"
+  },
+  {
+    "name": "Ervin Kulein",
+    "year": 2018,
+    "score": 422.4,
+    "rank": 7765,
+    "university": "Gazi Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Sedat Şimşek",
+    "year": 2018,
+    "score": 419.71,
+    "rank": 8179,
+    "university": "Sakarya Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Kübra Nur Abdülhakimoğulları",
+    "year": 2018,
+    "score": 418.64,
+    "rank": 8381,
+    "university": "Akdeniz Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Ceren Deniz Güldiken",
+    "year": 2018,
+    "score": 412.44,
+    "rank": 9438,
+    "university": "Eskişehir Osmangazi Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Muhammet Çelik",
+    "year": 2018,
+    "score": 410.89,
+    "rank": 9719,
+    "university": "Eskişehir Osmangazi Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Büşra Şumnu",
+    "year": 2018,
+    "score": 404.89,
+    "rank": 10800,
+    "university": "Kocaeli Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Dilara Tetik",
+    "year": 2018,
+    "score": 401.16,
+    "rank": 11561,
+    "university": "Çanakkale Onsekiz Mart Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "İrem Özdemir",
+    "year": 2018,
+    "score": 395.61,
+    "rank": 12661,
+    "university": "Sakarya Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Çağla Selin Ünal",
+    "year": 2018,
+    "score": 386.4,
+    "rank": 14625,
+    "university": "Alanya Alaaddin Keykubat Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Betül Karakaş",
+    "year": 2018,
+    "score": 381.76,
+    "rank": 15636,
+    "university": "Düzce Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Özge Öztürk",
+    "year": 2018,
+    "score": 380.16,
+    "rank": 16013,
+    "university": "Düzce Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Bilal Karaman",
+    "year": 2018,
+    "score": 379.7,
+    "rank": 16106,
+    "university": "Düzce Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Sadettin Utku Koç",
+    "year": 2018,
+    "score": 375.36,
+    "rank": 17114,
+    "university": "Burdur Mehmet Akif Ersoy Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Ensar Balakar",
+    "year": 2018,
+    "score": 370.87,
+    "rank": 18158,
+    "university": "Aksaray Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Berat Tüylü",
+    "year": 2018,
+    "score": 369.51,
+    "rank": 18466,
+    "university": "Selçuk Üniversitesi",
+    "department": "İngiliz Dili ve Edebiyatı"
+  },
+  {
+    "name": "Mert Karabıyık",
+    "year": 2018,
+    "score": 360.25,
+    "rank": 20744,
+    "university": "Pamukkale Üniversitesi",
+    "department": "İngiliz Dili ve Edebiyatı",
+    "programType": "İ.Ö."
+  },
+  {
+    "name": "Furkan Ayyıldız",
+    "year": 2018,
+    "score": 354.49,
+    "rank": 22112,
+    "university": "Kütahya Dumlupınar Üniversitesi",
+    "department": "İngiliz Dili ve Edebiyatı"
+  },
+  {
+    "name": "Ertuğrul Er",
+    "year": 2018,
+    "score": 351.64,
+    "rank": 22816,
+    "university": "Zonguldak Bülent Ecevit Üniversitesi",
+    "department": "İngiliz Dili ve Edebiyatı"
+  },
+  {
+    "name": "Tuğçe Yolcu",
+    "year": 2018,
+    "score": 350.14,
+    "rank": 23218,
+    "university": "Karabük Üniversitesi",
+    "department": "İngiliz Dili ve Edebiyatı"
+  },
+  {
+    "name": "Ömer Faruk Kara",
+    "year": 2018,
+    "score": 349.8,
+    "rank": 23308,
+    "university": "Burdur Mehmet Akif Ersoy Üniversitesi",
+    "department": "İngiliz Dili ve Edebiyatı"
+  },
+  {
+    "name": "Beyza Akbayır",
+    "year": 2018,
+    "score": 341.53,
+    "rank": 25444,
+    "university": "İstanbul Medipol Üniversitesi",
+    "department": "İngilizce Öğretmenliği",
+    "scholarship": "%50 Burslu"
+  },
+  {
+    "name": "Serkan Temizalay",
+    "year": 2018,
+    "score": 341.31,
+    "rank": 25500,
+    "university": "Kütahya Dumlupınar Üniversitesi",
+    "department": "İngiliz Dili ve Edebiyatı",
+    "programType": "İ.Ö."
+  },
+  {
+    "name": "Neslihan Keskin",
+    "year": 2018,
+    "score": 339.89,
+    "rank": 25858,
+    "university": "Recep Tayyip Erdoğan Üniversitesi",
+    "department": "İngiliz Dili ve Edebiyatı"
+  },
+  {
+    "name": "Özge Ruçlar",
+    "year": 2018,
+    "score": 323.17,
+    "rank": 30334,
+    "university": "Girne Amerikan Üniversitesi",
+    "department": "İngilizce Öğretmenliği",
+    "scholarship": "Tam Burslu"
+  },
+  {
+    "name": "Burcu Can",
+    "year": 2018,
+    "score": 304.61,
+    "rank": 35592,
+    "university": "Ağrı İbrahim Çeçen Üniversitesi",
+    "department": "İngilizce Mütercim ve Tercümanlık"
+  },
+  {
+    "name": "Ömer Faruk Ülker",
+    "year": 2018,
+    "score": 302.68,
+    "rank": 36154,
+    "university": "Ağrı İbrahim Çeçen Üniversitesi",
+    "department": "İngilizce Mütercim ve Tercümanlık"
+  },
+  {
+    "name": "İlke Cengiz",
+    "year": 2018,
+    "score": 289.45,
+    "rank": 40194,
+    "university": "Selçuk Üniversitesi",
+    "department": "Karşılaştırmalı Edebiyat"
+  },
+  {
+    "name": "Alper Yılmaz",
+    "year": 2018,
+    "score": 373.77,
+    "rank": null,
+    "university": "Yozgat Bozok Üniversitesi",
+    "department": "İngilizce Öğretmenliği",
+    "placementNote": "Ek Yerleştirme"
+  },
+  {
+    "name": "Şevval Ören",
+    "year": 2017,
+    "score": 465.97,
+    "university": "Hacettepe Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Abdullah İçöz",
+    "year": 2017,
+    "score": 458.14,
+    "university": "İstanbul Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Şevval Soykan",
+    "year": 2017,
+    "score": 447.61,
+    "university": "Anadolu Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Furkan Bilin",
+    "year": 2017,
+    "score": 434.55,
+    "university": "Anadolu Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Enes Kemal Koşar",
+    "year": 2017,
+    "score": 427.06,
+    "university": "İstanbul Medipol Üniversitesi",
+    "department": "İngilizce Öğretmenliği",
+    "scholarship": "%50 Burslu"
+  },
+  {
+    "name": "Furkan Kaymakçı",
+    "year": 2017,
+    "score": 426.14,
+    "university": "İstanbul Üniversitesi",
+    "department": "Fransız Dili ve Edebiyatı"
+  },
+  {
+    "name": "Berfin Ecem Karataş",
+    "year": 2017,
+    "score": 425.63,
+    "university": "Dokuz Eylül Üniversitesi",
+    "department": "Amerikan Kültürü ve Edebiyatı"
+  },
+  {
+    "name": "Şevval Kapankaya",
+    "year": 2017,
+    "score": 417.75,
+    "university": "İstanbul Üniversitesi",
+    "department": "İngiliz Dilbilimi"
+  },
+  {
+    "name": "Beyzanur Tunca",
+    "year": 2017,
+    "score": 417.61,
+    "university": "Sakarya Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "İrem Koç",
+    "year": 2017,
+    "score": 410.85,
+    "university": "Sakarya Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Nursena Büyükergun",
+    "year": 2017,
+    "score": 386.01,
+    "university": "Ankara Sosyal Bilimler Üniversitesi",
+    "department": "İngiliz Dili ve Edebiyatı"
+  },
+  {
+    "name": "Dilara Varna",
+    "year": 2017,
+    "score": 385.49,
+    "university": "Burdur Mehmet Akif Ersoy Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Ebrar Dilara Kaya",
+    "year": 2017,
+    "score": 384.94,
+    "university": "Ankara Sosyal Bilimler Üniversitesi",
+    "department": "İngiliz Dili ve Edebiyatı"
+  },
+  {
+    "name": "Berna Sadıç",
+    "year": 2017,
+    "score": 377.23,
+    "university": "Selçuk Üniversitesi",
+    "department": "İngiliz Dili ve Edebiyatı"
+  },
+  {
+    "name": "Elzem Çakar",
+    "year": 2017,
+    "score": 372.33,
+    "university": "Zonguldak Bülent Ecevit Üniversitesi",
+    "department": "İngiliz Dili ve Edebiyatı"
+  },
+  {
+    "name": "Merve Nur Hallaç",
+    "year": 2017,
+    "score": 371.28,
+    "university": "Tekirdağ Namık Kemal Üniversitesi",
+    "department": "İngiliz Dili ve Edebiyatı"
+  },
+  {
+    "name": "Hilal Kaymak",
+    "year": 2017,
+    "score": 370.56,
+    "university": "Selçuk Üniversitesi",
+    "department": "İngiliz Dili ve Edebiyatı"
+  },
+  {
+    "name": "Esin İspiroğlu",
+    "year": 2017,
+    "score": 360.79,
+    "university": "İstanbul Medipol Üniversitesi",
+    "department": "İngilizce Öğretmenliği",
+    "scholarship": "%50 Burslu"
+  },
+  {
+    "name": "Gülce Kara",
+    "year": 2017,
+    "score": 356.45,
+    "university": "Kütahya Dumlupınar Üniversitesi",
+    "department": "İngiliz Dili ve Edebiyatı"
+  },
+  {
+    "name": "Nursena Çakar",
+    "year": 2017,
+    "score": 356.13,
+    "university": "Zonguldak Bülent Ecevit Üniversitesi",
+    "department": "İngiliz Dili ve Edebiyatı"
+  },
+  {
+    "name": "Ceyda Gider",
+    "year": 2017,
+    "score": 341.55,
+    "university": "Fırat Üniversitesi",
+    "department": "İngiliz Dili ve Edebiyatı"
+  },
+  {
+    "name": "Esra Uyar",
+    "year": 2017,
+    "score": 316.88,
+    "university": "Sivas Cumhuriyet Üniversitesi",
+    "department": "İngiliz Dili ve Edebiyatı"
+  },
+  {
+    "name": "Aleyna Asıntay",
+    "year": 2017,
+    "score": 312.66,
+    "university": "Sakarya Üniversitesi",
+    "department": "Almanca Çeviribilim"
+  },
+  {
+    "name": "Neslihan Sezen",
+    "year": 2017,
+    "score": 310.72,
+    "university": "Zonguldak Bülent Ecevit Üniversitesi",
+    "department": "İngilizce Mütercim ve Tercümanlık"
+  },
+  {
+    "name": "Murat Kılıç",
+    "year": 2017,
+    "score": 297.08,
+    "university": "Sakarya Üniversitesi",
+    "department": "Almanca Çeviribilim"
+  },
+  {
+    "name": "Banu Topçu",
+    "year": 2017,
+    "score": 267.79,
+    "university": "Selçuk Üniversitesi",
+    "department": "Alman Dili ve Edebiyatı"
+  },
+  {
+    "name": "Serap Yıldız",
+    "year": 2017,
+    "score": 245.92,
+    "university": "Sivas Cumhuriyet Üniversitesi",
+    "department": "Alman Dili ve Edebiyatı"
+  },
+  {
+    "name": "Abdullah Keskin",
+    "year": 2016,
+    "university": "Boğaziçi Üniversitesi",
+    "department": "İngiliz Dili ve Edebiyatı",
+    "rankBadge": "Türkiye 11.si",
+    "rankOrder": 11
+  },
+  {
+    "name": "Serdar Günen",
+    "year": 2016,
+    "university": "Boğaziçi Üniversitesi",
+    "department": "İngilizce Öğretmenliği",
+    "rankBadge": "Türkiye 75.si",
+    "rankOrder": 75
+  },
+  {
+    "name": "Demet Kazdal",
+    "year": 2016,
+    "university": "Boğaziçi Üniversitesi",
+    "department": "İngiliz Dili ve Edebiyatı",
+    "rankBadge": "Türkiye 92.si",
+    "rankOrder": 92
+  },
+  {
+    "name": "Deniz Özlü",
+    "year": 2016,
+    "university": "ODTÜ (Orta Doğu Teknik Üniversitesi)",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Duygu Öztürk",
+    "year": 2016,
+    "university": "Hacettepe Üniversitesi",
+    "department": "İngiliz Dili ve Edebiyatı"
+  },
+  {
+    "name": "Nihan Özdemir",
+    "year": 2016,
+    "university": "Hacettepe Üniversitesi",
+    "department": "İngiliz Dilbilimi"
+  },
+  {
+    "name": "Sena Alkan",
+    "year": 2016,
+    "university": "Hacettepe Üniversitesi",
+    "department": "İngiliz Dilbilimi"
+  },
+  {
+    "name": "Rümeysa Niğdelioğlu",
+    "year": 2016,
+    "university": "Hacettepe Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Hilal Kır",
+    "year": 2016,
+    "university": "Yeditepe Üniversitesi",
+    "department": "İngilizce Öğretmenliği",
+    "scholarship": "Tam Burslu"
+  },
+  {
+    "name": "Mine Çimen",
+    "year": 2016,
+    "university": "Ege Üniversitesi",
+    "department": "İngiliz Dili ve Edebiyatı"
+  },
+  {
+    "name": "Sevda Çot",
+    "year": 2016,
+    "university": "İstanbul Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Emine Silistreli",
+    "year": 2016,
+    "university": "Yıldız Teknik Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Betül Akdemir",
+    "year": 2016,
+    "university": "Marmara Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Özge Ersin",
+    "year": 2016,
+    "university": "Marmara Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Merve Özcan",
+    "year": 2016,
+    "university": "Marmara Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Esra Çetinkaya",
+    "year": 2016,
+    "university": "Marmara Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Furkan Alper",
+    "year": 2016,
+    "university": "Marmara Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Betül Şimşek",
+    "year": 2016,
+    "university": "İstanbul Üniversitesi",
+    "department": "İngilizce Mütercim ve Tercümanlık"
+  },
+  {
+    "name": "İlhan Tarakçı",
+    "year": 2016,
+    "university": "İstanbul Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Merve Bülbül",
+    "year": 2016,
+    "university": "İstanbul Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Uğur Adıyaman",
+    "year": 2016,
+    "university": "İstanbul Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Vahide Tezcan",
+    "year": 2016,
+    "university": "İstanbul Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Tuncay Yavuz",
+    "year": 2016,
+    "university": "İstanbul Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Kürşat Arslan",
+    "year": 2016,
+    "university": "İstanbul Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Ercan Çakır",
+    "year": 2016,
+    "university": "İstanbul Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Serdar Doğrar",
+    "year": 2016,
+    "university": "İstanbul Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Oğuzcan Yavaş",
+    "year": 2016,
+    "university": "İstanbul Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Filiz Toptan",
+    "year": 2016,
+    "university": "İstanbul Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Merve Karanfil",
+    "year": 2016,
+    "university": "İstanbul Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Yasin Topsakal",
+    "year": 2016,
+    "university": "İstanbul Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Erhan İşgüzar",
+    "year": 2016,
+    "university": "Ankara Üniversitesi",
+    "department": "Sinoloji"
+  },
+  {
+    "name": "Özlem Çetin",
+    "year": 2016,
+    "university": "İstanbul Üniversitesi",
+    "department": "Amerikan Kültürü ve Edebiyatı"
+  },
+  {
+    "name": "Sema Nur Birincioğlu",
+    "year": 2016,
+    "university": "TED Üniversitesi",
+    "department": "İngilizce Öğretmenliği",
+    "scholarship": "%50 Burslu"
+  },
+  {
+    "name": "Melike Yıldırım",
+    "year": 2016,
+    "university": "Anadolu Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Nermin Akın",
+    "year": 2016,
+    "university": "Anadolu Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Emre Demirtaş",
+    "year": 2016,
+    "university": "Anadolu Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Mine Kara",
+    "year": 2016,
+    "university": "Anadolu Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Alp Cengiz",
+    "year": 2016,
+    "university": "Sakarya Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Barış Kama",
+    "year": 2016,
+    "university": "Kocaeli Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Burcu Küçük",
+    "year": 2016,
+    "university": "Kocaeli Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Enise Şık",
+    "year": 2016,
+    "university": "Kocaeli Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Nuray Şahin",
+    "year": 2016,
+    "university": "Kocaeli Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Derya Dönmez",
+    "year": 2016,
+    "university": "Kocaeli Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Başak Yavuz",
+    "year": 2016,
+    "university": "Kocaeli Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Merve Çakar",
+    "year": 2016,
+    "university": "Kocaeli Üniversitesi",
+    "department": "İngiliz Dili ve Edebiyatı"
+  },
+  {
+    "name": "Serdar Yiğit",
+    "year": 2016,
+    "university": "Kocaeli Üniversitesi",
+    "department": "İngiliz Dili ve Edebiyatı"
+  },
+  {
+    "name": "Kübra Selin Keleş",
+    "year": 2016,
+    "university": "Muğla Sıtkı Koçman Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Zülal Arslan",
+    "year": 2016,
+    "university": "Balıkesir Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Şebnem Ayanoğlu",
+    "year": 2016,
+    "university": "Çanakkale Onsekiz Mart Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Helin Deniz Güldiken",
+    "year": 2016,
+    "university": "Bolu Abant İzzet Baysal Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Ogün Çolak",
+    "year": 2016,
+    "university": "Kütahya Dumlupınar Üniversitesi",
+    "department": "İngiliz Dili ve Edebiyatı"
+  },
+  {
+    "name": "Gülşen Sayılı",
+    "year": 2016,
+    "university": "Trakya Üniversitesi",
+    "department": "İngilizce Öğretmenliği"
+  },
+  {
+    "name": "Edanur Oğuzal",
+    "year": 2016,
+    "university": "Zonguldak Bülent Ecevit Üniversitesi",
+    "department": "İngiliz Dili ve Edebiyatı"
+  },
+  {
+    "name": "Dilara Yoldaş",
+    "year": 2016,
+    "university": "Karabük Üniversitesi",
+    "department": "İngiliz Dili ve Edebiyatı"
+  },
+  {
+    "name": "Kurtuluş Tepe",
+    "year": 2016,
+    "university": "Karabük Üniversitesi",
+    "department": "İngiliz Dili ve Edebiyatı",
+    "programType": "İ.Ö."
+  },
+  {
+    "name": "Kasım Doğan",
+    "year": 2016,
+    "university": "İstanbul Üniversitesi",
+    "department": "Amerikan Kültürü ve Edebiyatı"
+  },
+  {
+    "name": "Ayşe Dur",
+    "year": 2016,
+    "university": "Bursa Uludağ Üniversitesi",
+    "department": "Almanca Öğretmenliği"
+  },
+  {
+    "name": "Gülşah Erdoğan",
+    "year": 2016,
+    "university": "Sakarya Üniversitesi",
+    "department": "Almanca Mütercim ve Tercümanlık"
+  },
+  {
+    "name": "Hanife Göl",
+    "year": 2016,
+    "university": "Sakarya Üniversitesi",
+    "department": "Almanca Mütercim ve Tercümanlık"
+  },
+  {
+    "name": "Hatice Mutlu",
+    "year": 2016,
+    "university": "Erciyes Üniversitesi",
+    "department": "Japon Dili ve Edebiyatı"
+  },
+  {
+    "name": "Melike Acar",
+    "year": 2016,
+    "university": "Erciyes Üniversitesi",
+    "department": "Japon Dili ve Edebiyatı"
+  },
+  {
+    "name": "Asuman Acar",
+    "year": 2016,
+    "university": "Erciyes Üniversitesi",
+    "department": "Çin Dili ve Edebiyatı"
+  },
+  {
+    "name": "Nida Gök",
+    "year": 2016,
+    "university": "Erciyes Üniversitesi",
+    "department": "Kore Dili ve Edebiyatı"
+  },
+  {
+    "name": "Deniz Macaroğlu",
+    "year": 2016,
+    "university": "Anadolu Üniversitesi",
+    "department": "Turizm Rehberliği"
   }
 ];

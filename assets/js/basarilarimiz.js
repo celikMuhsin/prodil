@@ -1,5 +1,5 @@
 /**
- * PRODİL Başarılarımız Sayfası — Üniversite Sıralamalı Dikey Liste ve Alt Etiketler
+ * PRODİL Başarılarımız Sayfası — Üniversite Sıralamalı Dikey Liste ve Sütun Başlığı Çoklu Checkbox Filtreleri
  * Veri kaynağı: data/basarilarimiz.js (window.PRODIL_BASARILAR)
  */
 (function () {
@@ -19,7 +19,10 @@
         'Dokuz Eylül Üniversitesi',
         'Bahçeşehir Üniversitesi',
         'Yeditepe Üniversitesi',
+        'TED Üniversitesi',
+        'İstanbul Medipol Üniversitesi',
         'Anadolu Üniversitesi',
+        'Eskişehir Osmangazi Üniversitesi',
         'Bursa Uludağ Üniversitesi',
         'Akdeniz Üniversitesi',
         'Kocaeli Üniversitesi',
@@ -31,7 +34,9 @@
         'Muğla Sıtkı Koçman Üniversitesi',
         'Erciyes Üniversitesi',
         'Selçuk Üniversitesi',
+        'Pamukkale Üniversitesi',
         'Aydın Adnan Menderes Üniversitesi',
+        'Alanya Alaaddin Keykubat Üniversitesi',
         'Balıkesir Üniversitesi',
         'Trakya Üniversitesi',
         'Bolu Abant İzzet Baysal Üniversitesi',
@@ -41,6 +46,7 @@
         'İstanbul Kültür Üniversitesi',
         'İstanbul Aydın Üniversitesi',
         'Atılım Üniversitesi',
+        'Ufuk Üniversitesi',
         'İstanbul Okan Üniversitesi',
         'KTO Karatay Üniversitesi',
         'Atatürk Üniversitesi',
@@ -58,6 +64,7 @@
         'Kırıkkale Üniversitesi',
         'Kırklareli Üniversitesi',
         'Karabük Üniversitesi',
+        'Aksaray Üniversitesi',
         'Ordu Üniversitesi',
         'Amasya Üniversitesi',
         'Bartın Üniversitesi',
@@ -86,13 +93,14 @@
 
     const UNI_RANK_MAP = new Map(UNIVERSITY_RANK_ORDER.map((u, idx) => [u, idx]));
 
-    // Aynı üniversite içindeki bölüm önceliği
+    // Bölüm sıralaması (öncelik / tercih sırasına göre iyiden aşağıya)
     const DEPT_PRIORITY = [
         'İngilizce Öğretmenliği',
         'İngilizce Mütercim ve Tercümanlık',
         'İngilizce - Fransızca Mütercim ve Tercümanlık',
         'İngiliz Dili ve Edebiyatı',
         'Amerikan Kültürü ve Edebiyatı',
+        'İngiliz Dilbilimi',
         'Dilbilimi',
         'Karşılaştırmalı Edebiyat',
         'Almanca Öğretmenliği',
@@ -100,6 +108,7 @@
         'Japonca Öğretmenliği',
         'Arapça Öğretmenliği',
         'Almanca Mütercim ve Tercümanlık',
+        'Almanca Çeviribilim',
         'Fransızca Mütercim ve Tercümanlık',
         'Arapça Mütercim ve Tercümanlık',
         'Alman Dili ve Edebiyatı',
@@ -107,6 +116,7 @@
         'Japon Dili ve Edebiyatı',
         'Kore Dili ve Edebiyatı',
         'Çin Dili ve Edebiyatı',
+        'Sinoloji',
         'İspanyol Dili ve Edebiyatı',
         'Rus Dili ve Edebiyatı',
         'Arap Dili ve Edebiyatı',
@@ -116,15 +126,21 @@
 
     const DEPT_RANK_MAP = new Map(DEPT_PRIORITY.map((d, idx) => [d, idx]));
 
-    // Alt kısımda ilk açılışta gösterilecek öne çıkan üniversite etiketleri
-    const TOP_UNI_TAG_COUNT = 20;
-
     const state = {
         allData: [],
-        university: 'all',
-        department: 'all',
-        showAllUnis: false,
+        selectedUnis: new Set(),  // Boşsa tüm üniversiteler
+        selectedDepts: new Set(), // Boşsa tüm bölümler
+        uniSearch: '',
+        deptSearch: '',
+        openDropdown: null,       // 'uni' | 'dept' | null
     };
+
+    const trNorm = (str) =>
+        String(str || '')
+            .replace(/İ/g, 'i')
+            .replace(/I/g, 'ı')
+            .toLocaleLowerCase('tr-TR')
+            .trim();
 
     const escapeHtml = (str) =>
         String(str || '')
@@ -134,11 +150,8 @@
             .replace(/"/g, '&quot;')
             .replace(/'/g, '&#39;');
 
-    const getUniRank = (uni) =>
-        UNI_RANK_MAP.has(uni) ? UNI_RANK_MAP.get(uni) : 9999;
-
-    const getDeptRank = (dept) =>
-        DEPT_RANK_MAP.has(dept) ? DEPT_RANK_MAP.get(dept) : 9999;
+    const getUniRank = (uni) => (UNI_RANK_MAP.has(uni) ? UNI_RANK_MAP.get(uni) : 9999);
+    const getDeptRank = (dept) => (DEPT_RANK_MAP.has(dept) ? DEPT_RANK_MAP.get(dept) : 9999);
 
     const els = {};
 
@@ -151,26 +164,45 @@
         els.activeFilterBar = document.getElementById('active-filter-bar');
         els.activeFilterText = document.getElementById('active-filter-text');
         els.resetFiltersBtn = document.getElementById('reset-filters-btn');
+        els.footerResetBtn = document.getElementById('footer-reset-btn');
         els.emptyResetBtn = document.getElementById('empty-reset-btn');
 
         els.winnersListWrapper = document.getElementById('winners-list-wrapper');
         els.winnersContainer = document.getElementById('winners-container');
+        els.listFooterTotal = document.getElementById('list-footer-total');
+        els.footerTotalText = document.getElementById('footer-total-text');
         els.emptyState = document.getElementById('empty-state');
 
-        els.deptTagsContainer = document.getElementById('dept-tags-container');
-        els.uniTagsContainer = document.getElementById('uni-tags-container');
-        els.toggleAllUnisBtn = document.getElementById('toggle-all-unis-btn');
+        // Üniversite dropdown
+        els.btnFilterUni = document.getElementById('btn-filter-uni');
+        els.badgeFilterUni = document.getElementById('badge-filter-uni');
+        els.dropdownUni = document.getElementById('dropdown-uni');
+        els.searchUniDropdown = document.getElementById('search-uni-dropdown');
+        els.uniSelectAll = document.getElementById('uni-select-all');
+        els.uniClearAll = document.getElementById('uni-clear-all');
+        els.uniCheckboxList = document.getElementById('uni-checkbox-list');
+        els.uniDropdownTotal = document.getElementById('uni-dropdown-total');
+        els.uniDropdownClose = document.getElementById('uni-dropdown-close');
+
+        // Bölüm dropdown
+        els.btnFilterDept = document.getElementById('btn-filter-dept');
+        els.badgeFilterDept = document.getElementById('badge-filter-dept');
+        els.dropdownDept = document.getElementById('dropdown-dept');
+        els.searchDeptDropdown = document.getElementById('search-dept-dropdown');
+        els.deptSelectAll = document.getElementById('dept-select-all');
+        els.deptClearAll = document.getElementById('dept-clear-all');
+        els.deptCheckboxList = document.getElementById('dept-checkbox-list');
+        els.deptDropdownTotal = document.getElementById('dept-dropdown-total');
+        els.deptDropdownClose = document.getElementById('dept-dropdown-close');
     }
 
     function computeCounts(data) {
         const uniCounts = new Map();
         const deptCounts = new Map();
-
         data.forEach((item) => {
             uniCounts.set(item.university, (uniCounts.get(item.university) || 0) + 1);
             deptCounts.set(item.department, (deptCounts.get(item.department) || 0) + 1);
         });
-
         return { uniCounts, deptCounts };
     }
 
@@ -184,8 +216,12 @@
     function getFilteredAndSortedData() {
         return state.allData
             .filter((item) => {
-                if (state.university !== 'all' && item.university !== state.university) return false;
-                if (state.department !== 'all' && item.department !== state.department) return false;
+                if (state.selectedUnis.size > 0 && !state.selectedUnis.has(item.university)) {
+                    return false;
+                }
+                if (state.selectedDepts.size > 0 && !state.selectedDepts.has(item.department)) {
+                    return false;
+                }
                 return true;
             })
             .sort((a, b) => {
@@ -195,6 +231,10 @@
                 const uniNameDiff = a.university.localeCompare(b.university, 'tr-TR');
                 if (uniNameDiff !== 0) return uniNameDiff;
 
+                const rankA = typeof a.rankOrder === 'number' ? a.rankOrder : 999999;
+                const rankB = typeof b.rankOrder === 'number' ? b.rankOrder : 999999;
+                if (rankA !== rankB) return rankA - rankB;
+
                 const deptDiff = getDeptRank(a.department) - getDeptRank(b.department);
                 if (deptDiff !== 0) return deptDiff;
 
@@ -202,149 +242,317 @@
             });
     }
 
+    function renderUniDropdown() {
+        // Bölüm filtresi varsa ona göre, yoksa tüm veriye göre sayıları göster
+        const baseData =
+            state.selectedDepts.size > 0
+                ? state.allData.filter((i) => state.selectedDepts.has(i.department))
+                : state.allData;
+        const { uniCounts } = computeCounts(baseData);
+        const { uniCounts: allUniCounts } = computeCounts(state.allData);
+
+        const q = trNorm(state.uniSearch);
+        const allUnisRanked = Array.from(allUniCounts.keys())
+            .sort((a, b) => getUniRank(a) - getUniRank(b) || a.localeCompare(b, 'tr-TR'))
+            .filter((u) => !q || trNorm(u).includes(q));
+
+        els.uniCheckboxList.innerHTML = allUnisRanked
+            .map((uni) => {
+                const checked = state.selectedUnis.has(uni);
+                const count = uniCounts.get(uni) || 0;
+                const dimmed = count === 0 && !checked ? 'opacity-45' : '';
+                return `
+                    <label class="flex items-center justify-between gap-2 px-2.5 py-1.5 rounded-lg hover:bg-blue-50/60 cursor-pointer select-none transition-colors ${dimmed}">
+                        <span class="flex items-center gap-2 min-w-0">
+                            <input type="checkbox" value="${escapeHtml(uni)}" ${checked ? 'checked' : ''}
+                                class="uni-checkbox w-4 h-4 rounded text-primary-900 accent-[#003366] shrink-0 cursor-pointer">
+                            <span class="text-xs font-semibold text-gray-800 truncate" title="${escapeHtml(uni)}">${escapeHtml(uni)}</span>
+                        </span>
+                        <span class="text-[11px] font-bold text-gray-400 shrink-0 tabular-nums">${count}</span>
+                    </label>
+                `;
+            })
+            .join('');
+
+        // Dropdown alt toplamı
+        const filteredCount = getFilteredAndSortedData().length;
+        if (state.selectedUnis.size > 0) {
+            els.uniDropdownTotal.textContent = `${state.selectedUnis.size} üniv. • Toplam ${filteredCount} öğrenci`;
+        } else {
+            els.uniDropdownTotal.textContent = `Toplam ${filteredCount} öğrenci`;
+        }
+    }
+
+    function renderDeptDropdown() {
+        const baseData =
+            state.selectedUnis.size > 0
+                ? state.allData.filter((i) => state.selectedUnis.has(i.university))
+                : state.allData;
+        const { deptCounts } = computeCounts(baseData);
+        const { deptCounts: allDeptCounts } = computeCounts(state.allData);
+
+        const q = trNorm(state.deptSearch);
+        const allDeptsRanked = Array.from(allDeptCounts.keys())
+            .sort((a, b) => getDeptRank(a) - getDeptRank(b) || a.localeCompare(b, 'tr-TR'))
+            .filter((d) => !q || trNorm(d).includes(q));
+
+        els.deptCheckboxList.innerHTML = allDeptsRanked
+            .map((dept) => {
+                const checked = state.selectedDepts.has(dept);
+                const count = deptCounts.get(dept) || 0;
+                const dimmed = count === 0 && !checked ? 'opacity-45' : '';
+                return `
+                    <label class="flex items-center justify-between gap-2 px-2.5 py-1.5 rounded-lg hover:bg-blue-50/60 cursor-pointer select-none transition-colors ${dimmed}">
+                        <span class="flex items-center gap-2 min-w-0">
+                            <input type="checkbox" value="${escapeHtml(dept)}" ${checked ? 'checked' : ''}
+                                class="dept-checkbox w-4 h-4 rounded text-primary-900 accent-[#003366] shrink-0 cursor-pointer">
+                            <span class="text-xs font-semibold text-gray-800 truncate" title="${escapeHtml(dept)}">${escapeHtml(dept)}</span>
+                        </span>
+                        <span class="text-[11px] font-bold text-gray-400 shrink-0 tabular-nums">${count}</span>
+                    </label>
+                `;
+            })
+            .join('');
+
+        const filteredCount = getFilteredAndSortedData().length;
+        if (state.selectedDepts.size > 0) {
+            els.deptDropdownTotal.textContent = `${state.selectedDepts.size} bölüm • Toplam ${filteredCount} öğrenci`;
+        } else {
+            els.deptDropdownTotal.textContent = `Toplam ${filteredCount} öğrenci`;
+        }
+    }
+
+    function updateFilterBadges() {
+        const uCount = state.selectedUnis.size;
+        els.badgeFilterUni.classList.toggle('hidden', uCount === 0);
+        els.badgeFilterUni.textContent = uCount;
+        els.btnFilterUni.classList.toggle('border-primary-900', uCount > 0);
+        els.btnFilterUni.classList.toggle('text-primary-900', uCount > 0);
+        els.btnFilterUni.classList.toggle('bg-blue-50', uCount > 0);
+
+        const dCount = state.selectedDepts.size;
+        els.badgeFilterDept.classList.toggle('hidden', dCount === 0);
+        els.badgeFilterDept.textContent = dCount;
+        els.btnFilterDept.classList.toggle('border-accent-500', dCount > 0);
+        els.btnFilterDept.classList.toggle('text-accent-500', dCount > 0);
+        els.btnFilterDept.classList.toggle('bg-red-50', dCount > 0);
+    }
+
     function renderList() {
         const items = getFilteredAndSortedData();
+        const hasActiveFilter = state.selectedUnis.size > 0 || state.selectedDepts.size > 0;
 
-        const hasActiveFilter = state.university !== 'all' || state.department !== 'all';
+        updateFilterBadges();
         els.activeFilterBar.classList.toggle('hidden', !hasActiveFilter);
+        els.footerResetBtn.classList.toggle('hidden', !hasActiveFilter);
 
         if (hasActiveFilter) {
             const parts = [];
-            if (state.university !== 'all') parts.push(state.university);
-            if (state.department !== 'all') parts.push(state.department);
+            if (state.selectedUnis.size > 0) {
+                const uList = Array.from(state.selectedUnis);
+                parts.push(
+                    uList.length <= 2
+                        ? uList.join(', ')
+                        : `${uList.slice(0, 2).join(', ')} +${uList.length - 2} üniversite`
+                );
+            }
+            if (state.selectedDepts.size > 0) {
+                const dList = Array.from(state.selectedDepts);
+                parts.push(
+                    dList.length <= 2
+                        ? dList.join(', ')
+                        : `${dList.slice(0, 2).join(', ')} +${dList.length - 2} bölüm`
+                );
+            }
             els.activeFilterText.innerHTML = `<i class="fa-solid fa-filter text-xs text-primary-700 mr-1.5"></i>${escapeHtml(parts.join(' • '))} <span class="text-gray-400 font-normal ml-1">(${items.length} öğrenci)</span>`;
         }
 
+        // Alt toplam çubuğu
+        const uniqueUnisCount = new Set(items.map((i) => i.university)).size;
+        els.footerTotalText.innerHTML = `
+            <i class="fa-solid fa-users text-primary-700 mr-2"></i>
+            Toplam: <span class="text-accent-500">${items.length}</span> Öğrenci
+            <span class="text-xs font-medium text-gray-400 ml-2">(${uniqueUnisCount} üniversite)</span>
+        `;
+
         if (items.length === 0) {
-            els.winnersListWrapper.classList.add('hidden');
+            els.winnersContainer.innerHTML = '';
+            els.listFooterTotal.classList.add('hidden');
             els.emptyState.classList.remove('hidden');
-            renderBottomTags();
+        } else {
+            els.listFooterTotal.classList.remove('hidden');
+            els.emptyState.classList.add('hidden');
+
+            els.winnersContainer.innerHTML = items
+                .map((item, idx) => {
+                    const rankBadge = item.rankBadge
+                        ? `<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[10px] font-extrabold bg-amber-100 text-amber-800 border border-amber-300/70 shrink-0">
+                               <i class="fa-solid fa-trophy text-[9px] text-amber-600"></i>${escapeHtml(item.rankBadge)}
+                           </span>`
+                        : '';
+
+                    const specialBadge = item.badge
+                        ? `<span class="ml-1.5 inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[10px] font-bold bg-indigo-50 text-indigo-700 border border-indigo-200/70">
+                               <i class="fa-solid fa-award text-[9px]"></i>${escapeHtml(item.badge)}
+                           </span>`
+                        : '';
+
+                    const scholarshipBadge = item.scholarship
+                        ? `<span class="ml-1.5 inline-flex items-center px-2 py-0.5 rounded-md text-[10px] font-bold ${
+                              item.scholarship === 'Tam Burslu'
+                                  ? 'bg-emerald-50 text-emerald-700 border border-emerald-200/70'
+                                  : 'bg-blue-50 text-blue-700 border border-blue-200/70'
+                          }">${escapeHtml(item.scholarship)}</span>`
+                        : '';
+
+                    return `
+                        <div class="grid grid-cols-1 md:grid-cols-12 md:items-center gap-1 md:gap-4 px-4 sm:px-5 py-3.5 hover:bg-blue-50/40 transition-colors">
+                            <div class="md:col-span-4 flex flex-wrap items-center gap-2 min-w-0">
+                                <span class="text-xs font-semibold text-gray-300 w-6 shrink-0 tabular-nums">${idx + 1}</span>
+                                <span class="font-bold text-gray-900 text-sm sm:text-[15px]" title="${escapeHtml(item.name)}">
+                                    ${escapeHtml(item.name)}
+                                </span>
+                                ${rankBadge}
+                            </div>
+                            <div class="md:col-span-4 pl-9 md:pl-0">
+                                <button type="button" data-quick-uni="${escapeHtml(item.university)}"
+                                    class="text-left text-xs sm:text-sm font-semibold text-primary-900 hover:underline leading-snug">
+                                    ${escapeHtml(item.university)}
+                                </button>
+                            </div>
+                            <div class="md:col-span-4 pl-9 md:pl-0 flex flex-wrap items-center">
+                                <button type="button" data-quick-dept="${escapeHtml(item.department)}"
+                                    class="text-left text-xs sm:text-sm text-gray-600 hover:text-primary-900 hover:underline leading-snug">
+                                    ${escapeHtml(item.department)}
+                                </button>
+                                ${scholarshipBadge}
+                                ${specialBadge}
+                            </div>
+                        </div>
+                    `;
+                })
+                .join('');
+        }
+
+        if (state.openDropdown === 'uni') renderUniDropdown();
+        if (state.openDropdown === 'dept') renderDeptDropdown();
+    }
+
+    function toggleDropdown(which) {
+        if (state.openDropdown === which) {
+            closeDropdowns();
             return;
         }
-
-        els.winnersListWrapper.classList.remove('hidden');
-        els.emptyState.classList.add('hidden');
-
-        els.winnersContainer.innerHTML = items
-            .map((item, idx) => {
-                const scholarshipBadge = item.scholarship
-                    ? `<span class="ml-1.5 inline-flex items-center px-2 py-0.5 rounded-md text-[10px] font-bold ${
-                          item.scholarship === 'Tam Burslu'
-                              ? 'bg-emerald-50 text-emerald-700 border border-emerald-200/70'
-                              : 'bg-blue-50 text-blue-700 border border-blue-200/70'
-                      }">${escapeHtml(item.scholarship)}</span>`
-                    : '';
-
-                return `
-                    <div class="grid grid-cols-1 md:grid-cols-12 md:items-center gap-1 md:gap-4 px-4 sm:px-5 py-3.5 hover:bg-blue-50/40 transition-colors">
-                        <div class="md:col-span-4 flex items-center gap-3 min-w-0">
-                            <span class="text-xs font-semibold text-gray-300 w-6 shrink-0 tabular-nums">${idx + 1}</span>
-                            <span class="font-bold text-gray-900 text-sm sm:text-[15px] truncate" title="${escapeHtml(item.name)}">
-                                ${escapeHtml(item.name)}
-                            </span>
-                        </div>
-                        <div class="md:col-span-4 pl-9 md:pl-0">
-                            <button type="button" data-quick-uni="${escapeHtml(item.university)}"
-                                class="text-left text-xs sm:text-sm font-semibold text-primary-900 hover:underline leading-snug">
-                                ${escapeHtml(item.university)}
-                            </button>
-                        </div>
-                        <div class="md:col-span-4 pl-9 md:pl-0 flex flex-wrap items-center">
-                            <button type="button" data-quick-dept="${escapeHtml(item.department)}"
-                                class="text-left text-xs sm:text-sm text-gray-600 hover:text-primary-900 hover:underline leading-snug">
-                                ${escapeHtml(item.department)}
-                            </button>
-                            ${scholarshipBadge}
-                        </div>
-                    </div>
-                `;
-            })
-            .join('');
-
-        renderBottomTags();
+        closeDropdowns();
+        state.openDropdown = which;
+        if (which === 'uni') {
+            renderUniDropdown();
+            els.dropdownUni.classList.remove('hidden');
+            els.btnFilterUni.setAttribute('aria-expanded', 'true');
+            setTimeout(() => els.searchUniDropdown.focus(), 50);
+        } else if (which === 'dept') {
+            renderDeptDropdown();
+            els.dropdownDept.classList.remove('hidden');
+            els.btnFilterDept.setAttribute('aria-expanded', 'true');
+            setTimeout(() => els.searchDeptDropdown.focus(), 50);
+        }
     }
 
-    function renderBottomTags() {
-        const { uniCounts, deptCounts } = computeCounts(state.allData);
-
-        // 1. Bölüm Etiketleri (en çoktan aza)
-        const sortedDepts = Array.from(deptCounts.entries()).sort(
-            (a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'tr-TR')
-        );
-
-        els.deptTagsContainer.innerHTML = sortedDepts
-            .map(([dept, count]) => {
-                const active = state.department === dept;
-                const cls = active
-                    ? 'bg-accent-500 text-white border-accent-500 shadow-sm'
-                    : 'bg-slate-50 text-slate-700 border-slate-200 hover:bg-blue-50 hover:text-primary-900 hover:border-blue-200';
-                const badgeCls = active
-                    ? 'bg-white/20 text-white'
-                    : 'bg-primary-900/10 text-primary-900';
-
-                return `
-                    <button type="button" data-tag-dept="${escapeHtml(dept)}"
-                        class="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl text-xs sm:text-sm font-semibold border transition-all cursor-pointer ${cls}">
-                        <span>${escapeHtml(dept)}</span>
-                        <span class="px-2 py-0.5 rounded-lg text-[11px] font-extrabold ${badgeCls}">${count} Öğrenci</span>
-                    </button>
-                `;
-            })
-            .join('');
-
-        // 2. Üniversite Etiketleri (üniversite sırasına göre iyiden aşağıya)
-        const allUnisRanked = Array.from(uniCounts.entries()).sort(
-            (a, b) => getUniRank(a[0]) - getUniRank(b[0]) || a[0].localeCompare(b[0], 'tr-TR')
-        );
-
-        let visibleUnis;
-        if (state.showAllUnis) {
-            visibleUnis = allUnisRanked;
-            els.toggleAllUnisBtn.textContent = 'Daha az göster';
-        } else {
-            visibleUnis = allUnisRanked.slice(0, TOP_UNI_TAG_COUNT);
-            els.toggleAllUnisBtn.textContent = `Tüm üniversiteleri göster (${allUnisRanked.length})`;
-        }
-
-        els.uniTagsContainer.innerHTML = visibleUnis
-            .map(([uni, count]) => {
-                const active = state.university === uni;
-                const cls = active
-                    ? 'bg-primary-900 text-white border-primary-900 shadow-sm'
-                    : 'bg-slate-50 text-slate-700 border-slate-200 hover:bg-blue-50 hover:text-primary-900 hover:border-blue-200';
-                const badgeCls = active
-                    ? 'bg-white/20 text-white'
-                    : 'bg-primary-900/10 text-primary-900';
-
-                return `
-                    <button type="button" data-tag-uni="${escapeHtml(uni)}"
-                        class="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl text-xs sm:text-sm font-semibold border transition-all cursor-pointer ${cls}">
-                        <span>${escapeHtml(uni)}</span>
-                        <span class="px-2 py-0.5 rounded-lg text-[11px] font-extrabold ${badgeCls}">${count} Öğrenci</span>
-                    </button>
-                `;
-            })
-            .join('');
-    }
-
-    function scrollToList() {
-        const target =
-            !els.activeFilterBar.classList.contains('hidden')
-                ? els.activeFilterBar
-                : els.winnersListWrapper;
-        if (target) {
-            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        }
+    function closeDropdowns() {
+        state.openDropdown = null;
+        els.dropdownUni.classList.add('hidden');
+        els.dropdownDept.classList.add('hidden');
+        els.btnFilterUni.setAttribute('aria-expanded', 'false');
+        els.btnFilterDept.setAttribute('aria-expanded', 'false');
     }
 
     function resetFilters() {
-        state.university = 'all';
-        state.department = 'all';
+        state.selectedUnis.clear();
+        state.selectedDepts.clear();
+        state.uniSearch = '';
+        state.deptSearch = '';
+        els.searchUniDropdown.value = '';
+        els.searchDeptDropdown.value = '';
         renderList();
     }
 
     function bindEvents() {
+        els.btnFilterUni.addEventListener('click', (e) => {
+            e.stopPropagation();
+            toggleDropdown('uni');
+        });
+
+        els.btnFilterDept.addEventListener('click', (e) => {
+            e.stopPropagation();
+            toggleDropdown('dept');
+        });
+
+        els.dropdownUni.addEventListener('click', (e) => e.stopPropagation());
+        els.dropdownDept.addEventListener('click', (e) => e.stopPropagation());
+
+        els.uniDropdownClose.addEventListener('click', closeDropdowns);
+        els.deptDropdownClose.addEventListener('click', closeDropdowns);
+
+        document.addEventListener('click', closeDropdowns);
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeDropdowns();
+        });
+
+        // Üniversite dropdown arama & checkboxlar
+        els.searchUniDropdown.addEventListener('input', (e) => {
+            state.uniSearch = e.target.value;
+            renderUniDropdown();
+        });
+
+        els.uniCheckboxList.addEventListener('change', (e) => {
+            if (!e.target.classList.contains('uni-checkbox')) return;
+            const val = e.target.value;
+            if (e.target.checked) state.selectedUnis.add(val);
+            else state.selectedUnis.delete(val);
+            renderList();
+        });
+
+        els.uniSelectAll.addEventListener('click', () => {
+            els.uniCheckboxList.querySelectorAll('.uni-checkbox').forEach((cb) => {
+                state.selectedUnis.add(cb.value);
+            });
+            renderList();
+        });
+
+        els.uniClearAll.addEventListener('click', () => {
+            state.selectedUnis.clear();
+            renderList();
+        });
+
+        // Bölüm dropdown arama & checkboxlar
+        els.searchDeptDropdown.addEventListener('input', (e) => {
+            state.deptSearch = e.target.value;
+            renderDeptDropdown();
+        });
+
+        els.deptCheckboxList.addEventListener('change', (e) => {
+            if (!e.target.classList.contains('dept-checkbox')) return;
+            const val = e.target.value;
+            if (e.target.checked) state.selectedDepts.add(val);
+            else state.selectedDepts.delete(val);
+            renderList();
+        });
+
+        els.deptSelectAll.addEventListener('click', () => {
+            els.deptCheckboxList.querySelectorAll('.dept-checkbox').forEach((cb) => {
+                state.selectedDepts.add(cb.value);
+            });
+            renderList();
+        });
+
+        els.deptClearAll.addEventListener('click', () => {
+            state.selectedDepts.clear();
+            renderList();
+        });
+
+        // Sıfırlama butonları
         els.resetFiltersBtn.addEventListener('click', resetFilters);
+        els.footerResetBtn.addEventListener('click', resetFilters);
         els.emptyResetBtn.addEventListener('click', resetFilters);
 
         // Liste içinden üniversite/bölüme tıklayınca hızlı filtrele
@@ -352,42 +560,24 @@
             const uniBtn = e.target.closest('[data-quick-uni]');
             if (uniBtn) {
                 const uni = uniBtn.getAttribute('data-quick-uni');
-                state.university = state.university === uni ? 'all' : uni;
+                if (state.selectedUnis.size === 1 && state.selectedUnis.has(uni)) {
+                    state.selectedUnis.clear();
+                } else {
+                    state.selectedUnis = new Set([uni]);
+                }
                 renderList();
                 return;
             }
             const deptBtn = e.target.closest('[data-quick-dept]');
             if (deptBtn) {
                 const dept = deptBtn.getAttribute('data-quick-dept');
-                state.department = state.department === dept ? 'all' : dept;
+                if (state.selectedDepts.size === 1 && state.selectedDepts.has(dept)) {
+                    state.selectedDepts.clear();
+                } else {
+                    state.selectedDepts = new Set([dept]);
+                }
                 renderList();
             }
-        });
-
-        // Alt etiketlerden bölüm seçimi
-        els.deptTagsContainer.addEventListener('click', (e) => {
-            const btn = e.target.closest('[data-tag-dept]');
-            if (!btn) return;
-            const dept = btn.getAttribute('data-tag-dept');
-            state.department = state.department === dept ? 'all' : dept;
-            renderList();
-            scrollToList();
-        });
-
-        // Alt etiketlerden üniversite seçimi
-        els.uniTagsContainer.addEventListener('click', (e) => {
-            const btn = e.target.closest('[data-tag-uni]');
-            if (!btn) return;
-            const uni = btn.getAttribute('data-tag-uni');
-            state.university = state.university === uni ? 'all' : uni;
-            renderList();
-            scrollToList();
-        });
-
-        // Tüm üniversiteleri aç/kapat
-        els.toggleAllUnisBtn.addEventListener('click', () => {
-            state.showAllUnis = !state.showAllUnis;
-            renderBottomTags();
         });
     }
 

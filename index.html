@@ -234,8 +234,35 @@
                         class="text-gray-600 hover:text-primary-900 font-medium transition-colors">Kurumsal</a>
                     <a href="#features"
                         class="text-gray-600 hover:text-primary-900 font-medium transition-colors">Neden Biz?</a>
-                    <a href="basarilarimiz.html"
-                        class="text-gray-600 hover:text-primary-900 font-medium transition-colors">Başarılarımız</a>
+                    <div class="relative group">
+                        <button
+                            class="flex items-center gap-1.5 text-gray-600 hover:text-primary-900 font-medium transition-colors py-2">
+                            <span>Başarılarımız</span>
+                            <i
+                                class="fa-solid fa-chevron-down text-[10px] opacity-70 group-hover:rotate-180 transition-transform duration-300"></i>
+                        </button>
+                        <div
+                            class="absolute left-0 top-full w-48 pt-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible translate-y-2 group-hover:translate-y-0 transition-all duration-300 z-[100]">
+                            <div class="bg-white border border-gray-100 rounded-xl shadow-xl overflow-hidden py-2">
+                                <a href="basarilarimiz.html"
+                                    class="flex items-center gap-2 pl-2 pr-4 py-3 text-sm text-gray-700 hover:bg-gray-50 hover:text-primary-900 transition-colors">
+                                    <div
+                                        class="w-8 h-8 rounded-lg bg-blue-50 flex items-center justify-center text-primary-900">
+                                        <i class="fa-solid fa-graduation-cap"></i>
+                                    </div>
+                                    <span class="font-semibold">YKS - DİL</span>
+                                </a>
+                                <a href="yds-basarilarimiz.html"
+                                    class="flex items-center gap-2 pl-2 pr-4 py-3 text-sm text-gray-700 hover:bg-gray-50 hover:text-primary-900 transition-colors">
+                                    <div
+                                        class="w-8 h-8 rounded-lg bg-amber-50 flex items-center justify-center text-amber-600">
+                                        <i class="fa-solid fa-award"></i>
+                                    </div>
+                                    <span class="font-semibold">YDS - YÖKDİL</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
                     <div class="relative group">
                         <button
                             class="flex items-center gap-1.5 text-gray-600 hover:text-primary-900 font-medium transition-colors py-2">
@@ -317,9 +344,25 @@
                 <a href="#features"
                     class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-primary-900 hover:bg-gray-50"
                     onclick="toggleMobileMenu()">Neden Biz?</a>
-                <a href="basarilarimiz.html"
-                    class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-primary-900 hover:bg-gray-50"
-                    onclick="toggleMobileMenu()">Başarılarımız</a>
+                <div class="py-1">
+                    <div class="px-3 py-2 text-base font-medium text-gray-700">Başarılarımız</div>
+                    <div class="space-y-0 border-l-2 border-gray-100 ml-6 py-0">
+                        <a href="basarilarimiz.html"
+                            class="group flex items-center px-4 py-1.5 rounded-r-xl text-sm font-semibold text-gray-700 hover:text-primary-900 hover:bg-blue-50 transition-all"
+                            onclick="toggleMobileMenu()">
+                            <span
+                                class="w-1.5 h-1.5 rounded-full bg-gray-300 group-hover:bg-primary-900 group-hover:scale-125 transition-all mr-3"></span>
+                            YKS - DİL
+                        </a>
+                        <a href="yds-basarilarimiz.html"
+                            class="group flex items-center px-4 py-1.5 rounded-r-xl text-sm font-semibold text-gray-700 hover:text-primary-900 hover:bg-blue-50 transition-all"
+                            onclick="toggleMobileMenu()">
+                            <span
+                                class="w-1.5 h-1.5 rounded-full bg-gray-300 group-hover:bg-primary-900 group-hover:scale-125 transition-all mr-3"></span>
+                            YDS - YÖKDİL
+                        </a>
+                    </div>
+                </div>
                 <div class="py-1">
                     <div class="px-3 py-2 text-base font-medium text-gray-700">Çalışma Odası</div>
                     <div class="space-y-0 border-l-2 border-gray-100 ml-6 py-0">
