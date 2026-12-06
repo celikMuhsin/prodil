@@ -405,15 +405,37 @@
 
     <!-- Hero Section -->
     <section id="home" class="hero-bg h-screen min-h-[600px] flex items-center justify-center pt-20 relative">
-        <!-- TYT & YDT Canlı Sınav Sayacı (Mavi alanın en üstünde, solda sayaç - sağda Yorumlar ve Tercih Robotu butonları) -->
+        <!-- YKS Canlı Sınav Sayacı ve Hızlı Erişim Butonları (Mavi alanın en üstünde, solda YKS sayacı & Başarılarımız - sağda Yorumlar, Tercih Robotu ve Deneme Takvimi) -->
         <div class="absolute top-20 left-0 w-full z-10 pointer-events-none">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-2.5 sm:pt-3.5">
-                <div class="flex items-start justify-between">
-                    <div id="yks-live-countdown" class="text-left text-white/90 text-[11px] sm:text-xs leading-snug select-none pointer-events-auto inline-block">
-                        <div><b class="font-bold text-white">TYT :</b> <span id="tyt-countdown-text">hesaplanıyor...</span></div>
-                        <div><b class="font-bold text-white">YDT :</b> <span id="ydt-countdown-text">hesaplanıyor...</span></div>
+                <div class="flex items-start justify-between gap-2">
+                    <div class="flex flex-col items-start gap-1.5">
+                        <div id="yks-live-countdown"
+                            class="pointer-events-auto h-7 sm:h-8 inline-flex items-center gap-1.5 px-3 rounded-full bg-white/95 text-gray-800 text-xs sm:text-[13px] leading-none font-semibold shadow-md border border-white/40 whitespace-nowrap select-none tabular-nums"
+                            title="YKS (TYT) Sınavına Kalan Süre">
+                            <i class="fa-solid fa-stopwatch text-primary-900 text-xs shrink-0"></i>
+                            <span><strong class="font-bold text-primary-900">YKS:</strong> <span id="yks-countdown-short" class="sm:hidden">...</span><span id="yks-countdown-full" class="hidden sm:inline">hesaplanıyor...</span></span>
+                        </div>
+                        <a href="basarilarimiz.html"
+                            class="pointer-events-auto h-7 sm:h-8 inline-flex items-center gap-1.5 px-3 rounded-full bg-white/95 hover:bg-white active:bg-gray-100 text-gray-800 hover:text-primary-900 text-xs sm:text-[13px] leading-none font-semibold shadow-md hover:shadow-lg transition-all duration-200 active:scale-95 border border-white/40 cursor-pointer whitespace-nowrap"
+                            title="YKS - DİL (YDT) Başarılarımız">
+                            <i class="fa-solid fa-trophy text-amber-500 text-xs shrink-0"></i>
+                            <span>Başarılarımız</span>
+                        </a>
                     </div>
                     <div class="flex flex-col items-end gap-1.5">
+                        <button type="button" onclick="openScheduleModal('deneme-takvimi-2026-2027')"
+                            class="pointer-events-auto h-7 sm:h-8 inline-flex items-center gap-1.5 px-3 rounded-full bg-white/95 hover:bg-white active:bg-gray-100 text-gray-800 hover:text-primary-900 text-xs sm:text-[13px] leading-none font-semibold shadow-md hover:shadow-lg transition-all duration-200 active:scale-95 border border-white/40 cursor-pointer whitespace-nowrap"
+                            title="2026-2027 Kurumsal Deneme Takvimi">
+                            <i class="fa-solid fa-calendar-days text-accent-500 text-xs shrink-0"></i>
+                            <span>Deneme Takvimi</span>
+                        </button>
+                        <a href="tercih-robotu.html"
+                            class="pointer-events-auto h-7 sm:h-8 inline-flex items-center gap-1.5 px-3 rounded-full bg-white/95 hover:bg-white active:bg-gray-100 text-gray-800 hover:text-primary-900 text-xs sm:text-[13px] leading-none font-semibold shadow-md hover:shadow-lg transition-all duration-200 active:scale-95 border border-white/40 cursor-pointer whitespace-nowrap"
+                            title="YKS & YDT Puan Hesaplama ve Tercih Robotu">
+                            <i class="fa-solid fa-graduation-cap text-primary-900 text-xs shrink-0"></i>
+                            <span>Tercih Robotu</span>
+                        </a>
                         <button type="button" onclick="scrollToYorumlar(event)"
                             class="pointer-events-auto h-7 sm:h-8 inline-flex items-center gap-1.5 px-3 rounded-full bg-white/95 hover:bg-white active:bg-gray-100 text-gray-800 hover:text-primary-900 text-xs sm:text-[13px] leading-none font-semibold shadow-md hover:shadow-lg transition-all duration-200 active:scale-95 border border-white/40 cursor-pointer whitespace-nowrap"
                             title="Google Öğrenci Yorumlarına Git">
@@ -424,18 +446,6 @@
                                 <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z"/>
                             </svg>
                             <span>Yorumlar</span>
-                        </button>
-                        <a href="tercih-robotu.html"
-                            class="pointer-events-auto h-7 sm:h-8 inline-flex items-center gap-1.5 px-3 rounded-full bg-white/95 hover:bg-white active:bg-gray-100 text-gray-800 hover:text-primary-900 text-xs sm:text-[13px] leading-none font-semibold shadow-md hover:shadow-lg transition-all duration-200 active:scale-95 border border-white/40 cursor-pointer whitespace-nowrap"
-                            title="YKS & YDT Puan Hesaplama ve Tercih Robotu">
-                            <i class="fa-solid fa-graduation-cap text-primary-900 text-xs shrink-0"></i>
-                            <span>Tercih Robotu</span>
-                        </a>
-                        <button type="button" onclick="openScheduleModal('deneme-takvimi-2026-2027')"
-                            class="pointer-events-auto h-7 sm:h-8 inline-flex items-center gap-1.5 px-3 rounded-full bg-white/95 hover:bg-white active:bg-gray-100 text-gray-800 hover:text-primary-900 text-xs sm:text-[13px] leading-none font-semibold shadow-md hover:shadow-lg transition-all duration-200 active:scale-95 border border-white/40 cursor-pointer whitespace-nowrap"
-                            title="2026-2027 Kurumsal Deneme Takvimi">
-                            <i class="fa-solid fa-calendar-days text-accent-500 text-xs shrink-0"></i>
-                            <span>Deneme Takvimi</span>
                         </button>
                     </div>
                 </div>
@@ -6536,36 +6546,46 @@ function formatDersName(ders) {
         }
 
 
-        // TYT & YDT Canlı Sınav Sayacı
+        // YKS (TYT Başlangıç Saati Bazlı) Canlı Sınav Sayacı
         function initYksCountdown() {
-            // ÖSYM YKS Takvimi (TYT: Cumartesi 10:15 | YDT: Pazar 15:45)
+            // ÖSYM YKS Takvimi (TYT: Cumartesi 10:15)
             const now = new Date();
             let examYear = now.getFullYear();
-            let tytDate = new Date(examYear, 5, 19, 10, 15, 0); // 19 Haziran 10:15
-            let ydtDate = new Date(examYear, 5, 20, 15, 45, 0); // 20 Haziran 15:45
+            let yksDate = new Date(examYear, 5, 19, 10, 15, 0); // 19 Haziran 10:15
 
-            if (now > ydtDate) {
+            if (now > yksDate) {
                 examYear += 1;
-                tytDate = new Date(examYear, 5, 19, 10, 15, 0);
-                ydtDate = new Date(examYear, 5, 20, 15, 45, 0);
+                yksDate = new Date(examYear, 5, 19, 10, 15, 0);
             }
 
             function calcDiff(target) {
                 const diff = target.getTime() - new Date().getTime();
-                if (diff <= 0) return 'sınav tamamlandı';
+                if (diff <= 0) {
+                    return {
+                        short: 'Başladı',
+                        full: 'Sınav başladı'
+                    };
+                }
 
                 const days = Math.floor(diff / (1000 * 60 * 60 * 24));
                 const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
                 const mins = Math.floor((diff / 1000 / 60) % 60);
 
-                return `${days} gün ${hours} saat ${mins} dk kaldı`;
+                return {
+                    short: `${days}g ${hours}s ${mins}dk`,
+                    full: `${days} gün ${hours} saat ${mins} dk`
+                };
             }
 
             function update() {
-                const tytEl = document.getElementById('tyt-countdown-text');
-                const ydtEl = document.getElementById('ydt-countdown-text');
-                if (tytEl) tytEl.textContent = calcDiff(tytDate);
-                if (ydtEl) ydtEl.textContent = calcDiff(ydtDate);
+                const container = document.getElementById('yks-live-countdown');
+                const shortEl = document.getElementById('yks-countdown-short');
+                const fullEl = document.getElementById('yks-countdown-full');
+                const formatted = calcDiff(yksDate);
+
+                if (shortEl) shortEl.textContent = formatted.short;
+                if (fullEl) fullEl.textContent = formatted.full;
+                if (container) container.title = `YKS (TYT) Sınavına ${formatted.full} kaldı`;
             }
 
             update();
