@@ -200,6 +200,32 @@
             -webkit-backface-visibility: hidden;
             transform: translate3d(0, 0, 0);
         }
+
+        /* Bursluluk Butonu Zarif Işık Geçişi (Shimmer) ve Yumuşak Altın Parıltı */
+        @keyframes burslulukShimmer {
+            0%, 62% { transform: translateX(-140%) skewX(-20deg); }
+            100% { transform: translateX(260%) skewX(-20deg); }
+        }
+        @keyframes burslulukGlow {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(252, 211, 77, 0.25); }
+            50% { box-shadow: 0 0 18px 2px rgba(252, 211, 77, 0.35); }
+        }
+        .bursluluk-btn {
+            position: relative;
+            overflow: hidden;
+            animation: burslulukGlow 3.2s ease-in-out infinite;
+        }
+        .bursluluk-btn::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 42%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.28), transparent);
+            animation: burslulukShimmer 3.8s ease-in-out infinite;
+            pointer-events: none;
+        }
     </style>
 </head>
 
@@ -483,10 +509,11 @@
                     class="bg-accent-500 text-white px-6 py-3 rounded-lg text-base font-bold hover:bg-accent-600 transition-colors shadow-lg">
                     Hemen Başla
                 </a>
-                <a href="#features"
-                    class="bg-white/10 backdrop-blur-sm border border-white/30 text-white px-6 py-3 rounded-lg text-base font-semibold hover:bg-white/20 transition-colors">
-                    Daha Fazla Bilgi
-                </a>
+                <button type="button" onclick="openBurslulukModal()"
+                    class="bursluluk-btn bg-white/12 backdrop-blur-sm border border-amber-300/60 text-white px-6 py-3 rounded-lg text-base font-semibold hover:bg-white/20 transition-colors cursor-pointer inline-flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-award text-amber-300 animate-pulse"></i>
+                    <span>BURSLULUK SINAVI</span>
+                </button>
             </div>
         </div>
     </section>
@@ -3645,6 +3672,37 @@
         </div>
     </div>
 
+    <!-- Bursluluk Sınavı Bilgilendirme & Kayıt Pop-up'ı -->
+    <div id="bursluluk-modal" class="fixed inset-0 z-[100020] bg-slate-950/75 backdrop-blur-xs flex items-center justify-center p-3 sm:p-4 opacity-0 invisible transition-all duration-200" onclick="closeBurslulukModal()">
+        <div id="bursluluk-modal-card" class="relative bg-white rounded-3xl shadow-2xl border border-white/20 max-w-md w-full overflow-hidden transform scale-95 transition-transform duration-200 flex flex-col max-h-[94vh]" onclick="event.stopPropagation()">
+            <!-- Sağ Üst Kapatma Butonu -->
+            <button type="button" onclick="closeBurslulukModal()" aria-label="Kapat"
+                class="absolute top-3 right-3 z-10 w-9 h-9 rounded-full bg-slate-900/75 hover:bg-accent-600 text-white flex items-center justify-center shadow-lg transition-all cursor-pointer backdrop-blur-xs">
+                <i class="fa-solid fa-xmark text-base"></i>
+            </button>
+
+            <!-- Bursluluk Afiş Görseli (4:5) -->
+            <div class="bg-[#0b3578] flex items-center justify-center overflow-hidden">
+                <img src="assets/img/bursluluk-sinavi-2027.jpg" alt="Prodil 10 ve 11. Sınıflar YDT Bursluluk Sınavı - 16 Ocak 2027"
+                    class="w-full h-auto max-h-[74vh] object-contain block select-none" loading="lazy">
+            </div>
+
+            <!-- Alt Kayıt Aksiyon Çubuğu -->
+            <div class="bg-white px-4 py-3.5 border-t border-gray-100 flex items-center gap-2.5 shrink-0">
+                <a href="https://www.masterogretim.com/Basvuru/4u49bhh6" target="_blank" rel="noopener noreferrer"
+                    class="flex-1 bg-accent-500 hover:bg-accent-600 text-white font-extrabold text-sm py-3 px-4 rounded-2xl shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-pen-to-square"></i>
+                    <span>Sınava Kaydol</span>
+                    <i class="fa-solid fa-arrow-up-right-from-square text-xs opacity-90"></i>
+                </a>
+                <button type="button" onclick="closeBurslulukModal()"
+                    class="px-4 py-3 rounded-2xl bg-gray-100 hover:bg-gray-200 text-gray-700 font-bold text-sm transition-colors cursor-pointer shrink-0">
+                    Kapat
+                </button>
+            </div>
+        </div>
+    </div>
+
     <!-- Dışarıdan Kolay Düzenlenebilir Duyurular ve Cevap Anahtarları Veri Dosyası (Tarayıcı önbelleğini engellemek için zaman damgasıyla dinamik yüklenir) -->
     <script>
         document.write('<script src="duyurular.js?v=' + Date.now() + '"><\/script>');
@@ -3653,6 +3711,39 @@
 
     <!-- Cevap Anahtarları & Duyurular Kontrol Scripti -->
     <script>
+        function openBurslulukModal() {
+            const modal = document.getElementById('bursluluk-modal');
+            const card = document.getElementById('bursluluk-modal-card');
+            if (!modal || !card) return;
+            modal.classList.remove('invisible', 'opacity-0');
+            modal.classList.add('opacity-100');
+            card.classList.remove('scale-95');
+            card.classList.add('scale-100');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeBurslulukModal() {
+            const modal = document.getElementById('bursluluk-modal');
+            const card = document.getElementById('bursluluk-modal-card');
+            if (!modal || !card) return;
+            modal.classList.remove('opacity-100');
+            modal.classList.add('opacity-0');
+            card.classList.remove('scale-100');
+            card.classList.add('scale-95');
+            setTimeout(() => {
+                modal.classList.add('invisible');
+                document.body.style.overflow = '';
+            }, 200);
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                const bModal = document.getElementById('bursluluk-modal');
+                if (bModal && !bModal.classList.contains('invisible')) {
+                    closeBurslulukModal();
+                }
+            }
+        });
                 const YDT_DEFAULT_SECTIONS = [
             { start: 1, end: 5, title: "Kelime Bilgisi (Vocabulary)", icon: "fa-book" },
             { start: 6, end: 15, title: "Dil Bilgisi (Grammar)", icon: "fa-spell-check" },
