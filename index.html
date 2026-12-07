@@ -3403,23 +3403,37 @@
 
             <!-- Kontrol ve Seçenekler Çubuğu -->
             <div class="bg-gray-50 border-b border-gray-200 px-3 sm:px-6 py-2 flex flex-wrap items-center justify-between gap-2 shrink-0">
-                <!-- Kitapçık Türü Seçimi (A Kitapçığı / B Kitapçığı) - Satırda Ortalı -->
-                <div class="w-full sm:w-auto flex items-center justify-center">
-                    <!-- Çoklu Kitapçık (A/B) Butonları -->
-                    <div id="multi-booklet-btns" class="inline-flex items-center gap-1.5 bg-gray-200/60 p-1.5 rounded-2xl border border-gray-200/80">
-                        <button id="booklet-a-btn" onclick="setBooklet('A')"
-                            class="px-3.5 py-1.5 sm:py-1 rounded-xl sm:rounded-lg text-xs font-bold transition-all bg-primary-900 text-white shadow-sm border border-primary-900 flex items-center justify-center gap-1.5 cursor-pointer whitespace-nowrap">
-                            A  kitapçığı
-                        </button>
-                        <button id="booklet-b-btn" onclick="setBooklet('B')"
-                            class="px-3.5 py-1.5 sm:py-1 rounded-xl sm:rounded-lg text-xs font-bold transition-all bg-white text-gray-700 hover:bg-gray-50 hover:text-gray-900 border border-gray-200/80 shadow-2xs flex items-center justify-center gap-1.5 cursor-pointer whitespace-nowrap">
-                            B  kitapçığı
-                        </button>
+                <!-- Kitapçık Türü Seçimi (Sol) + AYT Alan Açılır Listesi (Sağ) -->
+                <div class="w-full sm:w-auto flex items-center justify-between sm:justify-start gap-2">
+                    <div class="flex items-center">
+                        <!-- Çoklu Kitapçık (A/B) Butonları -->
+                        <div id="multi-booklet-btns" class="inline-flex items-center gap-1.5 bg-gray-200/60 p-1.5 rounded-2xl border border-gray-200/80">
+                            <button id="booklet-a-btn" onclick="setBooklet('A')"
+                                class="px-3.5 py-1.5 sm:py-1 rounded-xl sm:rounded-lg text-xs font-bold transition-all bg-primary-900 text-white shadow-sm border border-primary-900 flex items-center justify-center gap-1.5 cursor-pointer whitespace-nowrap">
+                                A  kitapçığı
+                            </button>
+                            <button id="booklet-b-btn" onclick="setBooklet('B')"
+                                class="px-3.5 py-1.5 sm:py-1 rounded-xl sm:rounded-lg text-xs font-bold transition-all bg-white text-gray-700 hover:bg-gray-50 hover:text-gray-900 border border-gray-200/80 shadow-2xs flex items-center justify-center gap-1.5 cursor-pointer whitespace-nowrap">
+                                B  kitapçığı
+                            </button>
+                        </div>
+                        <!-- Tek Kitapçık Etiketi (Sadece B kitapçığı boş olduğunda görünür) -->
+                        <span id="single-booklet-badge" class="hidden px-3.5 py-1.5 sm:py-1 rounded-xl sm:rounded-lg text-xs font-bold bg-primary-900 text-white shadow-sm border border-primary-900 flex items-center justify-center whitespace-nowrap">
+                            A Kitapçığı
+                        </span>
                     </div>
-                    <!-- Tek Kitapçık Etiketi (Sadece B kitapçığı boş olduğunda görünür) -->
-                    <span id="single-booklet-badge" class="hidden px-3.5 py-1.5 sm:py-1 rounded-xl sm:rounded-lg text-xs font-bold bg-primary-900 text-white shadow-sm border border-primary-900 flex items-center justify-center whitespace-nowrap">
-                        A Kitapçığı
-                    </span>
+
+                    <!-- AYT Alan Açılır Seçici (AYT sınavlarında sağda sabit) -->
+                    <div id="ayt-header-field-wrapper" class="hidden relative inline-flex items-center bg-gray-200/60 p-1.5 rounded-2xl border border-gray-200/80 shrink-0">
+                        <select id="ayt-header-field-select" onchange="setAytField(this.value)" aria-label="AYT Alan Seçimi"
+                            class="appearance-none bg-primary-900 text-white text-xs font-bold pl-3 pr-7 py-1.5 sm:py-1 rounded-xl sm:rounded-lg shadow-sm border border-primary-900 cursor-pointer focus:outline-none">
+                            <option value="" disabled hidden class="bg-white text-gray-900">Alan</option>
+                            <option value="say" class="bg-white text-gray-900">SAY</option>
+                            <option value="ea" class="bg-white text-gray-900">EA</option>
+                            <option value="soz" class="bg-white text-gray-900">SÖZ</option>
+                        </select>
+                        <i class="fa-solid fa-chevron-down text-[10px] text-white/90 pointer-events-none absolute right-3.5"></i>
+                    </div>
                 </div>
 
                 <!-- 4 Görünüm Modu Seçimi (Tümü / Blok / Kendin Doldur / Hızlı Net) -->
@@ -3463,12 +3477,12 @@
                         <span>Net: <b id="calc-net-score" class="text-primary-900 font-extrabold text-xs sm:text-sm font-mono">0.00</b></span>
                     </div>
                 </div>
-                <!-- TYT Branş Netleri Özeti (Sadece TYT'de görünür - Yatayda Ortalı) -->
-                <div id="tyt-calc-branch-nets" class="hidden flex items-center justify-center gap-1.5 sm:gap-2 text-[11px] font-bold mt-2 pt-1.5 border-t border-gray-200">
-                    <span class="bg-blue-50/90 text-blue-700 border border-blue-200/80 px-2 py-0.5 rounded-lg shadow-2xs"><span id="tyt-lbl-1">Tr:</span> <b id="tyt-net-tr" class="text-blue-900 font-mono">0.00</b></span>
-                    <span class="bg-amber-50/90 text-amber-700 border border-amber-200/80 px-2 py-0.5 rounded-lg shadow-2xs"><span id="tyt-lbl-2">Sos:</span> <b id="tyt-net-sos" class="text-amber-900 font-mono">0.00</b></span>
-                    <span class="bg-emerald-50/90 text-emerald-700 border border-emerald-200/80 px-2 py-0.5 rounded-lg shadow-2xs"><span id="tyt-lbl-3">Mat:</span> <b id="tyt-net-mat" class="text-emerald-900 font-mono">0.00</b></span>
-                    <span class="bg-purple-50/90 text-purple-700 border border-purple-200/80 px-2 py-0.5 rounded-lg shadow-2xs"><span id="tyt-lbl-4">Fen:</span> <b id="tyt-net-fen" class="text-purple-900 font-mono">0.00</b></span>
+                <!-- TYT / AYT / LGS / 11. Sınıf Branş Netleri Özeti -->
+                <div id="tyt-calc-branch-nets" class="hidden flex items-center justify-center flex-wrap gap-1.5 sm:gap-2 text-[11px] font-bold mt-2 pt-1.5 border-t border-gray-200">
+                    <span id="tyt-chip-1" class="bg-blue-50/90 text-blue-700 border border-blue-200/80 px-2 py-0.5 rounded-lg shadow-2xs"><span id="tyt-lbl-1">Tr:</span> <b id="tyt-net-tr" class="text-blue-900 font-mono">0.00</b></span>
+                    <span id="tyt-chip-2" class="bg-amber-50/90 text-amber-700 border border-amber-200/80 px-2 py-0.5 rounded-lg shadow-2xs"><span id="tyt-lbl-2">Sos:</span> <b id="tyt-net-sos" class="text-amber-900 font-mono">0.00</b></span>
+                    <span id="tyt-chip-3" class="bg-emerald-50/90 text-emerald-700 border border-emerald-200/80 px-2 py-0.5 rounded-lg shadow-2xs"><span id="tyt-lbl-3">Mat:</span> <b id="tyt-net-mat" class="text-emerald-900 font-mono">0.00</b></span>
+                    <span id="tyt-chip-4" class="bg-purple-50/90 text-purple-700 border border-purple-200/80 px-2 py-0.5 rounded-lg shadow-2xs"><span id="tyt-lbl-4">Fen:</span> <b id="tyt-net-fen" class="text-purple-900 font-mono">0.00</b></span>
                 </div>
             </div>
 
@@ -3605,11 +3619,11 @@
                     <i class="fa-solid fa-circle-check text-emerald-600 mr-1"></i>Yüksek çözünürlüklü PNG karne kartı
                 </span>
                 <div class="flex items-center gap-2 w-full sm:w-auto justify-end">
-                    <button onclick="downloadKarneImage()" class="flex-1 sm:flex-initial justify-center bg-primary-900 hover:bg-primary-800 text-white font-bold py-2 px-4 rounded-xl text-xs flex items-center gap-2 transition-all shadow-sm cursor-pointer">
+                    <button onclick="downloadKarneImage()" class="flex-1 sm:flex-initial justify-center bg-primary-900 hover:bg-primary-800 text-white font-bold py-2 px-4 rounded-xl text-xs flex items-center gap-2 transition-all shadow-sm cursor-pointer whitespace-nowrap">
                         <i class="fa-solid fa-download"></i>
-                        <span>Karneyi İndir (PNG)</span>
+                        <span>İndir (PNG)</span>
                     </button>
-                    <button onclick="shareKarneImageOrWhatsApp()" class="flex-1 sm:flex-initial justify-center bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2 px-4 rounded-xl text-xs flex items-center gap-2 transition-all shadow-sm cursor-pointer">
+                    <button onclick="shareKarneImageOrWhatsApp()" class="flex-1 sm:flex-initial justify-center bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2 px-4 rounded-xl text-xs flex items-center gap-2 transition-all shadow-sm cursor-pointer whitespace-nowrap">
                         <i class="fa-solid fa-share-nodes"></i>
                         <span>Karneyi Paylaş</span>
                     </button>
@@ -3782,9 +3796,21 @@ function formatDersName(ders) {
             return new Date() < releaseDate;
         }
 
-        // Duyuruları tarihe göre yeniden eskiye (en ileri tarih en üstte) sıralı döndürür
+        // Duyuruları akıllı sıralama ile döndürür:
+        // 1) Son 48 saatte yayına açılmış güncel duyurular (yeniden eskiye)
+        // 2) Henüz kilitli / vakti bekleyen duyurular (vakti en yakın olan üstte)
+        // 3) 48 saatten eski yayındaki duyurular (yeniden eskiye)
         function getSortedAnnouncements() {
             if (typeof PRODIL_DUYURULAR === 'undefined') return [];
+            const nowMs = new Date().getTime();
+            const recentWindowMs = 2 * 24 * 60 * 60 * 1000; // 48 saat
+
+            const getRank = (item, t) => {
+                if (isItemLocked(item)) return 2;
+                if (t > 0 && (nowMs - t) <= recentWindowMs) return 1;
+                return 3;
+            };
+
             return [...PRODIL_DUYURULAR]
                 .filter(item => {
                     // Eğer kilitli ve kilitliGoster === false ise saati gelene kadar listede hiç gösterme
@@ -3796,7 +3822,13 @@ function formatDersName(ders) {
                     const dB = parseCustomDate(b.yayinZamani || b.tarih);
                     const tA = dA ? dA.getTime() : 0;
                     const tB = dB ? dB.getTime() : 0;
-                    return tB - tA; // Yeniden eskiye sıralama
+
+                    const rankA = getRank(a, tA);
+                    const rankB = getRank(b, tB);
+                    if (rankA !== rankB) return rankA - rankB;
+
+                    // Kilitliler kendi içinde vakti en yakın olan üstte; açıklar yeniden eskiye
+                    return rankA === 2 ? (tA - tB) : (tB - tA);
                 });
         }
 
@@ -3811,9 +3843,160 @@ function formatDersName(ders) {
         let currentBooklet = 'A';
         let currentViewMode = 'all'; // 'all', 'block', 'calc', 'quick'
         let currentTytBranch = 'all'; // 'all', 'turkce', 'sosyal', 'matematik', 'fen'
+        let currentAytField = (() => {
+            try {
+                const saved = localStorage.getItem('prodil_ayt_field');
+                return (saved === 'say' || saved === 'ea' || saved === 'soz') ? saved : '';
+            } catch (e) {
+                return '';
+            }
+        })();
         let userCalcAnswers = [];
         let countdownTimerId = null;
-        let openBlockIndices = new Set([0]);
+        let openBlockIndices = new Set();
+
+        const AYT_FIELD_CONFIGS = {
+            say: {
+                id: 'say',
+                label: 'Sayısal (SAY)',
+                shortLabel: 'Sayısal',
+                code: 'SAY',
+                icon: 'fa-atom',
+                descLines: ['Matematik (40)', 'Fen Bilimleri (40)'],
+                branches: ['matematik', 'fen'],
+                chipIndices: [3, 4],
+                ranges: [[80, 120], [120, 160]],
+                sectionIds: ['matematik', 'geometri', 'fizik', 'kimya', 'biyoloji'],
+                total: 80
+            },
+            ea: {
+                id: 'ea',
+                label: 'Eşit Ağırlık (EA)',
+                shortLabel: 'Eşit Ağırlık',
+                code: 'EA',
+                icon: 'fa-scale-balanced',
+                descLines: ['Ed-Sos-1 (40)', 'Matematik (40)'],
+                branches: ['edebiyat_sos1', 'matematik'],
+                chipIndices: [1, 3],
+                ranges: [[0, 40], [80, 120]],
+                sectionIds: ['turkce', 'edebiyat', 'tarih1', 'cografya1', 'matematik', 'geometri'],
+                total: 80
+            },
+            soz: {
+                id: 'soz',
+                label: 'Sözel (SÖZ)',
+                shortLabel: 'Sözel',
+                code: 'SÖZ',
+                icon: 'fa-feather-pointed',
+                descLines: ['Ed-Sos-1 (40)', 'Sosyal-2 (40)'],
+                branches: ['edebiyat_sos1', 'sosyal2'],
+                chipIndices: [1, 2],
+                ranges: [[0, 40], [40, 80]],
+                sectionIds: ['turkce', 'edebiyat', 'tarih1', 'cografya1', 'tarih2', 'cografya2', 'felsefe', 'felsefe_grubu', 'din'],
+                total: 80
+            }
+        };
+
+        function syncAytHeaderFieldSelector() {
+            const wrapper = document.getElementById('ayt-header-field-wrapper');
+            const selectEl = document.getElementById('ayt-header-field-select');
+            if (!wrapper || !selectEl) return;
+
+            const isAyt = currentExamObj && currentExamObj.sinavTuru === 'ayt';
+            const locked = currentExamObj && isItemLocked(currentExamObj.rawItem);
+            const hasField = Boolean(AYT_FIELD_CONFIGS[currentAytField]);
+            const show = isAyt && !locked;
+
+            wrapper.classList.toggle('hidden', !show);
+            selectEl.value = hasField ? currentAytField : '';
+        }
+
+        function setAytField(field) {
+            if (!AYT_FIELD_CONFIGS[field]) return;
+            currentAytField = field;
+            try {
+                localStorage.setItem('prodil_ayt_field', field);
+            } catch (e) {}
+
+            // Kendin Doldur barını ve footer aksiyonlarını görünür yap
+            const locked = currentExamObj && isItemLocked(currentExamObj.rawItem);
+            const netBar = document.getElementById('net-calculator-bar');
+            const footerActions = document.getElementById('modal-footer-calc-actions');
+            if (currentViewMode === 'calc' && !locked) {
+                if (netBar) netBar.classList.remove('hidden');
+                if (footerActions) footerActions.classList.remove('hidden');
+            }
+
+            syncAytHeaderFieldSelector();
+            updateCalcStats();
+            renderCurrentView();
+
+            const contentArea = document.getElementById('modal-content-area');
+            if (contentArea) contentArea.scrollTop = 0;
+        }
+
+        function renderAytFieldPickerPrompt() {
+            const fields = [AYT_FIELD_CONFIGS.say, AYT_FIELD_CONFIGS.ea, AYT_FIELD_CONFIGS.soz];
+            const colorStyles = {
+                say: 'hover:border-emerald-400 hover:bg-emerald-50/60 group-hover:bg-emerald-600',
+                ea: 'hover:border-blue-400 hover:bg-blue-50/60 group-hover:bg-blue-600',
+                soz: 'hover:border-amber-400 hover:bg-amber-50/60 group-hover:bg-amber-600'
+            };
+            const iconBg = {
+                say: 'bg-emerald-100 text-emerald-700',
+                ea: 'bg-blue-100 text-blue-700',
+                soz: 'bg-amber-100 text-amber-700'
+            };
+            let html = `
+            <div class="max-w-xl mx-auto py-4 sm:py-6 space-y-5">
+                <div class="text-center space-y-1.5">
+                    <div class="w-12 h-12 rounded-2xl bg-primary-900 text-white flex items-center justify-center mx-auto shadow-sm">
+                        <i class="fa-solid fa-compass text-lg"></i>
+                    </div>
+                    <h4 class="text-base sm:text-lg font-extrabold text-gray-900">AYT Alanınızı Seçin</h4>
+                    <p class="text-xs sm:text-sm text-gray-500 max-w-md mx-auto">Netlerinizin ve karnenizin <b>80 soru</b> üzerinden doğru hesaplanması için sınava girdiğiniz alanı seçin.</p>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">`;
+
+            fields.forEach(f => {
+                html += `
+                    <button type="button" onclick="setAytField('${f.id}')" class="group p-4 rounded-2xl bg-white border-2 border-gray-200 ${colorStyles[f.id]} text-left transition-all cursor-pointer shadow-2xs hover:shadow-md flex flex-col items-center text-center gap-2.5">
+                        <div class="w-11 h-11 rounded-xl ${iconBg[f.id]} flex items-center justify-center text-lg transition-transform group-hover:scale-110">
+                            <i class="fa-solid ${f.icon}"></i>
+                        </div>
+                        <div>
+                            <div class="text-sm font-extrabold text-gray-900">${f.shortLabel}</div>
+                            <div class="text-[11px] font-bold text-primary-900 mt-0.5">${f.code} • 80 Soru</div>
+                        </div>
+                        <div class="text-[11px] text-gray-500 leading-snug text-center space-y-0.5">
+                            ${f.descLines.map(line => `<div>${line}</div>`).join('')}
+                        </div>
+                    </button>`;
+            });
+
+            html += `</div></div>`;
+            return html;
+        }
+
+        function renderAytFieldSelectorBar() {
+            const fields = [AYT_FIELD_CONFIGS.say, AYT_FIELD_CONFIGS.ea, AYT_FIELD_CONFIGS.soz];
+            let html = `
+            <div class="flex items-center justify-center gap-1.5 sm:gap-2 mb-3.5 pb-3 border-b border-gray-100">
+                <span class="text-[11px] font-bold text-gray-500 mr-0.5 shrink-0">Alan:</span>`;
+            fields.forEach(f => {
+                const isActive = currentAytField === f.id;
+                const cls = isActive
+                    ? 'bg-primary-900 text-white border-primary-900 shadow-xs'
+                    : 'bg-white text-gray-700 border-gray-200 hover:bg-gray-50 hover:border-gray-300';
+                html += `
+                <button type="button" onclick="setAytField('${f.id}')" title="${f.label}" class="px-3 py-1 rounded-xl border text-xs font-bold transition-all cursor-pointer flex items-center gap-1.5 whitespace-nowrap ${cls}">
+                    <i class="fa-solid ${f.icon} text-[10px]"></i>
+                    <span>${f.code}</span>
+                </button>`;
+            });
+            html += `</div>`;
+            return html;
+        }
 
                 // Duyuru başındaki kırmızı yanıp sönen noktanın görünme koşulu:
         // Vakti henüz gelmemişse VEYA yayınlanma zamanından sonraki 2 gün (48 saat) içindeyse gösterilir; 2 gün geçince kalkar.
@@ -4438,7 +4621,7 @@ function formatDersName(ders) {
             if (!userCalcAnswers || userCalcAnswers.length !== answersA.length || (currentExamObj && currentExamObj.id !== found.id)) {
                 userCalcAnswers = Array(answersA.length).fill(null);
             }
-            openBlockIndices = new Set([0]);
+            openBlockIndices = new Set();
 
             document.getElementById('exam-modal-title').innerText = currentExamObj.name;
             const qCountEl = document.getElementById('exam-modal-qcount');
@@ -4472,7 +4655,10 @@ function formatDersName(ders) {
             }
 
             updateCalcStats();
-            renderCurrentView();
+            setViewMode('all');
+
+            const contentArea = document.getElementById('modal-content-area');
+            if (contentArea) contentArea.scrollTop = 0;
 
             const modal = document.getElementById('answer-key-modal');
             const card = document.getElementById('answer-key-card');
@@ -4566,6 +4752,9 @@ function formatDersName(ders) {
             }
             updateCalcStats();
             renderCurrentView();
+
+            const contentArea = document.getElementById('modal-content-area');
+            if (contentArea) contentArea.scrollTop = 0;
         }
 
         // TYT Branş Sekmesi Seçimi
@@ -4582,6 +4771,9 @@ function formatDersName(ders) {
                 }
             });
             renderCurrentView();
+
+            const contentArea = document.getElementById('modal-content-area');
+            if (contentArea) contentArea.scrollTop = 0;
         }
 
         // Görünüm Modu Değiştirme
@@ -4602,8 +4794,9 @@ function formatDersName(ders) {
             if (btnQuick) btnQuick.className = (mode === 'quick') ? activeClass : inactiveClass;
 
             const locked = currentExamObj && isItemLocked(currentExamObj.rawItem);
+            const isAytUnselected = currentExamObj && currentExamObj.sinavTuru === 'ayt' && !AYT_FIELD_CONFIGS[currentAytField];
             const footerActions = document.getElementById('modal-footer-calc-actions');
-            if (mode === 'calc' && !locked) {
+            if (mode === 'calc' && !locked && !isAytUnselected) {
                 netBar.classList.remove('hidden');
                 if (footerActions) footerActions.classList.remove('hidden');
             } else {
@@ -4617,7 +4810,11 @@ function formatDersName(ders) {
             const quickCont = document.getElementById('view-quick-container');
             if (quickCont) quickCont.classList.toggle('hidden', mode !== 'quick');
 
+            syncAytHeaderFieldSelector();
             renderCurrentView();
+
+            const contentArea = document.getElementById('modal-content-area');
+            if (contentArea) contentArea.scrollTop = 0;
         }
 
         // Eğer sınavın yayın saati henüz gelmediyse Geri Sayım Ekranı göster
@@ -4837,7 +5034,9 @@ function formatDersName(ders) {
                 };
 
                 let html = '<div class="space-y-4">';
-                html += '<p class="text-[11px] text-gray-500 font-medium text-center">💡 Soru kazanımını görmek için satıra dokunabilirsiniz</p>';
+                if (questions.some(q => q && q.kazanim && String(q.kazanim).trim())) {
+                    html += '<p class="text-[11px] text-gray-500 font-medium text-center">💡 Soru kazanımını görmek için satıra dokunabilirsiniz</p>';
+                }
 
                 const branchKeys = ['edebiyat', 'sosyal', 'matematik', 'fen'];
 
@@ -4880,7 +5079,9 @@ function formatDersName(ders) {
                 };
 
                 let html = '<div class="space-y-4">';
-                html += '<p class="text-[11px] text-gray-500 font-medium text-center">💡 Soru kazanımını görmek için satıra dokunabilirsiniz</p>';
+                if (questions.some(q => q && q.kazanim && String(q.kazanim).trim())) {
+                    html += '<p class="text-[11px] text-gray-500 font-medium text-center">💡 Soru kazanımını görmek için satıra dokunabilirsiniz</p>';
+                }
 
                 const branchKeys = ['turkce', 'inkilap', 'din', 'ingilizce', 'matematik', 'fen'];
 
@@ -4907,41 +5108,84 @@ function formatDersName(ders) {
                 return;
             }
 
-                        // AYT Görünümü
+            // AYT Tümü görünümünde diğer alan testlerini aç/kapat
+            // (Global fonksiyon aşağıda tanımlı)
             if (currentExamObj.sinavTuru === 'ayt') {
                 const questions = (currentBooklet === 'A' || !currentExamObj.hasBookletB)
                     ? currentExamObj.sorularA
                     : currentExamObj.sorularB;
 
                 const branchMeta = {
-                    edebiyat_sos1: { title: "Türk Dili ve Ed. - Sosyal-1", range: "1 - 40", icon: "fa-book-open", bg: "bg-blue-900" },
+                    edebiyat_sos1: { title: "Edebiyat - Sosyal-1", range: "1 - 40", icon: "fa-book-open", bg: "bg-blue-900" },
                     sosyal2: { title: "Sosyal Bilimler-2", range: "1 - 40", icon: "fa-landmark", bg: "bg-amber-800" },
                     matematik: { title: "Matematik", range: "1 - 40", icon: "fa-calculator", bg: "bg-emerald-900" },
                     fen: { title: "Fen Bilimleri", range: "1 - 40", icon: "fa-flask", bg: "bg-purple-900" }
                 };
 
+                const allKeys = ['edebiyat_sos1', 'sosyal2', 'matematik', 'fen'];
+                const aytCfg = AYT_FIELD_CONFIGS[currentAytField];
+                const primaryKeys = aytCfg ? aytCfg.branches : allKeys;
+                const otherKeys = aytCfg ? allKeys.filter(k => !aytCfg.branches.includes(k)) : [];
+
                 let html = '<div class="space-y-4">';
-                html += '<p class="text-[11px] text-gray-500 font-medium text-center">💡 Soru kazanımını görmek için satıra dokunabilirsiniz</p>';
+                if (questions.some(q => q && q.kazanim && String(q.kazanim).trim())) {
+                    html += '<p class="text-[11px] text-gray-500 font-medium text-center">💡 Soru kazanımını görmek için satıra dokunabilirsiniz</p>';
+                }
 
-                const branchKeys = ['edebiyat_sos1', 'sosyal2', 'matematik', 'fen'];
-
-                branchKeys.forEach(brKey => {
+                primaryKeys.forEach(brKey => {
                     const brQuestions = questions.filter(q => q.secId === brKey);
                     if (brQuestions.length === 0) return;
                     const meta = branchMeta[brKey];
 
                     html += `
                     <div class="space-y-2">
-                        <div class="max-w-md mx-auto ${meta.bg} text-white px-3.5 py-1.5 rounded-xl flex items-center justify-between text-xs font-bold shadow-2xs">
-                            <div class="flex items-center gap-2">
-                                <i class="fa-solid ${meta.icon} text-amber-300 text-[11px]"></i>
-                                <span>${meta.title}</span>
+                        <div class="max-w-md mx-auto ${meta.bg} text-white px-3.5 py-1.5 rounded-xl flex items-center justify-between gap-2 text-xs font-bold shadow-2xs">
+                            <div class="flex items-center gap-2 min-w-0">
+                                <i class="fa-solid ${meta.icon} text-amber-300 text-[11px] shrink-0"></i>
+                                <span class="truncate">${meta.title}</span>
                             </div>
-                            <span class="text-[10px] bg-white/20 px-2.5 py-0.5 rounded-md font-medium">${brQuestions.length} Soru (${currentBooklet} Kitapçığı)</span>
+                            <span class="text-[10px] bg-white/20 px-2.5 py-0.5 rounded-md font-medium whitespace-nowrap shrink-0">${brQuestions.length} Soru (${currentBooklet})</span>
                         </div>
                         ${renderTwoColumnTable(brQuestions)}
                     </div>`;
                 });
+
+                if (otherKeys.length > 0) {
+                    html += `
+                    <div class="max-w-md mx-auto pt-3 mt-2 border-t border-gray-200 space-y-2.5">
+                        <div class="flex items-center justify-center gap-2 text-[11px] font-bold text-gray-400 uppercase tracking-wider">
+                            <span>Diğer Alan Testleri</span>
+                        </div>`;
+
+                    otherKeys.forEach(brKey => {
+                        const brQuestions = questions.filter(q => q.secId === brKey);
+                        if (brQuestions.length === 0) return;
+                        const meta = branchMeta[brKey];
+
+                        html += `
+                        <div class="bg-gray-50 rounded-2xl border border-gray-200/80 overflow-hidden transition-all">
+                            <button type="button" onclick="toggleOtherAytTest('${brKey}')" class="w-full flex items-center justify-between p-3 text-left hover:bg-gray-100/70 transition-colors cursor-pointer gap-2">
+                                <div class="flex items-center gap-2.5 min-w-0">
+                                    <div class="w-7 h-7 rounded-lg bg-gray-200 text-gray-600 flex items-center justify-center text-xs shrink-0">
+                                        <i class="fa-solid ${meta.icon}"></i>
+                                    </div>
+                                    <span class="text-xs sm:text-sm font-bold text-gray-700 truncate">${meta.title}</span>
+                                </div>
+                                <div class="flex items-center gap-2 shrink-0">
+                                    <span class="text-[11px] text-gray-400 font-medium whitespace-nowrap">${brQuestions.length} Soru (${currentBooklet})</span>
+                                    <div class="w-6 h-6 rounded-full bg-white border border-gray-200 flex items-center justify-center text-gray-500">
+                                        <i id="other-ayt-chevron-${brKey}" class="fa-solid fa-chevron-down text-[10px] transition-transform duration-200"></i>
+                                    </div>
+                                </div>
+                            </button>
+                            <div id="other-ayt-body-${brKey}" class="hidden p-3 sm:p-4 border-t border-gray-200/80 bg-white">
+                                ${renderTwoColumnTable(brQuestions)}
+                            </div>
+                        </div>`;
+                    });
+
+                    html += '</div>';
+                }
 
                 html += '</div>';
                 container.innerHTML = html;
@@ -4962,7 +5206,9 @@ function formatDersName(ders) {
                 };
 
                 let html = '<div class="space-y-4">';
-                html += '<p class="text-[11px] text-gray-500 font-medium text-center">💡 Soru kazanımını görmek için satıra dokunabilirsiniz</p>';
+                if (questions.some(q => q && q.kazanim && String(q.kazanim).trim())) {
+                    html += '<p class="text-[11px] text-gray-500 font-medium text-center">💡 Soru kazanımını görmek için satıra dokunabilirsiniz</p>';
+                }
 
                 const branchKeys = (currentTytBranch === 'all')
                     ? ['turkce', 'sosyal', 'matematik', 'fen']
@@ -5005,20 +5251,64 @@ function formatDersName(ders) {
         }
 
 
+        // AYT Tümü görünümündeki kapalı "Diğer Alan Testleri" akordeonu
+        function toggleOtherAytTest(brKey) {
+            const bodyEl = document.getElementById(`other-ayt-body-${brKey}`);
+            const chevronEl = document.getElementById(`other-ayt-chevron-${brKey}`);
+            if (!bodyEl) return;
+            const willOpen = bodyEl.classList.contains('hidden');
+            bodyEl.classList.toggle('hidden', !willOpen);
+            if (chevronEl) chevronEl.classList.toggle('rotate-180', willOpen);
+
+            if (willOpen) {
+                const scrollArea = document.getElementById('modal-content-area');
+                const cardEl = bodyEl.parentElement;
+                if (scrollArea && cardEl) {
+                    requestAnimationFrame(() => {
+                        const areaRect = scrollArea.getBoundingClientRect();
+                        const cardRect = cardEl.getBoundingClientRect();
+                        const targetTop = scrollArea.scrollTop + (cardRect.top - areaRect.top) - 12;
+                        scrollArea.scrollTo({ top: Math.max(0, targetTop), behavior: 'smooth' });
+                    });
+                }
+            }
+        }
+
         // Blok Açılır/Kapanır (Accordion) Kontrolü
+        // Tekil açılır yapı: yeni bir blok açıldığında diğer açık blok kapanır ve açılan blok modal içinde yukarı kayar
         function toggleBlockAccordion(idx) {
-            if (openBlockIndices.has(idx)) {
-                openBlockIndices.delete(idx);
-            } else {
+            const wasOpen = openBlockIndices.has(idx);
+
+            // Önce açık olan tüm blokları kapat
+            openBlockIndices.forEach(prevIdx => {
+                const prevBody = document.getElementById(`block-body-${prevIdx}`);
+                const prevChevron = document.getElementById(`block-chevron-${prevIdx}`);
+                if (prevBody) prevBody.classList.add('hidden');
+                if (prevChevron) prevChevron.classList.remove('rotate-180');
+            });
+            openBlockIndices.clear();
+
+            if (!wasOpen) {
                 openBlockIndices.add(idx);
-            }
-            const bodyEl = document.getElementById(`block-body-${idx}`);
-            const chevronEl = document.getElementById(`block-chevron-${idx}`);
-            if (bodyEl) {
-                bodyEl.classList.toggle('hidden', !openBlockIndices.has(idx));
-            }
-            if (chevronEl) {
-                chevronEl.classList.toggle('rotate-180', openBlockIndices.has(idx));
+                const bodyEl = document.getElementById(`block-body-${idx}`);
+                const chevronEl = document.getElementById(`block-chevron-${idx}`);
+                if (bodyEl) bodyEl.classList.remove('hidden');
+                if (chevronEl) chevronEl.classList.add('rotate-180');
+
+                // Açılan bloğu modal gövdesinde yumuşakça yukarı kaydır
+                const scrollArea = document.getElementById('modal-content-area');
+                const cardEl = bodyEl ? bodyEl.parentElement : null;
+                if (scrollArea && cardEl) {
+                    requestAnimationFrame(() => {
+                        const areaRect = scrollArea.getBoundingClientRect();
+                        const cardRect = cardEl.getBoundingClientRect();
+                        const targetTop = scrollArea.scrollTop + (cardRect.top - areaRect.top) - 12;
+                        scrollArea.scrollTo({
+                            top: Math.max(0, targetTop),
+                            behavior: 'smooth'
+                        });
+                    });
+                }
             }
         }
 
@@ -5034,7 +5324,9 @@ function formatDersName(ders) {
                     : currentExamObj.sorularB;
 
                 let html = '<div class="space-y-3.5">';
-                html += '<p class="text-[11px] text-gray-500 font-medium text-center">💡 Soru kazanımını görmek için satıra dokunabilirsiniz</p>';
+                if (questions.some(q => q && q.kazanim && String(q.kazanim).trim())) {
+                    html += '<p class="text-[11px] text-gray-500 font-medium text-center">💡 Soru kazanımını görmek için satıra dokunabilirsiniz</p>';
+                }
 
                 SINIF11_DEFAULT_SECTIONS.forEach((sec, idx) => {
                     const isOpen = openBlockIndices.has(idx);
@@ -5074,7 +5366,9 @@ function formatDersName(ders) {
                     : currentExamObj.sorularB;
 
                 let html = '<div class="space-y-3.5">';
-                html += '<p class="text-[11px] text-gray-500 font-medium text-center">💡 Soru kazanımını görmek için satıra dokunabilirsiniz</p>';
+                if (questions.some(q => q && q.kazanim && String(q.kazanim).trim())) {
+                    html += '<p class="text-[11px] text-gray-500 font-medium text-center">💡 Soru kazanımını görmek için satıra dokunabilirsiniz</p>';
+                }
 
                 LGS_DEFAULT_SECTIONS.forEach((sec, idx) => {
                     const isOpen = openBlockIndices.has(idx);
@@ -5107,40 +5401,79 @@ function formatDersName(ders) {
                 return;
             }
 
-                        // AYT Blok Görünümü (Ders bazlı 14 Blok)
+            // AYT Blok Görünümü (Ders bazlı 14 Blok - Alan seçiliyse öğrencinin dersleri üstte ve vurgulu)
             if (currentExamObj.sinavTuru === 'ayt') {
                 const questions = (currentBooklet === 'A' || !currentExamObj.hasBookletB)
                     ? currentExamObj.sorularA
                     : currentExamObj.sorularB;
 
-                let html = '<div class="space-y-3.5">';
-                html += '<p class="text-[11px] text-gray-500 font-medium text-center">💡 Soru kazanımını görmek için satıra dokunabilirsiniz</p>';
+                const aytCfg = AYT_FIELD_CONFIGS[currentAytField];
+                const indexedSections = AYT_DEFAULT_SECTIONS.map((sec, origIdx) => ({ sec, origIdx }));
+                const primarySections = aytCfg
+                    ? indexedSections.filter(item => aytCfg.sectionIds.includes(item.sec.id))
+                    : indexedSections;
+                const otherSections = aytCfg
+                    ? indexedSections.filter(item => !aytCfg.sectionIds.includes(item.sec.id))
+                    : [];
 
-                AYT_DEFAULT_SECTIONS.forEach((sec, idx) => {
-                    const isOpen = openBlockIndices.has(idx);
+                const renderAytBlockCard = (item, isPrimary) => {
+                    const { sec, origIdx } = item;
+                    const isOpen = openBlockIndices.has(origIdx);
                     const secQuestions = questions.slice(sec.start - 1, sec.end);
+                    const iconCls = isPrimary
+                        ? 'bg-primary-900 text-white'
+                        : 'bg-gray-200 text-gray-600';
+                    const cardCls = isPrimary
+                        ? 'bg-gray-50 border-gray-200/90'
+                        : 'bg-gray-50/70 border-gray-200/60';
+                    const fieldBadge = (aytCfg && isPrimary)
+                        ? `<span class="px-1.5 py-0.5 rounded-md bg-primary-900/10 text-primary-900 text-[10px] font-extrabold shrink-0">${aytCfg.code}</span>`
+                        : '';
 
-                    html += `
-                    <div class="bg-gray-50 rounded-2xl border border-gray-200/80 overflow-hidden transition-all">
-                        <button type="button" onclick="toggleBlockAccordion(${idx})" class="w-full flex items-center justify-between p-3 sm:p-3.5 text-left hover:bg-gray-100/70 transition-colors cursor-pointer gap-2">
+                    return `
+                    <div class="${cardCls} rounded-2xl border overflow-hidden transition-all">
+                        <button type="button" onclick="toggleBlockAccordion(${origIdx})" class="w-full flex items-center justify-between p-3 sm:p-3.5 text-left hover:bg-gray-100/70 transition-colors cursor-pointer gap-2">
                             <div class="flex items-center gap-2.5 min-w-0">
-                                <div class="w-7 h-7 rounded-lg bg-primary-900 text-white flex items-center justify-center text-xs shrink-0">
+                                <div class="w-7 h-7 rounded-lg ${iconCls} flex items-center justify-center text-xs shrink-0">
                                     <i class="fa-solid ${sec.icon}"></i>
                                 </div>
-                                <h4 class="text-xs sm:text-sm font-bold text-gray-900 truncate">${sec.title}</h4>
+                                <h4 class="text-xs sm:text-sm font-bold ${isPrimary ? 'text-gray-900' : 'text-gray-600'} truncate">${sec.title}</h4>
+                                ${fieldBadge}
                             </div>
                             <div class="flex items-center gap-2 shrink-0 ml-auto">
-                                <span class="text-[11px] text-gray-500 font-medium">${sec.count} Soru (${sec.secStart}-${sec.secEnd})</span>
+                                <span class="text-[11px] text-gray-500 font-medium whitespace-nowrap">${sec.count} Soru (${sec.secStart}-${sec.secEnd})</span>
                                 <div class="w-6 h-6 rounded-full bg-white border border-gray-200 flex items-center justify-center text-gray-500">
-                                    <i id="block-chevron-${idx}" class="fa-solid fa-chevron-down text-[10px] transition-transform duration-200 ${isOpen ? 'rotate-180' : ''}"></i>
+                                    <i id="block-chevron-${origIdx}" class="fa-solid fa-chevron-down text-[10px] transition-transform duration-200 ${isOpen ? 'rotate-180' : ''}"></i>
                                 </div>
                             </div>
                         </button>
-                        <div id="block-body-${idx}" class="${isOpen ? '' : 'hidden'} p-3 sm:p-4 border-t border-gray-200/80 bg-white">
+                        <div id="block-body-${origIdx}" class="${isOpen ? '' : 'hidden'} p-3 sm:p-4 border-t border-gray-200/80 bg-white">
                             ${renderTwoColumnTable(secQuestions)}
                         </div>
                     </div>`;
+                };
+
+                let html = '<div class="space-y-3">';
+                if (questions.some(q => q && q.kazanim && String(q.kazanim).trim())) {
+                    html += '<p class="text-[11px] text-gray-500 font-medium text-center">💡 Soru kazanımını görmek için satıra dokunabilirsiniz</p>';
+                }
+
+                if (aytCfg) {
+                    html += `<div class="text-[11px] font-extrabold text-primary-900 uppercase tracking-wider px-1">${aytCfg.label} Dersleriniz</div>`;
+                }
+                primarySections.forEach(item => {
+                    html += renderAytBlockCard(item, true);
                 });
+
+                if (otherSections.length > 0) {
+                    html += `
+                    <div class="pt-3 mt-1 border-t border-gray-200 space-y-3">
+                        <div class="text-[11px] font-bold text-gray-400 uppercase tracking-wider px-1">Diğer Alan Dersleri</div>`;
+                    otherSections.forEach(item => {
+                        html += renderAytBlockCard(item, false);
+                    });
+                    html += '</div>';
+                }
 
                 html += '</div>';
                 container.innerHTML = html;
@@ -5154,7 +5487,9 @@ function formatDersName(ders) {
                     : currentExamObj.sorularB;
 
                 let html = '<div class="space-y-3.5">';
-                html += '<p class="text-[11px] text-gray-500 font-medium text-center">💡 Soru kazanımını görmek için satıra dokunabilirsiniz</p>';
+                if (questions.some(q => q && q.kazanim && String(q.kazanim).trim())) {
+                    html += '<p class="text-[11px] text-gray-500 font-medium text-center">💡 Soru kazanımını görmek için satıra dokunabilirsiniz</p>';
+                }
 
                 TYT_DEFAULT_SECTIONS.forEach((sec, idx) => {
                     const isOpen = openBlockIndices.has(idx);
@@ -5228,107 +5563,182 @@ function formatDersName(ders) {
             container.innerHTML = html;
         }
 
+        // Kendin Doldur için tek soru satırı üretici (Sol: Ders etiketi | Orta: No - Cevap | Sağ: Doğru/Yanlış)
+        function renderCalcQuestionRow(q) {
+            const gIdx = q.globalNo - 1;
+            const state = userCalcAnswers[gIdx];
+            const isD = (state === 'D');
+            const isY = (state === 'Y');
+            const badgeColor = getDersBadgeClass(q.ders);
+            const rowClass = isD
+                ? 'bg-emerald-50 border-emerald-300'
+                : isY
+                    ? 'bg-red-50 border-red-300'
+                    : 'bg-white border-gray-200/80 hover:border-gray-300';
+
+            const safeDers = q.ders ? String(q.ders).replace(/'/g, "\\'") : '';
+            const safeKazanim = q.kazanim ? String(q.kazanim).replace(/'/g, "\\'").replace(/"/g, '&quot;') : '';
+            const badgeHtml = safeKazanim
+                ? `<button type="button" onclick="showKazanimPopup('${safeDers}', '${q.secNo}', '${safeKazanim}')" class="px-2 sm:px-2.5 py-0.5 rounded-full text-[10px] font-semibold ${badgeColor} hover:scale-105 transition-all cursor-pointer truncate max-w-full shadow-2xs" title="Kazanımı görmek için tıkla">${formatDersName(q.ders)}</button>`
+                : `<span class="px-2 sm:px-2.5 py-0.5 rounded-full text-[10px] font-semibold ${badgeColor} truncate max-w-full shadow-2xs">${formatDersName(q.ders)}</span>`;
+
+            return `
+            <div class="px-2.5 sm:px-3 py-1.5 sm:py-2 rounded-xl border ${rowClass} grid grid-cols-[1fr_auto_1fr] items-center transition-colors shadow-2xs gap-1.5 sm:gap-2">
+                <div class="flex items-center justify-start min-w-0">
+                    ${badgeHtml}
+                </div>
+                <div class="flex items-center justify-center gap-1.5 text-xs sm:text-sm shrink-0">
+                    <span class="font-extrabold text-gray-800 w-5 sm:w-6 text-right">${q.secNo}</span>
+                    <span class="text-gray-300 font-semibold">-</span>
+                    <span class="font-black text-primary-900 w-4 text-left text-sm sm:text-base">${q.cevap}</span>
+                </div>
+                <div class="flex items-center justify-end gap-1 sm:gap-1.5 shrink-0">
+                    <button type="button" onclick="setCalcAnswer(${gIdx}, 'D')"
+                        class="px-2 sm:px-2.5 py-1 rounded-lg text-[11px] font-bold transition-all ${isD ? 'bg-emerald-600 text-white shadow-xs' : 'bg-gray-100 text-gray-600 hover:bg-emerald-100 hover:text-emerald-700'} flex items-center justify-center cursor-pointer" title="Doğru (İptal için tekrar tıkla)">
+                        Doğru
+                    </button>
+                    <button type="button" onclick="setCalcAnswer(${gIdx}, 'Y')"
+                        class="px-2 sm:px-2.5 py-1 rounded-lg text-[11px] font-bold transition-all ${isY ? 'bg-red-600 text-white shadow-xs' : 'bg-gray-100 text-gray-600 hover:bg-red-100 hover:text-red-700'} flex items-center justify-center cursor-pointer" title="Yanlış (İptal için tekrar tıkla)">
+                        Yanlış
+                    </button>
+                </div>
+            </div>`;
+        }
+
+        // Bir test grubunu masaüstünde 2 dikey sütun (ilk yarı sol, ikinci yarı sağ), mobilde tek sütun alt alta dizer
+        function renderCalcVerticalSection(title, icon, bgClass, questionsList) {
+            if (!questionsList || questionsList.length === 0) return '';
+            const half = Math.ceil(questionsList.length / 2);
+            const leftCol = questionsList.slice(0, half);
+            const rightCol = questionsList.slice(half);
+
+            return `
+            <div class="space-y-2.5">
+                <div class="${bgClass} text-white px-3.5 py-1.5 rounded-xl flex items-center justify-between text-xs font-bold shadow-2xs">
+                    <div class="flex items-center gap-2">
+                        <i class="fa-solid ${icon} text-amber-300 text-[11px]"></i>
+                        <span>${title}</span>
+                    </div>
+                    <span class="text-[10px] bg-white/20 px-2.5 py-0.5 rounded-md font-medium">${questionsList.length} Soru</span>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-2.5">
+                    <div class="space-y-2">
+                        ${leftCol.map(q => renderCalcQuestionRow(q)).join('')}
+                    </div>
+                    <div class="space-y-2">
+                        ${rightCol.map(q => renderCalcQuestionRow(q)).join('')}
+                    </div>
+                </div>
+            </div>`;
+        }
+
         // Mod 3: Kendin Doldur & Net Kontrolü
         function renderCalcView() {
             const container = document.getElementById('view-calc-container');
             if (!container || !currentExamObj) return;
 
-                        // AYT / LGS / 11. Sınıf Kendin Doldur Modu
-            if (currentExamObj.sinavTuru === 'ayt' || currentExamObj.sinavTuru === 'lgs' || currentExamObj.sinavTuru === 'sinif11') {
+            const examType = currentExamObj.sinavTuru;
+
+            // AYT Kendin Doldur Modu (Alan seçimine göre 80 soru)
+            if (examType === 'ayt') {
+                if (!AYT_FIELD_CONFIGS[currentAytField]) {
+                    container.innerHTML = renderAytFieldPickerPrompt();
+                    return;
+                }
+                const cfg = AYT_FIELD_CONFIGS[currentAytField];
                 const questions = (currentBooklet === 'A' || !currentExamObj.hasBookletB)
                     ? currentExamObj.sorularA
                     : currentExamObj.sorularB;
 
-                let html = '<div class="grid grid-cols-1 md:grid-cols-2 gap-2.5">';
+                const aytBranchMeta = {
+                    edebiyat_sos1: { title: "Türk Dili ve Ed. - Sosyal-1", icon: "fa-book-open", bg: "bg-blue-900" },
+                    sosyal2: { title: "Sosyal Bilimler-2", icon: "fa-landmark", bg: "bg-amber-800" },
+                    matematik: { title: "Matematik", icon: "fa-calculator", bg: "bg-emerald-900" },
+                    fen: { title: "Fen Bilimleri", icon: "fa-flask", bg: "bg-purple-900" }
+                };
 
-                questions.forEach((q, idx) => {
-                    const gIdx = q.globalNo - 1;
-                    const state = userCalcAnswers[gIdx];
-                    const isD = (state === 'D');
-                    const isY = (state === 'Y');
-                    const badgeColor = getDersBadgeClass(q.ders);
-                    const defaultRowBg = (idx % 2 === 0)
-                        ? 'bg-white border-gray-200/80 hover:border-gray-300'
-                        : 'bg-blue-50/80 border-blue-100 hover:border-blue-200';
-
-                    const safeDers = q.ders ? String(q.ders).replace(/'/g, "\\'") : '';
-                    const safeKazanim = q.kazanim ? String(q.kazanim).replace(/'/g, "\\'").replace(/"/g, '&quot;') : '';
-                    const safeKod = q.kod ? String(q.kod).replace(/'/g, "\\'") : '';
-
-                    html += `
-                    <div class="px-2.5 sm:px-3 py-1.5 sm:py-2 rounded-xl border ${isD ? 'bg-emerald-50 border-emerald-300' : isY ? 'bg-red-50 border-red-300' : defaultRowBg} flex items-center justify-between transition-colors shadow-2xs gap-1.5">
-                        <div class="flex items-center gap-1.5 sm:gap-2 text-xs sm:text-sm shrink-0 min-w-0">
-                            <span class="font-bold text-gray-800 w-5 sm:w-6 text-right">${q.secNo}</span>
-                            <span class="text-gray-300 font-semibold">-</span>
-                            <span class="font-black text-primary-900 w-4 text-left">${q.cevap}</span>
-                            <button type="button" onclick="showKazanimPopup('${safeDers}', '${q.secNo}', '${safeKazanim}')" class="px-2.5 py-0.5 rounded-full text-[10px] font-semibold ${badgeColor} hover:scale-105 transition-all cursor-pointer shrink-0 shadow-2xs" title="Kazanımı görmek için tıkla">
-                                ${formatDersName(q.ders)}
-                            </button>
-                        </div>
-                        <div class="flex items-center gap-1 sm:gap-1.5 shrink-0">
-                            <button type="button" onclick="setCalcAnswer(${gIdx}, 'D')" 
-                                class="px-2 sm:px-2.5 py-1 rounded-lg text-[11px] font-bold transition-all ${isD ? 'bg-emerald-600 text-white shadow-xs' : 'bg-gray-100 text-gray-600 hover:bg-emerald-100 hover:text-emerald-700'} flex items-center justify-center cursor-pointer" title="Doğru (İptal için tekrar tıkla)">
-                                Doğru
-                            </button>
-                            <button type="button" onclick="setCalcAnswer(${gIdx}, 'Y')" 
-                                class="px-2 sm:px-2.5 py-1 rounded-lg text-[11px] font-bold transition-all ${isY ? 'bg-red-600 text-white shadow-xs' : 'bg-gray-100 text-gray-600 hover:bg-red-100 hover:text-red-700'} flex items-center justify-center cursor-pointer" title="Yanlış (İptal için tekrar tıkla)">
-                                Yanlış
-                            </button>
-                        </div>
-                    </div>`;
+                let html = '<div class="space-y-5">';
+                cfg.branches.forEach(brKey => {
+                    const meta = aytBranchMeta[brKey];
+                    const brQuestions = questions.filter(q => q.secId === brKey);
+                    html += renderCalcVerticalSection(meta.title, meta.icon, meta.bg, brQuestions);
                 });
-
                 html += '</div>';
                 container.innerHTML = html;
                 return;
             }
 
             // TYT Kendin Doldur Modu
-            if (currentExamObj.sinavTuru === 'tyt') {
+            if (examType === 'tyt') {
                 const questions = (currentBooklet === 'A' || !currentExamObj.hasBookletB)
                     ? currentExamObj.sorularA
                     : currentExamObj.sorularB;
 
-                let displayQuestions = questions;
-                if (currentTytBranch !== 'all') {
-                    displayQuestions = questions.filter(q => q.secId === currentTytBranch);
-                }
+                const tytBranchMeta = {
+                    turkce: { title: "Türkçe", icon: "fa-book-open", bg: "bg-blue-900" },
+                    sosyal: { title: "Sosyal Bilimler", icon: "fa-landmark", bg: "bg-amber-800" },
+                    matematik: { title: "Matematik", icon: "fa-calculator", bg: "bg-emerald-900" },
+                    fen: { title: "Fen Bilimleri", icon: "fa-flask", bg: "bg-purple-900" }
+                };
 
-                let html = '<div class="grid grid-cols-1 md:grid-cols-2 gap-2.5">';
+                const branchKeys = (currentTytBranch === 'all')
+                    ? ['turkce', 'sosyal', 'matematik', 'fen']
+                    : [currentTytBranch];
 
-                displayQuestions.forEach((q, idx) => {
-                    const gIdx = q.globalNo - 1;
-                    const state = userCalcAnswers[gIdx];
-                    const isD = (state === 'D');
-                    const isY = (state === 'Y');
-                    const badgeColor = getDersBadgeClass(q.ders);
-                    const defaultRowBg = (idx % 2 === 0)
-                        ? 'bg-white border-gray-200/80 hover:border-gray-300'
-                        : 'bg-blue-50/80 border-blue-100 hover:border-blue-200';
-
-                    const safeDers = q.ders ? String(q.ders).replace(/'/g, "\\'") : '';
-                    const safeKaz = q.kazanim ? String(q.kazanim).replace(/'/g, "\\'") : '';
-                    html += `
-                    <div class="px-2.5 sm:px-3 py-1.5 sm:py-2 rounded-xl border ${isD ? 'bg-emerald-50 border-emerald-300' : isY ? 'bg-red-50 border-red-300' : defaultRowBg} flex items-center justify-between transition-colors shadow-2xs gap-2">
-                        <div class="flex items-center gap-1.5 sm:gap-2 text-xs sm:text-sm min-w-0">
-                            <span class="font-extrabold text-gray-800 w-5 text-right shrink-0">${q.secNo}</span>
-                            <span class="text-gray-300 font-semibold shrink-0">-</span>
-                            <span class="font-extrabold text-primary-900 w-4 text-left shrink-0 text-sm sm:text-base">${q.cevap}</span>
-                            <button type="button" onclick="showKazanimPopup('${safeDers}', '${q.secNo}', '${safeKaz}')" class="px-2.5 py-0.5 rounded-full text-[10px] font-semibold ${badgeColor} hover:scale-105 transition-all cursor-pointer shrink-0 shadow-2xs" title="Kazanımı görmek için tıkla">${formatDersName(q.ders)}</button>
-                        </div>
-                        <div class="flex items-center gap-1.5 shrink-0">
-                            <button type="button" onclick="setCalcAnswer(${gIdx}, 'D')" 
-                                class="px-2.5 py-1 rounded-lg text-[11px] font-bold transition-all ${isD ? 'bg-emerald-600 text-white shadow-xs' : 'bg-gray-100 text-gray-600 hover:bg-emerald-100 hover:text-emerald-700'} flex items-center justify-center cursor-pointer" title="Doğru">
-                                Doğru
-                            </button>
-                            <button type="button" onclick="setCalcAnswer(${gIdx}, 'Y')" 
-                                class="px-2.5 py-1 rounded-lg text-[11px] font-bold transition-all ${isY ? 'bg-red-600 text-white shadow-xs' : 'bg-gray-100 text-gray-600 hover:bg-red-100 hover:text-red-700'} flex items-center justify-center cursor-pointer" title="Yanlış">
-                                Yanlış
-                            </button>
-                        </div>
-                    </div>`;
+                let html = '<div class="space-y-5">';
+                branchKeys.forEach(brKey => {
+                    const meta = tytBranchMeta[brKey];
+                    const brQuestions = questions.filter(q => q.secId === brKey);
+                    html += renderCalcVerticalSection(meta.title, meta.icon, meta.bg, brQuestions);
                 });
+                html += '</div>';
+                container.innerHTML = html;
+                return;
+            }
 
+            // 11. Sınıf Kendin Doldur Modu
+            if (examType === 'sinif11') {
+                const questions = (currentBooklet === 'A' || !currentExamObj.hasBookletB)
+                    ? currentExamObj.sorularA
+                    : currentExamObj.sorularB;
+
+                const s11Meta = {
+                    edebiyat: { title: "Türk Dili ve Edebiyatı", icon: "fa-book-open", bg: "bg-blue-900" },
+                    sosyal: { title: "Sosyal Bilimler", icon: "fa-landmark", bg: "bg-amber-800" },
+                    matematik: { title: "Matematik", icon: "fa-calculator", bg: "bg-emerald-900" },
+                    fen: { title: "Fen Bilimleri", icon: "fa-flask", bg: "bg-purple-900" }
+                };
+
+                let html = '<div class="space-y-5">';
+                ['edebiyat', 'sosyal', 'matematik', 'fen'].forEach(brKey => {
+                    const meta = s11Meta[brKey];
+                    const brQuestions = questions.filter(q => q.secId === brKey);
+                    html += renderCalcVerticalSection(meta.title, meta.icon, meta.bg, brQuestions);
+                });
+                html += '</div>';
+                container.innerHTML = html;
+                return;
+            }
+
+            // LGS Kendin Doldur Modu
+            if (examType === 'lgs') {
+                const questions = (currentBooklet === 'A' || !currentExamObj.hasBookletB)
+                    ? currentExamObj.sorularA
+                    : currentExamObj.sorularB;
+
+                const lgsMeta = {
+                    turkce: { title: "Türkçe", icon: "fa-book-open", bg: "bg-blue-900" },
+                    sozel_diger: { title: "İnkılap / Din / İngilizce", icon: "fa-landmark", bg: "bg-amber-800" },
+                    matematik: { title: "Matematik", icon: "fa-calculator", bg: "bg-emerald-900" },
+                    fen: { title: "Fen Bilimleri", icon: "fa-flask", bg: "bg-purple-900" }
+                };
+
+                let html = '<div class="space-y-5">';
+                ['turkce', 'sozel_diger', 'matematik', 'fen'].forEach(brKey => {
+                    const meta = lgsMeta[brKey];
+                    const brQuestions = questions.filter(q => q.secId === brKey);
+                    html += renderCalcVerticalSection(meta.title, meta.icon, meta.bg, brQuestions);
+                });
                 html += '</div>';
                 container.innerHTML = html;
                 return;
@@ -5360,9 +5770,7 @@ function formatDersName(ders) {
 
                     const isD = (state === 'D');
                     const isY = (state === 'Y');
-                    const defaultRowBg = (i % 2 === 0)
-                        ? 'bg-white border-gray-200/80 hover:border-gray-300'
-                        : 'bg-blue-50/60 border-blue-100/80 hover:border-blue-200';
+                    const defaultRowBg = 'bg-white border-gray-200/80 hover:border-gray-300';
 
                     html += `
                     <div class="px-2.5 sm:px-3 py-1.5 sm:py-2 rounded-xl border ${isD ? 'bg-emerald-50 border-emerald-300' : isY ? 'bg-red-50 border-red-300' : defaultRowBg} flex items-center justify-between transition-colors shadow-2xs">
@@ -5412,12 +5820,26 @@ function formatDersName(ders) {
             let correct = 0;
             let wrong = 0;
             let empty = 0;
+            const isAyt = (currentExamObj && currentExamObj.sinavTuru === 'ayt');
+            const aytCfg = isAyt ? AYT_FIELD_CONFIGS[currentAytField] : null;
             const total = currentExamObj ? (currentExamObj.bookletA.length || 80) : 80;
 
-            for (let i = 0; i < total; i++) {
-                if (userCalcAnswers[i] === 'D') correct++;
-                else if (userCalcAnswers[i] === 'Y') wrong++;
-                else empty++;
+            if (isAyt && aytCfg) {
+                aytCfg.ranges.forEach(([startIdx, endIdx]) => {
+                    for (let i = startIdx; i < endIdx && i < total; i++) {
+                        if (userCalcAnswers[i] === 'D') correct++;
+                        else if (userCalcAnswers[i] === 'Y') wrong++;
+                        else empty++;
+                    }
+                });
+            } else if (isAyt) {
+                empty = 80;
+            } else {
+                for (let i = 0; i < total; i++) {
+                    if (userCalcAnswers[i] === 'D') correct++;
+                    else if (userCalcAnswers[i] === 'Y') wrong++;
+                    else empty++;
+                }
             }
 
             const isLgs = (currentExamObj && currentExamObj.sinavTuru === 'lgs');
@@ -5436,7 +5858,6 @@ function formatDersName(ders) {
 
             // TYT / AYT / LGS / 11. Sınıf Branş Bazlı Netler
             if (currentExamObj && (currentExamObj.sinavTuru === 'tyt' || currentExamObj.sinavTuru === 'ayt' || currentExamObj.sinavTuru === 'lgs' || currentExamObj.sinavTuru === 'sinif11')) {
-                const isAyt = (currentExamObj.sinavTuru === 'ayt');
                 const is11 = (currentExamObj.sinavTuru === 'sinif11');
                 const branchCounts = {
                     b1: { d: 0, y: 0 },
@@ -5479,6 +5900,17 @@ function formatDersName(ders) {
                 if (elSos) elSos.innerText = net2;
                 if (elMat) elMat.innerText = net3;
                 if (elFen) elFen.innerText = net4;
+
+                // AYT'de sadece seçili alanın 2 test rozetini göster, diğer sınavlarda 4'ünü de göster
+                for (let chipIdx = 1; chipIdx <= 4; chipIdx++) {
+                    const chipEl = document.getElementById(`tyt-chip-${chipIdx}`);
+                    if (!chipEl) continue;
+                    if (isAyt && aytCfg) {
+                        chipEl.classList.toggle('hidden', !aytCfg.chipIndices.includes(chipIdx));
+                    } else {
+                        chipEl.classList.remove('hidden');
+                    }
+                }
             }
         }
 
@@ -5521,6 +5953,38 @@ function formatDersName(ders) {
             fen: { d: 0, y: 0, max: 25, title: "Fen Bilimleri", icon: "fa-flask", color: "purple" }
         };
 
+        // AYT Branş Hızlı Net State (Her alan 2 testten 80 soru; 4 testin değerleri ayrı saklanır)
+        let quickAytBranches = {
+            edebiyat_sos1: { d: 0, y: 0, max: 40, title: "Türk Dili ve Ed. - Sosyal-1", icon: "fa-book-open", color: "blue" },
+            sosyal2: { d: 0, y: 0, max: 40, title: "Sosyal Bilimler-2", icon: "fa-landmark", color: "amber" },
+            matematik: { d: 0, y: 0, max: 40, title: "Matematik", icon: "fa-calculator", color: "emerald" },
+            fen: { d: 0, y: 0, max: 40, title: "Fen Bilimleri", icon: "fa-flask", color: "purple" }
+        };
+
+        function getActiveQuickBranchesObj() {
+            const st = currentExamObj ? currentExamObj.sinavTuru : '';
+            if (st === 'lgs') return quickLgsBranches;
+            if (st === 'sinif11') return quickSinif11Branches;
+            if (st === 'ayt') {
+                const cfg = AYT_FIELD_CONFIGS[currentAytField];
+                if (!cfg) return {};
+                const subset = {};
+                cfg.branches.forEach(k => { subset[k] = quickAytBranches[k]; });
+                return subset;
+            }
+            return quickTytBranches;
+        }
+
+        function getQuickExamTotal() {
+            if (!currentExamObj) return 80;
+            const st = currentExamObj.sinavTuru;
+            if (st === 'ayt') return 80;
+            if (st === 'tyt') return currentExamObj.bookletA.length || 120;
+            if (st === 'sinif11') return currentExamObj.bookletA.length || 100;
+            if (st === 'lgs') return currentExamObj.bookletA.length || 90;
+            return currentExamObj.bookletA.length || 80;
+        }
+
         function showQuickWarningToast(msg) {
             let toast = document.getElementById('quick-warning-toast');
             if (!toast) {
@@ -5540,7 +6004,47 @@ function formatDersName(ders) {
             }, 2700);
         }
 
-        function getQuickScoreBadge(net, isTyt = false) {
+        function getQuickScoreBadge(net, isTyt = false, isAyt = false) {
+            if (isAyt) {
+                if (net >= 70) {
+                    return {
+                        title: "AYT Zirvesi / İlk 1.000 Temposu 🥇",
+                        advice: "Olağanüstü bir alan hakimiyeti! En seçkin üniversite ve bölümler için derece bandındasın.",
+                        bg: "from-amber-500/20 via-yellow-500/15 to-orange-500/10",
+                        border: "border-amber-300"
+                    };
+                } else if (net >= 60) {
+                    return {
+                        title: "Şampiyonlar Ligi / Derece Adayı 🏆",
+                        advice: "Çok güçlü bir AYT performansı! Seçici sorulardaki birkaç ince tekrarla 70+ zirvesine çıkabilirsin.",
+                        bg: "from-emerald-500/20 via-teal-500/15 to-green-500/10",
+                        border: "border-emerald-300"
+                    };
+                } else if (net >= 50) {
+                    return {
+                        title: "Güçlü Alan Hakimiyeti / Prestij Ligi 👑",
+                        advice: "50 net barajını aştın! Eksik kaldığın 2-3 üniteye odaklanarak netlerini hızla 60+ bandına taşıyabilirsin.",
+                        bg: "from-blue-500/20 via-indigo-500/15 to-sky-500/10",
+                        border: "border-blue-300"
+                    };
+                } else if (net >= 40) {
+                    return {
+                        title: "Yarı Yol Geçildi / Sağlam İvme 🚀",
+                        advice: "Güzel bir temel oturdu. Branş denemeleri ve yanlış soru analiziyle 50+ kulübüne geçme zamanı!",
+                        bg: "from-indigo-500/20 via-purple-500/15 to-violet-500/10",
+                        border: "border-indigo-300"
+                    };
+                } else if (net >= 30) {
+                    return {
+                        title: "Yükseliş Dönemi / Ritim Yakalandı 🔥",
+                        advice: "Konular yerine oturuyor! Düzenli konu tekrarı ve soru çözümüyle net artışın hızlanacaktır.",
+                        bg: "from-orange-500/20 via-amber-500/15 to-yellow-500/10",
+                        border: "border-orange-300"
+                    };
+                } else {
+                    return null;
+                }
+            }
             if (isTyt) {
                 if (net >= 100) {
                     return {
@@ -5713,14 +6217,15 @@ function formatDersName(ders) {
 
         function updateQuickOutputs(syncInputs = false) {
             const isTyt = currentExamObj && currentExamObj.sinavTuru === 'tyt';
+            const isAyt = currentExamObj && currentExamObj.sinavTuru === 'ayt';
             const isLgs = currentExamObj && currentExamObj.sinavTuru === 'lgs';
             const is11 = currentExamObj && currentExamObj.sinavTuru === 'sinif11';
             const penalty = isLgs ? (1 / 3) : 0.25;
-            const total = currentExamObj ? (currentExamObj.bookletA.length || (isTyt ? 120 : (is11 ? 100 : (isLgs ? 90 : 80)))) : 80;
+            const total = getQuickExamTotal();
             const emptyCount = Math.max(0, total - quickTotalD - quickTotalY);
             const net = Math.max(0, quickTotalD - (quickTotalY * penalty));
             const pct = Math.round((net / total) * 100);
-            const badge = (isLgs || is11) ? null : getQuickScoreBadge(net, isTyt);
+            const badge = (isLgs || is11) ? null : getQuickScoreBadge(net, isTyt, isAyt);
 
             if (syncInputs) {
                 const dIn = document.getElementById('quick-d-input');
@@ -5820,20 +6325,27 @@ function formatDersName(ders) {
                 quickSinif11Branches[k].d = 0;
                 quickSinif11Branches[k].y = 0;
             });
+            Object.keys(quickAytBranches).forEach(k => {
+                quickAytBranches[k].d = 0;
+                quickAytBranches[k].y = 0;
+            });
             renderQuickView();
         }
 
         function shareQuickWhatsApp() {
             const isTyt = currentExamObj && currentExamObj.sinavTuru === 'tyt';
+            const isAyt = currentExamObj && currentExamObj.sinavTuru === 'ayt';
             const isLgs = currentExamObj && currentExamObj.sinavTuru === 'lgs';
             const is11 = currentExamObj && currentExamObj.sinavTuru === 'sinif11';
             const penalty = isLgs ? (1 / 3) : 0.25;
-            const total = currentExamObj ? (currentExamObj.bookletA.length || (isTyt ? 120 : (is11 ? 100 : (isLgs ? 90 : 80)))) : 80;
+            const total = getQuickExamTotal();
             const net = Math.max(0, quickTotalD - (quickTotalY * penalty)).toFixed(2);
             const empty = Math.max(0, total - quickTotalD - quickTotalY);
-            const examName = currentExamObj ? currentExamObj.name : 'Prodil Deneme Sınavı';
+            const aytCfg = isAyt ? AYT_FIELD_CONFIGS[currentAytField] : null;
+            const fieldSuffix = aytCfg ? ` (${aytCfg.label})` : '';
+            const examName = (currentExamObj ? currentExamObj.name : 'Prodil Deneme Sınavı') + fieldSuffix;
             const examId = currentExamObj ? currentExamObj.id : '1';
-            const badge = (isLgs || is11) ? null : getQuickScoreBadge(parseFloat(net), isTyt);
+            const badge = (isLgs || is11) ? null : getQuickScoreBadge(parseFloat(net), isTyt, isAyt);
             const badgeText = badge ? `\n🏆 *Seviye Rozetim:* ${badge.title}` : '';
             const text = encodeURIComponent(
                 `Merhaba, ${examName} Sonucum: ${quickTotalD} Doğru, ${quickTotalY} Yanlış, ${empty} Boş ile *${net} Net!*` +
@@ -5843,11 +6355,10 @@ function formatDersName(ders) {
             window.open(`https://wa.me/?text=${text}`, '_blank');
         }
 
-        // TYT / LGS / 11. Sınıf Branş Hızlı Net Yardımcıları
+        // TYT / AYT / LGS / 11. Sınıf Branş Hızlı Net Yardımcıları
         function onTytQuickBranchChange(brKey, type, val, inputEl) {
             const isLgs = currentExamObj && currentExamObj.sinavTuru === 'lgs';
-            const is11 = currentExamObj && currentExamObj.sinavTuru === 'sinif11';
-            const branchesObj = isLgs ? quickLgsBranches : (is11 ? quickSinif11Branches : quickTytBranches);
+            const branchesObj = getActiveQuickBranchesObj();
             const penalty = isLgs ? (1 / 3) : 0.25;
             const br = branchesObj[brKey];
             if (!br) return;
@@ -5887,8 +6398,7 @@ function formatDersName(ders) {
 
         function adjustTytQuickBranch(brKey, type, delta) {
             const isLgs = currentExamObj && currentExamObj.sinavTuru === 'lgs';
-            const is11 = currentExamObj && currentExamObj.sinavTuru === 'sinif11';
-            const branchesObj = isLgs ? quickLgsBranches : (is11 ? quickSinif11Branches : quickTytBranches);
+            const branchesObj = getActiveQuickBranchesObj();
             const penalty = isLgs ? (1 / 3) : 0.25;
             const br = branchesObj[brKey];
             if (!br) return;
@@ -5928,13 +6438,21 @@ function formatDersName(ders) {
             if (!container || !currentExamObj) return;
 
             const isTyt = (currentExamObj.sinavTuru === 'tyt');
+            const isAyt = (currentExamObj.sinavTuru === 'ayt');
             const isLgs = (currentExamObj.sinavTuru === 'lgs');
             const is11 = (currentExamObj.sinavTuru === 'sinif11');
-            const penalty = isLgs ? (1 / 3) : 0.25;
-            const total = currentExamObj.bookletA.length || (isTyt ? 120 : (is11 ? 100 : (isLgs ? 90 : 80)));
-            const branchesObj = isLgs ? quickLgsBranches : (is11 ? quickSinif11Branches : quickTytBranches);
 
-            if (isTyt || isLgs || is11) {
+            if (isAyt && !AYT_FIELD_CONFIGS[currentAytField]) {
+                container.innerHTML = renderAytFieldPickerPrompt();
+                return;
+            }
+
+            const penalty = isLgs ? (1 / 3) : 0.25;
+            const total = getQuickExamTotal();
+            const branchesObj = getActiveQuickBranchesObj();
+            const aytCfg = isAyt ? AYT_FIELD_CONFIGS[currentAytField] : null;
+
+            if (isTyt || isAyt || isLgs || is11) {
                 // Toplamları eşitle
                 quickTotalD = Object.values(branchesObj).reduce((acc, x) => acc + x.d, 0);
                 quickTotalY = Object.values(branchesObj).reduce((acc, x) => acc + x.y, 0);
@@ -5943,17 +6461,20 @@ function formatDersName(ders) {
             const emptyCount = Math.max(0, total - quickTotalD - quickTotalY);
             const net = Math.max(0, quickTotalD - (quickTotalY * penalty));
             const pct = Math.round((net / total) * 100);
-            const badge = (isLgs || is11) ? null : getQuickScoreBadge(net, isTyt);
+            const badge = (isLgs || is11) ? null : getQuickScoreBadge(net, isTyt, isAyt);
 
             let html = `
             <div class="max-w-xl mx-auto space-y-4 select-none">`;
 
-            if (isTyt || isLgs || is11) {
-                // TYT 4 Branş, 11. Sınıf 4 Branş veya LGS 6 Branş Kartı
+            if (isTyt || isAyt || isLgs || is11) {
+                // TYT 4 Branş, AYT 2 Branş (80 Soru), 11. Sınıf 4 Branş veya LGS 6 Branş Kartı
+                const quickHeading = isLgs
+                    ? 'LGS (90 Soru)'
+                    : (is11 ? '11. Sınıf (100 Soru)' : (isAyt ? `AYT ${aytCfg.label} (80 Soru)` : 'TYT (120 Soru)'));
                 html += `
                 <div class="bg-white rounded-2xl p-4 sm:p-5 border border-gray-200/80 shadow-2xs space-y-3.5">
                     <div class="text-center">
-                        <h4 class="text-xs sm:text-sm font-extrabold text-gray-900">${isLgs ? 'LGS (90 Soru)' : (is11 ? '11. Sınıf (100 Soru)' : 'TYT')} Doğru ve Yanlış Sayılarınızı Girin</h4>
+                        <h4 class="text-xs sm:text-sm font-extrabold text-gray-900">${quickHeading} Doğru ve Yanlış Sayılarınızı Girin</h4>
                     </div>
 
                     <div class="space-y-2.5">`;
@@ -6090,18 +6611,22 @@ function formatDersName(ders) {
             const isLgs = currentExamObj && currentExamObj.sinavTuru === 'lgs';
             const is11 = currentExamObj && currentExamObj.sinavTuru === 'sinif11';
             const penalty = isLgs ? (1 / 3) : 0.25;
-            const total = currentExamObj ? (currentExamObj.bookletA.length || (isTyt ? 120 : (isAyt ? 160 : (is11 ? 100 : (isLgs ? 90 : 80))))) : 80;
+            const aytCfg = isAyt ? (AYT_FIELD_CONFIGS[currentAytField] || AYT_FIELD_CONFIGS.say) : null;
+            const rawTotal = currentExamObj ? (currentExamObj.bookletA.length || (isTyt ? 120 : (isAyt ? 160 : (is11 ? 100 : (isLgs ? 90 : 80))))) : 80;
+            const total = isAyt ? aytCfg.total : rawTotal;
             let totalD = 0, totalY = 0, totalB = 0;
 
             if (isTyt || isAyt || isLgs || is11) {
-                const defaultSections = isAyt ? AYT_DEFAULT_SECTIONS : (is11 ? SINIF11_DEFAULT_SECTIONS : (isLgs ? LGS_DEFAULT_SECTIONS : TYT_DEFAULT_SECTIONS));
+                const defaultSections = isAyt
+                    ? AYT_DEFAULT_SECTIONS.filter(sec => aytCfg.sectionIds.includes(sec.id))
+                    : (is11 ? SINIF11_DEFAULT_SECTIONS : (isLgs ? LGS_DEFAULT_SECTIONS : TYT_DEFAULT_SECTIONS));
                 const currentQuestions = (currentBooklet === 'A' || !currentExamObj.hasBookletB)
                     ? currentExamObj.sorularA
                     : currentExamObj.sorularB;
 
                 const sections = defaultSections.map((sec, idx) => {
                     let d = 0, y = 0, b = 0;
-                    for (let q = sec.start; q <= sec.end && q <= total; q++) {
+                    for (let q = sec.start; q <= sec.end && q <= rawTotal; q++) {
                         const st = userCalcAnswers[q - 1];
                         if (st === 'D') { d++; totalD++; }
                         else if (st === 'Y') { y++; totalY++; }
@@ -6111,6 +6636,8 @@ function formatDersName(ders) {
                     const pct = Math.round((net / sec.count) * 100);
                     return {
                         idx,
+                        id: sec.id,
+                        test: sec.test || '',
                         title: sec.title,
                         shortTitle: sec.ders,
                         range: `${sec.secStart}-${sec.secEnd}`,
@@ -6131,9 +6658,10 @@ function formatDersName(ders) {
                 const bestSection = sortedByPct[0];
                 const weakestSection = sortedByPct[sortedByPct.length - 1];
 
-                // Yanlış Yapılan Kazanımlar
+                // Yanlış Yapılan Kazanımlar (AYT'de sadece seçili alanın testlerinden)
                 const missedTopics = [];
                 currentQuestions.forEach(q => {
+                    if (isAyt && !aytCfg.branches.includes(q.secId)) return;
                     const st = userCalcAnswers[q.globalNo - 1];
                     if (st === 'Y') {
                         missedTopics.push({
@@ -6145,11 +6673,33 @@ function formatDersName(ders) {
                     }
                 });
 
+                // AYT test bazlı özet netleri (WhatsApp paylaşımı için)
+                let aytBranchSummary = [];
+                if (isAyt) {
+                    const testMeta = {
+                        edebiyat_sos1: { label: '📘 Ed-Sos-1', range: [0, 40] },
+                        sosyal2: { label: '🏛️ Sosyal-2', range: [40, 80] },
+                        matematik: { label: '📐 Matematik', range: [80, 120] },
+                        fen: { label: '🔬 Fen Bilimleri', range: [120, 160] }
+                    };
+                    aytBranchSummary = aytCfg.branches.map(brKey => {
+                        const m = testMeta[brKey];
+                        let bd = 0, by = 0;
+                        for (let i = m.range[0]; i < m.range[1] && i < rawTotal; i++) {
+                            if (userCalcAnswers[i] === 'D') bd++;
+                            else if (userCalcAnswers[i] === 'Y') by++;
+                        }
+                        return { label: m.label, net: Math.max(0, bd - (by * penalty)).toFixed(2) };
+                    });
+                }
+
                 return {
                     isTyt,
                     isAyt,
                     isLgs,
                     is11,
+                    aytFieldLabel: aytCfg ? aytCfg.label : '',
+                    aytBranchSummary,
                     total,
                     totalD,
                     totalY,
@@ -6246,7 +6796,8 @@ function formatDersName(ders) {
                     badgeEl.classList.add('hidden');
                 }
             }
-            document.getElementById('karne-exam-subtitle').innerText = `${currentExamObj.name} • ${currentExamObj.date}`;
+            const fieldStr = stats.aytFieldLabel ? ` • ${stats.aytFieldLabel}` : '';
+            document.getElementById('karne-exam-subtitle').innerText = `${currentExamObj.name}${fieldStr} • ${currentExamObj.date}`;
 
             document.getElementById('karne-d-val').innerText = stats.totalD;
             document.getElementById('karne-y-val').innerText = stats.totalY;
@@ -6382,122 +6933,497 @@ function formatDersName(ders) {
             ctx.closePath();
         }
 
+        function wrapCanvasLines(ctx, text, maxWidth) {
+            if (!text) return [];
+            const words = String(text).split(/\s+/);
+            const lines = [];
+            let current = '';
+            for (const word of words) {
+                const testLine = current ? `${current} ${word}` : word;
+                if (ctx.measureText(testLine).width > maxWidth && current) {
+                    lines.push(current);
+                    current = word;
+                } else {
+                    current = testLine;
+                }
+            }
+            if (current) lines.push(current);
+            return lines;
+        }
+
+        function getAytUpperFieldName(fieldId) {
+            if (fieldId === 'say') return 'SAYISAL';
+            if (fieldId === 'ea') return 'EŞİT AĞIRLIK';
+            if (fieldId === 'soz') return 'SÖZEL';
+            return '';
+        }
+
+        function buildKarneGroupSubtotals(stats) {
+            const penalty = stats.isLgs ? (1 / 3) : 0.25;
+            const groups = [];
+
+            if (stats.isAyt) {
+                const aytCfg = AYT_FIELD_CONFIGS[currentAytField] || AYT_FIELD_CONFIGS.say;
+                const defMap = {
+                    edebiyat_sos1: { title: 'Edebiyat-Sosyal-1 Toplam', ids: ['turkce', 'edebiyat', 'tarih1', 'cografya1'] },
+                    sosyal2: { title: 'Sosyal Bilimler-2 Toplam', ids: ['tarih2', 'cografya2', 'felsefe', 'felsefe_grubu', 'din'] },
+                    matematik: { title: 'Matematik Toplam', ids: ['matematik', 'geometri'] },
+                    fen: { title: 'Fen Bilimleri Toplam', ids: ['fizik', 'kimya', 'biyoloji'] }
+                };
+                aytCfg.branches.forEach(brKey => {
+                    const def = defMap[brKey];
+                    if (!def) return;
+                    const matched = stats.sections.filter(s => def.ids.includes(s.id));
+                    if (matched.length === 0) return;
+                    const qCount = matched.reduce((a, s) => a + s.qCount, 0);
+                    const d = matched.reduce((a, s) => a + s.d, 0);
+                    const y = matched.reduce((a, s) => a + s.y, 0);
+                    const b = matched.reduce((a, s) => a + s.b, 0);
+                    const net = Math.max(0, d - (y * penalty));
+                    const pct = qCount > 0 ? Math.max(0, Math.min(100, Math.round((net / qCount) * 100))) : 0;
+                    groups.push({ title: def.title, qCount, d, y, b, net: net.toFixed(2), pct });
+                });
+            } else if (stats.isTyt) {
+                const tytDefs = [
+                    { title: 'Sosyal Bilimler Toplam', ids: ['tarih', 'cografya', 'felsefe', 'din'] },
+                    { title: 'Matematik Toplam', ids: ['matematik', 'geometri'] },
+                    { title: 'Fen Bilimleri Toplam', ids: ['fizik', 'kimya', 'biyoloji'] }
+                ];
+                tytDefs.forEach(def => {
+                    const matched = stats.sections.filter(s => def.ids.includes(s.id));
+                    if (matched.length === 0) return;
+                    const qCount = matched.reduce((a, s) => a + s.qCount, 0);
+                    const d = matched.reduce((a, s) => a + s.d, 0);
+                    const y = matched.reduce((a, s) => a + s.y, 0);
+                    const b = matched.reduce((a, s) => a + s.b, 0);
+                    const net = Math.max(0, d - (y * penalty));
+                    const pct = qCount > 0 ? Math.max(0, Math.min(100, Math.round((net / qCount) * 100))) : 0;
+                    groups.push({ title: def.title, qCount, d, y, b, net: net.toFixed(2), pct });
+                });
+            }
+            return groups;
+        }
+
         function generateKarneCanvas() {
             const stats = computeKarneAnalytics();
-            const studentName = (document.getElementById('karne-student-name')?.value || '').trim() || 'Prodil Öğrencisi';
+            const studentName = (document.getElementById('karne-student-name')?.value || '').trim();
             const examName = currentExamObj ? currentExamObj.name : 'Prodil Deneme Sınavı';
             const examDate = currentExamObj ? currentExamObj.date : '';
-            const bookletStr = (currentExamObj && currentExamObj.hasBookletB) ? ` • ${currentBooklet} Kitapçığı` : '';
+            const bookletStr = (currentExamObj && currentExamObj.hasBookletB) ? `${currentBooklet} Kitapçığı` : '';
+            const fieldUpper = stats.isAyt ? getAytUpperFieldName(currentAytField) : '';
+            const metaParts = [fieldUpper, bookletStr, examDate].filter(Boolean).join('  •  ');
+
+            // Grup ara toplamları (ör. AYT SAY'da Matematik Toplam 40 + Fen Bilimleri Toplam 40)
+            const subtotals = buildKarneGroupSubtotals(stats);
+
+            // Eksik kazanımlar (kırpmadan TAM LİSTE)
+            const validMissed = (stats.missedTopics || []).filter(t => t && t.kazanim && String(t.kazanim).trim());
+
+            // Satır ölçümlerini yapabilmek için geçici context
+            const measureCanvas = document.createElement('canvas');
+            const mCtx = measureCanvas.getContext('2d');
+            mCtx.font = '500 22px Inter, Arial, sans-serif';
+
+            const bestText = stats.bestSection
+                ? `${stats.bestSection.qCount} soruda ${stats.bestSection.d} Doğru, ${stats.bestSection.y} Yanlış (${stats.bestSection.net} Net) ile en yüksek başarı oranını bu alanda yakaladın.`
+                : '';
+            const bestLines = wrapCanvasLines(mCtx, bestText, 910);
+            const weakLines = stats.weakestSection ? wrapCanvasLines(mCtx, stats.weakestSection.advice || '', 910) : [];
+
+            const bestCardH = 74 + bestLines.length * 30;
+            const weakCardH = 74 + weakLines.length * 30;
+
+            // Dinamik yükseklik hesabı
+            const headerH = 108;
+            const tableHeaderY = headerH + 54;
+            const tableRowsStartY = tableHeaderY + 64;
+            const rowStep = 64;
+            const subtotalsStartY = tableRowsStartY + stats.sections.length * rowStep + (subtotals.length > 0 ? 10 : 0);
+            const subtotalStep = 58;
+            const totalRowY = subtotalsStartY + subtotals.length * subtotalStep + 8;
+            const tableEndY = totalRowY + 64;
+
+            let calcY = tableEndY + 50;
+            if (stats.bestSection && stats.weakestSection) {
+                calcY += 26 + bestCardH + 18 + weakCardH;
+            }
+            if (validMissed.length > 0) {
+                calcY += 52 + 26 + validMissed.length * 52;
+            }
+            const canvasHeight = Math.max(880, calcY + 90);
 
             const canvas = document.createElement('canvas');
             canvas.width = 1080;
-            canvas.height = 1920;
+            canvas.height = canvasHeight;
             const ctx = canvas.getContext('2d');
 
             // Arka Plan
             ctx.fillStyle = '#f8fafc';
-            ctx.fillRect(0, 0, 1080, 1920);
+            ctx.fillRect(0, 0, 1080, canvasHeight);
 
-            // Üst Lacivert Banner
-            const headerGrad = ctx.createLinearGradient(0, 0, 1080, 240);
+            // 1) Üst Lacivert Banner (Sol: Sınav Adı | Sağ: Öğrenci Adı — çakışmada otomatik punto küçülür)
+            const headerGrad = ctx.createLinearGradient(0, 0, 1080, headerH);
             headerGrad.addColorStop(0, '#0f172a');
             headerGrad.addColorStop(0.5, '#1e3a8a');
             headerGrad.addColorStop(1, '#1e1b4b');
             ctx.fillStyle = headerGrad;
-            ctx.fillRect(0, 0, 1080, 240);
+            ctx.fillRect(0, 0, 1080, headerH);
 
-            // Sınav Adı
+            let titleFontSize = 32;
+            let nameFontSize = 26;
+            const maxBannerW = 940;
+            while (titleFontSize > 19) {
+                ctx.font = `bold ${titleFontSize}px Inter, Arial, sans-serif`;
+                const tw = ctx.measureText(examName).width;
+                ctx.font = `700 ${nameFontSize}px Inter, Arial, sans-serif`;
+                const nw = studentName ? ctx.measureText(studentName).width : 0;
+                if (tw + nw + (studentName ? 40 : 0) <= maxBannerW) break;
+                titleFontSize -= 2;
+                nameFontSize = Math.max(18, nameFontSize - 2);
+            }
+
             ctx.fillStyle = '#ffffff';
-            ctx.font = 'bold 44px Inter, Arial, sans-serif';
-            ctx.fillText(examName.slice(0, 38), 55, 110);
-
-            // Öğrenci & Tarih
-            ctx.fillStyle = '#bfdbfe';
-            ctx.font = '600 26px Inter, Arial, sans-serif';
-            ctx.fillText(`Öğrenci: ${studentName}${bookletStr}   •   ${examDate}`, 55, 175);
-
-            // 5 Özet Kartı
-            const summaryCards = [
-                { label: 'DOĞRU', val: String(stats.totalD), bg: '#ecfdf5', border: '#a7f3d0', text: '#047857' },
-                { label: 'YANLIŞ', val: String(stats.totalY), bg: '#fef2f2', border: '#fecaca', text: '#b91c1c' },
-                { label: 'BOŞ', val: String(stats.totalB), bg: '#f1f5f9', border: '#cbd5e1', text: '#334155' },
-                { label: 'TOPLAM NET', val: String(stats.totalNet), bg: '#1e3a8a', border: '#1e3a8a', text: '#ffffff', subText: '#fbbf24' },
-                { label: 'BAŞARI ORANI', val: `%${stats.totalPct}`, bg: '#eef2ff', border: '#c7d2fe', text: '#312e81' }
-            ];
-
-            const cardW = 182;
-            const cardGap = 15;
-            summaryCards.forEach((c, i) => {
-                const x = 55 + i * (cardW + cardGap);
-                const y = 280;
-                drawRoundedRect(ctx, x, y, cardW, 145, 22);
-                ctx.fillStyle = c.bg;
-                ctx.fill();
-                ctx.strokeStyle = c.border;
-                ctx.lineWidth = 2;
-                ctx.stroke();
-
-                ctx.fillStyle = (c.bg === '#1e3a8a') ? '#fbbf24' : '#64748b';
-                ctx.font = 'bold 20px Inter, Arial, sans-serif';
-                ctx.textAlign = 'center';
-                ctx.fillText(c.label, x + cardW / 2, y + 45);
-
-                ctx.fillStyle = c.text;
-                ctx.font = 'black 48px Inter, Arial, sans-serif';
-                ctx.fillText(c.val, x + cardW / 2, y + 112);
-            });
+            ctx.font = `bold ${titleFontSize}px Inter, Arial, sans-serif`;
             ctx.textAlign = 'left';
+            ctx.fillText(examName, 55, Math.round(headerH / 2 + titleFontSize * 0.35));
 
-            // Alt Bölümler Tablosu
-            let startY = 470;
+            if (studentName) {
+                ctx.fillStyle = '#e0e7ff';
+                ctx.font = `700 ${nameFontSize}px Inter, Arial, sans-serif`;
+                ctx.textAlign = 'right';
+                ctx.fillText(studentName, 1025, Math.round(headerH / 2 + nameFontSize * 0.35));
+                ctx.textAlign = 'left';
+            }
+
+            // 2) Bölüm Bazlı Başarı Karnesi Başlığı (Sol) + Alan • Kitapçık • Tarih (Sağ)
             ctx.fillStyle = '#0f172a';
-            ctx.font = 'bold 32px Inter, Arial, sans-serif';
-            ctx.fillText('Bölüm Bazlı Başarı Karnesi', 55, startY);
+            ctx.font = 'bold 27px Inter, Arial, sans-serif';
+            ctx.textAlign = 'left';
+            ctx.fillText('Bölüm Bazlı Başarı Karnesi', 55, tableHeaderY - 12);
 
-            startY += 40;
+            if (metaParts) {
+                ctx.fillStyle = '#475569';
+                ctx.font = '700 19px Inter, Arial, sans-serif';
+                ctx.textAlign = 'right';
+                ctx.fillText(metaParts, 1025, tableHeaderY - 12);
+                ctx.textAlign = 'left';
+            }
+
+            // Sütun merkezleri (x koordinatları)
+            const colX = {
+                soru: 525,
+                dogru: 615,
+                yanlis: 705,
+                bos: 790,
+                net: 885,
+                basari: 980
+            };
+
+            // Tablo Başlık Satırı
+            drawRoundedRect(ctx, 55, tableHeaderY + 8, 970, 46, 12);
+            ctx.fillStyle = '#e2e8f0';
+            ctx.fill();
+
+            ctx.fillStyle = '#334155';
+            ctx.font = 'bold 19px Inter, Arial, sans-serif';
+            ctx.textAlign = 'left';
+            ctx.fillText('Ders / Bölüm', 78, tableHeaderY + 38);
+
+            ctx.textAlign = 'center';
+            ctx.fillText('Soru', colX.soru, tableHeaderY + 38);
+            ctx.fillText('Doğru', colX.dogru, tableHeaderY + 38);
+            ctx.fillText('Yanlış', colX.yanlis, tableHeaderY + 38);
+            ctx.fillText('Boş', colX.bos, tableHeaderY + 38);
+            ctx.fillText('Net', colX.net, tableHeaderY + 38);
+            ctx.fillText('Başarı', colX.basari, tableHeaderY + 38);
+
+            // Ders Satırları
             stats.sections.forEach((sec, idx) => {
-                const rowY = startY + idx * 82;
-                drawRoundedRect(ctx, 55, rowY, 970, 70, 16);
-                ctx.fillStyle = (idx % 2 === 0) ? '#ffffff' : '#f1f5f9';
+                const rowY = tableRowsStartY + idx * rowStep;
+                drawRoundedRect(ctx, 55, rowY, 970, 56, 12);
+                ctx.fillStyle = '#ffffff';
                 ctx.fill();
                 ctx.strokeStyle = '#e2e8f0';
                 ctx.lineWidth = 1.5;
                 ctx.stroke();
 
+                // Ders adı (önde, koyu) + (1-30.) silik
+                ctx.textAlign = 'left';
+                const titleText = sec.title.slice(0, 26);
                 ctx.fillStyle = '#0f172a';
-                ctx.font = 'bold 24px Inter, Arial, sans-serif';
-                ctx.fillText(`${sec.range}. ${sec.title.slice(0, 26)}`, 75, rowY + 44);
+                ctx.font = 'bold 22px Inter, Arial, sans-serif';
+                ctx.fillText(titleText, 78, rowY + 36);
+                const titleW = ctx.measureText(titleText).width;
+
+                ctx.fillStyle = '#94a3b8';
+                ctx.font = '500 18px Inter, Arial, sans-serif';
+                ctx.fillText(` (${sec.range}.)`, 78 + titleW, rowY + 35);
+
+                // Sayısal sütunlar
+                ctx.textAlign = 'center';
+                ctx.fillStyle = '#475569';
+                ctx.font = '600 21px Inter, Arial, sans-serif';
+                ctx.fillText(String(sec.qCount), colX.soru, rowY + 36);
 
                 ctx.fillStyle = '#047857';
-                ctx.font = '600 22px Inter, Arial, sans-serif';
-                ctx.fillText(`${sec.d} D`, 560, rowY + 44);
+                ctx.font = 'bold 21px Inter, Arial, sans-serif';
+                ctx.fillText(String(sec.d), colX.dogru, rowY + 36);
 
                 ctx.fillStyle = '#b91c1c';
-                ctx.fillText(`${sec.y} Y`, 660, rowY + 44);
+                ctx.fillText(String(sec.y), colX.yanlis, rowY + 36);
+
+                ctx.fillStyle = '#64748b';
+                ctx.font = '600 21px Inter, Arial, sans-serif';
+                ctx.fillText(String(sec.b), colX.bos, rowY + 36);
 
                 ctx.fillStyle = '#1e3a8a';
-                ctx.font = 'bold 24px Inter, Arial, sans-serif';
-                ctx.fillText(`${sec.net} Net`, 760, rowY + 44);
+                ctx.font = 'bold 22px Inter, Arial, sans-serif';
+                ctx.fillText(String(sec.net), colX.net, rowY + 36);
 
                 ctx.fillStyle = sec.pct >= 60 ? '#047857' : (sec.pct >= 40 ? '#b45309' : '#b91c1c');
-                ctx.font = 'black 24px Inter, Arial, sans-serif';
-                ctx.fillText(`%${sec.pct}`, 930, rowY + 44);
+                ctx.font = '900 21px Inter, Arial, sans-serif';
+                ctx.fillText(`%${sec.pct}`, colX.basari, rowY + 36);
             });
+
+            // Test Grubu Ara Toplam Satırları (ör. Matematik Toplam 40, Fen Bilimleri Toplam 40)
+            subtotals.forEach((sub, sIdx) => {
+                const rowY = subtotalsStartY + sIdx * subtotalStep;
+                drawRoundedRect(ctx, 55, rowY, 970, 50, 12);
+                ctx.fillStyle = '#eef2ff';
+                ctx.fill();
+                ctx.strokeStyle = '#c7d2fe';
+                ctx.lineWidth = 1.5;
+                ctx.stroke();
+
+                ctx.textAlign = 'left';
+                ctx.fillStyle = '#1e3a8a';
+                ctx.font = 'bold 20px Inter, Arial, sans-serif';
+                ctx.fillText(sub.title, 78, rowY + 32);
+
+                ctx.textAlign = 'center';
+                ctx.fillStyle = '#334155';
+                ctx.font = 'bold 20px Inter, Arial, sans-serif';
+                ctx.fillText(String(sub.qCount), colX.soru, rowY + 32);
+
+                ctx.fillStyle = '#047857';
+                ctx.fillText(String(sub.d), colX.dogru, rowY + 32);
+
+                ctx.fillStyle = '#b91c1c';
+                ctx.fillText(String(sub.y), colX.yanlis, rowY + 32);
+
+                ctx.fillStyle = '#475569';
+                ctx.fillText(String(sub.b), colX.bos, rowY + 32);
+
+                ctx.fillStyle = '#1e3a8a';
+                ctx.font = '900 21px Inter, Arial, sans-serif';
+                ctx.fillText(String(sub.net), colX.net, rowY + 32);
+
+                ctx.fillStyle = sub.pct >= 60 ? '#047857' : (sub.pct >= 40 ? '#b45309' : '#b91c1c');
+                ctx.font = '900 20px Inter, Arial, sans-serif';
+                ctx.fillText(`%${sub.pct}`, colX.basari, rowY + 32);
+            });
+
+            // GENEL TOPLAM Satırı
+            drawRoundedRect(ctx, 55, totalRowY, 970, 58, 14);
+            ctx.fillStyle = '#1e3a8a';
+            ctx.fill();
+
+            ctx.textAlign = 'left';
+            ctx.fillStyle = '#ffffff';
+            ctx.font = 'bold 22px Inter, Arial, sans-serif';
+            ctx.fillText('GENEL TOPLAM', 78, totalRowY + 37);
+
+            ctx.textAlign = 'center';
+            ctx.fillStyle = '#e2e8f0';
+            ctx.font = 'bold 22px Inter, Arial, sans-serif';
+            ctx.fillText(String(stats.total), colX.soru, totalRowY + 37);
+
+            ctx.fillStyle = '#6ee7b7';
+            ctx.fillText(String(stats.totalD), colX.dogru, totalRowY + 37);
+
+            ctx.fillStyle = '#fca5a5';
+            ctx.fillText(String(stats.totalY), colX.yanlis, totalRowY + 37);
+
+            ctx.fillStyle = '#cbd5e1';
+            ctx.fillText(String(stats.totalB), colX.bos, totalRowY + 37);
+
+            ctx.fillStyle = '#fbbf24';
+            ctx.font = '900 24px Inter, Arial, sans-serif';
+            ctx.fillText(String(stats.totalNet), colX.net, totalRowY + 37);
+
+            ctx.fillStyle = '#ffffff';
+            ctx.font = '900 23px Inter, Arial, sans-serif';
+            ctx.fillText(`%${stats.totalPct}`, colX.basari, totalRowY + 37);
+
+            ctx.textAlign = 'left';
+            let curY = tableEndY + 50;
+
+            // 3) Akıllı Koçluk & Değerlendirme Kartları (Sol: Ders Adı | Sağ: Etiket & Yüzde)
+            if (stats.bestSection && stats.weakestSection) {
+                ctx.fillStyle = '#0f172a';
+                ctx.font = 'bold 27px Inter, Arial, sans-serif';
+                ctx.fillText('Akıllı Koçluk & Değerlendirme', 55, curY);
+                curY += 24;
+
+                // En Güçlü Alan Kartı
+                drawRoundedRect(ctx, 55, curY, 970, bestCardH, 18);
+                ctx.fillStyle = '#ecfdf5';
+                ctx.fill();
+                ctx.strokeStyle = '#a7f3d0';
+                ctx.lineWidth = 2;
+                ctx.stroke();
+
+                ctx.textAlign = 'left';
+                ctx.fillStyle = '#0f172a';
+                ctx.font = 'bold 25px Inter, Arial, sans-serif';
+                ctx.fillText(stats.bestSection.title, 85, curY + 40);
+
+                ctx.textAlign = 'right';
+                ctx.fillStyle = '#047857';
+                ctx.font = 'bold 21px Inter, Arial, sans-serif';
+                ctx.fillText(`En Güçlü Olduğun Alan (%${stats.bestSection.pct})`, 995, curY + 39);
+
+                ctx.textAlign = 'left';
+                ctx.fillStyle = '#334155';
+                ctx.font = '500 22px Inter, Arial, sans-serif';
+                bestLines.forEach((line, lIdx) => {
+                    ctx.fillText(line, 85, curY + 76 + lIdx * 30);
+                });
+
+                curY += bestCardH + 18;
+
+                // Öncelikli Gelişim Alanı Kartı
+                drawRoundedRect(ctx, 55, curY, 970, weakCardH, 18);
+                ctx.fillStyle = '#fffbeb';
+                ctx.fill();
+                ctx.strokeStyle = '#fde68a';
+                ctx.lineWidth = 2;
+                ctx.stroke();
+
+                ctx.textAlign = 'left';
+                ctx.fillStyle = '#0f172a';
+                ctx.font = 'bold 25px Inter, Arial, sans-serif';
+                ctx.fillText(stats.weakestSection.title, 85, curY + 40);
+
+                ctx.textAlign = 'right';
+                ctx.fillStyle = '#b45309';
+                ctx.font = 'bold 21px Inter, Arial, sans-serif';
+                ctx.fillText(`Öncelikli Gelişim Alanın (%${stats.weakestSection.pct})`, 995, curY + 39);
+
+                ctx.textAlign = 'left';
+                ctx.fillStyle = '#334155';
+                ctx.font = '500 22px Inter, Arial, sans-serif';
+                weakLines.forEach((line, lIdx) => {
+                    ctx.fillText(line, 85, curY + 76 + lIdx * 30);
+                });
+
+                curY += weakCardH;
+            }
+
+            // 4) Gözden Geçirmen Gereken Konular & Eksik Kazanımlar (Tam Liste)
+            if (validMissed.length > 0) {
+                curY += 50;
+                ctx.fillStyle = '#92400e';
+                ctx.font = 'bold 26px Inter, Arial, sans-serif';
+                ctx.fillText(`Gözden Geçirmen Gereken Konular & Eksik Kazanımlar (${validMissed.length})`, 55, curY);
+                curY += 24;
+
+                validMissed.forEach((t, mIdx) => {
+                    const rowY = curY + mIdx * 52;
+                    drawRoundedRect(ctx, 55, rowY, 970, 44, 12);
+                    ctx.fillStyle = '#ffffff';
+                    ctx.fill();
+                    ctx.strokeStyle = '#fde68a';
+                    ctx.lineWidth = 1.5;
+                    ctx.stroke();
+
+                    const dersStr = formatDersName(t.ders);
+                    ctx.textAlign = 'left';
+                    ctx.fillStyle = '#0f172a';
+                    ctx.font = 'bold 19px Inter, Arial, sans-serif';
+                    ctx.fillText(dersStr, 76, rowY + 29);
+                    const dersW = ctx.measureText(dersStr).width;
+
+                    ctx.fillStyle = '#94a3b8';
+                    ctx.font = '500 17px Inter, Arial, sans-serif';
+                    ctx.fillText(` • Soru ${t.secNo}`, 76 + dersW, rowY + 28);
+
+                    ctx.fillStyle = '#475569';
+                    ctx.font = '500 19px Inter, Arial, sans-serif';
+                    const kazText = String(t.kazanim).length > 54
+                        ? String(t.kazanim).slice(0, 54) + '...'
+                        : String(t.kazanim);
+                    ctx.fillText(kazText, 325, rowY + 29);
+
+                    // Doğru cevap rozeti (sakin açık gri)
+                    drawRoundedRect(ctx, 968, rowY + 7, 40, 30, 8);
+                    ctx.fillStyle = '#f1f5f9';
+                    ctx.fill();
+                    ctx.strokeStyle = '#cbd5e1';
+                    ctx.lineWidth = 1.2;
+                    ctx.stroke();
+                    ctx.fillStyle = '#334155';
+                    ctx.font = 'bold 19px Inter, Arial, sans-serif';
+                    ctx.textAlign = 'center';
+                    ctx.fillText(t.cevap, 988, rowY + 29);
+                    ctx.textAlign = 'left';
+                });
+            }
 
             // Alt Logo & Filigran
             ctx.fillStyle = '#64748b';
-            ctx.font = 'bold 22px Inter, Arial, sans-serif';
+            ctx.font = 'bold 21px Inter, Arial, sans-serif';
             ctx.textAlign = 'center';
-            ctx.fillText('Prodil Sınav Teknikleri & Kurumsal Deneme Analiz Sistemi • prodil.net', 540, 1860);
+            ctx.fillText('Sakarya Pratik Hafıza | Prodil | Kurumsal Deneme Analizi', 540, canvasHeight - 34);
 
             return canvas;
         }
 
+        function requireKarneStudentName() {
+            const inputEl = document.getElementById('karne-student-name');
+            const val = (inputEl?.value || '').trim();
+            if (!val) {
+                showQuickWarningToast('Lütfen önce adınızı ve soyadınızı girin.');
+                if (inputEl) {
+                    inputEl.focus();
+                    inputEl.classList.add('ring-2', 'ring-red-400', 'border-red-400');
+                    setTimeout(() => {
+                        inputEl.classList.remove('ring-2', 'ring-red-400', 'border-red-400');
+                    }, 2200);
+                }
+                return null;
+            }
+            return val;
+        }
+
+        function slugifyFilenamePart(str) {
+            if (!str) return '';
+            const trMap = {
+                'ç': 'c', 'Ç': 'C', 'ğ': 'g', 'Ğ': 'G',
+                'ı': 'i', 'İ': 'I', 'ö': 'o', 'Ö': 'O',
+                'ş': 's', 'Ş': 'S', 'ü': 'u', 'Ü': 'U'
+            };
+            return String(str)
+                .replace(/[çÇğĞıİöÖşŞüÜ]/g, ch => trMap[ch] || ch)
+                .replace(/[^a-zA-Z0-9]+/g, '_')
+                .replace(/^_+|_+$/g, '');
+        }
+
         function downloadKarneImage() {
+            const rawStudent = requireKarneStudentName();
+            if (!rawStudent) return;
             const canvas = generateKarneCanvas();
-            const examName = currentExamObj ? currentExamObj.name.replace(/[^a-zA-Z0-9_-]/g, '_') : 'Prodil_Karne';
+            const studentPart = slugifyFilenamePart(rawStudent);
+            const examPart = slugifyFilenamePart(currentExamObj ? currentExamObj.name : 'Prodil_Deneme');
+            const isAyt = currentExamObj && currentExamObj.sinavTuru === 'ayt';
+            const aytCode = (isAyt && AYT_FIELD_CONFIGS[currentAytField]) ? slugifyFilenamePart(AYT_FIELD_CONFIGS[currentAytField].code) : '';
+            const datePart = currentExamObj && currentExamObj.date
+                ? slugifyFilenamePart(currentExamObj.date).replace(/_/g, '-')
+                : '';
+
+            const parts = [studentPart, examPart, aytCode, datePart, 'Karnesi'].filter(Boolean);
             const link = document.createElement('a');
-            link.download = `${examName}_Karnesi.png`;
+            link.download = `${parts.join('_')}.png`;
             link.href = canvas.toDataURL('image/png');
             link.click();
         }
@@ -6509,7 +7435,8 @@ function formatDersName(ders) {
             const studentName = (document.getElementById('karne-student-name')?.value || '').trim();
             const namePrefix = studentName ? `Öğrenci: *${studentName}*\n` : '';
 
-            let text = `${namePrefix}🎯 *${examName} Karnem*\n` +
+            const fieldSuffix = stats.aytFieldLabel ? ` (${stats.aytFieldLabel})` : '';
+            let text = `${namePrefix}🎯 *${examName}${fieldSuffix} Karnem*\n` +
                 `✅ Doğru: ${stats.totalD} | ❌ Yanlış: ${stats.totalY} | ⚪ Boş: ${stats.totalB}\n` +
                 `⭐ *Toplam Net: ${stats.totalNet}* (Başarı: %${stats.totalPct})\n\n`;
 
@@ -6521,10 +7448,10 @@ function formatDersName(ders) {
                     `📐 Matematik: ${stats.sections[4].net} Net\n` +
                     `🔬 Fen Bilimleri: ${stats.sections[5].net} Net\n\n`;
             } else if (stats.isAyt) {
-                text += `📘 Ed-Sos-1: ${(parseFloat(stats.sections[0].net) + parseFloat(stats.sections[1].net) + parseFloat(stats.sections[2].net) + parseFloat(stats.sections[3].net)).toFixed(2)} Net\n` +
-                    `🏛️ Sosyal-2: ${(parseFloat(stats.sections[4].net) + parseFloat(stats.sections[5].net) + parseFloat(stats.sections[6].net) + parseFloat(stats.sections[7].net) + parseFloat(stats.sections[8].net)).toFixed(2)} Net\n` +
-                    `📐 Matematik: ${(parseFloat(stats.sections[9].net) + parseFloat(stats.sections[10].net)).toFixed(2)} Net\n` +
-                    `🔬 Fen: ${(parseFloat(stats.sections[11].net) + parseFloat(stats.sections[12].net) + parseFloat(stats.sections[13].net)).toFixed(2)} Net\n\n`;
+                stats.aytBranchSummary.forEach(item => {
+                    text += `${item.label}: ${item.net} Net\n`;
+                });
+                text += `\n`;
             } else if (stats.is11) {
                 text += `📘 Edebiyat: ${stats.sections[0].net} Net\n` +
                     `🏛️ Sosyal Bilimler: ${(parseFloat(stats.sections[1].net) + parseFloat(stats.sections[2].net) + parseFloat(stats.sections[3].net) + parseFloat(stats.sections[4].net)).toFixed(2)} Net\n` +
