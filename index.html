@@ -298,39 +298,47 @@
                         </button>
                         <!-- Dropdown Menu Wrapper with Hover Bridge -->
                         <div
-                            class="absolute left-0 top-full w-48 pt-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible translate-y-2 group-hover:translate-y-0 transition-all duration-300 z-[100]">
+                            class="absolute left-0 top-full w-60 pt-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible translate-y-2 group-hover:translate-y-0 transition-all duration-300 z-[100]">
                             <div class="bg-white border border-gray-100 rounded-xl shadow-xl overflow-hidden py-2">
                                 <a href="dersler.html"
-                                    class="flex items-center gap-2 pl-2 pr-4 py-3 text-sm text-gray-700 hover:bg-gray-50 hover:text-primary-900 transition-colors">
+                                    class="flex items-center gap-2 pl-2 pr-4 py-2.5 text-[13px] whitespace-nowrap text-gray-700 hover:bg-gray-50 hover:text-primary-900 transition-colors">
                                     <div
-                                        class="w-8 h-8 rounded-lg bg-blue-50 flex items-center justify-center text-blue-600">
+                                        class="w-8 h-8 rounded-lg shrink-0 bg-blue-50 flex items-center justify-center text-blue-600">
                                         <i class="fa-solid fa-book-open"></i>
                                     </div>
                                     <span class="font-semibold">Kelime Çalışması</span>
                                 </a>
                                 <a href="egzersiz.html"
-                                    class="flex items-center gap-2 pl-2 pr-4 py-3 text-sm text-gray-700 hover:bg-gray-50 hover:text-accent-500 transition-colors">
+                                    class="flex items-center gap-2 pl-2 pr-4 py-2.5 text-[13px] whitespace-nowrap text-gray-700 hover:bg-gray-50 hover:text-accent-500 transition-colors">
                                     <div
-                                        class="w-8 h-8 rounded-lg bg-red-50 flex items-center justify-center text-accent-500">
+                                        class="w-8 h-8 rounded-lg shrink-0 bg-red-50 flex items-center justify-center text-accent-500">
                                         <i class="fa-solid fa-pen-to-square"></i>
                                     </div>
                                     <span class="font-semibold">Egzersizler</span>
                                 </a>
                                 <a href="testler.html"
-                                    class="flex items-center gap-2 pl-2 pr-4 py-3 text-sm text-gray-700 hover:bg-gray-50 hover:text-indigo-600 transition-colors">
+                                    class="flex items-center gap-2 pl-2 pr-4 py-2.5 text-[13px] whitespace-nowrap text-gray-700 hover:bg-gray-50 hover:text-indigo-600 transition-colors">
                                     <div
-                                        class="w-8 h-8 rounded-lg bg-indigo-50 flex items-center justify-center text-indigo-600">
+                                        class="w-8 h-8 rounded-lg shrink-0 bg-indigo-50 flex items-center justify-center text-indigo-600">
                                         <i class="fa-solid fa-vial"></i>
                                     </div>
                                     <span class="font-semibold">Testler</span>
                                 </a>
                                 <a href="tercih-robotu.html"
-                                    class="flex items-center gap-2 pl-2 pr-4 py-3 text-sm text-gray-700 hover:bg-gray-50 hover:text-emerald-600 transition-colors">
+                                    class="flex items-center gap-2 pl-2 pr-4 py-2.5 text-[13px] whitespace-nowrap text-gray-700 hover:bg-gray-50 hover:text-emerald-600 transition-colors">
                                     <div
-                                        class="w-8 h-8 rounded-lg bg-emerald-50 flex items-center justify-center text-emerald-600">
+                                        class="w-8 h-8 rounded-lg shrink-0 bg-emerald-50 flex items-center justify-center text-emerald-600">
                                         <i class="fa-solid fa-graduation-cap"></i>
                                     </div>
                                     <span class="font-semibold">YKS Tercih Robotu</span>
+                                </a>
+                                <a href="sinav-sayaci.html"
+                                    class="flex items-center gap-2 pl-2 pr-4 py-2.5 text-[13px] whitespace-nowrap text-gray-700 hover:bg-gray-50 hover:text-primary-900 transition-colors">
+                                    <div
+                                        class="w-8 h-8 rounded-lg shrink-0 bg-blue-50 flex items-center justify-center text-primary-900">
+                                        <i class="fa-solid fa-stopwatch"></i>
+                                    </div>
+                                    <span class="font-semibold">Sınav & Çalışma Sayacı</span>
                                 </a>
                             </div>
                         </div>
@@ -420,6 +428,13 @@
                                 class="w-1.5 h-1.5 rounded-full bg-gray-300 group-hover:bg-primary-900 group-hover:scale-125 transition-all mr-3"></span>
                             YKS Tercih Robotu
                         </a>
+                        <a href="sinav-sayaci.html"
+                            class="group flex items-center px-4 py-1.5 rounded-r-xl text-sm font-semibold text-gray-700 hover:text-primary-900 hover:bg-blue-50 transition-all"
+                            onclick="toggleMobileMenu()">
+                            <span
+                                class="w-1.5 h-1.5 rounded-full bg-gray-300 group-hover:bg-primary-900 group-hover:scale-125 transition-all mr-3"></span>
+                            Sınav & Çalışma Sayacı
+                        </a>
                     </div>
                 </div>
                 <a href="#contact"
@@ -436,12 +451,12 @@
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-2.5 sm:pt-3.5">
                 <div class="flex items-start justify-between gap-2">
                     <div class="flex flex-col items-start gap-1.5">
-                        <div id="yks-live-countdown"
-                            class="pointer-events-auto h-7 sm:h-8 inline-flex items-center gap-1.5 px-3 rounded-full bg-white/95 text-gray-800 text-xs sm:text-[13px] leading-none font-semibold shadow-md border border-white/40 whitespace-nowrap select-none tabular-nums"
-                            title="YKS (TYT) Sınavına Kalan Süre">
+                        <a id="yks-live-countdown" href="sinav-sayaci.html"
+                            class="pointer-events-auto h-7 sm:h-8 inline-flex items-center gap-1.5 px-3 rounded-full bg-white/95 hover:bg-white active:bg-gray-100 text-gray-800 hover:text-primary-900 text-xs sm:text-[13px] leading-none font-semibold shadow-md hover:shadow-lg transition-all duration-200 active:scale-95 border border-white/40 cursor-pointer whitespace-nowrap select-none tabular-nums"
+                            title="Sınav & Çalışma Sayacını Aç (TYT, AYT, YDT, LGS, Pomodoro)">
                             <i class="fa-solid fa-stopwatch text-primary-900 text-xs shrink-0"></i>
                             <span><strong class="font-bold text-primary-900">YKS:</strong> <span id="yks-countdown-short" class="sm:hidden">...</span><span id="yks-countdown-full" class="hidden sm:inline">hesaplanıyor...</span></span>
-                        </div>
+                        </a>
                         <a href="basarilarimiz.html"
                             class="pointer-events-auto h-7 sm:h-8 inline-flex items-center gap-1.5 px-3 rounded-full bg-white/95 hover:bg-white active:bg-gray-100 text-gray-800 hover:text-primary-900 text-xs sm:text-[13px] leading-none font-semibold shadow-md hover:shadow-lg transition-all duration-200 active:scale-95 border border-white/40 cursor-pointer whitespace-nowrap"
                             title="YKS - DİL (YDT) Başarılarımız">
@@ -482,15 +497,7 @@
             <!-- Globe Image -->
             <a href="dersler.html" class="block cursor-pointer transition-transform hover:scale-110 duration-300">
                 <img src="assets/img/png_arsiv/globe.png" alt="Global Education"
-                    class="h-32 md:h-40 mx-auto mb-6 drop-shadow-2xl animate-pulse">
-            </a>
-
-            <!-- Logo in White Container -->
-            <a href="dersler.html" class="inline-block cursor-pointer">
-                <div
-                    class="bg-white backdrop-blur-sm rounded-2xl p-3 mb-4 shadow-2xl transform hover:scale-105 transition-transform duration-300">
-                    <img src="assets/img/png_arsiv/logo.png" alt="Prodil Logo" class="h-8 md:h-10 w-auto">
-                </div>
+                    class="h-32 md:h-40 mx-auto mb-5 drop-shadow-2xl animate-pulse">
             </a>
 
             <h1 class="text-2xl md:text-3xl font-extrabold text-white mb-4 leading-tight tracking-tight">

@@ -1,0 +1,1293 @@
+<!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sınav & Çalışma Sayacı (TYT, AYT, YDT, LGS, Pomodoro) | Prodil</title>
+    <meta name="description"
+        content="YKS (TYT, AYT, YDT) ve LGS öğrencileri için gerçek sınav simülasyonu, ders geçiş süre ölçer, Pomodoro odaklanma sayacı ve soru hız ölçer.">
+    <link rel="canonical" href="https://prodil.net/sinav-sayaci.html">
+    <link rel="icon" type="image/png" href="assets/img/png_arsiv/favicon.png">
+
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: {
+                            900: '#003366',
+                            800: '#002244',
+                            700: '#004080',
+                        },
+                        accent: {
+                            500: '#D9232E',
+                            600: '#b91c1c',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .timer-digits {
+            font-variant-numeric: tabular-nums;
+            letter-spacing: -0.02em;
+        }
+        /* Tam ekran odak modunda sadece ana sayaç kartını göster */
+        body.focus-fullscreen header,
+        body.focus-fullscreen #countdown-strip,
+        body.focus-fullscreen #daily-summary-section,
+        body.focus-fullscreen footer {
+            display: none !important;
+        }
+        body.focus-fullscreen #exit-fullscreen-fab {
+            display: flex !important;
+        }
+        body.focus-fullscreen main {
+            padding-top: 1.5rem !important;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+        }
+    </style>
+</head>
+
+<body class="font-sans bg-slate-50 dark:bg-slate-950 text-slate-800 dark:text-slate-100 antialiased min-h-screen flex flex-col transition-colors duration-200">
+
+    <!-- Tam Ekrandan Çıkış Butonu (Sadece tam ekran modunda görünür) -->
+    <button type="button" id="exit-fullscreen-fab" onclick="toggleFocusFullscreen()" title="Tam Ekrandan Çık"
+        class="hidden fixed top-4 right-4 z-[200] w-10 h-10 rounded-full bg-slate-900/80 dark:bg-slate-800 text-white shadow-lg items-center justify-center hover:bg-accent-500 transition-colors cursor-pointer">
+        <i class="fa-solid fa-compress text-sm"></i>
+    </button>
+
+    <!-- Header / Navigation -->
+    <header class="fixed w-full top-0 z-50 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md shadow-sm border-b border-gray-100 dark:border-slate-800 transition-colors">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <a href="index.html" class="flex-shrink-0 flex items-center cursor-pointer">
+                    <img src="assets/img/png_arsiv/logo.png" alt="Prodil Logo" class="h-9 sm:h-11 w-auto dark:bg-white dark:px-2 dark:py-1 dark:rounded-lg">
+                </a>
+
+                <!-- Desktop Menu -->
+                <nav class="hidden md:flex space-x-7 items-center">
+                    <a href="index.html#home" class="text-gray-600 dark:text-slate-300 hover:text-primary-900 dark:hover:text-white font-medium transition-colors">Anasayfa</a>
+                    <a href="index.html#courses" class="text-gray-600 dark:text-slate-300 hover:text-primary-900 dark:hover:text-white font-medium transition-colors">Kurslarımız</a>
+                    <div class="relative group">
+                        <button class="flex items-center gap-1.5 text-gray-600 dark:text-slate-300 hover:text-primary-900 dark:hover:text-white font-medium transition-colors py-2">
+                            <span>Başarılarımız</span>
+                            <i class="fa-solid fa-chevron-down text-[10px] opacity-70 group-hover:rotate-180 transition-transform duration-300"></i>
+                        </button>
+                        <div class="absolute left-0 top-full w-48 pt-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible translate-y-2 group-hover:translate-y-0 transition-all duration-300 z-[100]">
+                            <div class="bg-white dark:bg-slate-900 border border-gray-100 dark:border-slate-800 rounded-xl shadow-xl overflow-hidden py-2">
+                                <a href="basarilarimiz.html" class="flex items-center gap-2 pl-2 pr-4 py-2.5 text-[13px] whitespace-nowrap text-gray-700 dark:text-slate-200 hover:bg-gray-50 dark:hover:bg-slate-800 transition-colors">
+                                    <div class="w-8 h-8 rounded-lg shrink-0 bg-blue-50 dark:bg-blue-950 flex items-center justify-center text-primary-900 dark:text-blue-400">
+                                        <i class="fa-solid fa-graduation-cap"></i>
+                                    </div>
+                                    <span class="font-semibold">YKS - DİL</span>
+                                </a>
+                                <a href="yds-basarilarimiz.html" class="flex items-center gap-2 pl-2 pr-4 py-2.5 text-[13px] whitespace-nowrap text-gray-700 dark:text-slate-200 hover:bg-gray-50 dark:hover:bg-slate-800 transition-colors">
+                                    <div class="w-8 h-8 rounded-lg shrink-0 bg-amber-50 dark:bg-amber-950 flex items-center justify-center text-amber-600">
+                                        <i class="fa-solid fa-award"></i>
+                                    </div>
+                                    <span class="font-semibold">YDS - YÖKDİL</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="relative group">
+                        <button class="flex items-center gap-1.5 text-primary-900 dark:text-blue-400 font-bold transition-colors py-2">
+                            <span>Çalışma Odası</span>
+                            <i class="fa-solid fa-chevron-down text-[10px] opacity-70 group-hover:rotate-180 transition-transform duration-300"></i>
+                        </button>
+                        <div class="absolute left-0 top-full w-60 pt-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible translate-y-2 group-hover:translate-y-0 transition-all duration-300 z-[100]">
+                            <div class="bg-white dark:bg-slate-900 border border-gray-100 dark:border-slate-800 rounded-xl shadow-xl overflow-hidden py-2">
+                                <a href="dersler.html" class="flex items-center gap-2 pl-2 pr-4 py-2.5 text-[13px] whitespace-nowrap text-gray-700 dark:text-slate-200 hover:bg-gray-50 dark:hover:bg-slate-800 transition-colors">
+                                    <div class="w-8 h-8 rounded-lg shrink-0 bg-blue-50 dark:bg-blue-950 flex items-center justify-center text-blue-600">
+                                        <i class="fa-solid fa-book-open"></i>
+                                    </div>
+                                    <span class="font-semibold">Kelime Çalışması</span>
+                                </a>
+                                <a href="egzersiz.html" class="flex items-center gap-2 pl-2 pr-4 py-2.5 text-[13px] whitespace-nowrap text-gray-700 dark:text-slate-200 hover:bg-gray-50 dark:hover:bg-slate-800 transition-colors">
+                                    <div class="w-8 h-8 rounded-lg shrink-0 bg-red-50 dark:bg-red-950 flex items-center justify-center text-accent-500">
+                                        <i class="fa-solid fa-pen-to-square"></i>
+                                    </div>
+                                    <span class="font-semibold">Egzersizler</span>
+                                </a>
+                                <a href="testler.html" class="flex items-center gap-2 pl-2 pr-4 py-2.5 text-[13px] whitespace-nowrap text-gray-700 dark:text-slate-200 hover:bg-gray-50 dark:hover:bg-slate-800 transition-colors">
+                                    <div class="w-8 h-8 rounded-lg shrink-0 bg-indigo-50 dark:bg-indigo-950 flex items-center justify-center text-indigo-600">
+                                        <i class="fa-solid fa-vial"></i>
+                                    </div>
+                                    <span class="font-semibold">Testler</span>
+                                </a>
+                                <a href="tercih-robotu.html" class="flex items-center gap-2 pl-2 pr-4 py-2.5 text-[13px] whitespace-nowrap text-gray-700 dark:text-slate-200 hover:bg-gray-50 dark:hover:bg-slate-800 transition-colors">
+                                    <div class="w-8 h-8 rounded-lg shrink-0 bg-emerald-50 dark:bg-emerald-950 flex items-center justify-center text-emerald-600">
+                                        <i class="fa-solid fa-graduation-cap"></i>
+                                    </div>
+                                    <span class="font-semibold">YKS Tercih Robotu</span>
+                                </a>
+                                <a href="sinav-sayaci.html" class="flex items-center gap-2 pl-2 pr-4 py-2.5 text-[13px] whitespace-nowrap bg-blue-50/70 dark:bg-blue-950/60 text-primary-900 dark:text-blue-300 transition-colors">
+                                    <div class="w-8 h-8 rounded-lg shrink-0 bg-primary-900 text-white flex items-center justify-center">
+                                        <i class="fa-solid fa-stopwatch"></i>
+                                    </div>
+                                    <span class="font-bold">Sınav & Çalışma Sayacı</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="index.html#contact" class="text-gray-600 dark:text-slate-300 hover:text-primary-900 dark:hover:text-white font-medium transition-colors">İletişim</a>
+                </nav>
+
+                <!-- Right Utility Controls (Tam Ekran + Gece Modu yan yana) -->
+                <div class="flex items-center gap-1.5 sm:gap-2">
+                    <button type="button" id="fullscreen-btn" onclick="toggleFocusFullscreen()" title="Tam Ekran Odak Modu"
+                        class="w-9 h-9 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 flex items-center justify-center transition-colors cursor-pointer">
+                        <i id="fullscreen-icon" class="fa-solid fa-expand text-sm"></i>
+                    </button>
+                    <button type="button" id="theme-toggle-btn" onclick="toggleDarkMode()" title="Gece / Gündüz Modu"
+                        class="w-9 h-9 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-amber-300 hover:bg-slate-200 dark:hover:bg-slate-700 flex items-center justify-center transition-colors cursor-pointer">
+                        <i id="theme-toggle-icon" class="fa-solid fa-moon text-sm"></i>
+                    </button>
+                    <a href="index.html" class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-primary-900 hover:bg-primary-800 text-white text-xs font-bold transition-colors shadow-sm">
+                        <i class="fa-solid fa-house text-[11px]"></i>
+                        <span>Anasayfa</span>
+                    </a>
+                    <button type="button" class="md:hidden w-9 h-9 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 flex items-center justify-center" onclick="toggleMobileMenu()" aria-label="Menü">
+                        <i class="fa-solid fa-bars text-lg"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white dark:bg-slate-900 border-t border-gray-100 dark:border-slate-800 px-4 py-3 space-y-1.5 shadow-lg">
+            <a href="index.html" class="block px-3 py-2 rounded-lg text-sm font-medium text-gray-700 dark:text-slate-200 hover:bg-gray-50 dark:hover:bg-slate-800">Anasayfa</a>
+            <a href="dersler.html" class="block px-3 py-2 rounded-lg text-sm font-medium text-gray-700 dark:text-slate-200 hover:bg-gray-50 dark:hover:bg-slate-800">Kelime Çalışması</a>
+            <a href="egzersiz.html" class="block px-3 py-2 rounded-lg text-sm font-medium text-gray-700 dark:text-slate-200 hover:bg-gray-50 dark:hover:bg-slate-800">Egzersizler</a>
+            <a href="testler.html" class="block px-3 py-2 rounded-lg text-sm font-medium text-gray-700 dark:text-slate-200 hover:bg-gray-50 dark:hover:bg-slate-800">Testler</a>
+            <a href="tercih-robotu.html" class="block px-3 py-2 rounded-lg text-sm font-medium text-gray-700 dark:text-slate-200 hover:bg-gray-50 dark:hover:bg-slate-800">YKS Tercih Robotu</a>
+            <a href="sinav-sayaci.html" class="block px-3 py-2 rounded-lg text-sm font-bold text-primary-900 dark:text-blue-300 bg-blue-50 dark:bg-blue-950/60">Sınav & Çalışma Sayacı</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 pt-24 pb-10 px-3.5 sm:px-6">
+        <div class="max-w-3xl mx-auto w-full space-y-4">
+
+            <!-- 1) Kompakt YKS & LGS Geri Sayım Şeridi -->
+            <section id="countdown-strip" class="flex flex-wrap items-center justify-center gap-2">
+                <div class="bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 rounded-full px-3 py-1 flex items-center gap-1.5 shadow-2xs text-[11px] whitespace-nowrap">
+                    <span class="font-extrabold text-primary-900 dark:text-blue-400">YKS:</span>
+                    <span id="cd-yks" class="font-semibold text-slate-600 dark:text-slate-300 timer-digits">...</span>
+                </div>
+                <div class="bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 rounded-full px-3 py-1 flex items-center gap-1.5 shadow-2xs text-[11px] whitespace-nowrap">
+                    <span class="font-extrabold text-amber-600 dark:text-amber-400">LGS:</span>
+                    <span id="cd-lgs" class="font-semibold text-slate-600 dark:text-slate-300 timer-digits">...</span>
+                </div>
+            </section>
+
+            <!-- 2) Ana Sayaç Kartı -->
+            <section class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/80 dark:border-slate-800 shadow-lg">
+                <!-- Üst 3 Açılır Listeli Mod Butonu (Rozetsiz, Sabit Kısa Etiket, Tek Satır) -->
+                <div class="px-4 sm:px-6 py-3.5 border-b border-slate-100 dark:border-slate-800">
+                    <div class="grid grid-cols-3 gap-2">
+
+                        <!-- 1. Deneme Açılır Menü -->
+                        <div class="relative dropdown-group" id="dd-exam-wrap">
+                            <button type="button" id="tab-exam" onclick="toggleModeDropdown('exam', event)"
+                                class="w-full px-2 sm:px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold border transition-all cursor-pointer whitespace-nowrap flex items-center justify-center gap-1.5 bg-primary-900 text-white border-primary-900 shadow-xs">
+                                <span>Deneme</span>
+                                <i class="fa-solid fa-chevron-down text-[10px] opacity-80"></i>
+                            </button>
+                            <div id="dd-exam-menu" class="mode-dd-menu hidden absolute left-0 top-full mt-1.5 w-56 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-2xl shadow-xl py-1.5 z-40">
+                                <button type="button" onclick="selectExamPreset('tyt')" class="exam-dd-item w-full text-left px-3.5 py-2 text-xs font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center justify-between cursor-pointer" data-preset="tyt">
+                                    <span>TYT</span><span class="text-slate-400 font-medium">165 dk</span>
+                                </button>
+                                <button type="button" onclick="selectExamPreset('ayt_say')" class="exam-dd-item w-full text-left px-3.5 py-2 text-xs font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center justify-between cursor-pointer" data-preset="ayt_say">
+                                    <span>AYT Sayısal</span><span class="text-slate-400 font-medium">180 dk</span>
+                                </button>
+                                <button type="button" onclick="selectExamPreset('ayt_ea')" class="exam-dd-item w-full text-left px-3.5 py-2 text-xs font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center justify-between cursor-pointer" data-preset="ayt_ea">
+                                    <span>AYT Eşit Ağırlık</span><span class="text-slate-400 font-medium">180 dk</span>
+                                </button>
+                                <button type="button" onclick="selectExamPreset('ayt_soz')" class="exam-dd-item w-full text-left px-3.5 py-2 text-xs font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center justify-between cursor-pointer" data-preset="ayt_soz">
+                                    <span>AYT Sözel</span><span class="text-slate-400 font-medium">180 dk</span>
+                                </button>
+                                <button type="button" onclick="selectExamPreset('ydt')" class="exam-dd-item w-full text-left px-3.5 py-2 text-xs font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center justify-between cursor-pointer" data-preset="ydt">
+                                    <span>YDT</span><span class="text-slate-400 font-medium">120 dk</span>
+                                </button>
+                                <button type="button" onclick="selectExamPreset('msu')" class="exam-dd-item w-full text-left px-3.5 py-2 text-xs font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center justify-between cursor-pointer" data-preset="msu">
+                                    <span>MSÜ</span><span class="text-slate-400 font-medium">165 dk</span>
+                                </button>
+                                <button type="button" onclick="selectExamPreset('lgs_soz')" class="exam-dd-item w-full text-left px-3.5 py-2 text-xs font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center justify-between cursor-pointer" data-preset="lgs_soz">
+                                    <span>LGS Sözel</span><span class="text-slate-400 font-medium">75 dk</span>
+                                </button>
+                                <button type="button" onclick="selectExamPreset('lgs_say')" class="exam-dd-item w-full text-left px-3.5 py-2 text-xs font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center justify-between cursor-pointer" data-preset="lgs_say">
+                                    <span>LGS Sayısal</span><span class="text-slate-400 font-medium">80 dk</span>
+                                </button>
+                                <div class="my-1 border-t border-slate-100 dark:border-slate-800"></div>
+                                <button type="button" onclick="selectExamPreset('custom')" class="exam-dd-item w-full text-left px-3.5 py-2 text-xs font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center justify-between cursor-pointer" data-preset="custom">
+                                    <span>Özel Süre</span><span class="text-slate-400 font-medium">dk gir</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- 2. Pomodoro Açılır Menü -->
+                        <div class="relative dropdown-group" id="dd-pomodoro-wrap">
+                            <button type="button" id="tab-pomodoro" onclick="toggleModeDropdown('pomodoro', event)"
+                                class="w-full px-2 sm:px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold border transition-all cursor-pointer whitespace-nowrap flex items-center justify-center gap-1.5 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-700">
+                                <span>Pomodoro</span>
+                                <i class="fa-solid fa-chevron-down text-[10px] opacity-70"></i>
+                            </button>
+                            <div id="dd-pomodoro-menu" class="mode-dd-menu hidden absolute left-1/2 -translate-x-1/2 top-full mt-1.5 w-56 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-2xl shadow-xl py-1.5 z-40">
+                                <button type="button" onclick="selectPomoPreset(25, 5, '25-5')" class="pomo-dd-item w-full text-left px-3.5 py-2 text-xs font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer" data-pomo="25-5">
+                                    25 dk ders • 5 dk teneffüs
+                                </button>
+                                <button type="button" onclick="selectPomoPreset(45, 10, '45-10')" class="pomo-dd-item w-full text-left px-3.5 py-2 text-xs font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer" data-pomo="45-10">
+                                    45 dk ders • 10 dk teneffüs
+                                </button>
+                                <button type="button" onclick="selectPomoPreset(50, 10, '50-10')" class="pomo-dd-item w-full text-left px-3.5 py-2 text-xs font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer" data-pomo="50-10">
+                                    50 dk ders • 10 dk teneffüs
+                                </button>
+                                <button type="button" onclick="selectPomoPreset(60, 15, '60-15')" class="pomo-dd-item w-full text-left px-3.5 py-2 text-xs font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer" data-pomo="60-15">
+                                    60 dk ders • 15 dk teneffüs
+                                </button>
+                                <div class="my-1 border-t border-slate-100 dark:border-slate-800"></div>
+                                <button type="button" onclick="selectPomoCustom()" class="pomo-dd-item w-full text-left px-3.5 py-2 text-xs font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer" data-pomo="custom">
+                                    Özel süre belirle
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- 3. Hız Ölçer Açılır Menü -->
+                        <div class="relative dropdown-group" id="dd-stopwatch-wrap">
+                            <button type="button" id="tab-stopwatch" onclick="toggleModeDropdown('stopwatch', event)"
+                                class="w-full px-2 sm:px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold border transition-all cursor-pointer whitespace-nowrap flex items-center justify-center gap-1.5 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-700">
+                                <span>Hız Ölçer</span>
+                                <i class="fa-solid fa-chevron-down text-[10px] opacity-70"></i>
+                            </button>
+                            <div id="dd-stopwatch-menu" class="mode-dd-menu hidden absolute right-0 top-full mt-1.5 w-52 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-2xl shadow-xl py-1.5 z-40">
+                                <button type="button" onclick="selectStopwatchQuestions(10)" class="sw-dd-item w-full text-left px-3.5 py-2 text-xs font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer" data-q="10">10 soru çözülecek</button>
+                                <button type="button" onclick="selectStopwatchQuestions(15)" class="sw-dd-item w-full text-left px-3.5 py-2 text-xs font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer" data-q="15">15 soru çözülecek</button>
+                                <button type="button" onclick="selectStopwatchQuestions(20)" class="sw-dd-item w-full text-left px-3.5 py-2 text-xs font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer" data-q="20">20 soru çözülecek</button>
+                                <button type="button" onclick="selectStopwatchQuestions(25)" class="sw-dd-item w-full text-left px-3.5 py-2 text-xs font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer" data-q="25">25 soru çözülecek</button>
+                                <button type="button" onclick="selectStopwatchQuestions(30)" class="sw-dd-item w-full text-left px-3.5 py-2 text-xs font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer" data-q="30">30 soru çözülecek</button>
+                                <div class="my-1 border-t border-slate-100 dark:border-slate-800"></div>
+                                <button type="button" onclick="selectStopwatchCustom()" class="sw-dd-item w-full text-left px-3.5 py-2 text-xs font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer" data-q="custom">Özel soru sayısı</button>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Kart İçeriği -->
+                <div class="p-5 sm:p-8 space-y-5">
+
+                    <!-- ÖZEL GİRİŞ SATIRLARI (Sadece ilgili modda Özel seçilince açılır) -->
+                    <div id="exam-custom-row" class="hidden flex items-center justify-center gap-2">
+                        <label class="text-xs font-semibold text-slate-500 dark:text-slate-400">Özel Süre (dk):</label>
+                        <input id="exam-custom-min" type="number" min="1" max="300" value="40" onchange="applyCustomExamMinutes()"
+                            class="w-20 px-2.5 py-1 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-center text-sm font-bold focus:outline-none focus:ring-2 focus:ring-primary-900">
+                        <button type="button" onclick="applyCustomExamMinutes()" class="px-3 py-1 rounded-xl bg-primary-900 text-white text-xs font-bold cursor-pointer">Ayarla</button>
+                    </div>
+
+                    <div id="pomo-custom-row" class="hidden flex flex-wrap items-center justify-center gap-2">
+                        <label class="text-xs font-semibold text-slate-500 dark:text-slate-400">Ders (dk):</label>
+                        <input id="pomo-work-in" type="number" min="5" max="120" value="40" class="w-16 px-2 py-1 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-center text-sm font-bold">
+                        <label class="text-xs font-semibold text-slate-500 dark:text-slate-400">Teneffüs (dk):</label>
+                        <input id="pomo-break-in" type="number" min="1" max="45" value="10" class="w-16 px-2 py-1 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-center text-sm font-bold">
+                        <button type="button" onclick="applyCustomPomo()" class="px-3 py-1 rounded-xl bg-primary-900 text-white text-xs font-bold cursor-pointer">Ayarla</button>
+                    </div>
+
+                    <div id="sw-custom-row" class="hidden flex items-center justify-center gap-2">
+                        <label class="text-xs font-semibold text-slate-500 dark:text-slate-400">Çözülecek Soru:</label>
+                        <input id="sw-custom-in" type="number" min="1" max="200" value="40" onchange="applyCustomStopwatchQ()"
+                            class="w-20 px-2.5 py-1 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-center text-sm font-bold focus:outline-none focus:ring-2 focus:ring-primary-900">
+                        <button type="button" onclick="applyCustomStopwatchQ()" class="px-3 py-1 rounded-xl bg-primary-900 text-white text-xs font-bold cursor-pointer">Ayarla</button>
+                    </div>
+
+                    <!-- SAYAÇ EKRANI (DİJİTAL veya ANALOG SAAT) -->
+                    <div class="text-center py-2 sm:py-4 space-y-3">
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-xs font-bold text-slate-600 dark:text-slate-300">
+                            <span id="status-dot" class="w-2 h-2 rounded-full bg-slate-400"></span>
+                            <span id="status-badge">TYT Deneme Sınavı • Hazır</span>
+                        </div>
+
+                        <!-- Dijital Saat -->
+                        <div id="main-timer-display" class="timer-digits text-6xl sm:text-8xl font-black text-slate-900 dark:text-white tracking-tight select-none leading-none">
+                            02:45:00
+                        </div>
+
+                        <!-- Analog Saat (Seçilince Dijital yerine görünür) -->
+                        <div id="analog-clock-wrap" class="hidden flex flex-col items-center justify-center py-1">
+                            <svg viewBox="0 0 220 220" class="w-48 h-48 sm:w-56 sm:h-56 drop-shadow-sm">
+                                <circle cx="110" cy="110" r="102" class="fill-white dark:fill-slate-900 stroke-slate-200 dark:stroke-slate-700" stroke-width="4" />
+                                <circle cx="110" cy="110" r="95" class="fill-none stroke-slate-100 dark:stroke-slate-800" stroke-width="1.5" />
+                                <!-- 12 saat işareti -->
+                                <g id="analog-ticks"></g>
+                                <!-- Rakamlar -->
+                                <text x="110" y="34" text-anchor="middle" class="fill-slate-700 dark:fill-slate-200 font-bold text-[14px]">12</text>
+                                <text x="188" y="115" text-anchor="middle" class="fill-slate-700 dark:fill-slate-200 font-bold text-[14px]">3</text>
+                                <text x="110" y="196" text-anchor="middle" class="fill-slate-700 dark:fill-slate-200 font-bold text-[14px]">6</text>
+                                <text x="32" y="115" text-anchor="middle" class="fill-slate-700 dark:fill-slate-200 font-bold text-[14px]">9</text>
+                                <!-- Akrep (Saat) -->
+                                <line id="hand-hour" x1="110" y1="110" x2="110" y2="62" stroke-linecap="round" stroke-width="6" class="stroke-slate-900 dark:stroke-white" />
+                                <!-- Yelkovan (Dakika) -->
+                                <line id="hand-min" x1="110" y1="110" x2="110" y2="42" stroke-linecap="round" stroke-width="4" class="stroke-primary-900 dark:stroke-blue-400" />
+                                <!-- Saniye -->
+                                <line id="hand-sec" x1="110" y1="122" x2="110" y2="34" stroke-linecap="round" stroke-width="2" class="stroke-accent-500" />
+                                <!-- Merkez Nokta -->
+                                <circle cx="110" cy="110" r="5" class="fill-accent-500" />
+                            </svg>
+                            <div id="analog-clock-caption" class="text-[11px] font-semibold text-slate-400 dark:text-slate-500 mt-1 timer-digits"></div>
+                        </div>
+
+                        <!-- Hız Ölçer Ortalama Rozeti (Saatin hemen altında) -->
+                        <div id="sw-pace-row" class="hidden pt-1">
+                            <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-blue-50 dark:bg-blue-950/70 text-primary-900 dark:text-blue-300 text-xs font-bold border border-blue-200/70 dark:border-blue-900">
+                                <span id="sw-q-label">20 Soru</span>
+                                <span class="opacity-40">•</span>
+                                <span>Ortalama: <b id="sw-pace-text">0 sn / soru</b></span>
+                            </span>
+                        </div>
+
+                        <!-- İnce İlerleme Çubuğu -->
+                        <div id="progress-wrapper" class="max-w-md mx-auto pt-1.5">
+                            <div class="h-2 w-full bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+                                <div id="timer-progress-bar" class="h-full bg-primary-900 dark:bg-blue-500 rounded-full transition-all duration-300" style="width: 100%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ANA AKSİYON BUTONLARI -->
+                    <div class="flex flex-wrap items-center justify-center gap-2.5">
+                        <button type="button" id="btn-start-pause" onclick="toggleStartPause()"
+                            class="min-w-[140px] px-6 py-3 rounded-2xl bg-primary-900 hover:bg-primary-800 text-white font-extrabold text-sm shadow-md hover:shadow-lg transition-all cursor-pointer flex items-center justify-center gap-2 active:scale-95">
+                            <i id="start-pause-icon" class="fa-solid fa-play"></i>
+                            <span id="start-pause-text">Başlat</span>
+                        </button>
+
+                        <!-- Deneme Modunda: Bitirdiğin Ders Açılır Listesi -->
+                        <div id="lap-select-wrapper" class="relative inline-flex items-center">
+                            <select id="lap-lesson-select" onchange="onLapLessonSelected(this)" aria-label="Bitirdiğin Dersi Seç"
+                                class="appearance-none pl-4 pr-9 py-3 rounded-2xl bg-amber-50 dark:bg-amber-950/50 hover:bg-amber-100 dark:hover:bg-amber-900/60 text-amber-900 dark:text-amber-300 border border-amber-200 dark:border-amber-800 font-bold text-sm transition-all cursor-pointer focus:outline-none">
+                                <option value="">Bitirdiğin Ders</option>
+                            </select>
+                            <i class="fa-solid fa-chevron-down text-[11px] text-amber-700 dark:text-amber-300 pointer-events-none absolute right-3.5"></i>
+                        </div>
+
+                        <!-- Hız Ölçer Modunda: Tur Kaydet Butonu -->
+                        <button type="button" id="btn-sw-lap" onclick="recordStopwatchLap()"
+                            class="hidden px-5 py-3 rounded-2xl bg-amber-50 dark:bg-amber-950/50 hover:bg-amber-100 dark:hover:bg-amber-900/60 text-amber-800 dark:text-amber-300 border border-amber-200 dark:border-amber-800 font-bold text-sm transition-all cursor-pointer flex items-center justify-center gap-2 active:scale-95">
+                            <i class="fa-solid fa-flag-checkered text-xs"></i>
+                            <span>Tur Kaydet</span>
+                        </button>
+
+                        <button type="button" onclick="resetTimer()"
+                            class="px-4 py-3 rounded-2xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 font-bold text-sm transition-all cursor-pointer flex items-center justify-center gap-1.5">
+                            <i class="fa-solid fa-rotate-left text-xs"></i>
+                            <span>Sıfırla</span>
+                        </button>
+                    </div>
+
+                    <!-- ALT AYAR SATIRI (Sol: Sesli Uyarı & Katı ÖSYM | Sağ / Mobilde Altta: Analog Saat & Ekranı Açık Tut) -->
+                    <div id="exam-options-row" class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2.5 pt-3 border-t border-slate-100 dark:border-slate-800 text-xs text-slate-600 dark:text-slate-400">
+                        <div class="flex flex-wrap items-center gap-x-5 gap-y-2">
+                            <label class="inline-flex items-center gap-2 cursor-pointer select-none font-medium">
+                                <input type="checkbox" id="opt-sound" checked class="w-4 h-4 rounded accent-primary-900 cursor-pointer">
+                                <span>Sesli Uyarılar (30/15/5 dk)</span>
+                            </label>
+                            <label id="opt-strict-wrap" class="inline-flex items-center gap-2 cursor-pointer select-none font-medium">
+                                <input type="checkbox" id="opt-strict" class="w-4 h-4 rounded accent-accent-500 cursor-pointer">
+                                <span>Katı ÖSYM Modu (Duraklatma Kapalı)</span>
+                            </label>
+                        </div>
+
+                        <div class="flex flex-wrap items-center gap-x-5 gap-y-2 sm:justify-end">
+                            <label class="inline-flex items-center gap-2 cursor-pointer select-none font-medium whitespace-nowrap">
+                                <input type="checkbox" id="opt-analog" onchange="toggleAnalogClock(this.checked)" class="w-4 h-4 rounded accent-primary-900 cursor-pointer">
+                                <span>Analog Saat</span>
+                            </label>
+                            <label class="inline-flex items-center gap-2 cursor-pointer select-none font-medium whitespace-nowrap" title="Telefon ekranının kapanmasını engelle">
+                                <input type="checkbox" id="opt-wakelock" onchange="toggleWakeLock(this.checked)" class="w-4 h-4 rounded accent-primary-900 cursor-pointer">
+                                <span>Ekran Sürekli Açık</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- DERS GEÇİŞ / TUR KAYITLARI (Sadece kayıt olunca belirir) -->
+                    <div id="laps-section" class="hidden pt-3 border-t border-slate-100 dark:border-slate-800 space-y-2">
+                        <div class="flex items-center justify-between">
+                            <h3 class="text-xs font-extrabold uppercase tracking-wider text-slate-500 dark:text-slate-400">Ders / Bölüm Süre Kayıtları</h3>
+                            <span id="laps-count-badge" class="text-[11px] font-bold text-primary-900 dark:text-blue-400"></span>
+                        </div>
+                        <div id="laps-list" class="grid grid-cols-1 sm:grid-cols-2 gap-2"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 3) Günlük Çalışma Özeti (Sade Tek Kart) -->
+            <section id="daily-summary-section" class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/80 dark:border-slate-800 p-5 shadow-xs space-y-3.5">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                    <div class="flex items-center gap-2.5">
+                        <div class="w-8 h-8 rounded-xl bg-emerald-50 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-400 flex items-center justify-center text-sm">
+                            <i class="fa-solid fa-chart-line"></i>
+                        </div>
+                        <div>
+                            <h2 class="text-sm font-extrabold text-slate-900 dark:text-white">Bugünkü Çalışma Özeti</h2>
+                            <p class="text-[11px] text-slate-500 dark:text-slate-400">Tamamladığın süreler bu cihazda saklanır</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-2 text-xs">
+                        <span class="text-slate-500 dark:text-slate-400 font-medium">Hedef:</span>
+                        <select id="daily-goal-select" onchange="updateDailyGoal(this.value)"
+                            class="px-2.5 py-1 rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-xs font-bold text-slate-700 dark:text-slate-200 cursor-pointer focus:outline-none">
+                            <option value="60">1 Saat</option>
+                            <option value="120">2 Saat</option>
+                            <option value="180" selected>3 Saat</option>
+                            <option value="240">4 Saat</option>
+                            <option value="360">6 Saat</option>
+                            <option value="480">8 Saat</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-3 gap-2.5 text-center">
+                    <div class="bg-slate-50 dark:bg-slate-800/70 rounded-2xl p-3">
+                        <div class="text-[10px] font-bold uppercase text-slate-500 dark:text-slate-400">Bugün Toplam</div>
+                        <div id="daily-total-time" class="text-base sm:text-lg font-black text-primary-900 dark:text-blue-400 mt-0.5 timer-digits">0 dk</div>
+                    </div>
+                    <div class="bg-slate-50 dark:bg-slate-800/70 rounded-2xl p-3">
+                        <div class="text-[10px] font-bold uppercase text-slate-500 dark:text-slate-400">Oturum</div>
+                        <div id="daily-session-count" class="text-base sm:text-lg font-black text-emerald-700 dark:text-emerald-400 mt-0.5">0</div>
+                    </div>
+                    <div class="bg-slate-50 dark:bg-slate-800/70 rounded-2xl p-3">
+                        <div class="text-[10px] font-bold uppercase text-slate-500 dark:text-slate-400">Hedef Oranı</div>
+                        <div id="daily-goal-pct" class="text-base sm:text-lg font-black text-amber-600 dark:text-amber-400 mt-0.5">%0</div>
+                    </div>
+                </div>
+
+                <div class="h-2 w-full bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+                    <div id="daily-goal-bar" class="h-full bg-emerald-500 rounded-full transition-all duration-300" style="width: 0%"></div>
+                </div>
+
+                <div id="daily-logs-wrap" class="hidden pt-2 border-t border-slate-100 dark:border-slate-800 space-y-1.5">
+                    <div class="flex items-center justify-between text-[11px]">
+                        <span class="font-bold text-slate-500 dark:text-slate-400">Bugünkü Kayıtlar</span>
+                        <button type="button" onclick="clearTodayLogs()" class="text-rose-500 hover:underline font-semibold cursor-pointer">Temizle</button>
+                    </div>
+                    <div id="daily-logs-list" class="space-y-1 text-xs"></div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-5 text-center text-xs text-slate-400 dark:text-slate-500 border-t border-slate-200/60 dark:border-slate-800">
+        Sakarya Pratik Hafıza | Prodil | Sınav & Çalışma Sayacı
+    </footer>
+
+    <!-- Toast Bildirimi -->
+    <div id="timer-toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-[1000] bg-slate-900 text-white px-4 py-2.5 rounded-2xl shadow-2xl border border-amber-400/60 text-xs font-bold flex items-center gap-2 opacity-0 pointer-events-none transition-all duration-300 translate-y-2">
+        <i class="fa-solid fa-bell text-amber-400"></i>
+        <span id="timer-toast-msg"></span>
+    </div>
+
+    <script>
+        // ==========================================
+        // 1) TEMA, MOBİL MENÜ, TAM EKRAN & WAKE LOCK
+        // ==========================================
+        function toggleMobileMenu() {
+            const m = document.getElementById('mobile-menu');
+            if (m) m.classList.toggle('hidden');
+        }
+
+        function initTheme() {
+            try {
+                if (localStorage.getItem('prodil_timer_dark') === '1') {
+                    document.documentElement.classList.add('dark');
+                }
+            } catch (e) {}
+            syncThemeIcon();
+        }
+
+        function toggleDarkMode() {
+            const isDark = document.documentElement.classList.toggle('dark');
+            try { localStorage.setItem('prodil_timer_dark', isDark ? '1' : '0'); } catch (e) {}
+            syncThemeIcon();
+        }
+
+        function syncThemeIcon() {
+            const icon = document.getElementById('theme-toggle-icon');
+            if (!icon) return;
+            const isDark = document.documentElement.classList.contains('dark');
+            icon.className = isDark ? 'fa-solid fa-sun text-sm' : 'fa-solid fa-moon text-sm';
+        }
+
+        let wakeLockSentinel = null;
+        let wakeLockActive = false;
+
+        async function toggleWakeLock(wantEnable) {
+            const cb = document.getElementById('opt-wakelock');
+            const enable = typeof wantEnable === 'boolean' ? wantEnable : !wakeLockActive;
+
+            if (!enable) {
+                if (wakeLockSentinel) {
+                    await wakeLockSentinel.release();
+                    wakeLockSentinel = null;
+                }
+                wakeLockActive = false;
+                updateWakeLockUI();
+                showToast('Ekranı Açık Tut kapatıldı.');
+                return;
+            }
+
+            if (!('wakeLock' in navigator)) {
+                if (cb) cb.checked = false;
+                showToast('Bu tarayıcı Ekranı Açık Tut özelliğini desteklemiyor.');
+                return;
+            }
+
+            try {
+                wakeLockSentinel = await navigator.wakeLock.request('screen');
+                wakeLockActive = true;
+                wakeLockSentinel.addEventListener('release', () => {
+                    wakeLockActive = false;
+                    updateWakeLockUI();
+                });
+                updateWakeLockUI();
+                showToast('Ekran çalışırken kapanmayacak.');
+            } catch (e) {
+                wakeLockActive = false;
+                updateWakeLockUI();
+                showToast('Ekran kilidi izni alınamadı.');
+            }
+        }
+
+        function updateWakeLockUI() {
+            const cb = document.getElementById('opt-wakelock');
+            if (cb) cb.checked = wakeLockActive;
+        }
+
+        function toggleFocusFullscreen() {
+            const isFocus = document.body.classList.toggle('focus-fullscreen');
+            const icon = document.getElementById('fullscreen-icon');
+            if (icon) icon.className = isFocus ? 'fa-solid fa-compress text-sm' : 'fa-solid fa-expand text-sm';
+            if (isFocus && document.documentElement.requestFullscreen) {
+                document.documentElement.requestFullscreen().catch(() => {});
+            } else if (!isFocus && document.fullscreenElement) {
+                document.exitFullscreen().catch(() => {});
+            }
+        }
+
+        document.addEventListener('fullscreenchange', () => {
+            if (!document.fullscreenElement && document.body.classList.contains('focus-fullscreen')) {
+                document.body.classList.remove('focus-fullscreen');
+                const icon = document.getElementById('fullscreen-icon');
+                if (icon) icon.className = 'fa-solid fa-expand text-sm';
+            }
+        });
+
+        let toastTimer = null;
+        function showToast(msg) {
+            const el = document.getElementById('timer-toast');
+            const txt = document.getElementById('timer-toast-msg');
+            if (!el || !txt) return;
+            txt.textContent = msg;
+            el.classList.remove('opacity-0', 'pointer-events-none', 'translate-y-2');
+            el.classList.add('opacity-100', 'translate-y-0');
+            if (toastTimer) clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+                el.classList.add('opacity-0', 'pointer-events-none', 'translate-y-2');
+                el.classList.remove('opacity-100', 'translate-y-0');
+            }, 3200);
+        }
+
+        function playChime(type = 'notice') {
+            const soundEl = document.getElementById('opt-sound');
+            if (soundEl && !soundEl.checked) return;
+            try {
+                const AudioCtx = window.AudioContext || window.webkitAudioContext;
+                const ctx = new AudioCtx();
+                const notes = type === 'finish' ? [523.25, 659.25, 783.99] : [659.25, 880];
+                notes.forEach((freq, idx) => {
+                    const osc = ctx.createOscillator();
+                    const gain = ctx.createGain();
+                    osc.type = 'sine';
+                    osc.frequency.value = freq;
+                    const t0 = ctx.currentTime + idx * 0.18;
+                    gain.gain.setValueAtTime(0.001, t0);
+                    gain.gain.exponentialRampToValueAtTime(0.18, t0 + 0.03);
+                    gain.gain.exponentialRampToValueAtTime(0.001, t0 + 0.45);
+                    osc.connect(gain);
+                    gain.connect(ctx.destination);
+                    osc.start(t0);
+                    osc.stop(t0 + 0.5);
+                });
+            } catch (e) {}
+        }
+
+        // ==========================================
+        // 2) ANALOG SAAT ÇİZİMİ & GÜNCELLEMESİ
+        // ==========================================
+        let useAnalogClock = false;
+
+        function initAnalogTicks() {
+            const g = document.getElementById('analog-ticks');
+            if (!g) return;
+            let svg = '';
+            for (let i = 0; i < 60; i++) {
+                const angle = i * 6;
+                const isHour = i % 5 === 0;
+                const y1 = isHour ? 13 : 15;
+                const y2 = isHour ? 22 : 19;
+                const sw = isHour ? 2.2 : 1;
+                const cls = isHour ? 'stroke-slate-400 dark:stroke-slate-500' : 'stroke-slate-200 dark:stroke-slate-700';
+                svg += `<line x1="110" y1="${y1}" x2="110" y2="${y2}" stroke-width="${sw}" stroke-linecap="round" class="${cls}" transform="rotate(${angle} 110 110)" />`;
+            }
+            g.innerHTML = svg;
+        }
+
+        function toggleAnalogClock(enabled) {
+            useAnalogClock = Boolean(enabled);
+            const digEl = document.getElementById('main-timer-display');
+            const anaEl = document.getElementById('analog-clock-wrap');
+            if (digEl) digEl.classList.toggle('hidden', useAnalogClock);
+            if (anaEl) anaEl.classList.toggle('hidden', !useAnalogClock);
+            updateAnalogHands();
+        }
+
+        function updateAnalogHands() {
+            // Gerçek ÖSYM/MEB sınav başlangıç saatinden İLERİ doğru akan duvar saati
+            let baseStartSec = 0;
+            let captionText = '';
+            if (activeMode === 'exam') {
+                const preset = EXAM_PRESETS[activeExamKey];
+                baseStartSec = (preset.startH || 0) * 3600 + (preset.startM || 0) * 60;
+                if (preset.startLabel) {
+                    const endTotalMin = (preset.startH * 60) + preset.startM + preset.minutes;
+                    const endH = String(Math.floor(endTotalMin / 60) % 24).padStart(2, '0');
+                    const endM = String(endTotalMin % 60).padStart(2, '0');
+                    captionText = `Sınav Saati: ${preset.startLabel} → ${endH}:${endM}`;
+                }
+            }
+
+            const clockSec = baseStartSec + Math.max(0, Math.floor(elapsedSeconds));
+            const sec = clockSec % 60;
+            const min = (clockSec / 60) % 60;
+            const hr = (clockSec / 3600) % 12;
+
+            const hLine = document.getElementById('hand-hour');
+            const mLine = document.getElementById('hand-min');
+            const sLine = document.getElementById('hand-sec');
+            const capEl = document.getElementById('analog-clock-caption');
+            if (hLine) hLine.setAttribute('transform', `rotate(${hr * 30} 110 110)`);
+            if (mLine) mLine.setAttribute('transform', `rotate(${min * 6} 110 110)`);
+            if (sLine) sLine.setAttribute('transform', `rotate(${sec * 6} 110 110)`);
+            if (capEl) capEl.textContent = captionText;
+        }
+
+        // ==========================================
+        // 3) YKS & LGS GERİ SAYIM ŞERİDİ (gün / sa / dk)
+        // ==========================================
+        function updateExamCountdowns() {
+            const now = new Date();
+            const getNextDate = (monthIdx, day, hour, min) => {
+                let y = now.getFullYear();
+                let d = new Date(y, monthIdx, day, hour, min, 0);
+                if (now > d) d = new Date(y + 1, monthIdx, day, hour, min, 0);
+                return d;
+            };
+            const fmtFull = (target) => {
+                const diff = target.getTime() - now.getTime();
+                if (diff <= 0) return 'Başladı';
+                const days = Math.floor(diff / 86400000);
+                const hrs = Math.floor((diff % 86400000) / 3600000);
+                const mins = Math.floor((diff % 3600000) / 60000);
+                return `${days} gün ${hrs} sa ${mins} dk`;
+            };
+            const yksEl = document.getElementById('cd-yks');
+            const lgsEl = document.getElementById('cd-lgs');
+            if (yksEl) yksEl.textContent = fmtFull(getNextDate(5, 19, 10, 15));
+            if (lgsEl) lgsEl.textContent = fmtFull(getNextDate(5, 13, 9, 30));
+        }
+
+        // ==========================================
+        // 4) SAYAÇ MOTORU (DENEME / POMODORO / HIZ ÖLÇER)
+        // ==========================================
+        const EXAM_PRESETS = {
+            tyt:     { label: 'TYT Deneme Sınavı',    minutes: 165, startH: 10, startM: 15, startLabel: '10:15', sections: ['Türkçe', 'Sosyal Bilimler', 'Matematik', 'Fen Bilimleri'] },
+            ayt_say: { label: 'AYT Sayısal Deneme',   minutes: 180, startH: 10, startM: 15, startLabel: '10:15', sections: ['Matematik', 'Geometri', 'Fizik', 'Kimya', 'Biyoloji'] },
+            ayt_ea:  { label: 'AYT Eşit Ağırlık',     minutes: 180, startH: 10, startM: 15, startLabel: '10:15', sections: ['Türkçe', 'Edebiyat', 'Tarih-1', 'Coğrafya-1', 'Matematik', 'Geometri'] },
+            ayt_soz: { label: 'AYT Sözel Deneme',     minutes: 180, startH: 10, startM: 15, startLabel: '10:15', sections: ['Türkçe', 'Edebiyat', 'Tarih-1', 'Coğrafya-1', 'Tarih-2', 'Coğrafya-2', 'Felsefe Grubu', 'Din Kültürü'] },
+            ydt:     { label: 'YDT Deneme Sınavı',    minutes: 120, startH: 15, startM: 45, startLabel: '15:45', sections: ['1-40. Sorular', '41-80. Sorular', 'Okuma Parçaları', 'Çeviri / Diyalog'] },
+            msu:     { label: 'MSÜ Deneme Sınavı',    minutes: 165, startH: 10, startM: 15, startLabel: '10:15', sections: ['Türkçe', 'Sosyal Bilimler', 'Matematik', 'Fen Bilimleri'] },
+            lgs_soz: { label: 'LGS Sözel Oturum',     minutes: 75,  startH: 9,  startM: 30, startLabel: '09:30', sections: ['Türkçe', 'T.C. İnkılap Tarihi', 'Din Kültürü', 'İngilizce'] },
+            lgs_say: { label: 'LGS Sayısal Oturum',   minutes: 80,  startH: 11, startM: 30, startLabel: '11:30', sections: ['Matematik', 'Fen Bilimleri'] },
+            custom:  { label: 'Özel Deneme',          minutes: 40,  startH: 0,  startM: 0,  startLabel: '',      sections: ['1. Bölüm', '2. Bölüm', '3. Bölüm', '4. Bölüm'] }
+        };
+
+        let activeMode = 'exam';
+        let activeExamKey = 'tyt';
+        let pomoWorkMin = 25;
+        let pomoBreakMin = 5;
+        let pomoPhase = 'work';
+        let pomoRound = 1;
+        let activePomoKey = '25-5';
+        let swQuestionCount = 20;
+        let activeSwKey = '20';
+
+        let totalSeconds = 165 * 60;
+        let remainingSeconds = 165 * 60;
+        let elapsedSeconds = 0;
+        let lastLapElapsed = 0;
+        let laps = [];
+        let firedWarnings = new Set();
+
+        let isRunning = false;
+        let timerInterval = null;
+        let lastTickMs = null;
+
+        function formatHMS(sec) {
+            const s = Math.max(0, Math.floor(sec));
+            const h = Math.floor(s / 3600);
+            const m = Math.floor((s % 3600) / 60);
+            const r = s % 60;
+            const pad = n => String(n).padStart(2, '0');
+            return h > 0 ? `${pad(h)}:${pad(m)}:${pad(r)}` : `${pad(m)}:${pad(r)}`;
+        }
+
+        function formatDurationTr(sec) {
+            const s = Math.max(0, Math.floor(sec));
+            const h = Math.floor(s / 3600);
+            const m = Math.floor((s % 3600) / 60);
+            const r = s % 60;
+            if (h > 0) return `${h} sa ${m} dk`;
+            if (m > 0) return r > 0 ? `${m} dk ${r} sn` : `${m} dk`;
+            return `${r} sn`;
+        }
+
+        function closeAllDropdowns() {
+            document.querySelectorAll('.mode-dd-menu').forEach(el => el.classList.add('hidden'));
+        }
+
+        function toggleModeDropdown(mode, e) {
+            e.stopPropagation();
+            const menu = document.getElementById(`dd-${mode}-menu`);
+            const wasOpen = menu && !menu.classList.contains('hidden');
+            closeAllDropdowns();
+            if (!wasOpen && menu) {
+                menu.classList.remove('hidden');
+            }
+        }
+
+        document.addEventListener('click', (e) => {
+            if (!e.target.closest('.dropdown-group')) {
+                closeAllDropdowns();
+            }
+        });
+
+        function applyModeVisuals(mode) {
+            activeMode = mode;
+            const activeCls = 'w-full px-2 sm:px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold border transition-all cursor-pointer whitespace-nowrap flex items-center justify-center gap-1.5 bg-primary-900 text-white border-primary-900 shadow-xs';
+            const inactiveCls = 'w-full px-2 sm:px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold border transition-all cursor-pointer whitespace-nowrap flex items-center justify-center gap-1.5 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-700';
+
+            document.getElementById('tab-exam').className = (mode === 'exam') ? activeCls : inactiveCls;
+            document.getElementById('tab-pomodoro').className = (mode === 'pomodoro') ? activeCls : inactiveCls;
+            document.getElementById('tab-stopwatch').className = (mode === 'stopwatch') ? activeCls : inactiveCls;
+
+            document.getElementById('exam-custom-row').classList.toggle('hidden', !(mode === 'exam' && activeExamKey === 'custom'));
+            document.getElementById('pomo-custom-row').classList.toggle('hidden', !(mode === 'pomodoro' && activePomoKey === 'custom'));
+            document.getElementById('sw-custom-row').classList.toggle('hidden', !(mode === 'stopwatch' && activeSwKey === 'custom'));
+
+            document.getElementById('opt-strict-wrap').classList.toggle('hidden', mode !== 'exam');
+            document.getElementById('progress-wrapper').classList.toggle('hidden', mode === 'stopwatch');
+            document.getElementById('sw-pace-row').classList.toggle('hidden', mode !== 'stopwatch');
+            document.getElementById('lap-select-wrapper').classList.toggle('hidden', mode !== 'exam');
+            document.getElementById('btn-sw-lap').classList.toggle('hidden', mode !== 'stopwatch');
+        }
+
+        function selectExamPreset(key) {
+            closeAllDropdowns();
+            if (isRunning && !confirm('Aktif sayacı durdurup yeni deneme başlatmak istiyor musunuz?')) return;
+            stopTimerInternal();
+            activeExamKey = key;
+            applyModeVisuals('exam');
+            updateDropdownHighlights();
+            resetTimer();
+        }
+
+        function applyCustomExamMinutes() {
+            const val = parseInt(document.getElementById('exam-custom-min').value, 10);
+            EXAM_PRESETS.custom.minutes = (!isNaN(val) && val >= 1 && val <= 300) ? val : 40;
+            document.getElementById('exam-custom-row').classList.add('hidden');
+            resetTimer();
+        }
+
+        function selectPomoPreset(w, b, key) {
+            closeAllDropdowns();
+            if (isRunning && !confirm('Aktif sayacı durdurup Pomodoro başlatmak istiyor musunuz?')) return;
+            stopTimerInternal();
+            pomoWorkMin = w;
+            pomoBreakMin = b;
+            activePomoKey = key;
+            applyModeVisuals('pomodoro');
+            updateDropdownHighlights();
+            resetTimer();
+        }
+
+        function selectPomoCustom() {
+            closeAllDropdowns();
+            if (isRunning && !confirm('Aktif sayacı durdurup özel Pomodoro ayarlamak istiyor musunuz?')) return;
+            stopTimerInternal();
+            activePomoKey = 'custom';
+            applyModeVisuals('pomodoro');
+            updateDropdownHighlights();
+            resetTimer();
+        }
+
+        function applyCustomPomo() {
+            const w = parseInt(document.getElementById('pomo-work-in').value, 10);
+            const b = parseInt(document.getElementById('pomo-break-in').value, 10);
+            pomoWorkMin = (!isNaN(w) && w >= 5 && w <= 120) ? w : 40;
+            pomoBreakMin = (!isNaN(b) && b >= 1 && b <= 45) ? b : 10;
+            document.getElementById('pomo-custom-row').classList.add('hidden');
+            resetTimer();
+        }
+
+        function selectStopwatchQuestions(qNum) {
+            closeAllDropdowns();
+            if (activeMode !== 'stopwatch' && isRunning && !confirm('Aktif sayacı durdurup Hız Ölçer moduna geçmek istiyor musunuz?')) return;
+            const changingMode = activeMode !== 'stopwatch';
+            if (changingMode) stopTimerInternal();
+            swQuestionCount = qNum;
+            activeSwKey = String(qNum);
+            applyModeVisuals('stopwatch');
+            updateDropdownHighlights();
+            if (changingMode) resetTimer();
+            else updateStopwatchPace();
+        }
+
+        function selectStopwatchCustom() {
+            closeAllDropdowns();
+            if (activeMode !== 'stopwatch' && isRunning && !confirm('Aktif sayacı durdurup Hız Ölçer moduna geçmek istiyor musunuz?')) return;
+            const changingMode = activeMode !== 'stopwatch';
+            if (changingMode) stopTimerInternal();
+            activeSwKey = 'custom';
+            applyModeVisuals('stopwatch');
+            updateDropdownHighlights();
+            if (changingMode) resetTimer();
+            else updateStopwatchPace();
+        }
+
+        function applyCustomStopwatchQ() {
+            const val = parseInt(document.getElementById('sw-custom-in').value, 10);
+            swQuestionCount = (!isNaN(val) && val >= 1 && val <= 200) ? val : 40;
+            document.getElementById('sw-custom-row').classList.add('hidden');
+            updateStopwatchPace();
+            renderTimerUI();
+        }
+
+        function updateDropdownHighlights() {
+            document.querySelectorAll('.exam-dd-item').forEach(btn => {
+                const active = btn.dataset.preset === activeExamKey;
+                btn.classList.toggle('bg-blue-50', active);
+                btn.classList.toggle('dark:bg-blue-950/60', active);
+                btn.classList.toggle('text-primary-900', active);
+                btn.classList.toggle('dark:text-blue-300', active);
+            });
+            document.querySelectorAll('.pomo-dd-item').forEach(btn => {
+                const active = btn.dataset.pomo === activePomoKey;
+                btn.classList.toggle('bg-blue-50', active);
+                btn.classList.toggle('dark:bg-blue-950/60', active);
+                btn.classList.toggle('text-primary-900', active);
+                btn.classList.toggle('dark:text-blue-300', active);
+            });
+            document.querySelectorAll('.sw-dd-item').forEach(btn => {
+                const active = btn.dataset.q === activeSwKey;
+                btn.classList.toggle('bg-blue-50', active);
+                btn.classList.toggle('dark:bg-blue-950/60', active);
+                btn.classList.toggle('text-primary-900', active);
+                btn.classList.toggle('dark:text-blue-300', active);
+            });
+        }
+
+        function populateLapLessonSelect() {
+            const sel = document.getElementById('lap-lesson-select');
+            if (!sel) return;
+            const sections = EXAM_PRESETS[activeExamKey].sections || [];
+            const doneNames = new Set(laps.map(l => l.name));
+            let html = '<option value="" class="bg-white text-slate-900">Bitirdiğin Ders</option>';
+            sections.forEach(secName => {
+                const doneMark = doneNames.has(secName) ? ' ✓' : '';
+                html += `<option value="${secName}" class="bg-white text-slate-900">${secName}${doneMark}</option>`;
+            });
+            sel.innerHTML = html;
+            sel.value = '';
+        }
+
+        function onLapLessonSelected(selectEl) {
+            const lessonName = selectEl.value;
+            if (!lessonName) return;
+            selectEl.value = '';
+
+            if (!isRunning && elapsedSeconds === 0) {
+                showToast('Önce sayacı başlatmalısın.');
+                return;
+            }
+            const segSec = Math.max(1, elapsedSeconds - lastLapElapsed);
+            lastLapElapsed = elapsedSeconds;
+            laps.push({ name: lessonName, duration: segSec, totalAt: elapsedSeconds });
+            populateLapLessonSelect();
+            renderLaps();
+            showToast(`${lessonName} kaydedildi (${formatDurationTr(segSec)}).`);
+        }
+
+        function recordStopwatchLap() {
+            if (!isRunning && elapsedSeconds === 0) {
+                showToast('Önce sayacı başlatmalısın.');
+                return;
+            }
+            const segSec = Math.max(1, elapsedSeconds - lastLapElapsed);
+            lastLapElapsed = elapsedSeconds;
+            const name = `${laps.length + 1}. Tur`;
+            laps.push({ name, duration: segSec, totalAt: elapsedSeconds });
+            renderLaps();
+            showToast(`${name} kaydedildi (${formatDurationTr(segSec)}).`);
+        }
+
+        function stopTimerInternal() {
+            isRunning = false;
+            if (timerInterval) {
+                clearInterval(timerInterval);
+                timerInterval = null;
+            }
+            lastTickMs = null;
+        }
+
+        function resetTimer() {
+            stopTimerInternal();
+            elapsedSeconds = 0;
+            lastLapElapsed = 0;
+            laps = [];
+            firedWarnings = new Set();
+
+            if (activeMode === 'exam') {
+                const preset = EXAM_PRESETS[activeExamKey];
+                totalSeconds = preset.minutes * 60;
+                remainingSeconds = totalSeconds;
+            } else if (activeMode === 'pomodoro') {
+                pomoPhase = 'work';
+                pomoRound = 1;
+                totalSeconds = pomoWorkMin * 60;
+                remainingSeconds = totalSeconds;
+            } else {
+                totalSeconds = 0;
+                remainingSeconds = 0;
+            }
+
+            populateLapLessonSelect();
+            renderTimerUI();
+            renderLaps();
+            updateStopwatchPace();
+        }
+
+        function toggleStartPause() {
+            if (isRunning) {
+                const strictEl = document.getElementById('opt-strict');
+                if (activeMode === 'exam' && strictEl && strictEl.checked) {
+                    showToast('Katı ÖSYM Modu açık: Sınav sırasında duraklatılamaz.');
+                    return;
+                }
+                stopTimerInternal();
+                renderTimerUI();
+                return;
+            }
+
+            if (activeMode !== 'stopwatch' && remainingSeconds <= 0) {
+                resetTimer();
+            }
+
+            isRunning = true;
+            lastTickMs = Date.now();
+            timerInterval = setInterval(onTimerTick, 250);
+            renderTimerUI();
+        }
+
+        function onTimerTick() {
+            if (!isRunning || !lastTickMs) return;
+            const now = Date.now();
+            const deltaSec = Math.floor((now - lastTickMs) / 1000);
+            if (deltaSec < 1) return;
+            lastTickMs += deltaSec * 1000;
+
+            elapsedSeconds += deltaSec;
+
+            if (activeMode === 'stopwatch') {
+                renderTimerUI();
+                updateStopwatchPace();
+                return;
+            }
+
+            remainingSeconds = Math.max(0, remainingSeconds - deltaSec);
+
+            if (activeMode === 'exam') {
+                [30, 15, 5].forEach(minMark => {
+                    const secMark = minMark * 60;
+                    if (totalSeconds > secMark && remainingSeconds <= secMark && remainingSeconds > 0 && !firedWarnings.has(minMark)) {
+                        firedWarnings.add(minMark);
+                        playChime('notice');
+                        showToast(`Son ${minMark} dakika kaldı!`);
+                    }
+                });
+            }
+
+            if (remainingSeconds <= 0) {
+                onCountdownFinished();
+                return;
+            }
+
+            renderTimerUI();
+        }
+
+        function onCountdownFinished() {
+            stopTimerInternal();
+            playChime('finish');
+
+            if (activeMode === 'exam') {
+                const preset = EXAM_PRESETS[activeExamKey];
+                addDailyLog(`${preset.label}`, Math.round(totalSeconds / 60));
+                showToast(`${preset.label} süresi doldu! Harika odaklandın.`);
+                renderTimerUI();
+            } else if (activeMode === 'pomodoro') {
+                if (pomoPhase === 'work') {
+                    addDailyLog(`Pomodoro #${pomoRound} (${pomoWorkMin} dk)`, pomoWorkMin);
+                    showToast(`${pomoRound}. çalışma tamamlandı! ${pomoBreakMin} dk teneffüs başlıyor.`);
+                    pomoPhase = 'break';
+                    totalSeconds = pomoBreakMin * 60;
+                    remainingSeconds = totalSeconds;
+                    elapsedSeconds = 0;
+                } else {
+                    showToast(`Teneffüs bitti! ${pomoRound + 1}. çalışma oturumuna hazırsın.`);
+                    pomoRound += 1;
+                    pomoPhase = 'work';
+                    totalSeconds = pomoWorkMin * 60;
+                    remainingSeconds = totalSeconds;
+                    elapsedSeconds = 0;
+                }
+                renderTimerUI();
+            }
+        }
+
+        function renderLaps() {
+            const secEl = document.getElementById('laps-section');
+            const listEl = document.getElementById('laps-list');
+            const cntEl = document.getElementById('laps-count-badge');
+            if (!secEl || !listEl) return;
+
+            if (laps.length === 0) {
+                secEl.classList.add('hidden');
+                listEl.innerHTML = '';
+                return;
+            }
+
+            secEl.classList.remove('hidden');
+            if (cntEl) cntEl.textContent = `${laps.length} Kayıt`;
+            listEl.innerHTML = laps.map((lap, i) => {
+                const label = /^\d+\./.test(lap.name) ? lap.name : `${i + 1}. ${lap.name}`;
+                return `
+                <div class="px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/70 dark:border-slate-700 flex items-center justify-between gap-2 text-xs">
+                    <span class="font-bold text-slate-800 dark:text-slate-100 truncate">${label}</span>
+                    <span class="font-extrabold text-primary-900 dark:text-blue-400 timer-digits shrink-0">${formatDurationTr(lap.duration)}</span>
+                </div>
+            `;
+            }).join('');
+        }
+
+        function updateStopwatchPace() {
+            const qLbl = document.getElementById('sw-q-label');
+            const paceEl = document.getElementById('sw-pace-text');
+            if (qLbl) qLbl.textContent = `${swQuestionCount} Soru`;
+            if (!paceEl) return;
+            if (!swQuestionCount || swQuestionCount <= 0 || elapsedSeconds === 0) {
+                paceEl.textContent = '0 sn / soru';
+                return;
+            }
+            const perQ = Math.round(elapsedSeconds / swQuestionCount);
+            paceEl.textContent = `${formatDurationTr(perQ)} / soru`;
+        }
+
+        function renderTimerUI() {
+            const displayEl = document.getElementById('main-timer-display');
+            const barEl = document.getElementById('timer-progress-bar');
+            const badgeEl = document.getElementById('status-badge');
+            const dotEl = document.getElementById('status-dot');
+            const spText = document.getElementById('start-pause-text');
+            const spIcon = document.getElementById('start-pause-icon');
+            const spBtn = document.getElementById('btn-start-pause');
+
+            const shownSec = activeMode === 'stopwatch' ? elapsedSeconds : remainingSeconds;
+            if (displayEl) displayEl.textContent = formatHMS(shownSec);
+            if (useAnalogClock) updateAnalogHands();
+
+            document.title = isRunning
+                ? `${formatHMS(shownSec)} • Prodil Sınav Sayacı`
+                : 'Sınav & Çalışma Sayacı (TYT, AYT, YDT, LGS, Pomodoro) | Prodil';
+
+            if (barEl && totalSeconds > 0) {
+                const pct = Math.max(0, Math.min(100, (remainingSeconds / totalSeconds) * 100));
+                barEl.style.width = `${pct}%`;
+                barEl.className = (activeMode === 'pomodoro' && pomoPhase === 'break')
+                    ? 'h-full bg-emerald-500 rounded-full transition-all duration-300'
+                    : (remainingSeconds <= 300 && activeMode === 'exam'
+                        ? 'h-full bg-accent-500 rounded-full transition-all duration-300'
+                        : 'h-full bg-primary-900 dark:bg-blue-500 rounded-full transition-all duration-300');
+            }
+
+            let statusText = '';
+            if (activeMode === 'exam') {
+                statusText = `${EXAM_PRESETS[activeExamKey].label} • ${isRunning ? 'Sınav Devam Ediyor' : (elapsedSeconds > 0 ? 'Duraklatıldı' : 'Hazır')}`;
+            } else if (activeMode === 'pomodoro') {
+                const phaseLabel = pomoPhase === 'work'
+                    ? `${pomoRound}. Ders (${pomoWorkMin} dk)`
+                    : `${pomoRound}. Teneffüs (${pomoBreakMin} dk)`;
+                statusText = `${phaseLabel} • ${isRunning ? 'Aktif' : 'Hazır'}`;
+            } else {
+                statusText = `Hız Ölçer (${swQuestionCount} Soru) • ${isRunning ? 'Ölçülüyor' : (elapsedSeconds > 0 ? 'Duraklatıldı' : 'Hazır')}`;
+            }
+            if (badgeEl) badgeEl.textContent = statusText;
+            if (dotEl) {
+                dotEl.className = isRunning
+                    ? 'w-2 h-2 rounded-full bg-emerald-500 animate-pulse'
+                    : (elapsedSeconds > 0 ? 'w-2 h-2 rounded-full bg-amber-400' : 'w-2 h-2 rounded-full bg-slate-400');
+            }
+
+            if (spText && spIcon && spBtn) {
+                if (isRunning) {
+                    spText.textContent = 'Duraklat';
+                    spIcon.className = 'fa-solid fa-pause';
+                    spBtn.className = 'min-w-[140px] px-6 py-3 rounded-2xl bg-amber-500 hover:bg-amber-600 text-white font-extrabold text-sm shadow-md hover:shadow-lg transition-all cursor-pointer flex items-center justify-center gap-2 active:scale-95';
+                } else {
+                    spText.textContent = elapsedSeconds > 0 ? 'Devam Et' : 'Başlat';
+                    spIcon.className = 'fa-solid fa-play';
+                    spBtn.className = 'min-w-[140px] px-6 py-3 rounded-2xl bg-primary-900 hover:bg-primary-800 text-white font-extrabold text-sm shadow-md hover:shadow-lg transition-all cursor-pointer flex items-center justify-center gap-2 active:scale-95';
+                }
+            }
+        }
+
+        // ==========================================
+        // 5) GÜNLÜK ÇALIŞMA ÖZETİ (localStorage)
+        // ==========================================
+        function getTodayKey() {
+            const d = new Date();
+            return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+        }
+
+        function loadDailyData() {
+            try {
+                const raw = localStorage.getItem('prodil_daily_study_v1');
+                if (!raw) return { date: getTodayKey(), goalMin: 180, logs: [] };
+                const parsed = JSON.parse(raw);
+                if (parsed.date !== getTodayKey()) {
+                    return { date: getTodayKey(), goalMin: parsed.goalMin || 180, logs: [] };
+                }
+                return parsed;
+            } catch (e) {
+                return { date: getTodayKey(), goalMin: 180, logs: [] };
+            }
+        }
+
+        function saveDailyData(data) {
+            try { localStorage.setItem('prodil_daily_study_v1', JSON.stringify(data)); } catch (e) {}
+        }
+
+        function addDailyLog(title, minutes) {
+            if (!minutes || minutes <= 0) return;
+            const data = loadDailyData();
+            const now = new Date();
+            const timeStr = `${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')}`;
+            data.logs.unshift({ title, minutes, time: timeStr });
+            saveDailyData(data);
+            renderDailySummary();
+        }
+
+        function updateDailyGoal(val) {
+            const data = loadDailyData();
+            data.goalMin = parseInt(val, 10) || 180;
+            saveDailyData(data);
+            renderDailySummary();
+        }
+
+        function clearTodayLogs() {
+            if (!confirm('Bugünkü çalışma kayıtları temizlensin mi?')) return;
+            const data = loadDailyData();
+            data.logs = [];
+            saveDailyData(data);
+            renderDailySummary();
+        }
+
+        function renderDailySummary() {
+            const data = loadDailyData();
+            const goalSelect = document.getElementById('daily-goal-select');
+            if (goalSelect) goalSelect.value = String(data.goalMin || 180);
+
+            const totalMin = data.logs.reduce((acc, x) => acc + (x.minutes || 0), 0);
+            const pct = Math.min(100, Math.round((totalMin / (data.goalMin || 180)) * 100));
+
+            const h = Math.floor(totalMin / 60);
+            const m = totalMin % 60;
+            document.getElementById('daily-total-time').textContent = h > 0 ? `${h} sa ${m} dk` : `${m} dk`;
+            document.getElementById('daily-session-count').textContent = String(data.logs.length);
+            document.getElementById('daily-goal-pct').textContent = `%${pct}`;
+            document.getElementById('daily-goal-bar').style.width = `${pct}%`;
+
+            const wrap = document.getElementById('daily-logs-wrap');
+            const list = document.getElementById('daily-logs-list');
+            if (data.logs.length === 0) {
+                wrap.classList.add('hidden');
+            } else {
+                wrap.classList.remove('hidden');
+                list.innerHTML = data.logs.slice(0, 6).map(item => `
+                    <div class="flex items-center justify-between px-3 py-1.5 rounded-xl bg-slate-50 dark:bg-slate-800/60">
+                        <span class="font-semibold text-slate-700 dark:text-slate-200 truncate">${item.title}</span>
+                        <span class="text-slate-500 dark:text-slate-400 shrink-0 ml-2">${item.time} • <b class="text-emerald-700 dark:text-emerald-400">${item.minutes} dk</b></span>
+                    </div>
+                `).join('');
+            }
+        }
+
+        window.addEventListener('beforeunload', (e) => {
+            if (isRunning) {
+                e.preventDefault();
+                e.returnValue = '';
+            }
+        });
+
+        // Başlat
+        initTheme();
+        initAnalogTicks();
+        updateExamCountdowns();
+        setInterval(updateExamCountdowns, 60000);
+        updateDropdownHighlights();
+        populateLapLessonSelect();
+        renderTimerUI();
+        renderDailySummary();
+    </script>
+</body>
+
+</html>
