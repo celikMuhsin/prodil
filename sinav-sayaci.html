@@ -154,16 +154,8 @@
                     <a href="index.html#contact" class="text-gray-600 dark:text-slate-300 hover:text-primary-900 dark:hover:text-white font-medium transition-colors">İletişim</a>
                 </nav>
 
-                <!-- Right Utility Controls (Tam Ekran + Gece Modu yan yana) -->
-                <div class="flex items-center gap-1.5 sm:gap-2">
-                    <button type="button" id="fullscreen-btn" onclick="toggleFocusFullscreen()" title="Tam Ekran Odak Modu"
-                        class="w-9 h-9 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 flex items-center justify-center transition-colors cursor-pointer">
-                        <i id="fullscreen-icon" class="fa-solid fa-expand text-sm"></i>
-                    </button>
-                    <button type="button" id="theme-toggle-btn" onclick="toggleDarkMode()" title="Gece / Gündüz Modu"
-                        class="w-9 h-9 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-amber-300 hover:bg-slate-200 dark:hover:bg-slate-700 flex items-center justify-center transition-colors cursor-pointer">
-                        <i id="theme-toggle-icon" class="fa-solid fa-moon text-sm"></i>
-                    </button>
+                <!-- Right Utility Controls -->
+                <div class="flex items-center gap-2">
                     <a href="index.html" class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-primary-900 hover:bg-primary-800 text-white text-xs font-bold transition-colors shadow-sm">
                         <i class="fa-solid fa-house text-[11px]"></i>
                         <span>Anasayfa</span>
@@ -190,15 +182,99 @@
     <main class="flex-1 pt-24 pb-10 px-3.5 sm:px-6">
         <div class="max-w-3xl mx-auto w-full space-y-4">
 
-            <!-- 1) Kompakt YKS & LGS Geri Sayım Şeridi -->
-            <section id="countdown-strip" class="flex flex-wrap items-center justify-center gap-2">
-                <div class="bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 rounded-full px-3 py-1 flex items-center gap-1.5 shadow-2xs text-[11px] whitespace-nowrap">
-                    <span class="font-extrabold text-primary-900 dark:text-blue-400">YKS:</span>
-                    <span id="cd-yks" class="font-semibold text-slate-600 dark:text-slate-300 timer-digits">...</span>
+            <!-- 1) Üst Şerit: Sol YKS & LGS Geri Sayım | Sağ Tam Ekran, Odak Sesi, Gece Modu, Ayarlar -->
+            <section id="countdown-strip" class="flex items-center justify-between gap-1.5 sm:gap-2">
+                <div class="flex items-center gap-1 sm:gap-2 min-w-0">
+                    <div class="bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 rounded-full px-2 sm:px-3 py-1 flex items-center gap-1 sm:gap-1.5 shadow-2xs text-[10.5px] sm:text-[11px] whitespace-nowrap">
+                        <span class="font-extrabold text-primary-900 dark:text-blue-400">YKS:</span>
+                        <span id="cd-yks-short" class="sm:hidden font-semibold text-slate-600 dark:text-slate-300 timer-digits">...</span>
+                        <span id="cd-yks-full" class="hidden sm:inline font-semibold text-slate-600 dark:text-slate-300 timer-digits">...</span>
+                    </div>
+                    <div class="bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 rounded-full px-2 sm:px-3 py-1 flex items-center gap-1 sm:gap-1.5 shadow-2xs text-[10.5px] sm:text-[11px] whitespace-nowrap">
+                        <span class="font-extrabold text-amber-600 dark:text-amber-400">LGS:</span>
+                        <span id="cd-lgs-short" class="sm:hidden font-semibold text-slate-600 dark:text-slate-300 timer-digits">...</span>
+                        <span id="cd-lgs-full" class="hidden sm:inline font-semibold text-slate-600 dark:text-slate-300 timer-digits">...</span>
+                    </div>
                 </div>
-                <div class="bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 rounded-full px-3 py-1 flex items-center gap-1.5 shadow-2xs text-[11px] whitespace-nowrap">
-                    <span class="font-extrabold text-amber-600 dark:text-amber-400">LGS:</span>
-                    <span id="cd-lgs" class="font-semibold text-slate-600 dark:text-slate-300 timer-digits">...</span>
+
+                <!-- Sağ Araç İkonları (Tam Ekran + Odak Sesi + Gece Modu + Ayarlar) -->
+                <div class="flex items-center gap-1 sm:gap-1.5 shrink-0">
+                    <button type="button" id="fullscreen-btn" onclick="toggleFocusFullscreen()" title="Tam Ekran Odak Modu"
+                        class="w-7 h-7 sm:w-8 sm:h-8 rounded-lg sm:rounded-xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 flex items-center justify-center transition-colors cursor-pointer shadow-2xs">
+                        <i id="fullscreen-icon" class="fa-solid fa-expand text-[11px] sm:text-xs"></i>
+                    </button>
+
+                    <!-- Odak Sesi Açılır Menüsü -->
+                    <div class="relative dropdown-group" id="dd-ambient-wrap">
+                        <button type="button" id="ambient-toggle-btn" onclick="toggleAmbientMenu(event)" title="Odaklanma & Ortam Sesi"
+                            class="w-7 h-7 sm:w-8 sm:h-8 rounded-lg sm:rounded-xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 flex items-center justify-center transition-colors cursor-pointer shadow-2xs">
+                            <i id="ambient-icon" class="fa-solid fa-headphones text-[11px] sm:text-xs"></i>
+                        </button>
+                        <div id="dd-ambient-menu" class="mode-dd-menu hidden absolute right-0 top-full mt-2 w-60 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-2xl shadow-2xl p-3 space-y-2 z-50 text-xs text-slate-700 dark:text-slate-200" onclick="event.stopPropagation()">
+                            <div class="flex items-center justify-between px-1">
+                                <span class="text-[10px] font-extrabold uppercase tracking-wider text-slate-400 dark:text-slate-500">Odak Sesi</span>
+                                <span id="ambient-active-label" class="text-[10px] font-bold text-slate-400">Kapalı</span>
+                            </div>
+                            <div class="space-y-1">
+                                <button type="button" onclick="setAmbientSound('off')" data-amb="off" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-xl font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center gap-2 cursor-pointer">
+                                    <i class="fa-solid fa-volume-xmark w-4 text-center text-slate-400"></i><span>Kapalı</span>
+                                </button>
+                                <button type="button" onclick="setAmbientSound('rain')" data-amb="rain" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-xl font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center gap-2 cursor-pointer">
+                                    <i class="fa-solid fa-cloud-rain w-4 text-center text-sky-500"></i><span>Hafif Yağmur</span>
+                                </button>
+                                <button type="button" onclick="setAmbientSound('ocean')" data-amb="ocean" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-xl font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center gap-2 cursor-pointer">
+                                    <i class="fa-solid fa-water w-4 text-center text-cyan-500"></i><span>Okyanus Dalgaları</span>
+                                </button>
+                                <button type="button" onclick="setAmbientSound('fire')" data-amb="fire" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-xl font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center gap-2 cursor-pointer">
+                                    <i class="fa-solid fa-fire-flame-curved w-4 text-center text-orange-500"></i><span>Şömine Çıtırtısı</span>
+                                </button>
+                                <button type="button" onclick="setAmbientSound('brown')" data-amb="brown" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-xl font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center gap-2 cursor-pointer">
+                                    <i class="fa-solid fa-wave-square w-4 text-center text-indigo-500"></i><span>Derin Odak (Brown)</span>
+                                </button>
+                                <button type="button" onclick="setAmbientSound('library')" data-amb="library" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-xl font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center gap-2 cursor-pointer">
+                                    <i class="fa-solid fa-wind w-4 text-center text-teal-500"></i><span>Sakin Kütüphane</span>
+                                </button>
+                                <button type="button" onclick="setAmbientSound('ambient')" data-amb="ambient" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-xl font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center gap-2 cursor-pointer">
+                                    <i class="fa-solid fa-music w-4 text-center text-purple-500"></i><span>Yumuşak Ambiyans</span>
+                                </button>
+                            </div>
+                            <div class="pt-2 border-t border-slate-100 dark:border-slate-800 flex items-center gap-2 px-1">
+                                <i class="fa-solid fa-volume-low text-slate-400 text-[11px]"></i>
+                                <input id="ambient-vol" type="range" min="0" max="100" value="35" oninput="setAmbientVolume(this.value)" class="flex-1 h-1.5 accent-primary-900 cursor-pointer">
+                                <i class="fa-solid fa-volume-high text-slate-400 text-[11px]"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button type="button" id="theme-toggle-btn" onclick="toggleDarkMode()" title="Gece / Gündüz Modu"
+                        class="w-7 h-7 sm:w-8 sm:h-8 rounded-lg sm:rounded-xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 text-slate-600 dark:text-amber-300 hover:bg-slate-100 dark:hover:bg-slate-800 flex items-center justify-center transition-colors cursor-pointer shadow-2xs">
+                        <i id="theme-toggle-icon" class="fa-solid fa-moon text-[11px] sm:text-xs"></i>
+                    </button>
+                    <div class="relative dropdown-group" id="dd-settings-wrap">
+                        <button type="button" id="settings-toggle-btn" onclick="toggleSettingsMenu(event)" title="Sayaç Ayarları"
+                            class="w-7 h-7 sm:w-8 sm:h-8 rounded-lg sm:rounded-xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 flex items-center justify-center transition-colors cursor-pointer shadow-2xs">
+                            <i class="fa-solid fa-gear text-[11px] sm:text-xs"></i>
+                        </button>
+                        <div id="dd-settings-menu" class="mode-dd-menu hidden absolute right-0 top-full mt-2 w-72 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-2xl shadow-2xl p-3 space-y-2 z-50 text-xs text-slate-700 dark:text-slate-200" onclick="event.stopPropagation()">
+                            <div class="text-[10px] font-extrabold uppercase tracking-wider text-slate-400 dark:text-slate-500 px-1">Sayaç Ayarları</div>
+                            <label class="flex items-center gap-2.5 px-1.5 py-1 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer select-none font-medium whitespace-nowrap">
+                                <input type="checkbox" id="opt-sound" checked class="w-4 h-4 rounded accent-primary-900 cursor-pointer shrink-0">
+                                <span>Sesli Uyarılar (30/15/5 dk)</span>
+                            </label>
+                            <label id="opt-strict-wrap" class="flex items-center gap-2.5 px-1.5 py-1 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer select-none font-medium whitespace-nowrap">
+                                <input type="checkbox" id="opt-strict" class="w-4 h-4 rounded accent-accent-500 cursor-pointer shrink-0">
+                                <span>Katı ÖSYM Modu (Duraklatma Kapalı)</span>
+                            </label>
+                            <label class="flex items-center gap-2.5 px-1.5 py-1 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer select-none font-medium whitespace-nowrap">
+                                <input type="checkbox" id="opt-analog" onchange="toggleAnalogClock(this.checked)" class="w-4 h-4 rounded accent-primary-900 cursor-pointer shrink-0">
+                                <span>Analog Saat</span>
+                            </label>
+                            <label class="flex items-center gap-2.5 px-1.5 py-1 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer select-none font-medium whitespace-nowrap">
+                                <input type="checkbox" id="opt-wakelock" onchange="toggleWakeLock(this.checked)" class="w-4 h-4 rounded accent-primary-900 cursor-pointer shrink-0">
+                                <span>Ekranı Sürekli Açık Tut</span>
+                            </label>
+                        </div>
+                    </div>
                 </div>
             </section>
 
@@ -296,25 +372,25 @@
                 </div>
 
                 <!-- Kart İçeriği -->
-                <div class="p-5 sm:p-8 space-y-5">
+                <div class="px-4 sm:px-8 pt-3.5 sm:pt-5 pb-5 sm:pb-7">
 
                     <!-- ÖZEL GİRİŞ SATIRLARI (Sadece ilgili modda Özel seçilince açılır) -->
-                    <div id="exam-custom-row" class="hidden flex items-center justify-center gap-2">
+                    <div id="exam-custom-row" class="hidden flex items-center justify-center gap-2 mb-3">
                         <label class="text-xs font-semibold text-slate-500 dark:text-slate-400">Özel Süre (dk):</label>
                         <input id="exam-custom-min" type="number" min="1" max="300" value="40" onchange="applyCustomExamMinutes()"
                             class="w-20 px-2.5 py-1 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-center text-sm font-bold focus:outline-none focus:ring-2 focus:ring-primary-900">
                         <button type="button" onclick="applyCustomExamMinutes()" class="px-3 py-1 rounded-xl bg-primary-900 text-white text-xs font-bold cursor-pointer">Ayarla</button>
                     </div>
 
-                    <div id="pomo-custom-row" class="hidden flex flex-wrap items-center justify-center gap-2">
-                        <label class="text-xs font-semibold text-slate-500 dark:text-slate-400">Ders (dk):</label>
-                        <input id="pomo-work-in" type="number" min="5" max="120" value="40" class="w-16 px-2 py-1 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-center text-sm font-bold">
-                        <label class="text-xs font-semibold text-slate-500 dark:text-slate-400">Teneffüs (dk):</label>
-                        <input id="pomo-break-in" type="number" min="1" max="45" value="10" class="w-16 px-2 py-1 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-center text-sm font-bold">
-                        <button type="button" onclick="applyCustomPomo()" class="px-3 py-1 rounded-xl bg-primary-900 text-white text-xs font-bold cursor-pointer">Ayarla</button>
+                    <div id="pomo-custom-row" class="hidden flex items-center justify-center gap-1.5 sm:gap-2 flex-nowrap mb-3">
+                        <label class="text-[11px] sm:text-xs font-semibold text-slate-500 dark:text-slate-400 whitespace-nowrap">Ders:</label>
+                        <input id="pomo-work-in" type="number" min="5" max="120" value="40" class="w-12 sm:w-16 px-1.5 sm:px-2 py-1 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-center text-xs sm:text-sm font-bold">
+                        <label class="text-[11px] sm:text-xs font-semibold text-slate-500 dark:text-slate-400 whitespace-nowrap">Mola:</label>
+                        <input id="pomo-break-in" type="number" min="1" max="45" value="10" class="w-12 sm:w-16 px-1.5 sm:px-2 py-1 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-center text-xs sm:text-sm font-bold">
+                        <button type="button" onclick="applyCustomPomo()" class="px-2.5 sm:px-3 py-1 rounded-xl bg-primary-900 text-white text-xs font-bold cursor-pointer whitespace-nowrap shrink-0">Ayarla</button>
                     </div>
 
-                    <div id="sw-custom-row" class="hidden flex items-center justify-center gap-2">
+                    <div id="sw-custom-row" class="hidden flex items-center justify-center gap-2 mb-3">
                         <label class="text-xs font-semibold text-slate-500 dark:text-slate-400">Çözülecek Soru:</label>
                         <input id="sw-custom-in" type="number" min="1" max="200" value="40" onchange="applyCustomStopwatchQ()"
                             class="w-20 px-2.5 py-1 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-center text-sm font-bold focus:outline-none focus:ring-2 focus:ring-primary-900">
@@ -322,7 +398,7 @@
                     </div>
 
                     <!-- SAYAÇ EKRANI (DİJİTAL veya ANALOG SAAT) -->
-                    <div class="text-center py-2 sm:py-4 space-y-3">
+                    <div class="text-center py-1 sm:py-2 space-y-2.5">
                         <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-xs font-bold text-slate-600 dark:text-slate-300">
                             <span id="status-dot" class="w-2 h-2 rounded-full bg-slate-400"></span>
                             <span id="status-badge">TYT Deneme Sınavı • Hazır</span>
@@ -374,64 +450,39 @@
                         </div>
                     </div>
 
-                    <!-- ANA AKSİYON BUTONLARI -->
-                    <div class="flex flex-wrap items-center justify-center gap-2.5">
+                    <!-- ANA AKSİYON BUTONLARI (Mobilde de tek satırda yan yana) -->
+                    <div class="flex items-center justify-center flex-nowrap gap-1.5 sm:gap-2.5 mt-4">
                         <button type="button" id="btn-start-pause" onclick="toggleStartPause()"
-                            class="min-w-[140px] px-6 py-3 rounded-2xl bg-primary-900 hover:bg-primary-800 text-white font-extrabold text-sm shadow-md hover:shadow-lg transition-all cursor-pointer flex items-center justify-center gap-2 active:scale-95">
-                            <i id="start-pause-icon" class="fa-solid fa-play"></i>
+                            class="px-3.5 sm:px-6 py-2.5 sm:py-3 rounded-xl sm:rounded-2xl bg-primary-900 hover:bg-primary-800 text-white font-extrabold text-xs sm:text-sm shadow-md hover:shadow-lg transition-all cursor-pointer flex items-center justify-center gap-1.5 sm:gap-2 whitespace-nowrap active:scale-95">
+                            <i id="start-pause-icon" class="fa-solid fa-play text-[11px] sm:text-xs"></i>
                             <span id="start-pause-text">Başlat</span>
                         </button>
 
                         <!-- Deneme Modunda: Bitirdiğin Ders Açılır Listesi -->
-                        <div id="lap-select-wrapper" class="relative inline-flex items-center">
+                        <div id="lap-select-wrapper" class="relative inline-flex items-center shrink-0">
                             <select id="lap-lesson-select" onchange="onLapLessonSelected(this)" aria-label="Bitirdiğin Dersi Seç"
-                                class="appearance-none pl-4 pr-9 py-3 rounded-2xl bg-amber-50 dark:bg-amber-950/50 hover:bg-amber-100 dark:hover:bg-amber-900/60 text-amber-900 dark:text-amber-300 border border-amber-200 dark:border-amber-800 font-bold text-sm transition-all cursor-pointer focus:outline-none">
+                                class="appearance-none pl-2.5 sm:pl-4 pr-7 sm:pr-9 py-2.5 sm:py-3 rounded-xl sm:rounded-2xl bg-amber-50 dark:bg-amber-950/50 hover:bg-amber-100 dark:hover:bg-amber-900/60 text-amber-900 dark:text-amber-300 border border-amber-200 dark:border-amber-800 font-bold text-xs sm:text-sm transition-all cursor-pointer focus:outline-none whitespace-nowrap">
                                 <option value="">Bitirdiğin Ders</option>
                             </select>
-                            <i class="fa-solid fa-chevron-down text-[11px] text-amber-700 dark:text-amber-300 pointer-events-none absolute right-3.5"></i>
+                            <i class="fa-solid fa-chevron-down text-[10px] sm:text-[11px] text-amber-700 dark:text-amber-300 pointer-events-none absolute right-2.5 sm:right-3.5"></i>
                         </div>
 
                         <!-- Hız Ölçer Modunda: Tur Kaydet Butonu -->
                         <button type="button" id="btn-sw-lap" onclick="recordStopwatchLap()"
-                            class="hidden px-5 py-3 rounded-2xl bg-amber-50 dark:bg-amber-950/50 hover:bg-amber-100 dark:hover:bg-amber-900/60 text-amber-800 dark:text-amber-300 border border-amber-200 dark:border-amber-800 font-bold text-sm transition-all cursor-pointer flex items-center justify-center gap-2 active:scale-95">
-                            <i class="fa-solid fa-flag-checkered text-xs"></i>
+                            class="hidden px-3 sm:px-5 py-2.5 sm:py-3 rounded-xl sm:rounded-2xl bg-amber-50 dark:bg-amber-950/50 hover:bg-amber-100 dark:hover:bg-amber-900/60 text-amber-800 dark:text-amber-300 border border-amber-200 dark:border-amber-800 font-bold text-xs sm:text-sm transition-all cursor-pointer flex items-center justify-center gap-1.5 whitespace-nowrap active:scale-95">
+                            <i class="fa-solid fa-flag-checkered text-[11px] sm:text-xs"></i>
                             <span>Tur Kaydet</span>
                         </button>
 
                         <button type="button" onclick="resetTimer()"
-                            class="px-4 py-3 rounded-2xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 font-bold text-sm transition-all cursor-pointer flex items-center justify-center gap-1.5">
-                            <i class="fa-solid fa-rotate-left text-xs"></i>
+                            class="px-3 sm:px-4 py-2.5 sm:py-3 rounded-xl sm:rounded-2xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 font-bold text-xs sm:text-sm transition-all cursor-pointer flex items-center justify-center gap-1 sm:gap-1.5 whitespace-nowrap">
+                            <i class="fa-solid fa-rotate-left text-[11px] sm:text-xs"></i>
                             <span>Sıfırla</span>
                         </button>
                     </div>
 
-                    <!-- ALT AYAR SATIRI (Sol: Sesli Uyarı & Katı ÖSYM | Sağ / Mobilde Altta: Analog Saat & Ekranı Açık Tut) -->
-                    <div id="exam-options-row" class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2.5 pt-3 border-t border-slate-100 dark:border-slate-800 text-xs text-slate-600 dark:text-slate-400">
-                        <div class="flex flex-wrap items-center gap-x-5 gap-y-2">
-                            <label class="inline-flex items-center gap-2 cursor-pointer select-none font-medium">
-                                <input type="checkbox" id="opt-sound" checked class="w-4 h-4 rounded accent-primary-900 cursor-pointer">
-                                <span>Sesli Uyarılar (30/15/5 dk)</span>
-                            </label>
-                            <label id="opt-strict-wrap" class="inline-flex items-center gap-2 cursor-pointer select-none font-medium">
-                                <input type="checkbox" id="opt-strict" class="w-4 h-4 rounded accent-accent-500 cursor-pointer">
-                                <span>Katı ÖSYM Modu (Duraklatma Kapalı)</span>
-                            </label>
-                        </div>
-
-                        <div class="flex flex-wrap items-center gap-x-5 gap-y-2 sm:justify-end">
-                            <label class="inline-flex items-center gap-2 cursor-pointer select-none font-medium whitespace-nowrap">
-                                <input type="checkbox" id="opt-analog" onchange="toggleAnalogClock(this.checked)" class="w-4 h-4 rounded accent-primary-900 cursor-pointer">
-                                <span>Analog Saat</span>
-                            </label>
-                            <label class="inline-flex items-center gap-2 cursor-pointer select-none font-medium whitespace-nowrap" title="Telefon ekranının kapanmasını engelle">
-                                <input type="checkbox" id="opt-wakelock" onchange="toggleWakeLock(this.checked)" class="w-4 h-4 rounded accent-primary-900 cursor-pointer">
-                                <span>Ekran Sürekli Açık</span>
-                            </label>
-                        </div>
-                    </div>
-
                     <!-- DERS GEÇİŞ / TUR KAYITLARI (Sadece kayıt olunca belirir) -->
-                    <div id="laps-section" class="hidden pt-3 border-t border-slate-100 dark:border-slate-800 space-y-2">
+                    <div id="laps-section" class="hidden mt-4 pt-3 border-t border-slate-100 dark:border-slate-800 space-y-2">
                         <div class="flex items-center justify-between">
                             <h3 class="text-xs font-extrabold uppercase tracking-wider text-slate-500 dark:text-slate-400">Ders / Bölüm Süre Kayıtları</h3>
                             <span id="laps-count-badge" class="text-[11px] font-bold text-primary-900 dark:text-blue-400"></span>
@@ -468,17 +519,17 @@
                 </div>
 
                 <div class="grid grid-cols-3 gap-2.5 text-center">
-                    <div class="bg-slate-50 dark:bg-slate-800/70 rounded-2xl p-3">
-                        <div class="text-[10px] font-bold uppercase text-slate-500 dark:text-slate-400">Bugün Toplam</div>
-                        <div id="daily-total-time" class="text-base sm:text-lg font-black text-primary-900 dark:text-blue-400 mt-0.5 timer-digits">0 dk</div>
+                    <div class="bg-slate-50 dark:bg-slate-800/70 rounded-2xl p-3 flex flex-col justify-between min-h-[72px]">
+                        <div class="text-[10px] font-bold uppercase text-slate-500 dark:text-slate-400 leading-tight">Bugün Toplam</div>
+                        <div id="daily-total-time" class="text-base sm:text-lg font-black text-primary-900 dark:text-blue-400 mt-1 timer-digits">0 dk</div>
                     </div>
-                    <div class="bg-slate-50 dark:bg-slate-800/70 rounded-2xl p-3">
-                        <div class="text-[10px] font-bold uppercase text-slate-500 dark:text-slate-400">Oturum</div>
-                        <div id="daily-session-count" class="text-base sm:text-lg font-black text-emerald-700 dark:text-emerald-400 mt-0.5">0</div>
+                    <div class="bg-slate-50 dark:bg-slate-800/70 rounded-2xl p-3 flex flex-col justify-between min-h-[72px]">
+                        <div class="text-[10px] font-bold uppercase text-slate-500 dark:text-slate-400 leading-tight">Oturum</div>
+                        <div id="daily-session-count" class="text-base sm:text-lg font-black text-emerald-700 dark:text-emerald-400 mt-1">0</div>
                     </div>
-                    <div class="bg-slate-50 dark:bg-slate-800/70 rounded-2xl p-3">
-                        <div class="text-[10px] font-bold uppercase text-slate-500 dark:text-slate-400">Hedef Oranı</div>
-                        <div id="daily-goal-pct" class="text-base sm:text-lg font-black text-amber-600 dark:text-amber-400 mt-0.5">%0</div>
+                    <div class="bg-slate-50 dark:bg-slate-800/70 rounded-2xl p-3 flex flex-col justify-between min-h-[72px]">
+                        <div class="text-[10px] font-bold uppercase text-slate-500 dark:text-slate-400 leading-tight">Hedef Oranı</div>
+                        <div id="daily-goal-pct" class="text-base sm:text-lg font-black text-amber-600 dark:text-amber-400 mt-1">%0</div>
                     </div>
                 </div>
 
@@ -713,18 +764,27 @@
                 if (now > d) d = new Date(y + 1, monthIdx, day, hour, min, 0);
                 return d;
             };
-            const fmtFull = (target) => {
+            const fmtParts = (target) => {
                 const diff = target.getTime() - now.getTime();
-                if (diff <= 0) return 'Başladı';
+                if (diff <= 0) return { short: 'Başladı', full: 'Başladı' };
                 const days = Math.floor(diff / 86400000);
                 const hrs = Math.floor((diff % 86400000) / 3600000);
                 const mins = Math.floor((diff % 3600000) / 60000);
-                return `${days} gün ${hrs} sa ${mins} dk`;
+                return {
+                    short: `${days}g ${hrs}s`,
+                    full: `${days} gün ${hrs} sa ${mins} dk`
+                };
             };
-            const yksEl = document.getElementById('cd-yks');
-            const lgsEl = document.getElementById('cd-lgs');
-            if (yksEl) yksEl.textContent = fmtFull(getNextDate(5, 19, 10, 15));
-            if (lgsEl) lgsEl.textContent = fmtFull(getNextDate(5, 13, 9, 30));
+            const yks = fmtParts(getNextDate(5, 19, 10, 15));
+            const lgs = fmtParts(getNextDate(5, 13, 9, 30));
+            const yksS = document.getElementById('cd-yks-short');
+            const yksF = document.getElementById('cd-yks-full');
+            const lgsS = document.getElementById('cd-lgs-short');
+            const lgsF = document.getElementById('cd-lgs-full');
+            if (yksS) yksS.textContent = yks.short;
+            if (yksF) yksF.textContent = yks.full;
+            if (lgsS) lgsS.textContent = lgs.short;
+            if (lgsF) lgsF.textContent = lgs.full;
         }
 
         // ==========================================
@@ -783,7 +843,255 @@
         }
 
         function closeAllDropdowns() {
+            const ambWasOpen = isAmbientMenuOpen();
             document.querySelectorAll('.mode-dd-menu').forEach(el => el.classList.add('hidden'));
+            // Müzik açılır listesi kapandığında sayaç çalışmıyorsa önizleme sesini sustur
+            if (ambWasOpen && !isRunning) {
+                stopAmbientNodes();
+            }
+        }
+
+        function toggleAmbientMenu(e) {
+            e.stopPropagation();
+            const menu = document.getElementById('dd-ambient-menu');
+            const wasOpen = menu && !menu.classList.contains('hidden');
+            closeAllDropdowns();
+            if (!wasOpen && menu) menu.classList.remove('hidden');
+        }
+
+        // ==========================================
+        // 1.5) YERLEŞİK ODAK SESLERİ (Web Audio API)
+        // ==========================================
+        let ambCtx = null;
+        let ambMasterGain = null;
+        let ambActiveType = 'off';
+        let ambNodes = [];
+        let ambChordTimer = null;
+        let ambVolume = 0.35;
+
+        function stopAmbientNodes() {
+            if (ambChordTimer) {
+                clearInterval(ambChordTimer);
+                ambChordTimer = null;
+            }
+            ambNodes.forEach(n => {
+                try { if (n.stop) n.stop(); } catch (e) {}
+                try { if (n.disconnect) n.disconnect(); } catch (e) {}
+            });
+            ambNodes = [];
+        }
+
+        function createNoiseBuffer(ctx, type) {
+            const bufferSize = ctx.sampleRate * 3;
+            const buffer = ctx.createBuffer(1, bufferSize, ctx.sampleRate);
+            const data = buffer.getChannelData(0);
+            let lastOut = 0;
+            let b0 = 0, b1 = 0, b2 = 0;
+            for (let i = 0; i < bufferSize; i++) {
+                const white = Math.random() * 2 - 1;
+                if (type === 'brown') {
+                    data[i] = (lastOut + 0.02 * white) / 1.02;
+                    lastOut = data[i];
+                    data[i] *= 3.2;
+                } else {
+                    // Pink-ish noise (yağmur / kütüphane)
+                    b0 = 0.997 * b0 + white * 0.029;
+                    b1 = 0.985 * b1 + white * 0.032;
+                    b2 = 0.950 * b2 + white * 0.048;
+                    data[i] = (b0 + b1 + b2 + white * 0.015) * 1.4;
+                }
+            }
+            return buffer;
+        }
+
+        function isAmbientMenuOpen() {
+            const menu = document.getElementById('dd-ambient-menu');
+            return Boolean(menu && !menu.classList.contains('hidden'));
+        }
+
+        function setAmbientSound(type) {
+            stopAmbientNodes();
+            ambActiveType = type;
+
+            const labels = {
+                off: 'Kapalı',
+                rain: 'Yağmur',
+                ocean: 'Okyanus',
+                fire: 'Şömine',
+                brown: 'Derin Odak',
+                library: 'Kütüphane',
+                ambient: 'Ambiyans'
+            };
+            const activeLbl = document.getElementById('ambient-active-label');
+            if (activeLbl) activeLbl.textContent = labels[type] || 'Kapalı';
+
+            const btn = document.getElementById('ambient-toggle-btn');
+            if (btn) {
+                if (type === 'off') {
+                    btn.className = 'w-7 h-7 sm:w-8 sm:h-8 rounded-lg sm:rounded-xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 flex items-center justify-center transition-colors cursor-pointer shadow-2xs';
+                } else {
+                    btn.className = 'w-7 h-7 sm:w-8 sm:h-8 rounded-lg sm:rounded-xl bg-emerald-50 dark:bg-emerald-950/70 border border-emerald-400 dark:border-emerald-700 text-emerald-700 dark:text-emerald-300 flex items-center justify-center transition-colors cursor-pointer shadow-2xs';
+                }
+            }
+
+            document.querySelectorAll('.amb-dd-item').forEach(el => {
+                const active = el.dataset.amb === type;
+                el.classList.toggle('bg-blue-50', active);
+                el.classList.toggle('dark:bg-blue-950/60', active);
+                el.classList.toggle('text-primary-900', active);
+                el.classList.toggle('dark:text-blue-300', active);
+            });
+
+            if (type === 'off') return;
+
+            // Menü açıkken önizleme olarak hemen çal; menü kapanınca sayaç çalışmıyorsa susar
+            startAmbientPlayback();
+        }
+
+        function startAmbientPlayback() {
+            stopAmbientNodes();
+            const type = ambActiveType;
+            if (!type || type === 'off') return;
+
+            try {
+                const AudioCtx = window.AudioContext || window.webkitAudioContext;
+                if (!ambCtx) ambCtx = new AudioCtx();
+                if (ambCtx.state === 'suspended') ambCtx.resume();
+
+                ambMasterGain = ambCtx.createGain();
+                ambMasterGain.gain.value = ambVolume * 0.45;
+                ambMasterGain.connect(ambCtx.destination);
+                ambNodes.push(ambMasterGain);
+
+                if (type === 'rain' || type === 'brown' || type === 'library') {
+                    const src = ambCtx.createBufferSource();
+                    src.buffer = createNoiseBuffer(ambCtx, type === 'brown' ? 'brown' : 'pink');
+                    src.loop = true;
+
+                    const filter = ambCtx.createBiquadFilter();
+                    if (type === 'rain') {
+                        filter.type = 'bandpass';
+                        filter.frequency.value = 1100;
+                        filter.Q.value = 0.55;
+                    } else if (type === 'brown') {
+                        filter.type = 'lowpass';
+                        filter.frequency.value = 340;
+                    } else {
+                        filter.type = 'lowpass';
+                        filter.frequency.value = 620;
+                    }
+
+                    src.connect(filter);
+                    filter.connect(ambMasterGain);
+                    src.start();
+                    ambNodes.push(src, filter);
+                } else if (type === 'ocean') {
+                    // Yavaş dalgalanan okyanus sesi (LFO modülasyonlu)
+                    const src = ambCtx.createBufferSource();
+                    src.buffer = createNoiseBuffer(ambCtx, 'pink');
+                    src.loop = true;
+
+                    const filter = ambCtx.createBiquadFilter();
+                    filter.type = 'lowpass';
+                    filter.frequency.value = 500;
+
+                    const waveGain = ambCtx.createGain();
+                    waveGain.gain.value = 0.65;
+
+                    const lfo = ambCtx.createOscillator();
+                    const lfoGain = ambCtx.createGain();
+                    lfo.type = 'sine';
+                    lfo.frequency.value = 0.14; // ~7 saniyelik dalga ritmi
+                    lfoGain.gain.value = 0.35;
+                    lfo.connect(lfoGain);
+                    lfoGain.connect(waveGain.gain);
+                    lfo.start();
+
+                    src.connect(filter);
+                    filter.connect(waveGain);
+                    waveGain.connect(ambMasterGain);
+                    src.start();
+                    ambNodes.push(src, filter, waveGain, lfo, lfoGain);
+                } else if (type === 'fire') {
+                    // Sıcak şömine uğultusu + hafif rastgele çıtırtı
+                    const src = ambCtx.createBufferSource();
+                    src.buffer = createNoiseBuffer(ambCtx, 'brown');
+                    src.loop = true;
+
+                    const lp = ambCtx.createBiquadFilter();
+                    lp.type = 'lowpass';
+                    lp.frequency.value = 260;
+
+                    src.connect(lp);
+                    lp.connect(ambMasterGain);
+                    src.start();
+                    ambNodes.push(src, lp);
+
+                    ambChordTimer = setInterval(() => {
+                        if (!ambCtx || ambActiveType !== 'fire' || (!isRunning && !isAmbientMenuOpen())) return;
+                        if (Math.random() > 0.55) return;
+                        const now = ambCtx.currentTime;
+                        const osc = ambCtx.createOscillator();
+                        const g = ambCtx.createGain();
+                        osc.type = 'triangle';
+                        osc.frequency.value = 900 + Math.random() * 1800;
+                        g.gain.setValueAtTime(0.001, now);
+                        g.gain.linearRampToValueAtTime(0.06 + Math.random() * 0.05, now + 0.005);
+                        g.gain.exponentialRampToValueAtTime(0.0001, now + 0.045);
+                        osc.connect(g);
+                        g.connect(ambMasterGain);
+                        osc.start(now);
+                        osc.stop(now + 0.05);
+                    }, 320);
+                } else if (type === 'ambient') {
+                    // Yumuşak sözsüz ambiyans akorları (C maj7 -> Am7 -> F maj7 -> G6)
+                    const chords = [
+                        [261.63, 329.63, 392.00, 493.88],
+                        [220.00, 261.63, 329.63, 392.00],
+                        [174.61, 220.00, 261.63, 329.63],
+                        [196.00, 246.94, 293.66, 329.63]
+                    ];
+                    let cIdx = 0;
+                    const playPad = () => {
+                        if (!ambCtx || ambActiveType !== 'ambient' || (!isRunning && !isAmbientMenuOpen())) return;
+                        const freqs = chords[cIdx % chords.length];
+                        cIdx++;
+                        const now = ambCtx.currentTime;
+                        freqs.forEach(f => {
+                            const osc = ambCtx.createOscillator();
+                            const g = ambCtx.createGain();
+                            osc.type = 'sine';
+                            osc.frequency.value = f;
+                            g.gain.setValueAtTime(0.0001, now);
+                            g.gain.linearRampToValueAtTime(0.09, now + 1.4);
+                            g.gain.linearRampToValueAtTime(0.0001, now + 5.2);
+                            osc.connect(g);
+                            g.connect(ambMasterGain);
+                            osc.start(now);
+                            osc.stop(now + 5.4);
+                        });
+                    };
+                    playPad();
+                    ambChordTimer = setInterval(playPad, 4800);
+                }
+            } catch (e) {
+                showToast('Ses başlatılamadı.');
+            }
+        }
+
+        function setAmbientVolume(val) {
+            ambVolume = Math.max(0, Math.min(1, (parseInt(val, 10) || 0) / 100));
+            if (ambMasterGain && ambCtx) {
+                ambMasterGain.gain.setTargetAtTime(ambVolume * 0.45, ambCtx.currentTime, 0.08);
+            }
+        }
+
+        function toggleSettingsMenu(e) {
+            e.stopPropagation();
+            const menu = document.getElementById('dd-settings-menu');
+            const wasOpen = menu && !menu.classList.contains('hidden');
+            closeAllDropdowns();
+            if (!wasOpen && menu) menu.classList.remove('hidden');
         }
 
         function toggleModeDropdown(mode, e) {
@@ -978,6 +1286,7 @@
                 timerInterval = null;
             }
             lastTickMs = null;
+            stopAmbientNodes();
         }
 
         function resetTimer() {
@@ -1026,6 +1335,7 @@
             isRunning = true;
             lastTickMs = Date.now();
             timerInterval = setInterval(onTimerTick, 250);
+            startAmbientPlayback();
             renderTimerUI();
         }
 
@@ -1164,9 +1474,9 @@
                 statusText = `${EXAM_PRESETS[activeExamKey].label} • ${isRunning ? 'Sınav Devam Ediyor' : (elapsedSeconds > 0 ? 'Duraklatıldı' : 'Hazır')}`;
             } else if (activeMode === 'pomodoro') {
                 const phaseLabel = pomoPhase === 'work'
-                    ? `${pomoRound}. Ders (${pomoWorkMin} dk)`
-                    : `${pomoRound}. Teneffüs (${pomoBreakMin} dk)`;
-                statusText = `${phaseLabel} • ${isRunning ? 'Aktif' : 'Hazır'}`;
+                    ? `${pomoRound}. Ders (${pomoWorkMin} dk / ${pomoBreakMin} dk Mola)`
+                    : `${pomoRound}. Mola (${pomoBreakMin} dk)`;
+                statusText = `${phaseLabel} • ${isRunning ? 'Aktif' : (elapsedSeconds > 0 ? 'Duraklatıldı' : 'Hazır')}`;
             } else {
                 statusText = `Hız Ölçer (${swQuestionCount} Soru) • ${isRunning ? 'Ölçülüyor' : (elapsedSeconds > 0 ? 'Duraklatıldı' : 'Hazır')}`;
             }
@@ -1180,12 +1490,12 @@
             if (spText && spIcon && spBtn) {
                 if (isRunning) {
                     spText.textContent = 'Duraklat';
-                    spIcon.className = 'fa-solid fa-pause';
-                    spBtn.className = 'min-w-[140px] px-6 py-3 rounded-2xl bg-amber-500 hover:bg-amber-600 text-white font-extrabold text-sm shadow-md hover:shadow-lg transition-all cursor-pointer flex items-center justify-center gap-2 active:scale-95';
+                    spIcon.className = 'fa-solid fa-pause text-[11px] sm:text-xs';
+                    spBtn.className = 'px-3.5 sm:px-6 py-2.5 sm:py-3 rounded-xl sm:rounded-2xl bg-amber-500 hover:bg-amber-600 text-white font-extrabold text-xs sm:text-sm shadow-md hover:shadow-lg transition-all cursor-pointer flex items-center justify-center gap-1.5 sm:gap-2 whitespace-nowrap active:scale-95';
                 } else {
                     spText.textContent = elapsedSeconds > 0 ? 'Devam Et' : 'Başlat';
-                    spIcon.className = 'fa-solid fa-play';
-                    spBtn.className = 'min-w-[140px] px-6 py-3 rounded-2xl bg-primary-900 hover:bg-primary-800 text-white font-extrabold text-sm shadow-md hover:shadow-lg transition-all cursor-pointer flex items-center justify-center gap-2 active:scale-95';
+                    spIcon.className = 'fa-solid fa-play text-[11px] sm:text-xs';
+                    spBtn.className = 'px-3.5 sm:px-6 py-2.5 sm:py-3 rounded-xl sm:rounded-2xl bg-primary-900 hover:bg-primary-800 text-white font-extrabold text-xs sm:text-sm shadow-md hover:shadow-lg transition-all cursor-pointer flex items-center justify-center gap-1.5 sm:gap-2 whitespace-nowrap active:scale-95';
                 }
             }
         }
