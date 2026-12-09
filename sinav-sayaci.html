@@ -10,10 +10,10 @@
     <link rel="canonical" href="https://prodil.net/sinav-sayaci.html">
     <link rel="icon" type="image/png" href="assets/img/png_arsiv/favicon.png">
 
-    <!-- Google Fonts: Inter -->
+    <!-- Google Fonts: Inter & Orbitron (LED) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700;800;900&family=Orbitron:wght@600;700;800&display=swap" rel="stylesheet">
 
     <!-- Font Awesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -49,21 +49,435 @@
             font-variant-numeric: tabular-nums;
             letter-spacing: -0.02em;
         }
-        /* Tam ekran odak modunda sadece ana sayaç kartını göster */
+        /* Tam ekran odak modunda sadece ana sayaç kartını göster ve ekranı kapla */
         body.focus-fullscreen header,
         body.focus-fullscreen #countdown-strip,
         body.focus-fullscreen #daily-summary-section,
         body.focus-fullscreen footer {
             display: none !important;
         }
+        body.focus-fullscreen {
+            background-color: #ffffff;
+        }
+        html.dark body.focus-fullscreen {
+            background-color: #0f172a;
+        }
+        /* Tam ekranda otomatik gizlenen kontroller (çıkış ikonu, butonlar, yazılar) */
+        body.focus-fullscreen #exit-fullscreen-fab,
+        body.focus-fullscreen #main-timer-tabs-bar,
+        body.focus-fullscreen #timer-status-pill,
+        body.focus-fullscreen #finish-time-pill,
+        body.focus-fullscreen #sw-pace-row,
+        body.focus-fullscreen #main-action-buttons,
+        body.focus-fullscreen #exam-custom-row,
+        body.focus-fullscreen #pomo-custom-row,
+        body.focus-fullscreen #sw-custom-row,
+        body.focus-fullscreen #laps-section {
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.25s ease, transform 0.25s ease, background-color 0.2s ease;
+        }
         body.focus-fullscreen #exit-fullscreen-fab {
             display: flex !important;
+            transform: scale(0.9);
+        }
+        body.focus-fullscreen.fs-controls-visible #exit-fullscreen-fab,
+        body.focus-fullscreen.fs-controls-visible #main-timer-tabs-bar,
+        body.focus-fullscreen.fs-controls-visible #timer-status-pill,
+        body.focus-fullscreen.fs-controls-visible #finish-time-pill,
+        body.focus-fullscreen.fs-controls-visible #sw-pace-row,
+        body.focus-fullscreen.fs-controls-visible #main-action-buttons,
+        body.focus-fullscreen.fs-controls-visible #exam-custom-row,
+        body.focus-fullscreen.fs-controls-visible #pomo-custom-row,
+        body.focus-fullscreen.fs-controls-visible #sw-custom-row,
+        body.focus-fullscreen.fs-controls-visible #laps-section {
+            opacity: 1;
+            pointer-events: auto;
+        }
+        body.focus-fullscreen.fs-controls-visible #exit-fullscreen-fab {
+            transform: scale(1);
         }
         body.focus-fullscreen main {
-            padding-top: 1.5rem !important;
+            padding: 0 !important;
             min-height: 100vh;
+            min-height: 100dvh;
             display: flex;
+            align-items: stretch;
+        }
+        body.focus-fullscreen main > div {
+            max-width: none !important;
+            width: 100%;
+            min-height: 100vh;
+            min-height: 100dvh;
+            display: flex;
+            flex-direction: column;
+        }
+        body.focus-fullscreen #main-timer-card {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            border-radius: 0 !important;
+            border: none !important;
+            box-shadow: none !important;
+            min-height: 100vh;
+            min-height: 100dvh;
+            position: relative;
+        }
+        body.focus-fullscreen #main-timer-tabs-bar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 60;
+            border-bottom: none !important;
+            background: transparent;
+            padding-top: 0.85rem;
+            padding-bottom: 0.5rem;
+        }
+        @media (max-width: 900px) {
+            body.focus-fullscreen #main-timer-tabs-bar {
+                padding-right: 3.75rem;
+            }
+        }
+        body.focus-fullscreen #main-timer-tabs {
+            max-width: 48rem;
+            margin-left: auto;
+            margin-right: auto;
+            width: 100%;
+        }
+        body.focus-fullscreen #main-timer-body {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 4.25rem 1.25rem 5rem;
+            min-height: 100vh;
+            min-height: 100dvh;
+        }
+        body.focus-fullscreen #timer-display-area {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
             align-items: center;
+            justify-content: center;
+            gap: clamp(0.75rem, 2.2vh, 1.75rem);
+        }
+        body.focus-fullscreen #main-timer-display {
+            font-size: clamp(3.75rem, min(19.5vw, 44vh), 24rem) !important;
+            line-height: 1 !important;
+        }
+        body.focus-fullscreen #main-timer-display[data-len="short"] {
+            font-size: clamp(4.75rem, min(28.5vw, 52vh), 28rem) !important;
+        }
+        body.focus-fullscreen #analog-clock-wrap svg {
+            width: min(74vw, 66vh) !important;
+            height: min(74vw, 66vh) !important;
+        }
+        body.focus-fullscreen #analog-clock-caption {
+            font-size: clamp(0.95rem, 2.2vw, 1.35rem) !important;
+            margin-top: 0.75rem;
+            opacity: 1 !important;
+        }
+        body.focus-fullscreen #progress-wrapper {
+            width: 100%;
+            max-width: min(80vw, 760px) !important;
+        }
+        body.focus-fullscreen #progress-wrapper > div {
+            height: 0.65rem;
+        }
+        body.focus-fullscreen #main-action-buttons {
+            position: fixed;
+            bottom: 1.25rem;
+            left: 0;
+            right: 0;
+            z-index: 60;
+            margin-top: 0 !important;
+            padding: 0 1rem;
+        }
+
+        /* ==========================================
+           SAAT GÖRÜNÜM STİLLERİ (HALKA, FLIP, LED, ANALOG)
+           ========================================== */
+        /* 1) Apple / Halka (Ring) Modu */
+        .ring-clock-box {
+            position: relative;
+            width: clamp(230px, 64vw, 310px);
+            height: clamp(230px, 64vw, 310px);
+            margin: 0 auto;
+        }
+        body.focus-fullscreen .ring-clock-box {
+            width: min(82vw, 76vh);
+            height: min(82vw, 76vh);
+        }
+        #ring-progress-circle {
+            transition: stroke-dashoffset 0.45s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.35s ease;
+        }
+        #ring-timer-display {
+            font-weight: 300;
+            font-variant-numeric: tabular-nums;
+            letter-spacing: -0.02em;
+            font-size: clamp(2.4rem, 11vw, 3.6rem);
+            line-height: 1;
+        }
+        #ring-timer-display[data-len="short"] {
+            font-size: clamp(3rem, 13vw, 4.4rem);
+        }
+        body.focus-fullscreen #ring-timer-display {
+            font-size: clamp(3.2rem, min(14.5vw, 18vh), 10.5rem);
+        }
+        body.focus-fullscreen #ring-timer-display[data-len="short"] {
+            font-size: clamp(4rem, min(19vw, 24vh), 13.5rem);
+        }
+        body.focus-fullscreen #ring-end-time {
+            font-size: clamp(0.95rem, min(2.4vw, 2.8vh), 1.5rem);
+            margin-bottom: clamp(0.4rem, 1.5vh, 1.1rem);
+        }
+
+        /* 2) Flip Clock (Gerçek 3D Tek Haneli Katlanır Masa Saati) */
+        .flip-clock-container {
+            --flip-fs: clamp(2.1rem, 8.5vw, 4.25rem);
+            --flip-w: clamp(2.35rem, 9.5vw, 4.35rem);
+            --flip-h: clamp(3.6rem, 14vw, 6.2rem);
+            --flip-r: clamp(0.55rem, 1.5vw, 0.95rem);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: clamp(0.25rem, 1.1vw, 0.65rem);
+            user-select: none;
+        }
+        .flip-pair {
+            display: inline-flex;
+            align-items: center;
+            gap: clamp(0.18rem, 0.7vw, 0.38rem);
+        }
+        body.focus-fullscreen .flip-clock-container {
+            --flip-fs: clamp(2.4rem, min(11vw, 24vh), 11rem);
+            --flip-w: clamp(2.7rem, min(12.2vw, 26vh), 12rem);
+            --flip-h: clamp(4rem, min(18vw, 38vh), 17rem);
+            --flip-r: clamp(0.7rem, 2vw, 1.45rem);
+            gap: clamp(0.35rem, 1.4vw, 1.1rem);
+        }
+        body.focus-fullscreen .flip-clock-container[data-len="short"] {
+            --flip-fs: clamp(3.6rem, min(17vw, 32vh), 14.5rem);
+            --flip-w: clamp(4rem, min(18.5vw, 34vh), 16rem);
+            --flip-h: clamp(5.8rem, min(27vw, 48vh), 22rem);
+        }
+        body.focus-fullscreen .flip-pair {
+            gap: clamp(0.25rem, 0.9vw, 0.65rem);
+        }
+        .flip-unit {
+            position: relative;
+            width: var(--flip-w);
+            height: var(--flip-h);
+            border-radius: var(--flip-r);
+            perspective: 900px;
+            box-shadow: 0 12px 26px -6px rgba(15, 23, 42, 0.52), 0 2px 6px rgba(15, 23, 42, 0.25);
+            font-variant-numeric: tabular-nums;
+            font-weight: 800;
+            font-size: var(--flip-fs);
+            color: #f8fafc;
+        }
+        .flip-top,
+        .flip-bottom,
+        .flip-flap-top,
+        .flip-flap-bottom {
+            position: absolute;
+            left: 0;
+            width: 100%;
+            height: 50%;
+            overflow: hidden;
+            backface-visibility: hidden;
+            -webkit-backface-visibility: hidden;
+        }
+        .flip-top,
+        .flip-flap-top {
+            top: 0;
+            border-top-left-radius: var(--flip-r);
+            border-top-right-radius: var(--flip-r);
+            background: linear-gradient(180deg, #1f2937 0%, #151e2e 100%);
+            border: 1px solid rgba(148, 163, 184, 0.16);
+            border-bottom: none;
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.09);
+        }
+        .flip-bottom,
+        .flip-flap-bottom {
+            bottom: 0;
+            border-bottom-left-radius: var(--flip-r);
+            border-bottom-right-radius: var(--flip-r);
+            background: linear-gradient(180deg, #0f172a 0%, #172033 100%);
+            border: 1px solid rgba(148, 163, 184, 0.14);
+            border-top: none;
+        }
+        .flip-top span,
+        .flip-bottom span,
+        .flip-flap-top span,
+        .flip-flap-bottom span {
+            position: absolute;
+            left: 0;
+            width: 100%;
+            height: var(--flip-h);
+            line-height: var(--flip-h);
+            text-align: center;
+            display: block;
+        }
+        .flip-top span,
+        .flip-flap-top span {
+            top: 0;
+        }
+        .flip-bottom span,
+        .flip-flap-bottom span {
+            top: -100%;
+        }
+        .flip-top { z-index: 1; }
+        .flip-bottom { z-index: 1; }
+        .flip-flap-top {
+            z-index: 3;
+            transform-origin: 50% 100%;
+            transform: rotateX(0deg);
+            visibility: hidden;
+        }
+        .flip-flap-bottom {
+            z-index: 4;
+            transform-origin: 50% 0%;
+            transform: rotateX(90deg);
+            visibility: hidden;
+        }
+        .flip-unit.is-flipping .flip-flap-top {
+            visibility: visible;
+            animation: flipTopFold 0.28s cubic-bezier(0.37, 0.01, 0.94, 0.35) forwards;
+        }
+        .flip-unit.is-flipping .flip-flap-bottom {
+            visibility: visible;
+            animation: flipBottomUnfold 0.28s cubic-bezier(0.15, 0.45, 0.28, 1) 0.28s forwards;
+        }
+        /* Orta menteşe çizgisi ve yan pimler */
+        .flip-hinge {
+            position: absolute;
+            left: 0;
+            right: 0;
+            top: 50%;
+            height: 2px;
+            margin-top: -1px;
+            background: rgba(2, 6, 23, 0.85);
+            box-shadow: 0 1px 0 rgba(255, 255, 255, 0.08);
+            z-index: 6;
+            pointer-events: none;
+        }
+        .flip-hinge::before,
+        .flip-hinge::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            width: 4px;
+            height: 12px;
+            margin-top: -6px;
+            border-radius: 2px;
+            background: #020617;
+            border: 1px solid rgba(148, 163, 184, 0.2);
+        }
+        .flip-hinge::before { left: 2px; }
+        .flip-hinge::after { right: 2px; }
+
+        @keyframes flipTopFold {
+            0% {
+                transform: rotateX(0deg);
+                filter: brightness(1);
+            }
+            100% {
+                transform: rotateX(-90deg);
+                filter: brightness(0.45);
+            }
+        }
+        @keyframes flipBottomUnfold {
+            0% {
+                transform: rotateX(90deg);
+                filter: brightness(0.5);
+            }
+            100% {
+                transform: rotateX(0deg);
+                filter: brightness(1);
+            }
+        }
+        .flip-sep {
+            font-weight: 900;
+            font-size: clamp(2rem, 8vw, 3.75rem);
+            line-height: 1;
+            color: #64748b;
+            padding-bottom: 0.12em;
+        }
+        body.focus-fullscreen .flip-sep {
+            font-size: clamp(2.5rem, min(10vw, 20vh), 9rem);
+        }
+
+        /* 3) LED / Dijital Ekran Modu */
+        .led-clock-bezel {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: radial-gradient(circle at 50% 35%, #0f172a 0%, #020617 100%);
+            border: 1px solid rgba(51, 65, 85, 0.8);
+            border-radius: 1.5rem;
+            padding: clamp(1rem, 3vw, 1.75rem) clamp(1.4rem, 5vw, 2.75rem);
+            box-shadow: inset 0 2px 18px rgba(0, 0, 0, 0.85), 0 12px 28px -10px rgba(2, 6, 23, 0.65);
+        }
+        #led-timer-display {
+            font-family: 'Orbitron', ui-monospace, monospace;
+            font-variant-numeric: tabular-nums;
+            font-weight: 700;
+            letter-spacing: 0.04em;
+            line-height: 1;
+            font-size: clamp(2.2rem, 10vw, 4.25rem);
+            color: #22d3ee;
+            text-shadow: 0 0 14px rgba(34, 211, 238, 0.55), 0 0 32px rgba(34, 211, 238, 0.2);
+            transition: color 0.35s ease, text-shadow 0.35s ease;
+        }
+        #led-timer-display[data-state="warn"] {
+            color: #fbbf24;
+            text-shadow: 0 0 14px rgba(251, 191, 36, 0.55), 0 0 32px rgba(251, 191, 36, 0.2);
+        }
+        #led-timer-display[data-state="danger"] {
+            color: #fb7185;
+            text-shadow: 0 0 16px rgba(251, 113, 133, 0.65), 0 0 36px rgba(244, 63, 94, 0.25);
+        }
+        #led-timer-display[data-state="break"] {
+            color: #34d399;
+            text-shadow: 0 0 14px rgba(52, 211, 153, 0.55), 0 0 32px rgba(52, 211, 153, 0.2);
+        }
+        body.focus-fullscreen .led-clock-bezel {
+            padding: clamp(1.5rem, 4.5vh, 3rem) clamp(2rem, 5vw, 4.5rem);
+            border-radius: 2rem;
+        }
+        body.focus-fullscreen #led-timer-display {
+            font-size: clamp(2.75rem, min(13.5vw, 30vh), 14.5rem);
+        }
+        body.focus-fullscreen #led-timer-display[data-len="short"] {
+            font-size: clamp(3.5rem, min(19vw, 36vh), 18rem);
+        }
+
+        /* 4) Analog Varyasyonları (ÖSYM / Dilimli / Minimal) */
+        #analog-clock-wrap:not([data-style="osym"]) .osym-only {
+            display: none;
+        }
+        #analog-clock-wrap[data-style="osym"] .non-osym-only {
+            display: none;
+        }
+        #analog-clock-wrap[data-style="osym"] .analog-hour-tick {
+            stroke: #18181b;
+            stroke-width: 2.8;
+        }
+        #analog-clock-wrap[data-style="osym"] .analog-min-tick {
+            stroke: #3f3f46;
+            stroke-width: 1;
+        }
+        #analog-clock-wrap[data-style="minimal"] .analog-num,
+        #analog-clock-wrap[data-style="minimal"] .analog-min-tick {
+            display: none;
+        }
+        #analog-clock-wrap[data-style="minimal"] .analog-inner-ring {
+            display: none;
+        }
+        #analog-clock-wrap:not([data-style="pie"]) #analog-pie-sector {
+            display: none;
         }
     </style>
 </head>
@@ -355,23 +769,55 @@
                                 <span>Katı ÖSYM Modu (Duraklatma Kapalı)</span>
                             </label>
                             <label class="flex items-center gap-2.5 px-1.5 py-1 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer select-none font-medium whitespace-nowrap">
-                                <input type="checkbox" id="opt-analog" onchange="toggleAnalogClock(this.checked)" class="w-4 h-4 rounded accent-primary-900 cursor-pointer shrink-0">
-                                <span>Analog Saat</span>
-                            </label>
-                            <label class="flex items-center gap-2.5 px-1.5 py-1 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer select-none font-medium whitespace-nowrap">
                                 <input type="checkbox" id="opt-wakelock" onchange="toggleWakeLock(this.checked)" class="w-4 h-4 rounded accent-primary-900 cursor-pointer shrink-0">
                                 <span>Ekranı Sürekli Açık Tut</span>
                             </label>
+
+                            <!-- Saat Görünümü Seçici -->
+                            <div class="pt-2 border-t border-slate-100 dark:border-slate-800 space-y-2">
+                                <div class="text-[10px] font-extrabold uppercase tracking-wider text-slate-400 dark:text-slate-500 px-1">Saat Görünümü</div>
+                                <div class="space-y-1.5">
+                                    <div class="text-[10px] font-bold text-slate-400 dark:text-slate-500 px-1">Dijital</div>
+                                    <div class="grid grid-cols-2 gap-1">
+                                        <button type="button" onclick="setClockStyle('classic')" data-clock-style="classic" class="clock-style-btn px-2 py-1.5 rounded-xl text-[11px] font-bold border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer flex items-center justify-center gap-1.5">
+                                            <i class="fa-solid fa-font text-[10px]"></i><span>Klasik</span>
+                                        </button>
+                                        <button type="button" onclick="setClockStyle('ring')" data-clock-style="ring" class="clock-style-btn px-2 py-1.5 rounded-xl text-[11px] font-bold border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer flex items-center justify-center gap-1.5">
+                                            <i class="fa-regular fa-circle text-[10px]"></i><span>Halka</span>
+                                        </button>
+                                        <button type="button" onclick="setClockStyle('flip')" data-clock-style="flip" class="clock-style-btn px-2 py-1.5 rounded-xl text-[11px] font-bold border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer flex items-center justify-center gap-1.5">
+                                            <i class="fa-solid fa-table-columns text-[10px]"></i><span>Flip</span>
+                                        </button>
+                                        <button type="button" onclick="setClockStyle('led')" data-clock-style="led" class="clock-style-btn px-2 py-1.5 rounded-xl text-[11px] font-bold border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer flex items-center justify-center gap-1.5">
+                                            <i class="fa-solid fa-bolt text-[10px]"></i><span>LED</span>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="space-y-1.5">
+                                    <div class="text-[10px] font-bold text-slate-400 dark:text-slate-500 px-1">Analog</div>
+                                    <div class="grid grid-cols-3 gap-1">
+                                        <button type="button" onclick="setClockStyle('analog_osym')" data-clock-style="analog_osym" class="clock-style-btn px-1.5 py-1.5 rounded-xl text-[11px] font-bold border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer">
+                                            ÖSYM
+                                        </button>
+                                        <button type="button" onclick="setClockStyle('analog_pie')" data-clock-style="analog_pie" class="clock-style-btn px-1.5 py-1.5 rounded-xl text-[11px] font-bold border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer">
+                                            Dilimli
+                                        </button>
+                                        <button type="button" onclick="setClockStyle('analog_minimal')" data-clock-style="analog_minimal" class="clock-style-btn px-1.5 py-1.5 rounded-xl text-[11px] font-bold border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer">
+                                            Minimal
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
             </section>
 
             <!-- 2) Ana Sayaç Kartı -->
-            <section class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/80 dark:border-slate-800 shadow-lg">
+            <section id="main-timer-card" class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/80 dark:border-slate-800 shadow-lg">
                 <!-- Üst 3 Açılır Listeli Mod Butonu (Rozetsiz, Sabit Kısa Etiket, Tek Satır) -->
-                <div class="px-4 sm:px-6 py-3.5 border-b border-slate-100 dark:border-slate-800">
-                    <div class="grid grid-cols-3 gap-2">
+                <div id="main-timer-tabs-bar" class="px-4 sm:px-6 py-3.5 border-b border-slate-100 dark:border-slate-800">
+                    <div id="main-timer-tabs" class="grid grid-cols-3 gap-2">
 
                         <!-- 1. Deneme Açılır Menü -->
                         <div class="relative dropdown-group" id="dd-exam-wrap">
@@ -461,7 +907,7 @@
                 </div>
 
                 <!-- Kart İçeriği -->
-                <div class="px-4 sm:px-8 pt-3.5 sm:pt-5 pb-5 sm:pb-7">
+                <div id="main-timer-body" class="px-4 sm:px-8 pt-3.5 sm:pt-5 pb-5 sm:pb-7">
 
                     <!-- ÖZEL GİRİŞ SATIRLARI (Sadece ilgili modda Özel seçilince açılır) -->
                     <div id="exam-custom-row" class="hidden flex items-center justify-center gap-2 mb-3">
@@ -487,39 +933,186 @@
                     </div>
 
                     <!-- SAYAÇ EKRANI (DİJİTAL veya ANALOG SAAT) -->
-                    <div class="text-center py-1 sm:py-2 space-y-2.5">
-                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-xs font-bold text-slate-600 dark:text-slate-300">
+                    <div id="timer-display-area" class="text-center py-1 sm:py-2 space-y-2.5">
+                        <div id="timer-status-pill" class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-xs font-bold text-slate-600 dark:text-slate-300">
                             <span id="status-dot" class="w-2 h-2 rounded-full bg-slate-400"></span>
                             <span id="status-badge">TYT Deneme Sınavı • Hazır</span>
                         </div>
 
-                        <!-- Dijital Saat -->
+                        <!-- 1) Klasik Dijital Saat -->
                         <div id="main-timer-display" class="timer-digits text-6xl sm:text-8xl font-black text-slate-900 dark:text-white tracking-tight select-none leading-none">
                             02:45:00
                         </div>
 
-                        <!-- Analog Saat (Seçilince Dijital yerine görünür) -->
-                        <div id="analog-clock-wrap" class="hidden flex flex-col items-center justify-center py-1">
-                            <svg viewBox="0 0 220 220" class="w-48 h-48 sm:w-56 sm:h-56 drop-shadow-sm">
-                                <circle cx="110" cy="110" r="102" class="fill-white dark:fill-slate-900 stroke-slate-200 dark:stroke-slate-700" stroke-width="4" />
-                                <circle cx="110" cy="110" r="95" class="fill-none stroke-slate-100 dark:stroke-slate-800" stroke-width="1.5" />
-                                <!-- 12 saat işareti -->
+                        <!-- 2) Halka (Apple Tarzı) Dijital Saat -->
+                        <div id="ring-clock-wrap" class="hidden flex items-center justify-center py-1">
+                            <div class="ring-clock-box">
+                                <svg viewBox="0 0 320 320" class="w-full h-full -rotate-90 overflow-visible">
+                                    <circle cx="160" cy="160" r="146" fill="none" stroke-width="6" class="stroke-slate-200/80 dark:stroke-slate-800" />
+                                    <circle id="ring-progress-circle" cx="160" cy="160" r="146" fill="none" stroke="#f59e0b" stroke-width="7.5" stroke-linecap="round"
+                                        stroke-dasharray="917.345" stroke-dashoffset="0" style="filter: drop-shadow(0 0 8px rgba(245, 158, 11, 0.45));" />
+                                </svg>
+                                <div class="absolute inset-0 flex flex-col items-center justify-center px-4 select-none">
+                                    <div id="ring-end-time" class="flex items-center gap-1.5 text-xs sm:text-sm font-medium text-slate-400 dark:text-slate-400 mb-1.5 timer-digits">
+                                        <i class="fa-solid fa-bell text-[0.8em]"></i>
+                                        <span id="ring-end-time-text">--:--</span>
+                                    </div>
+                                    <div id="ring-timer-display" class="text-slate-900 dark:text-white">02:45:00</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 3) Flip Clock (Gerçek 3D Tek Haneli Katlanır Masa Saati) -->
+                        <div id="flip-clock-wrap" class="hidden flex items-center justify-center py-2">
+                            <div id="flip-clock-container" class="flip-clock-container" data-len="long">
+                                <div id="flip-pair-h" class="flip-pair">
+                                    <div id="flip-card-h1" class="flip-unit">
+                                        <div class="flip-top"><span>0</span></div>
+                                        <div class="flip-bottom"><span>0</span></div>
+                                        <div class="flip-flap-top"><span>0</span></div>
+                                        <div class="flip-flap-bottom"><span>0</span></div>
+                                        <div class="flip-hinge"></div>
+                                    </div>
+                                    <div id="flip-card-h2" class="flip-unit">
+                                        <div class="flip-top"><span>2</span></div>
+                                        <div class="flip-bottom"><span>2</span></div>
+                                        <div class="flip-flap-top"><span>2</span></div>
+                                        <div class="flip-flap-bottom"><span>2</span></div>
+                                        <div class="flip-hinge"></div>
+                                    </div>
+                                </div>
+                                <span id="flip-sep-h" class="flip-sep">:</span>
+                                <div id="flip-pair-m" class="flip-pair">
+                                    <div id="flip-card-m1" class="flip-unit">
+                                        <div class="flip-top"><span>4</span></div>
+                                        <div class="flip-bottom"><span>4</span></div>
+                                        <div class="flip-flap-top"><span>4</span></div>
+                                        <div class="flip-flap-bottom"><span>4</span></div>
+                                        <div class="flip-hinge"></div>
+                                    </div>
+                                    <div id="flip-card-m2" class="flip-unit">
+                                        <div class="flip-top"><span>5</span></div>
+                                        <div class="flip-bottom"><span>5</span></div>
+                                        <div class="flip-flap-top"><span>5</span></div>
+                                        <div class="flip-flap-bottom"><span>5</span></div>
+                                        <div class="flip-hinge"></div>
+                                    </div>
+                                </div>
+                                <span class="flip-sep">:</span>
+                                <div id="flip-pair-s" class="flip-pair">
+                                    <div id="flip-card-s1" class="flip-unit">
+                                        <div class="flip-top"><span>0</span></div>
+                                        <div class="flip-bottom"><span>0</span></div>
+                                        <div class="flip-flap-top"><span>0</span></div>
+                                        <div class="flip-flap-bottom"><span>0</span></div>
+                                        <div class="flip-hinge"></div>
+                                    </div>
+                                    <div id="flip-card-s2" class="flip-unit">
+                                        <div class="flip-top"><span>0</span></div>
+                                        <div class="flip-bottom"><span>0</span></div>
+                                        <div class="flip-flap-top"><span>0</span></div>
+                                        <div class="flip-flap-bottom"><span>0</span></div>
+                                        <div class="flip-hinge"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 4) LED / Dijital Ekran -->
+                        <div id="led-clock-wrap" class="hidden flex items-center justify-center py-2">
+                            <div class="led-clock-bezel">
+                                <div id="led-timer-display" class="select-none" data-len="long" data-state="normal">02:45:00</div>
+                            </div>
+                        </div>
+
+                        <!-- 5) Analog Saat (ÖSYM / Dilimli / Minimal) -->
+                        <div id="analog-clock-wrap" data-style="osym" class="hidden flex flex-col items-center justify-center py-1">
+                            <svg viewBox="0 0 220 220" class="w-48 h-48 sm:w-56 sm:h-56 drop-shadow-md">
+                                <defs>
+                                    <linearGradient id="osym-bezel-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#e5e7eb" />
+                                        <stop offset="45%" stop-color="#cbd5e1" />
+                                        <stop offset="75%" stop-color="#94a3b8" />
+                                        <stop offset="100%" stop-color="#d1d5db" />
+                                    </linearGradient>
+                                    <radialGradient id="osym-face-grad" cx="45%" cy="40%" r="60%">
+                                        <stop offset="0%" stop-color="#fdfdf9" />
+                                        <stop offset="100%" stop-color="#efefea" />
+                                    </radialGradient>
+                                </defs>
+
+                                <!-- ÖSYM Gerçek Duvar Saati Kasası (Metalik Gri Çerçeve + Siyah İç Halka + Beyaz Kadran) -->
+                                <circle cx="110" cy="110" r="108" fill="url(#osym-bezel-grad)" stroke="#9ca3af" stroke-width="1.2" class="osym-only" />
+                                <circle cx="110" cy="110" r="100" fill="#18181b" class="osym-only" />
+                                <circle cx="110" cy="110" r="95" fill="url(#osym-face-grad)" stroke="#27272a" stroke-width="1.2" class="osym-only" />
+
+                                <!-- Dilimli & Minimal Modern Kadran -->
+                                <circle cx="110" cy="110" r="102" class="non-osym-only fill-white dark:fill-slate-900 stroke-slate-200 dark:stroke-slate-700" stroke-width="4" />
+                                <circle cx="110" cy="110" r="95" class="non-osym-only analog-inner-ring fill-none stroke-slate-100 dark:stroke-slate-800" stroke-width="1.5" />
+
+                                <!-- Time Timer Dilimli Kalan Süre Sektörü -->
+                                <path id="analog-pie-sector" d="" fill="rgba(217, 35, 46, 0.24)" />
+
+                                <!-- 60 dakika / 12 saat işareti -->
                                 <g id="analog-ticks"></g>
-                                <!-- Rakamlar -->
-                                <text x="110" y="34" text-anchor="middle" class="fill-slate-700 dark:fill-slate-200 font-bold text-[14px]">12</text>
-                                <text x="188" y="115" text-anchor="middle" class="fill-slate-700 dark:fill-slate-200 font-bold text-[14px]">3</text>
-                                <text x="110" y="196" text-anchor="middle" class="fill-slate-700 dark:fill-slate-200 font-bold text-[14px]">6</text>
-                                <text x="32" y="115" text-anchor="middle" class="fill-slate-700 dark:fill-slate-200 font-bold text-[14px]">9</text>
+
+                                <!-- ÖSYM Logosu ve 1-12 Tam Rakamlar -->
+                                <g class="osym-only">
+                                    <path d="M 93 79 L 106 79 A 13 13 0 1 1 93 66 Z" fill="#f5a623" />
+                                    <text x="94.5" y="77.5" font-size="14.5" font-weight="600" letter-spacing="0.03em" fill="#27272a" font-family="Inter, sans-serif">ÖSYM</text>
+                                    <g font-family="Inter, sans-serif" font-weight="800" font-size="19.5" fill="#18181b" text-anchor="middle" dominant-baseline="central">
+                                        <text x="110" y="38.5" letter-spacing="-0.04em">12</text>
+                                        <text x="145.5" y="48.5">1</text>
+                                        <text x="171.5" y="74.5">2</text>
+                                        <text x="181" y="110">3</text>
+                                        <text x="171.5" y="145.5">4</text>
+                                        <text x="145.5" y="171.5">5</text>
+                                        <text x="110" y="181.5">6</text>
+                                        <text x="74.5" y="171.5">7</text>
+                                        <text x="48.5" y="145.5">8</text>
+                                        <text x="39" y="110">9</text>
+                                        <text x="51" y="74.5" letter-spacing="-0.05em">10</text>
+                                        <text x="76" y="48.5" letter-spacing="-0.05em">11</text>
+                                    </g>
+                                    <text x="110" y="195.5" text-anchor="middle" font-size="4.2" font-weight="700" letter-spacing="0.12em" fill="#52525b">QUARTZ</text>
+                                </g>
+
+                                <!-- Dilimli & Minimal Rakamlar (12-3-6-9) -->
+                                <g class="non-osym-only">
+                                    <text x="110" y="34" text-anchor="middle" class="analog-num fill-slate-700 dark:fill-slate-200 font-bold text-[14px]">12</text>
+                                    <text x="188" y="115" text-anchor="middle" class="analog-num fill-slate-700 dark:fill-slate-200 font-bold text-[14px]">3</text>
+                                    <text x="110" y="196" text-anchor="middle" class="analog-num fill-slate-700 dark:fill-slate-200 font-bold text-[14px]">6</text>
+                                    <text x="32" y="115" text-anchor="middle" class="analog-num fill-slate-700 dark:fill-slate-200 font-bold text-[14px]">9</text>
+                                </g>
+
                                 <!-- Akrep (Saat) -->
-                                <line id="hand-hour" x1="110" y1="110" x2="110" y2="62" stroke-linecap="round" stroke-width="6" class="stroke-slate-900 dark:stroke-white" />
+                                <g id="hand-hour">
+                                    <line x1="110" y1="123" x2="110" y2="57" stroke-linecap="butt" stroke-width="5.5" stroke="#18181b" class="osym-only" />
+                                    <line x1="110" y1="110" x2="110" y2="62" stroke-linecap="round" stroke-width="6" class="non-osym-only stroke-slate-900 dark:stroke-white" />
+                                </g>
                                 <!-- Yelkovan (Dakika) -->
-                                <line id="hand-min" x1="110" y1="110" x2="110" y2="42" stroke-linecap="round" stroke-width="4" class="stroke-primary-900 dark:stroke-blue-400" />
+                                <g id="hand-min">
+                                    <line x1="110" y1="126" x2="110" y2="31" stroke-linecap="butt" stroke-width="3.6" stroke="#18181b" class="osym-only" />
+                                    <line x1="110" y1="110" x2="110" y2="42" stroke-linecap="round" stroke-width="4" class="non-osym-only stroke-primary-900 dark:stroke-blue-400" />
+                                </g>
                                 <!-- Saniye -->
-                                <line id="hand-sec" x1="110" y1="122" x2="110" y2="34" stroke-linecap="round" stroke-width="2" class="stroke-accent-500" />
+                                <g id="hand-sec">
+                                    <line x1="110" y1="110" x2="110" y2="23" stroke-linecap="round" stroke-width="1.2" stroke="#3f3f46" class="osym-only" />
+                                    <line x1="110" y1="110" x2="110" y2="134" stroke-linecap="butt" stroke-width="2.4" stroke="#b91c1c" class="osym-only" />
+                                    <line x1="110" y1="122" x2="110" y2="34" stroke-linecap="round" stroke-width="2" class="non-osym-only stroke-accent-500" />
+                                </g>
                                 <!-- Merkez Nokta -->
-                                <circle cx="110" cy="110" r="5" class="fill-accent-500" />
+                                <circle cx="110" cy="110" r="4.5" fill="#18181b" class="osym-only" />
+                                <circle cx="110" cy="110" r="2.3" fill="#e5d7a3" class="osym-only" />
+                                <circle cx="110" cy="110" r="5" class="non-osym-only fill-accent-500" />
                             </svg>
                             <div id="analog-clock-caption" class="text-[11px] font-semibold text-slate-400 dark:text-slate-500 mt-1 timer-digits"></div>
+                        </div>
+
+                        <!-- Tahmini Bitiş Saati (Klasik, Flip, LED geri sayım modlarında) -->
+                        <div id="finish-time-pill" class="hidden inline-flex items-center gap-1.5 text-[11px] font-semibold text-slate-400 dark:text-slate-500 timer-digits">
+                            <i class="fa-solid fa-bell text-[10px]"></i>
+                            <span>Bitiş: <b id="finish-time-text" class="text-slate-600 dark:text-slate-300">--:--</b></span>
                         </div>
 
                         <!-- Hız Ölçer Ortalama Rozeti (Saatin hemen altında) -->
@@ -540,7 +1133,7 @@
                     </div>
 
                     <!-- ANA AKSİYON BUTONLARI (Mobilde de tek satırda yan yana) -->
-                    <div class="flex items-center justify-center flex-nowrap gap-1.5 sm:gap-2.5 mt-4">
+                    <div id="main-action-buttons" class="flex items-center justify-center flex-nowrap gap-1.5 sm:gap-2.5 mt-4">
                         <button type="button" id="btn-start-pause" onclick="toggleStartPause()"
                             class="px-3.5 sm:px-6 py-2.5 sm:py-3 rounded-xl sm:rounded-2xl bg-primary-900 hover:bg-primary-800 text-white font-extrabold text-xs sm:text-sm shadow-md hover:shadow-lg transition-all cursor-pointer flex items-center justify-center gap-1.5 sm:gap-2 whitespace-nowrap active:scale-95">
                             <i id="start-pause-icon" class="fa-solid fa-play text-[11px] sm:text-xs"></i>
@@ -724,13 +1317,118 @@
             if (cb) cb.checked = wakeLockActive;
         }
 
+        let fsControlsHideTimer = null;
+        let fsEnteredAt = 0;
+        let fsLastMouseX = null;
+        let fsLastMouseY = null;
+        let fsControlsHovered = false;
+
+        function isFullscreenControlBusy() {
+            if (fsControlsHovered) return true;
+            if (document.querySelector('.mode-dd-menu:not(.hidden)')) return true;
+            const activeEl = document.activeElement;
+            if (activeEl && activeEl.matches('input, select, textarea')) return true;
+            return false;
+        }
+
+        function hideFullscreenControls() {
+            document.body.classList.remove('fs-controls-visible');
+            if (fsControlsHideTimer) {
+                clearTimeout(fsControlsHideTimer);
+                fsControlsHideTimer = null;
+            }
+        }
+
+        function showFullscreenControls(autoHideMs = 2500) {
+            if (!document.body.classList.contains('focus-fullscreen')) return;
+            document.body.classList.add('fs-controls-visible');
+            if (fsControlsHideTimer) clearTimeout(fsControlsHideTimer);
+            fsControlsHideTimer = setTimeout(() => {
+                if (isFullscreenControlBusy()) {
+                    showFullscreenControls(autoHideMs);
+                } else {
+                    hideFullscreenControls();
+                }
+            }, autoHideMs);
+        }
+
+        function initFullscreenControlsHandlers() {
+            const hoverTargets = [
+                document.getElementById('exit-fullscreen-fab'),
+                document.getElementById('main-timer-tabs-bar'),
+                document.getElementById('main-action-buttons')
+            ].filter(Boolean);
+
+            hoverTargets.forEach((el) => {
+                el.addEventListener('mouseenter', () => {
+                    fsControlsHovered = true;
+                    if (fsControlsHideTimer) {
+                        clearTimeout(fsControlsHideTimer);
+                        fsControlsHideTimer = null;
+                    }
+                });
+                el.addEventListener('mouseleave', () => {
+                    fsControlsHovered = false;
+                    if (document.body.classList.contains('focus-fullscreen')) {
+                        showFullscreenControls(2500);
+                    }
+                });
+            });
+
+            // Bilgisayar: fare hareket ettiğinde kontrolleri göster, hareketsiz kalınca gizle
+            document.addEventListener('pointermove', (e) => {
+                if (!document.body.classList.contains('focus-fullscreen')) return;
+                if (e.pointerType !== 'mouse') return;
+                // Tam ekrana geçiş anındaki yapay resize/mousemove olaylarını yoksay
+                if (Date.now() - fsEnteredAt < 350) {
+                    fsLastMouseX = e.clientX;
+                    fsLastMouseY = e.clientY;
+                    return;
+                }
+                if (fsLastMouseX !== null && fsLastMouseY !== null) {
+                    if (Math.abs(e.clientX - fsLastMouseX) <= 2 && Math.abs(e.clientY - fsLastMouseY) <= 2) {
+                        return;
+                    }
+                }
+                fsLastMouseX = e.clientX;
+                fsLastMouseY = e.clientY;
+                showFullscreenControls(2500);
+            }, { passive: true });
+
+            // Mobil / Dokunmatik: butonlar ve menüler haricinde bir yere dokunulduğunda göster/gizle
+            document.addEventListener('pointerup', (e) => {
+                if (!document.body.classList.contains('focus-fullscreen')) return;
+                if (e.pointerType !== 'touch' && e.pointerType !== 'pen') return;
+                if (Date.now() - fsEnteredAt < 350) return;
+                if (e.target.closest('button, a, select, input, textarea, label, .mode-dd-menu')) {
+                    if (document.body.classList.contains('fs-controls-visible')) {
+                        showFullscreenControls(3500);
+                    }
+                    return;
+                }
+                if (document.body.classList.contains('fs-controls-visible')) {
+                    hideFullscreenControls();
+                } else {
+                    showFullscreenControls(3500);
+                }
+            });
+        }
+        initFullscreenControlsHandlers();
+
         function toggleFocusFullscreen() {
             const isFocus = document.body.classList.toggle('focus-fullscreen');
             const icon = document.getElementById('fullscreen-icon');
             if (icon) icon.className = isFocus ? 'fa-solid fa-compress text-sm' : 'fa-solid fa-expand text-sm';
-            if (isFocus && document.documentElement.requestFullscreen) {
-                document.documentElement.requestFullscreen().catch(() => {});
-            } else if (!isFocus && document.fullscreenElement) {
+            fsControlsHovered = false;
+            fsLastMouseX = null;
+            fsLastMouseY = null;
+            hideFullscreenControls();
+            if (isFocus) {
+                fsEnteredAt = Date.now();
+                if (document.documentElement.requestFullscreen) {
+                    document.documentElement.requestFullscreen().catch(() => {});
+                }
+            } else if (document.fullscreenElement) {
                 document.exitFullscreen().catch(() => {});
             }
         }
@@ -738,6 +1436,8 @@
         document.addEventListener('fullscreenchange', () => {
             if (!document.fullscreenElement && document.body.classList.contains('focus-fullscreen')) {
                 document.body.classList.remove('focus-fullscreen');
+                fsControlsHovered = false;
+                hideFullscreenControls();
                 const icon = document.getElementById('fullscreen-icon');
                 if (icon) icon.className = 'fa-solid fa-expand text-sm';
             }
@@ -783,9 +1483,12 @@
         }
 
         // ==========================================
-        // 2) ANALOG SAAT ÇİZİMİ & GÜNCELLEMESİ
+        // 2) SAAT GÖRÜNÜM STİLLERİ & ANALOG SAAT
         // ==========================================
+        const VALID_CLOCK_STYLES = ['classic', 'ring', 'flip', 'led', 'analog_osym', 'analog_pie', 'analog_minimal'];
+        let clockStyle = 'classic';
         let useAnalogClock = false;
+        let lastFlipVals = { h1: null, h2: null, m1: null, m2: null, s1: null, s2: null };
 
         function initAnalogTicks() {
             const g = document.getElementById('analog-ticks');
@@ -794,22 +1497,233 @@
             for (let i = 0; i < 60; i++) {
                 const angle = i * 6;
                 const isHour = i % 5 === 0;
-                const y1 = isHour ? 13 : 15;
-                const y2 = isHour ? 22 : 19;
+                const y1 = 17;
+                const y2 = isHour ? 25 : 22;
                 const sw = isHour ? 2.2 : 1;
-                const cls = isHour ? 'stroke-slate-400 dark:stroke-slate-500' : 'stroke-slate-200 dark:stroke-slate-700';
+                const cls = isHour
+                    ? 'analog-hour-tick stroke-slate-400 dark:stroke-slate-500'
+                    : 'analog-min-tick stroke-slate-200 dark:stroke-slate-700';
                 svg += `<line x1="110" y1="${y1}" x2="110" y2="${y2}" stroke-width="${sw}" stroke-linecap="round" class="${cls}" transform="rotate(${angle} 110 110)" />`;
             }
             g.innerHTML = svg;
         }
 
-        function toggleAnalogClock(enabled) {
-            useAnalogClock = Boolean(enabled);
-            const digEl = document.getElementById('main-timer-display');
+        function initClockStyle() {
+            try {
+                const saved = localStorage.getItem('prodil_timer_clock_style');
+                if (saved && VALID_CLOCK_STYLES.includes(saved)) {
+                    clockStyle = saved;
+                }
+            } catch (e) {}
+            applyClockStyleUI();
+        }
+
+        function setClockStyle(style) {
+            if (!VALID_CLOCK_STYLES.includes(style)) return;
+            clockStyle = style;
+            try { localStorage.setItem('prodil_timer_clock_style', style); } catch (e) {}
+            applyClockStyleUI();
+            renderTimerUI();
+        }
+
+        function applyClockStyleUI() {
+            useAnalogClock = clockStyle.startsWith('analog_');
+            const classicEl = document.getElementById('main-timer-display');
+            const ringEl = document.getElementById('ring-clock-wrap');
+            const flipEl = document.getElementById('flip-clock-wrap');
+            const ledEl = document.getElementById('led-clock-wrap');
             const anaEl = document.getElementById('analog-clock-wrap');
-            if (digEl) digEl.classList.toggle('hidden', useAnalogClock);
-            if (anaEl) anaEl.classList.toggle('hidden', !useAnalogClock);
-            updateAnalogHands();
+            const progEl = document.getElementById('progress-wrapper');
+
+            if (classicEl) classicEl.classList.toggle('hidden', clockStyle !== 'classic');
+            if (ringEl) ringEl.classList.toggle('hidden', clockStyle !== 'ring');
+            if (flipEl) flipEl.classList.toggle('hidden', clockStyle !== 'flip');
+            if (ledEl) ledEl.classList.toggle('hidden', clockStyle !== 'led');
+            if (anaEl) {
+                anaEl.classList.toggle('hidden', !useAnalogClock);
+                if (useAnalogClock) {
+                    anaEl.dataset.style = clockStyle.replace('analog_', '');
+                }
+            }
+            if (progEl) {
+                progEl.classList.toggle('hidden', clockStyle === 'ring' || activeMode === 'stopwatch');
+            }
+
+            document.querySelectorAll('.clock-style-btn').forEach((btn) => {
+                const isActive = btn.dataset.clockStyle === clockStyle;
+                btn.className = isActive
+                    ? 'clock-style-btn px-2 py-1.5 rounded-xl text-[11px] font-bold border border-primary-900 bg-primary-900 text-white shadow-xs transition-colors cursor-pointer flex items-center justify-center gap-1.5'
+                    : 'clock-style-btn px-2 py-1.5 rounded-xl text-[11px] font-bold border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer flex items-center justify-center gap-1.5';
+            });
+        }
+
+        function toggleAnalogClock(enabled) {
+            setClockStyle(enabled ? 'analog_osym' : 'classic');
+        }
+
+        const flipTimers = { h1: null, h2: null, m1: null, m2: null, s1: null, s2: null };
+        function triggerFlipCard(el, newVal, key) {
+            if (!el) return;
+            const prevVal = lastFlipVals[key];
+            if (prevVal === newVal) return;
+
+            const topSpan = el.querySelector('.flip-top span');
+            const bottomSpan = el.querySelector('.flip-bottom span');
+            const flapTopSpan = el.querySelector('.flip-flap-top span');
+            const flapBottomSpan = el.querySelector('.flip-flap-bottom span');
+            if (!topSpan || !bottomSpan || !flapTopSpan || !flapBottomSpan) return;
+
+            if (flipTimers[key]) {
+                clearTimeout(flipTimers[key]);
+                flipTimers[key] = null;
+            }
+
+            // İlk kurulumda animasyonsuz doğrudan yerleştir
+            if (prevVal === null) {
+                topSpan.textContent = newVal;
+                bottomSpan.textContent = newVal;
+                flapTopSpan.textContent = newVal;
+                flapBottomSpan.textContent = newVal;
+                lastFlipVals[key] = newVal;
+                return;
+            }
+
+            // Gerçek mekanik split-flap:
+            // Üst sabit = YENİ değer (katlanan kapak inerken arkasından görünür)
+            // Alt sabit = ESKİ değer (yeni alt kapak inene kadar görünür)
+            // Katlanan üst kapak = ESKİ değer (0° → -90° aşağı katlanır)
+            // Açılan alt kapak = YENİ değer (90° → 0° aşağı oturur)
+            el.classList.remove('is-flipping');
+            topSpan.textContent = newVal;
+            bottomSpan.textContent = prevVal;
+            flapTopSpan.textContent = prevVal;
+            flapBottomSpan.textContent = newVal;
+
+            void el.offsetWidth; // Reflow tetikle
+            el.classList.add('is-flipping');
+            lastFlipVals[key] = newVal;
+
+            flipTimers[key] = setTimeout(() => {
+                bottomSpan.textContent = newVal;
+                flapTopSpan.textContent = newVal;
+                el.classList.remove('is-flipping');
+                flipTimers[key] = null;
+            }, 580);
+        }
+
+        function getEstimatedEndTimeStr() {
+            if (activeMode === 'stopwatch') return '';
+            const endDate = new Date(Date.now() + Math.max(0, remainingSeconds) * 1000);
+            const hh = String(endDate.getHours()).padStart(2, '0');
+            const mm = String(endDate.getMinutes()).padStart(2, '0');
+            return `${hh}:${mm}`;
+        }
+
+        function updateClockStyleDisplays(shownSec, formattedTime) {
+            const isShort = formattedTime.length <= 5;
+            const endStr = getEstimatedEndTimeStr();
+            const isBreak = activeMode === 'pomodoro' && pomoPhase === 'break';
+            const isDanger = activeMode === 'exam' && remainingSeconds <= 300;
+            const isWarn = activeMode === 'exam' && !isDanger && remainingSeconds <= 900;
+
+            // Tahmini Bitiş Saati (Klasik, Flip, LED geri sayım modlarında)
+            const finishPill = document.getElementById('finish-time-pill');
+            const finishText = document.getElementById('finish-time-text');
+            if (finishPill && finishText) {
+                const showPill = Boolean(endStr) && (clockStyle === 'classic' || clockStyle === 'flip' || clockStyle === 'led');
+                finishPill.classList.toggle('hidden', !showPill);
+                if (showPill) finishText.textContent = endStr;
+            }
+
+            // İlerleme çubuğu: Halka modunda veya Hız Ölçerde gizle
+            const progEl = document.getElementById('progress-wrapper');
+            if (progEl) {
+                progEl.classList.toggle('hidden', clockStyle === 'ring' || activeMode === 'stopwatch');
+            }
+
+            // 1) Apple / Halka (Ring) Modu
+            if (clockStyle === 'ring') {
+                const ringDisp = document.getElementById('ring-timer-display');
+                const ringEndWrap = document.getElementById('ring-end-time');
+                const ringEndText = document.getElementById('ring-end-time-text');
+                const ringCircle = document.getElementById('ring-progress-circle');
+
+                if (ringDisp) {
+                    ringDisp.textContent = formattedTime;
+                    ringDisp.dataset.len = isShort ? 'short' : 'long';
+                }
+                if (ringEndWrap && ringEndText) {
+                    ringEndWrap.classList.toggle('hidden', !endStr);
+                    if (endStr) ringEndText.textContent = endStr;
+                }
+                if (ringCircle) {
+                    const C = 2 * Math.PI * 146; // 917.345
+                    let frac = 1;
+                    if (activeMode === 'stopwatch') {
+                        frac = (elapsedSeconds % 60) / 60;
+                        if (elapsedSeconds > 0 && frac === 0) frac = 1;
+                    } else if (totalSeconds > 0) {
+                        frac = Math.max(0, Math.min(1, remainingSeconds / totalSeconds));
+                    }
+                    ringCircle.style.strokeDasharray = C.toFixed(3);
+                    ringCircle.style.strokeDashoffset = (C * (1 - frac)).toFixed(3);
+
+                    let strokeCol = '#f59e0b';
+                    let glowCol = 'rgba(245, 158, 11, 0.45)';
+                    if (isBreak) {
+                        strokeCol = '#10b981';
+                        glowCol = 'rgba(16, 185, 129, 0.45)';
+                    } else if (isDanger) {
+                        strokeCol = '#ef4444';
+                        glowCol = 'rgba(239, 68, 68, 0.55)';
+                    } else if (isWarn) {
+                        strokeCol = '#f97316';
+                        glowCol = 'rgba(249, 115, 22, 0.5)';
+                    } else if (activeMode === 'stopwatch') {
+                        strokeCol = '#3b82f6';
+                        glowCol = 'rgba(59, 130, 246, 0.45)';
+                    }
+                    ringCircle.setAttribute('stroke', strokeCol);
+                    ringCircle.style.filter = `drop-shadow(0 0 8px ${glowCol})`;
+                }
+            }
+
+            // 2) Flip Clock (Tek tek değişen haneler katlanır)
+            if (clockStyle === 'flip') {
+                const s = Math.max(0, Math.floor(shownSec));
+                const h = Math.floor(s / 3600);
+                const m = Math.floor((s % 3600) / 60);
+                const r = s % 60;
+                const pad = n => String(n).padStart(2, '0');
+                const hStr = pad(h);
+                const mStr = pad(m);
+                const sStr = pad(r);
+                const container = document.getElementById('flip-clock-container');
+                const pairH = document.getElementById('flip-pair-h');
+                const sepH = document.getElementById('flip-sep-h');
+
+                if (container) container.dataset.len = h > 0 ? 'long' : 'short';
+                if (pairH) pairH.classList.toggle('hidden', h <= 0);
+                if (sepH) sepH.classList.toggle('hidden', h <= 0);
+                if (h > 0) {
+                    triggerFlipCard(document.getElementById('flip-card-h1'), hStr[0], 'h1');
+                    triggerFlipCard(document.getElementById('flip-card-h2'), hStr[1], 'h2');
+                }
+                triggerFlipCard(document.getElementById('flip-card-m1'), mStr[0], 'm1');
+                triggerFlipCard(document.getElementById('flip-card-m2'), mStr[1], 'm2');
+                triggerFlipCard(document.getElementById('flip-card-s1'), sStr[0], 's1');
+                triggerFlipCard(document.getElementById('flip-card-s2'), sStr[1], 's2');
+            }
+
+            // 3) LED Ekran
+            if (clockStyle === 'led') {
+                const ledDisp = document.getElementById('led-timer-display');
+                if (ledDisp) {
+                    ledDisp.textContent = formattedTime;
+                    ledDisp.dataset.len = isShort ? 'short' : 'long';
+                    ledDisp.dataset.state = isBreak ? 'break' : (isDanger ? 'danger' : (isWarn ? 'warn' : 'normal'));
+                }
+            }
         }
 
         function updateAnalogHands() {
@@ -825,6 +1739,9 @@
                     const endM = String(endTotalMin % 60).padStart(2, '0');
                     captionText = `Sınav Saati: ${preset.startLabel} → ${endH}:${endM}`;
                 }
+            } else if (activeMode === 'pomodoro') {
+                const endStr = getEstimatedEndTimeStr();
+                if (endStr) captionText = `Bitiş: ${endStr}`;
             }
 
             const clockSec = baseStartSec + Math.max(0, Math.floor(elapsedSeconds));
@@ -840,6 +1757,57 @@
             if (mLine) mLine.setAttribute('transform', `rotate(${min * 6} 110 110)`);
             if (sLine) sLine.setAttribute('transform', `rotate(${sec * 6} 110 110)`);
             if (capEl) capEl.textContent = captionText;
+
+            // Dilimli Saat (Time Timer / Sınav Aralığı) kalan süre sektörü
+            const pieEl = document.getElementById('analog-pie-sector');
+            if (pieEl && clockStyle === 'analog_pie') {
+                let startDeg = 0;
+                let sweepDeg = 0;
+
+                if (activeMode === 'exam' && EXAM_PRESETS[activeExamKey] && EXAM_PRESETS[activeExamKey].startLabel) {
+                    // Gerçek sınav saati aralığı: akrebin bulunduğu andan bitiş saatine kadar (örn. 10:15 → 13:00)
+                    startDeg = hr * 30;
+                    sweepDeg = Math.min(359.9, (Math.max(0, remainingSeconds) / 3600) * 30);
+                } else if (activeMode === 'stopwatch') {
+                    // Hız ölçerde geçen saniyeyi 60 sn kadranında doldur
+                    startDeg = 0;
+                    sweepDeg = ((elapsedSeconds % 60) / 60) * 360;
+                } else {
+                    // Pomodoro ve 60 dk altı özel sürelerde klasik 60 dakikalık Time Timer (örn. 25 dk = 12→5 arası)
+                    startDeg = 0;
+                    if (totalSeconds <= 3600) {
+                        sweepDeg = (Math.max(0, remainingSeconds) / 3600) * 360;
+                    } else {
+                        sweepDeg = totalSeconds > 0 ? (Math.max(0, remainingSeconds) / totalSeconds) * 360 : 0;
+                    }
+                }
+
+                const r = 90;
+                let d = '';
+                if (sweepDeg >= 359.9) {
+                    d = `M 110 110 L 110 ${110 - r} A ${r} ${r} 0 1 1 109.99 ${110 - r} Z`;
+                } else if (sweepDeg > 0.05) {
+                    const startRad = (startDeg - 90) * (Math.PI / 180);
+                    const endRad = (startDeg + sweepDeg - 90) * (Math.PI / 180);
+                    const x1 = 110 + r * Math.cos(startRad);
+                    const y1 = 110 + r * Math.sin(startRad);
+                    const x2 = 110 + r * Math.cos(endRad);
+                    const y2 = 110 + r * Math.sin(endRad);
+                    const largeArc = sweepDeg > 180 ? 1 : 0;
+                    d = `M 110 110 L ${x1.toFixed(2)} ${y1.toFixed(2)} A ${r} ${r} 0 ${largeArc} 1 ${x2.toFixed(2)} ${y2.toFixed(2)} Z`;
+                }
+                pieEl.setAttribute('d', d);
+
+                const isBreak = activeMode === 'pomodoro' && pomoPhase === 'break';
+                const isDanger = activeMode === 'exam' && remainingSeconds <= 300;
+                const isWarn = activeMode === 'exam' && !isDanger && remainingSeconds <= 900;
+                const fillCol = isBreak
+                    ? 'rgba(16, 185, 129, 0.32)'
+                    : (isDanger
+                        ? 'rgba(217, 35, 46, 0.36)'
+                        : (isWarn ? 'rgba(245, 158, 11, 0.34)' : 'rgba(59, 130, 246, 0.28)'));
+                pieEl.setAttribute('fill', fillCol);
+            }
         }
 
         // ==========================================
@@ -1683,7 +2651,12 @@
             const spBtn = document.getElementById('btn-start-pause');
 
             const shownSec = activeMode === 'stopwatch' ? elapsedSeconds : remainingSeconds;
-            if (displayEl) displayEl.textContent = formatHMS(shownSec);
+            const formattedTime = formatHMS(shownSec);
+            if (displayEl) {
+                displayEl.textContent = formattedTime;
+                displayEl.dataset.len = formattedTime.length > 5 ? 'long' : 'short';
+            }
+            updateClockStyleDisplays(shownSec, formattedTime);
             if (useAnalogClock) updateAnalogHands();
 
             document.title = isRunning
@@ -1822,6 +2795,7 @@
         // Başlat
         initTheme();
         initAnalogTicks();
+        initClockStyle();
         updateExamCountdowns();
         setInterval(updateExamCountdowns, 60000);
         updateDropdownHighlights();
