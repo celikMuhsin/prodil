@@ -67,6 +67,7 @@
         body.focus-fullscreen #main-timer-tabs-bar,
         body.focus-fullscreen #timer-status-pill,
         body.focus-fullscreen #finish-time-pill,
+        body.focus-fullscreen #motto-inline-actions,
         body.focus-fullscreen #sw-pace-row,
         body.focus-fullscreen #main-action-buttons,
         body.focus-fullscreen #exam-custom-row,
@@ -85,6 +86,7 @@
         body.focus-fullscreen.fs-controls-visible #main-timer-tabs-bar,
         body.focus-fullscreen.fs-controls-visible #timer-status-pill,
         body.focus-fullscreen.fs-controls-visible #finish-time-pill,
+        body.focus-fullscreen.fs-controls-visible #motto-inline-actions,
         body.focus-fullscreen.fs-controls-visible #sw-pace-row,
         body.focus-fullscreen.fs-controls-visible #main-action-buttons,
         body.focus-fullscreen.fs-controls-visible #exam-custom-row,
@@ -184,6 +186,13 @@
         }
         body.focus-fullscreen #progress-wrapper > div {
             height: 0.65rem;
+        }
+        body.focus-fullscreen #motto-display-wrap {
+            max-width: min(84vw, 760px);
+        }
+        body.focus-fullscreen #motto-text {
+            font-size: clamp(0.88rem, 1.9vw, 1.25rem);
+            opacity: 0.78;
         }
         body.focus-fullscreen #main-action-buttons {
             position: fixed;
@@ -772,6 +781,15 @@
                                 <input type="checkbox" id="opt-wakelock" onchange="toggleWakeLock(this.checked)" class="w-4 h-4 rounded accent-primary-900 cursor-pointer shrink-0">
                                 <span>Ekranı Sürekli Açık Tut</span>
                             </label>
+                            <div class="flex items-center justify-between gap-2 px-1.5 py-1 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800">
+                                <label class="flex items-center gap-2.5 cursor-pointer select-none font-medium whitespace-nowrap flex-1">
+                                    <input type="checkbox" id="opt-motto" checked onchange="toggleShowMotto(this.checked)" class="w-4 h-4 rounded accent-primary-900 cursor-pointer shrink-0">
+                                    <span>Motivasyon Mottosu</span>
+                                </label>
+                                <button type="button" onclick="closeAllDropdowns(); openMottoModal();" class="text-[11px] font-bold text-primary-900 dark:text-blue-400 hover:underline cursor-pointer shrink-0">
+                                    Düzenle
+                                </button>
+                            </div>
 
                             <!-- Saat Görünümü Seçici -->
                             <div class="pt-2 border-t border-slate-100 dark:border-slate-800 space-y-2">
@@ -1130,6 +1148,25 @@
                                 <div id="timer-progress-bar" class="h-full bg-primary-900 dark:bg-blue-500 rounded-full transition-all duration-300" style="width: 100%"></div>
                             </div>
                         </div>
+
+                        <!-- Motivasyon Mottosu -->
+                        <div id="motto-display-wrap" class="pt-1 flex items-center justify-center gap-1 max-w-lg mx-auto">
+                            <button type="button" onclick="openMottoModal()" title="Motto Değiştir veya Kendi Mottonu Ekle"
+                                class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full hover:bg-slate-100/80 dark:hover:bg-slate-800/70 transition-colors cursor-pointer max-w-full">
+                                <i class="fa-solid fa-quote-left text-[10px] text-primary-900/45 dark:text-blue-400/55 shrink-0"></i>
+                                <span id="motto-text" class="text-xs sm:text-[13px] italic font-medium text-slate-500 dark:text-slate-400 leading-snug">Küçük adımlar, büyük hedeflere taşır.</span>
+                            </button>
+                            <div id="motto-inline-actions" class="inline-flex items-center gap-0.5 shrink-0">
+                                <button type="button" onclick="cycleRandomMotto()" title="Sonraki Motto"
+                                    class="w-6 h-6 rounded-full text-slate-400 hover:text-primary-900 dark:hover:text-blue-300 hover:bg-slate-100 dark:hover:bg-slate-800 flex items-center justify-center transition-colors cursor-pointer">
+                                    <i class="fa-solid fa-shuffle text-[10px]"></i>
+                                </button>
+                                <button type="button" onclick="openMottoModal()" title="Kendi Mottonu Ekle / Düzenle"
+                                    class="w-6 h-6 rounded-full text-slate-400 hover:text-primary-900 dark:hover:text-blue-300 hover:bg-slate-100 dark:hover:bg-slate-800 flex items-center justify-center transition-colors cursor-pointer">
+                                    <i class="fa-solid fa-pen text-[10px]"></i>
+                                </button>
+                            </div>
+                        </div>
                     </div>
 
                     <!-- ANA AKSİYON BUTONLARI (Mobilde de tek satırda yan yana) -->
@@ -1235,6 +1272,62 @@
         Sakarya Pratik Hafıza | Prodil | Sınav & Çalışma Sayacı
     </footer>
 
+    <!-- Motto Seçim & Kendi Mottonu Ekle Modalı -->
+    <div id="motto-modal" class="hidden fixed inset-0 z-[300] bg-slate-950/60 backdrop-blur-xs flex items-center justify-center p-4" onclick="if (event.target === this) closeMottoModal()">
+        <div class="w-full max-w-md sm:max-w-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl shadow-2xl overflow-hidden flex flex-col max-h-[85vh]" onclick="event.stopPropagation()">
+            <div class="px-5 py-4 border-b border-slate-100 dark:border-slate-800 flex items-center justify-between gap-2">
+                <div class="flex items-center gap-2.5">
+                    <div class="w-8 h-8 rounded-xl bg-blue-50 dark:bg-blue-950 text-primary-900 dark:text-blue-400 flex items-center justify-center text-sm">
+                        <i class="fa-solid fa-quote-left"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-sm font-extrabold text-slate-900 dark:text-white">Motivasyon Mottosu</h3>
+                        <p class="text-[11px] text-slate-500 dark:text-slate-400">Hazır seç veya hedef mottonu yaz</p>
+                    </div>
+                </div>
+                <button type="button" onclick="closeMottoModal()" class="w-8 h-8 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-500 hover:text-slate-800 dark:hover:text-white flex items-center justify-center cursor-pointer transition-colors" aria-label="Kapat">
+                    <i class="fa-solid fa-xmark text-sm"></i>
+                </button>
+            </div>
+
+            <div class="p-4 sm:p-5 space-y-4 overflow-y-auto">
+                <!-- Kendi Mottonu Ekle Formu -->
+                <form onsubmit="addCustomMotto(event)" class="space-y-2">
+                    <label for="custom-motto-input" class="block text-[11px] font-extrabold uppercase tracking-wider text-slate-400 dark:text-slate-500">Kendi Mottonu Ekle</label>
+                    <div class="flex items-center gap-2">
+                        <input id="custom-motto-input" type="text" maxlength="120" placeholder="Örn: Boğaziçi YDT 2027 hedefim!"
+                            class="flex-1 min-w-0 px-3.5 py-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-xs sm:text-sm text-slate-800 dark:text-slate-100 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-primary-900">
+                        <button type="submit" class="px-3.5 py-2 rounded-xl bg-primary-900 hover:bg-primary-800 text-white text-xs font-bold cursor-pointer shrink-0 transition-colors">
+                            Ekle
+                        </button>
+                    </div>
+                </form>
+
+                <!-- Kendi Mottolarım -->
+                <div id="custom-mottos-section" class="hidden space-y-2">
+                    <div class="flex items-center justify-between">
+                        <span class="text-[11px] font-extrabold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">Kendi Mottolarım</span>
+                        <span id="custom-mottos-count" class="text-[10px] font-bold text-slate-400"></span>
+                    </div>
+                    <div id="custom-mottos-list" class="space-y-1.5"></div>
+                </div>
+
+                <!-- Hazır Mottolar (Kategorili) -->
+                <div class="space-y-2.5">
+                    <div class="flex items-center justify-between">
+                        <span class="text-[11px] font-extrabold uppercase tracking-wider text-slate-400 dark:text-slate-500">Hazır Mottolar</span>
+                        <button type="button" onclick="cycleRandomMotto(true)" class="text-[11px] font-bold text-primary-900 dark:text-blue-400 hover:underline flex items-center gap-1 cursor-pointer">
+                            <i class="fa-solid fa-shuffle text-[10px]"></i>
+                            <span>Rastgele Seç</span>
+                        </button>
+                    </div>
+                    <div id="motto-cat-tabs" class="grid grid-cols-4 sm:grid-cols-8 gap-1.5"></div>
+                    <div id="preset-mottos-list" class="space-y-1.5"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
     <!-- Toast Bildirimi -->
     <div id="timer-toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-[1000] bg-slate-900 text-white px-4 py-2.5 rounded-2xl shadow-2xl border border-amber-400/60 text-xs font-bold flex items-center gap-2 opacity-0 pointer-events-none transition-all duration-300 translate-y-2">
         <i class="fa-solid fa-bell text-amber-400"></i>
@@ -1326,6 +1419,8 @@
         function isFullscreenControlBusy() {
             if (fsControlsHovered) return true;
             if (document.querySelector('.mode-dd-menu:not(.hidden)')) return true;
+            const mottoModal = document.getElementById('motto-modal');
+            if (mottoModal && !mottoModal.classList.contains('hidden')) return true;
             const activeEl = document.activeElement;
             if (activeEl && activeEl.matches('input, select, textarea')) return true;
             return false;
@@ -1811,6 +1906,291 @@
         }
 
         // ==========================================
+        // 2.5) MOTİVASYON MOTTOLARI (KATEGORİLİ + KİŞİSEL)
+        // ==========================================
+        const MOTTO_CATEGORIES = [
+            { id: 'all', label: 'Tümü' },
+            { id: 'kisa', label: 'Kısa' },
+            { id: 'disiplin', label: 'Disiplin' },
+            { id: 'derin', label: 'Derin' },
+            { id: 'sinav', label: 'Sınav' },
+            { id: 'dikkat', label: 'Dikkat' },
+            { id: 'hedef', label: 'Hedef' },
+            { id: 'ingilizce', label: 'English' }
+        ];
+
+        const PRESET_MOTTOS_BY_CAT = {
+            kisa: [
+                'Sadece başla.',
+                'Az kaldı. Devam.',
+                'Sessiz ol. Çalış.',
+                'Bir soru daha.',
+                'Bugün de masadasın. Bu yeter.',
+                'Bırakma. Şimdi değil.',
+                'Odak = Özgürlük.',
+                'İstikrar her şeyi yener.',
+                'Odaklan. Nefes al. Devam et.',
+                'Masanın başında kal. Gerisi zaten gelecek.'
+            ],
+            disiplin: [
+                'Kimse senin yerine bu sınavı kazanmayacak.',
+                'Bugün zor gelen, yarın normalin olacak.',
+                'Yarım saat daha. Fark tam orada açılıyor.',
+                'İçinden gelmediğinde yaptığın ders, asıl seni öne geçirendir.',
+                'Kendine verdiğin sözleri tuttuğunda özgüvenin kendiliğinden büyür.',
+                'Başkalarını değil, dünkü kendini geç.',
+                'Sen düşündüğünden çok daha dayanıklısın; sadece biraz daha kal.',
+                'Kolay olsaydı herkes yapardı; zor olduğu için değerin artıyor.',
+                'Yapamadığın için değil, henüz yeterince denemediğin için zor geliyor.',
+                'Kendi hikâyenin seyircisi olma, yazarı ol.',
+                'Güçlü hissetmeyi bekleme; başladığında güçleneceksin.',
+                'Disiplin, motivasyon bittiğinde devam edebilmektir.',
+                'Küçük adımlar, büyük hedeflere taşır.'
+            ],
+            derin: [
+                'Gelecekteki hâlin, şu an pes etmediğin için sana teşekkür ediyor.',
+                'Sessizce çalış; bırak sonucun gürültü yapsın.',
+                'Bir gün ‘iyi ki o an masadan kalkmamışım’ diyeceksin.',
+                'Yorgunluk bir akşam sürer, pişmanlık bir ömür.',
+                'Herkes hayal kurar; sadece bedelini ödeyenler yaşar.',
+                'Şu an kimse görmüyor ama her doğru soru kaderini yazıyor.',
+                'Zor günler seni kırmak için değil, taşıyabileceğin ağırlığı büyütmek için var.',
+                'Ailenin gözündeki gurur, şu an çözdüğün testin sonunda.'
+            ],
+            sinav: [
+                'Sınavı en çok bilen değil, anı en iyi yöneten kazanır.',
+                'Bir soruya takılma; önünde kazanacağın onlarca net var.',
+                'Hız acele etmek değildir; odaklanmaktır.',
+                'Nefes al. Sadece önündeki soruya bak.',
+                'Yanlış yaptığın her soru, sınavda kurtardığın bir nettir.',
+                'Dil ezber değil, alışkanlıktır; her gün biraz daha senin olur.',
+                'Netler şansla değil, sabırla artar.'
+            ],
+            dikkat: [
+                'Telefonu bırak; hayalin bildirim göndermiyor.',
+                'Ekranda kaydırdığın her saniye, ayağını kaydıran bir kişidir.',
+                'Dışarıda kaçırdığın hiçbir şey, kazanacağın gelecekten önemli değil.',
+                'Bir video daha değil; bir test daha.',
+                'Şu an uzaklaştığın her şey, hazirandan sonra zaten seni bekliyor olacak.'
+            ],
+            hedef: [
+                'Tercih ekranında gözlerin dolduğunda, bu akşamın tüm yorgunluğu silinecek.',
+                'Sonuç ekranı açıldığında ‘keşke’ değil, ‘iyi ki’ de.',
+                'O üniversitenin kapısından geçerken bugünkü masanı gülümseyerek hatırlayacaksın.',
+                'Haziran sabahı o salona girdiğinde, bugünkü emeğin senin yanında oturacak.',
+                'Şimdi ter döken, sonuç günü nefes alır.',
+                'Hayalin büyükse, bahanen küçük olsun.',
+                'Gideceğin kampüs, bugün gösterdiğin sabrın karşılığıdır.',
+                'Hedefini gözünün önünde tut; yorulduğunda ona bak.'
+            ],
+            ingilizce: [
+                'Focus on the next question, not the whole mountain.',
+                'Your future self is watching. Don’t stop now.',
+                'Discipline is choosing what you want most over what you want now.',
+                'One focused hour beats five distracted ones.',
+                'Dream big. Study quiet.',
+                'Every expert was once a beginner who didn’t quit.'
+            ]
+        };
+
+        const PRESET_MOTTOS = Object.values(PRESET_MOTTOS_BY_CAT).flat();
+
+        const MOTTO_KEY_CUSTOM = 'prodil_timer_custom_mottos';
+        const MOTTO_KEY_ACTIVE = 'prodil_timer_active_motto';
+        const MOTTO_KEY_SHOW = 'prodil_timer_show_motto';
+
+        let customMottos = [];
+        let activeMotto = PRESET_MOTTOS[0];
+        let showMottoEnabled = true;
+        let activeMottoCat = 'all';
+
+        function escapeMottoHtml(str) {
+            return String(str).replace(/[&<>"']/g, ch => ({
+                '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+            }[ch]));
+        }
+
+        function initMottos() {
+            try {
+                const rawCustom = localStorage.getItem(MOTTO_KEY_CUSTOM);
+                if (rawCustom) {
+                    const parsed = JSON.parse(rawCustom);
+                    if (Array.isArray(parsed)) {
+                        customMottos = parsed.filter(x => typeof x === 'string' && x.trim().length > 0);
+                    }
+                }
+                const savedShow = localStorage.getItem(MOTTO_KEY_SHOW);
+                if (savedShow === '0') showMottoEnabled = false;
+
+                const savedActive = localStorage.getItem(MOTTO_KEY_ACTIVE);
+                if (savedActive && savedActive.trim()) {
+                    activeMotto = savedActive.trim();
+                } else {
+                    activeMotto = PRESET_MOTTOS[Math.floor(Math.random() * PRESET_MOTTOS.length)];
+                }
+            } catch (e) {}
+            renderMottoBar();
+        }
+
+        function saveMottoState() {
+            try {
+                localStorage.setItem(MOTTO_KEY_CUSTOM, JSON.stringify(customMottos));
+                localStorage.setItem(MOTTO_KEY_ACTIVE, activeMotto);
+                localStorage.setItem(MOTTO_KEY_SHOW, showMottoEnabled ? '1' : '0');
+            } catch (e) {}
+        }
+
+        function renderMottoBar() {
+            const wrap = document.getElementById('motto-display-wrap');
+            const txt = document.getElementById('motto-text');
+            const cb = document.getElementById('opt-motto');
+            if (cb) cb.checked = showMottoEnabled;
+            if (wrap) wrap.classList.toggle('hidden', !showMottoEnabled);
+            if (txt) txt.textContent = activeMotto;
+        }
+
+        function toggleShowMotto(enabled) {
+            showMottoEnabled = Boolean(enabled);
+            saveMottoState();
+            renderMottoBar();
+        }
+
+        function setMottoCategory(catId) {
+            activeMottoCat = catId;
+            renderMottoModalLists();
+        }
+
+        function selectMotto(text, closeAfter = false) {
+            if (!text || !text.trim()) return;
+            activeMotto = text.trim();
+            if (!showMottoEnabled) showMottoEnabled = true;
+            saveMottoState();
+            renderMottoBar();
+            renderMottoModalLists();
+            if (closeAfter) closeMottoModal();
+        }
+
+        function cycleRandomMotto(useActiveCat = false) {
+            const presetPool = (useActiveCat && activeMottoCat !== 'all' && PRESET_MOTTOS_BY_CAT[activeMottoCat])
+                ? PRESET_MOTTOS_BY_CAT[activeMottoCat]
+                : PRESET_MOTTOS;
+            const pool = useActiveCat && activeMottoCat !== 'all'
+                ? [...presetPool]
+                : [...customMottos, ...presetPool];
+            if (pool.length <= 1) return;
+            const candidates = pool.filter(m => m !== activeMotto);
+            const next = candidates[Math.floor(Math.random() * candidates.length)] || pool[0];
+            selectMotto(next, false);
+        }
+
+        function addCustomMotto(e) {
+            if (e) e.preventDefault();
+            const inp = document.getElementById('custom-motto-input');
+            if (!inp) return;
+            const val = inp.value.trim();
+            if (!val) return;
+            if (!customMottos.includes(val)) {
+                customMottos.unshift(val);
+            }
+            inp.value = '';
+            selectMotto(val, false);
+            showToast('Motton kaydedildi ve seçildi!');
+        }
+
+        function deleteCustomMotto(idx, e) {
+            if (e) e.stopPropagation();
+            if (idx < 0 || idx >= customMottos.length) return;
+            const removed = customMottos.splice(idx, 1)[0];
+            if (activeMotto === removed) {
+                activeMotto = customMottos[0] || PRESET_MOTTOS[0];
+            }
+            saveMottoState();
+            renderMottoBar();
+            renderMottoModalLists();
+        }
+
+        function renderMottoModalLists() {
+            const customSec = document.getElementById('custom-mottos-section');
+            const customList = document.getElementById('custom-mottos-list');
+            const customCount = document.getElementById('custom-mottos-count');
+            const catTabs = document.getElementById('motto-cat-tabs');
+            const presetList = document.getElementById('preset-mottos-list');
+
+            if (customSec && customList) {
+                customSec.classList.toggle('hidden', customMottos.length === 0);
+                if (customCount) customCount.textContent = `${customMottos.length} adet`;
+                customList.innerHTML = customMottos.map((m, idx) => {
+                    const isActive = m === activeMotto;
+                    const cls = isActive
+                        ? 'border-primary-900 bg-blue-50/80 dark:bg-blue-950/60 text-primary-900 dark:text-blue-200'
+                        : 'border-slate-200 dark:border-slate-800 hover:bg-slate-50 dark:hover:bg-slate-800/70 text-slate-700 dark:text-slate-200';
+                    return `
+                        <div onclick="selectMotto(customMottos[${idx}], true)" class="flex items-center justify-between gap-2 px-3 py-2 rounded-xl border ${cls} cursor-pointer transition-colors">
+                            <span class="text-xs font-semibold leading-snug">${escapeMottoHtml(m)}</span>
+                            <button type="button" onclick="deleteCustomMotto(${idx}, event)" title="Sil" class="w-6 h-6 rounded-lg text-slate-400 hover:text-rose-500 hover:bg-rose-50 dark:hover:bg-rose-950/50 flex items-center justify-center shrink-0 cursor-pointer">
+                                <i class="fa-solid fa-trash-can text-[11px]"></i>
+                            </button>
+                        </div>
+                    `;
+                }).join('');
+            }
+
+            if (catTabs) {
+                catTabs.innerHTML = MOTTO_CATEGORIES.map(c => {
+                    const active = c.id === activeMottoCat;
+                    const cls = active
+                        ? 'bg-primary-900 text-white border-primary-900'
+                        : 'bg-slate-50 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-700';
+                    return `<button type="button" onclick="setMottoCategory('${c.id}')" class="w-full px-1.5 py-1.5 rounded-full text-[11px] font-bold border ${cls} transition-colors cursor-pointer text-center whitespace-nowrap">${c.label}</button>`;
+                }).join('');
+            }
+
+            if (presetList) {
+                const visibleList = (activeMottoCat === 'all')
+                    ? PRESET_MOTTOS
+                    : (PRESET_MOTTOS_BY_CAT[activeMottoCat] || PRESET_MOTTOS);
+                presetList.innerHTML = visibleList.map((m) => {
+                    const globalIdx = PRESET_MOTTOS.indexOf(m);
+                    const isActive = m === activeMotto;
+                    const cls = isActive
+                        ? 'border-primary-900 bg-blue-50/80 dark:bg-blue-950/60 text-primary-900 dark:text-blue-200 font-bold'
+                        : 'border-slate-200/80 dark:border-slate-800 hover:bg-slate-50 dark:hover:bg-slate-800/70 text-slate-700 dark:text-slate-300 font-medium';
+                    return `
+                        <button type="button" onclick="selectMotto(PRESET_MOTTOS[${globalIdx}], true)" class="w-full text-left px-3 py-2 rounded-xl border ${cls} text-xs leading-snug transition-colors cursor-pointer flex items-center justify-between gap-2">
+                            <span>${escapeMottoHtml(m)}</span>
+                            ${isActive ? '<i class="fa-solid fa-check text-[11px] shrink-0"></i>' : ''}
+                        </button>
+                    `;
+                }).join('');
+            }
+        }
+
+        function openMottoModal() {
+            const modal = document.getElementById('motto-modal');
+            if (!modal) return;
+            renderMottoModalLists();
+            modal.classList.remove('hidden');
+            setTimeout(() => {
+                const inp = document.getElementById('custom-motto-input');
+                if (inp) inp.focus();
+            }, 60);
+        }
+
+        function closeMottoModal() {
+            const modal = document.getElementById('motto-modal');
+            if (modal) modal.classList.add('hidden');
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                const modal = document.getElementById('motto-modal');
+                if (modal && !modal.classList.contains('hidden')) {
+                    closeMottoModal();
+                }
+            }
+        });
+
+        // ==========================================
         // 3) YKS & LGS GERİ SAYIM ŞERİDİ (gün / sa / dk)
         // ==========================================
         function updateExamCountdowns() {
@@ -1978,21 +2358,117 @@
         let ambNodes = [];
         let ambChordTimer = null;
         let ambVolume = 0.45;
-        let ambAudioEl = null;
+        let ambDecks = [null, null];
+        let ambActiveDeckIdx = 0;
+        let ambCrossfadeTimer = null;
+        let ambCrossfadeState = null;
+        let ambCurrentSrc = '';
 
         function stopAmbientNodes() {
             if (ambChordTimer) {
                 clearInterval(ambChordTimer);
                 ambChordTimer = null;
             }
-            if (ambAudioEl) {
-                try { ambAudioEl.pause(); } catch (e) {}
+            if (ambCrossfadeTimer) {
+                clearInterval(ambCrossfadeTimer);
+                ambCrossfadeTimer = null;
             }
+            ambCrossfadeState = null;
+            ambDecks.forEach(deck => {
+                if (deck) {
+                    try { deck.pause(); } catch (e) {}
+                }
+            });
             ambNodes.forEach(n => {
                 try { if (n.stop) n.stop(); } catch (e) {}
                 try { if (n.disconnect) n.disconnect(); } catch (e) {}
             });
             ambNodes = [];
+        }
+
+        function ensureAmbientDecks(src) {
+            for (let i = 0; i < 2; i++) {
+                if (!ambDecks[i]) {
+                    const a = new Audio();
+                    a.loop = false;
+                    a.preload = 'auto';
+                    a.addEventListener('ended', () => {
+                        // Arka plan sekmesinde timer gecikirse yedek olarak diğer kanalı başlat
+                        if (ambActiveType && AMBIENT_AUDIO_FILES[ambActiveType] && ambActiveDeckIdx === i && !ambCrossfadeState) {
+                            const nextIdx = 1 - i;
+                            const nextDeck = ambDecks[nextIdx];
+                            if (nextDeck) {
+                                ambActiveDeckIdx = nextIdx;
+                                try { nextDeck.currentTime = 0.1; } catch (e) {}
+                                nextDeck.volume = ambVolume;
+                                nextDeck.play().catch(() => {});
+                            }
+                        }
+                    });
+                    ambDecks[i] = a;
+                }
+            }
+            if (ambCurrentSrc !== src) {
+                ambDecks.forEach(d => {
+                    try { d.pause(); } catch (e) {}
+                    d.src = src;
+                    try { d.load(); } catch (e) {}
+                });
+                ambCurrentSrc = src;
+            }
+        }
+
+        function tickAmbientCrossfade() {
+            if (!ambActiveType || !AMBIENT_AUDIO_FILES[ambActiveType]) return;
+            const active = ambDecks[ambActiveDeckIdx];
+            if (!active) return;
+
+            if (ambCrossfadeState) {
+                const elapsedMs = performance.now() - ambCrossfadeState.startTs;
+                const p = Math.max(0, Math.min(1, elapsedMs / ambCrossfadeState.durationMs));
+                // Eşit güçlü (equal-power) sin/cos geçiş eğrisi: ortada ses düşüşü olmaz
+                const outGain = Math.cos(p * Math.PI * 0.5);
+                const inGain = Math.sin(p * Math.PI * 0.5);
+                const outDeck = ambDecks[ambCrossfadeState.outIdx];
+                const inDeck = ambDecks[ambCrossfadeState.inIdx];
+                if (outDeck) outDeck.volume = Math.max(0, Math.min(1, ambVolume * outGain));
+                if (inDeck) inDeck.volume = Math.max(0, Math.min(1, ambVolume * inGain));
+
+                if (p >= 1) {
+                    if (outDeck) {
+                        try { outDeck.pause(); } catch (e) {}
+                        try { outDeck.currentTime = 0; } catch (e) {}
+                        outDeck.volume = 0;
+                    }
+                    ambActiveDeckIdx = ambCrossfadeState.inIdx;
+                    if (inDeck) inDeck.volume = ambVolume;
+                    ambCrossfadeState = null;
+                }
+                return;
+            }
+
+            const dur = active.duration;
+            if (!isFinite(dur) || dur <= 2.5 || active.paused) return;
+
+            // Dosya sonundaki sessizlik/fade-out payını atlayıp 3-4 sn önceden ikinci kanalı yumuşakça bindir
+            const fadeSec = Math.min(4.0, Math.max(1.5, dur * 0.16));
+            const trimEnd = Math.min(0.4, dur * 0.03);
+            const trimStart = Math.min(0.12, dur * 0.01);
+
+            if (active.currentTime >= dur - fadeSec - trimEnd) {
+                const standbyIdx = 1 - ambActiveDeckIdx;
+                const standby = ambDecks[standbyIdx];
+                if (!standby) return;
+                try { standby.currentTime = trimStart; } catch (e) {}
+                standby.volume = 0;
+                standby.play().catch(() => {});
+                ambCrossfadeState = {
+                    outIdx: ambActiveDeckIdx,
+                    inIdx: standbyIdx,
+                    startTs: performance.now(),
+                    durationMs: fadeSec * 1000
+                };
+            }
         }
 
         function createNoiseBuffer(ctx, type) {
@@ -2129,20 +2605,27 @@
             const type = ambActiveType;
             if (!type || type === 'off') return;
 
-            // Gerçek MP3 loop dosyaları (lazy-load: sadece seçildiğinde indirilir)
+            // Gerçek MP3 dosyaları: Çift kanallı eşit güçlü crossfade ile kesintisiz döngü
             if (AMBIENT_AUDIO_FILES[type]) {
                 try {
                     const track = AMBIENT_AUDIO_FILES[type];
-                    if (!ambAudioEl) {
-                        ambAudioEl = new Audio();
-                        ambAudioEl.loop = true;
-                        ambAudioEl.preload = 'auto';
+                    ensureAmbientDecks(track.src);
+                    ambActiveDeckIdx = 0;
+                    ambCrossfadeState = null;
+
+                    const d0 = ambDecks[0];
+                    const d1 = ambDecks[1];
+                    if (d1) {
+                        try { d1.pause(); } catch (e) {}
+                        try { d1.currentTime = 0; } catch (e) {}
+                        d1.volume = 0;
                     }
-                    if (!ambAudioEl.src.endsWith(track.src)) {
-                        ambAudioEl.src = track.src;
+                    if (d0) {
+                        try { d0.currentTime = 0.05; } catch (e) {}
+                        d0.volume = ambVolume;
+                        d0.play().catch(() => {});
                     }
-                    ambAudioEl.volume = ambVolume;
-                    ambAudioEl.play().catch(() => {});
+                    ambCrossfadeTimer = setInterval(tickAmbientCrossfade, 60);
                 } catch (e) {
                     showToast('Ses başlatılamadı.');
                 }
@@ -2277,8 +2760,15 @@
 
         function setAmbientVolume(val) {
             ambVolume = Math.max(0, Math.min(1, (parseInt(val, 10) || 0) / 100));
-            if (ambAudioEl) {
-                ambAudioEl.volume = ambVolume;
+            if (ambCrossfadeState) {
+                const elapsedMs = performance.now() - ambCrossfadeState.startTs;
+                const p = Math.max(0, Math.min(1, elapsedMs / ambCrossfadeState.durationMs));
+                const outDeck = ambDecks[ambCrossfadeState.outIdx];
+                const inDeck = ambDecks[ambCrossfadeState.inIdx];
+                if (outDeck) outDeck.volume = Math.max(0, Math.min(1, ambVolume * Math.cos(p * Math.PI * 0.5)));
+                if (inDeck) inDeck.volume = Math.max(0, Math.min(1, ambVolume * Math.sin(p * Math.PI * 0.5)));
+            } else if (ambDecks[ambActiveDeckIdx]) {
+                ambDecks[ambActiveDeckIdx].volume = ambVolume;
             }
             if (ambMasterGain && ambCtx) {
                 ambMasterGain.gain.setTargetAtTime(ambVolume * 0.45, ambCtx.currentTime, 0.08);
@@ -2796,6 +3286,7 @@
         initTheme();
         initAnalogTicks();
         initClockStyle();
+        initMottos();
         updateExamCountdowns();
         setInterval(updateExamCountdowns, 60000);
         updateDropdownHighlights();
