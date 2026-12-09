@@ -219,21 +219,110 @@
                                 <button type="button" onclick="setAmbientSound('off')" data-amb="off" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-xl font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center gap-2 cursor-pointer">
                                     <i class="fa-solid fa-volume-xmark w-4 text-center text-slate-400"></i><span>Kapalı</span>
                                 </button>
-                                <button type="button" onclick="setAmbientSound('rain')" data-amb="rain" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-xl font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center gap-2 cursor-pointer">
-                                    <i class="fa-solid fa-cloud-rain w-4 text-center text-sky-500"></i><span>Hafif Yağmur</span>
-                                </button>
-                                <button type="button" onclick="setAmbientSound('ocean')" data-amb="ocean" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-xl font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center gap-2 cursor-pointer">
-                                    <i class="fa-solid fa-water w-4 text-center text-cyan-500"></i><span>Okyanus Dalgaları</span>
-                                </button>
-                                <button type="button" onclick="setAmbientSound('fire')" data-amb="fire" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-xl font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center gap-2 cursor-pointer">
-                                    <i class="fa-solid fa-fire-flame-curved w-4 text-center text-orange-500"></i><span>Şömine Çıtırtısı</span>
-                                </button>
-                                <button type="button" onclick="setAmbientSound('brown')" data-amb="brown" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-xl font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center gap-2 cursor-pointer">
-                                    <i class="fa-solid fa-wave-square w-4 text-center text-indigo-500"></i><span>Derin Odak (Brown)</span>
-                                </button>
-                                <button type="button" onclick="setAmbientSound('library')" data-amb="library" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-xl font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center gap-2 cursor-pointer">
-                                    <i class="fa-solid fa-wind w-4 text-center text-teal-500"></i><span>Sakin Kütüphane</span>
-                                </button>
+
+                                <!-- Yağmur Sesleri Alt Menülü Grup -->
+                                <div class="rounded-xl overflow-hidden">
+                                    <button type="button" id="rain-group-btn" onclick="toggleAmbientSubmenu('rain', event)" class="w-full text-left px-2.5 py-1.5 rounded-xl font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center justify-between gap-2 cursor-pointer">
+                                        <span class="flex items-center gap-2">
+                                            <i class="fa-solid fa-cloud-rain w-4 text-center text-sky-500"></i>
+                                            <span>Yağmur Sesleri</span>
+                                        </span>
+                                        <i id="rain-sub-chevron" class="fa-solid fa-chevron-down text-[10px] text-slate-400 transition-transform duration-200"></i>
+                                    </button>
+                                    <div id="rain-submenu" class="hidden pl-4 pr-1 py-1 space-y-0.5 border-l-2 border-sky-200 dark:border-sky-900 ml-4 mt-0.5">
+                                        <button type="button" onclick="setAmbientSound('rain_gentle')" data-amb="rain_gentle" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Hafif Yağmur</button>
+                                        <button type="button" onclick="setAmbientSound('rain_chill')" data-amb="rain_chill" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Sakin Yağmur</button>
+                                        <button type="button" onclick="setAmbientSound('rain_window')" data-amb="rain_window" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Pencere Dışı Yağmur</button>
+                                        <button type="button" onclick="setAmbientSound('rain_drops')" data-amb="rain_drops" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Yağmur Damlaları</button>
+                                        <button type="button" onclick="setAmbientSound('rain_nature')" data-amb="rain_nature" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Doğa Sağanağı</button>
+                                        <button type="button" onclick="setAmbientSound('rain_heavy')" data-amb="rain_heavy" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Gök Gürültülü Sağanak</button>
+                                    </div>
+                                </div>
+
+                                <!-- Deniz Sesleri Alt Menülü Grup -->
+                                <div class="rounded-xl overflow-hidden">
+                                    <button type="button" id="sea-group-btn" onclick="toggleAmbientSubmenu('sea', event)" class="w-full text-left px-2.5 py-1.5 rounded-xl font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center justify-between gap-2 cursor-pointer">
+                                        <span class="flex items-center gap-2">
+                                            <i class="fa-solid fa-water w-4 text-center text-cyan-500"></i>
+                                            <span>Deniz Sesleri</span>
+                                        </span>
+                                        <i id="sea-sub-chevron" class="fa-solid fa-chevron-down text-[10px] text-slate-400 transition-transform duration-200"></i>
+                                    </button>
+                                    <div id="sea-submenu" class="hidden pl-4 pr-1 py-1 space-y-0.5 border-l-2 border-cyan-200 dark:border-cyan-900 ml-4 mt-0.5">
+                                        <button type="button" onclick="setAmbientSound('sea_seagulls')" data-amb="sea_seagulls" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Sakin Dalga & Martılar</button>
+                                        <button type="button" onclick="setAmbientSound('sea_night')" data-amb="sea_night" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Gece Denizi</button>
+                                        <button type="button" onclick="setAmbientSound('sea_waves')" data-amb="sea_waves" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Kıyı Dalgaları</button>
+                                    </div>
+                                </div>
+                                <!-- Ateş Sesleri Alt Menülü Grup -->
+                                <div class="rounded-xl overflow-hidden">
+                                    <button type="button" id="fire-group-btn" onclick="toggleAmbientSubmenu('fire', event)" class="w-full text-left px-2.5 py-1.5 rounded-xl font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center justify-between gap-2 cursor-pointer">
+                                        <span class="flex items-center gap-2">
+                                            <i class="fa-solid fa-fire-flame-curved w-4 text-center text-orange-500"></i>
+                                            <span>Ateş Sesleri</span>
+                                        </span>
+                                        <i id="fire-sub-chevron" class="fa-solid fa-chevron-down text-[10px] text-slate-400 transition-transform duration-200"></i>
+                                    </button>
+                                    <div id="fire-submenu" class="hidden pl-4 pr-1 py-1 space-y-0.5 border-l-2 border-orange-200 dark:border-orange-900 ml-4 mt-0.5">
+                                        <button type="button" onclick="setAmbientSound('fire_fireplace')" data-amb="fire_fireplace" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Şömine Ateşi</button>
+                                        <button type="button" onclick="setAmbientSound('fire_relaxing')" data-amb="fire_relaxing" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Sakin Şömine</button>
+                                        <button type="button" onclick="setAmbientSound('fire_crackling')" data-amb="fire_crackling" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Odun Çıtırtısı</button>
+                                        <button type="button" onclick="setAmbientSound('fire_camp')" data-amb="fire_camp" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Kamp Ateşi</button>
+                                        <button type="button" onclick="setAmbientSound('fire_warm')" data-amb="fire_warm" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Sıcak Alevler</button>
+                                        <button type="button" onclick="setAmbientSound('fire_ember')" data-amb="fire_ember" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Kor Çıtırtısı</button>
+                                    </div>
+                                </div>
+                                <!-- Kafe Sesleri Alt Menülü Grup -->
+                                <div class="rounded-xl overflow-hidden">
+                                    <button type="button" id="cafe-group-btn" onclick="toggleAmbientSubmenu('cafe', event)" class="w-full text-left px-2.5 py-1.5 rounded-xl font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center justify-between gap-2 cursor-pointer">
+                                        <span class="flex items-center gap-2">
+                                            <i class="fa-solid fa-mug-hot w-4 text-center text-amber-600"></i>
+                                            <span>Kafe Sesleri</span>
+                                        </span>
+                                        <i id="cafe-sub-chevron" class="fa-solid fa-chevron-down text-[10px] text-slate-400 transition-transform duration-200"></i>
+                                    </button>
+                                    <div id="cafe-submenu" class="hidden pl-4 pr-1 py-1 space-y-0.5 border-l-2 border-amber-200 dark:border-amber-900 ml-4 mt-0.5">
+                                        <button type="button" onclick="setAmbientSound('cafe_jazz')" data-amb="cafe_jazz" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Caz Kafe</button>
+                                        <button type="button" onclick="setAmbientSound('cafe_guitar')" data-amb="cafe_guitar" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Akustik Gitar Kafe</button>
+                                        <button type="button" onclick="setAmbientSound('cafe_coffee')" data-amb="cafe_coffee" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Kahve Dükkanı</button>
+                                        <button type="button" onclick="setAmbientSound('cafe_soft')" data-amb="cafe_soft" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Sakin Kafe</button>
+                                        <button type="button" onclick="setAmbientSound('cafe_lively')" data-amb="cafe_lively" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Hareketli Kafe</button>
+                                    </div>
+                                </div>
+
+                                <!-- Derin Odak Alt Menülü Grup -->
+                                <div class="rounded-xl overflow-hidden">
+                                    <button type="button" id="focus-group-btn" onclick="toggleAmbientSubmenu('focus', event)" class="w-full text-left px-2.5 py-1.5 rounded-xl font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center justify-between gap-2 cursor-pointer">
+                                        <span class="flex items-center gap-2">
+                                            <i class="fa-solid fa-wave-square w-4 text-center text-indigo-500"></i>
+                                            <span>Derin Odak</span>
+                                        </span>
+                                        <i id="focus-sub-chevron" class="fa-solid fa-chevron-down text-[10px] text-slate-400 transition-transform duration-200"></i>
+                                    </button>
+                                    <div id="focus-submenu" class="hidden pl-4 pr-1 py-1 space-y-0.5 border-l-2 border-indigo-200 dark:border-indigo-900 ml-4 mt-0.5">
+                                        <button type="button" onclick="setAmbientSound('focus_pure')" data-amb="focus_pure" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Saf Meditasyon Tonu</button>
+                                        <button type="button" onclick="setAmbientSound('focus_ambient')" data-amb="focus_ambient" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Huzurlu Frekans</button>
+                                        <button type="button" onclick="setAmbientSound('focus_417hz')" data-amb="focus_417hz" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">417 Hz Odak Frekansı</button>
+                                        <button type="button" onclick="setAmbientSound('focus_astral')" data-amb="focus_astral" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Derin Rezonans</button>
+                                        <button type="button" onclick="setAmbientSound('focus_roots')" data-amb="focus_roots" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Zihin Dinginliği</button>
+                                    </div>
+                                </div>
+                                <!-- Kütüphane Sesleri Alt Menülü Grup -->
+                                <div class="rounded-xl overflow-hidden">
+                                    <button type="button" id="lib-group-btn" onclick="toggleAmbientSubmenu('lib', event)" class="w-full text-left px-2.5 py-1.5 rounded-xl font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center justify-between gap-2 cursor-pointer">
+                                        <span class="flex items-center gap-2">
+                                            <i class="fa-solid fa-book-open-reader w-4 text-center text-teal-500"></i>
+                                            <span>Kütüphane Sesleri</span>
+                                        </span>
+                                        <i id="lib-sub-chevron" class="fa-solid fa-chevron-down text-[10px] text-slate-400 transition-transform duration-200"></i>
+                                    </button>
+                                    <div id="lib-submenu" class="hidden pl-4 pr-1 py-1 space-y-0.5 border-l-2 border-teal-200 dark:border-teal-900 ml-4 mt-0.5">
+                                        <button type="button" onclick="setAmbientSound('lib_quiet')" data-amb="lib_quiet" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Sessiz Kütüphane</button>
+                                        <button type="button" onclick="setAmbientSound('lib_typing')" data-amb="lib_typing" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Klavye & Sayfa Sesi</button>
+                                        <button type="button" onclick="setAmbientSound('lib_modern')" data-amb="lib_modern" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Okul Kütüphanesi</button>
+                                        <button type="button" onclick="setAmbientSound('lib_serenity')" data-amb="lib_serenity" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Huzurlu Çalışma Salonu</button>
+                                    </div>
+                                </div>
                                 <button type="button" onclick="setAmbientSound('ambient')" data-amb="ambient" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-xl font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center gap-2 cursor-pointer">
                                     <i class="fa-solid fa-music w-4 text-center text-purple-500"></i><span>Yumuşak Ambiyans</span>
                                 </button>
@@ -859,20 +948,77 @@
             if (!wasOpen && menu) menu.classList.remove('hidden');
         }
 
+        function toggleAmbientSubmenu(group, e) {
+            e.stopPropagation();
+            const groups = ['rain', 'sea', 'fire', 'cafe', 'focus', 'lib'];
+            const targetSub = document.getElementById(`${group}-submenu`);
+            if (!targetSub) return;
+            const willOpen = targetSub.classList.contains('hidden');
+
+            groups.forEach(g => {
+                const sub = document.getElementById(`${g}-submenu`);
+                const chev = document.getElementById(`${g}-sub-chevron`);
+                if (sub) sub.classList.add('hidden');
+                if (chev) chev.classList.remove('rotate-180');
+            });
+
+            if (willOpen) {
+                targetSub.classList.remove('hidden');
+                const chev = document.getElementById(`${group}-sub-chevron`);
+                if (chev) chev.classList.add('rotate-180');
+            }
+        }
+
         // ==========================================
-        // 1.5) YERLEŞİK ODAK SESLERİ (Web Audio API)
+        // 1.5) YERLEŞİK & MP3 LOOP ODAK SESLERİ
         // ==========================================
+        const AMBIENT_AUDIO_FILES = {
+            rain_gentle:    { label: 'Hafif Yağmur',          src: 'assets/audio/rain-gentle.mp3?v=2' },
+            rain_chill:     { label: 'Sakin Yağmur',          src: 'assets/audio/rain-chill.mp3?v=2' },
+            rain_window:    { label: 'Pencere Dışı Yağmur',   src: 'assets/audio/rain-window.mp3?v=2' },
+            rain_drops:     { label: 'Yağmur Damlaları',      src: 'assets/audio/rain-drops.mp3?v=2' },
+            rain_nature:    { label: 'Doğa Sağanağı',         src: 'assets/audio/rain-nature.mp3?v=2' },
+            rain_heavy:     { label: 'Gök Gürültülü Sağanak', src: 'assets/audio/rain-heavy.mp3?v=2' },
+            sea_seagulls:   { label: 'Sakin Dalga & Martılar', src: 'assets/audio/sea-seagulls.mp3' },
+            sea_night:      { label: 'Gece Denizi',           src: 'assets/audio/sea-night.mp3' },
+            sea_waves:      { label: 'Kıyı Dalgaları',        src: 'assets/audio/sea-waves.mp3' },
+            fire_fireplace: { label: 'Şömine Ateşi',          src: 'assets/audio/fire-fireplace.mp3' },
+            fire_relaxing:  { label: 'Sakin Şömine',          src: 'assets/audio/fire-relaxing.mp3' },
+            fire_crackling: { label: 'Odun Çıtırtısı',        src: 'assets/audio/fire-crackling.mp3' },
+            fire_camp:      { label: 'Kamp Ateşi',            src: 'assets/audio/fire-camp.mp3' },
+            fire_warm:      { label: 'Sıcak Alevler',         src: 'assets/audio/fire-warm.mp3' },
+            fire_ember:     { label: 'Kor Çıtırtısı',         src: 'assets/audio/fire-ember.mp3' },
+            cafe_jazz:      { label: 'Caz Kafe',              src: 'assets/audio/cafe-jazz.mp3' },
+            cafe_guitar:    { label: 'Akustik Gitar Kafe',    src: 'assets/audio/cafe-guitar.mp3' },
+            cafe_coffee:    { label: 'Kahve Dükkanı',         src: 'assets/audio/cafe-coffee.mp3' },
+            cafe_soft:      { label: 'Sakin Kafe',            src: 'assets/audio/cafe-soft.mp3' },
+            cafe_lively:    { label: 'Hareketli Kafe',        src: 'assets/audio/cafe-lively.mp3' },
+            lib_quiet:      { label: 'Sessiz Kütüphane',      src: 'assets/audio/lib-quiet.mp3' },
+            lib_typing:     { label: 'Klavye & Sayfa Sesi',   src: 'assets/audio/lib-typing.mp3' },
+            lib_modern:     { label: 'Okul Kütüphanesi',      src: 'assets/audio/lib-modern.mp3' },
+            lib_serenity:   { label: 'Huzurlu Çalışma Salonu', src: 'assets/audio/lib-serenity.mp3' },
+            focus_pure:     { label: 'Saf Meditasyon Tonu',   src: 'assets/audio/focus-pure.mp3' },
+            focus_ambient:  { label: 'Huzurlu Frekans',       src: 'assets/audio/focus-ambient.mp3' },
+            focus_417hz:    { label: '417 Hz Odak Frekansı',  src: 'assets/audio/focus-417hz.mp3' },
+            focus_astral:   { label: 'Derin Rezonans',        src: 'assets/audio/focus-astral.mp3' },
+            focus_roots:    { label: 'Zihin Dinginliği',      src: 'assets/audio/focus-roots.mp3' }
+        };
+
         let ambCtx = null;
         let ambMasterGain = null;
         let ambActiveType = 'off';
         let ambNodes = [];
         let ambChordTimer = null;
-        let ambVolume = 0.35;
+        let ambVolume = 0.45;
+        let ambAudioEl = null;
 
         function stopAmbientNodes() {
             if (ambChordTimer) {
                 clearInterval(ambChordTimer);
                 ambChordTimer = null;
+            }
+            if (ambAudioEl) {
+                try { ambAudioEl.pause(); } catch (e) {}
             }
             ambNodes.forEach(n => {
                 try { if (n.stop) n.stop(); } catch (e) {}
@@ -915,15 +1061,77 @@
 
             const labels = {
                 off: 'Kapalı',
-                rain: 'Yağmur',
-                ocean: 'Okyanus',
-                fire: 'Şömine',
+                rain_gentle: 'Hafif Yağmur',
+                rain_chill: 'Sakin Yağmur',
+                rain_window: 'Pencere Dışı',
+                rain_drops: 'Damlalar',
+                rain_nature: 'Doğa Sağanağı',
+                rain_heavy: 'Gök Gürültülü',
+                sea_seagulls: 'Dalga & Martılar',
+                sea_night: 'Gece Denizi',
+                sea_waves: 'Kıyı Dalgaları',
+                fire_fireplace: 'Şömine Ateşi',
+                fire_relaxing: 'Sakin Şömine',
+                fire_crackling: 'Odun Çıtırtısı',
+                fire_camp: 'Kamp Ateşi',
+                fire_warm: 'Sıcak Alevler',
+                fire_ember: 'Kor Çıtırtısı',
+                cafe_jazz: 'Caz Kafe',
+                cafe_guitar: 'Akustik Kafe',
+                cafe_coffee: 'Kahve Dükkanı',
+                cafe_soft: 'Sakin Kafe',
+                cafe_lively: 'Hareketli Kafe',
+                lib_quiet: 'Sessiz Kütüphane',
+                lib_typing: 'Klavye & Sayfa',
+                lib_modern: 'Okul Kütüphanesi',
+                lib_serenity: 'Çalışma Salonu',
+                focus_pure: 'Saf Meditasyon',
+                focus_ambient: 'Huzurlu Frekans',
+                focus_417hz: '417 Hz Odak',
+                focus_astral: 'Derin Rezonans',
+                focus_roots: 'Zihin Dinginliği',
                 brown: 'Derin Odak',
-                library: 'Kütüphane',
                 ambient: 'Ambiyans'
             };
             const activeLbl = document.getElementById('ambient-active-label');
             if (activeLbl) activeLbl.textContent = labels[type] || 'Kapalı';
+
+            const rainBtn = document.getElementById('rain-group-btn');
+            if (rainBtn) {
+                const isRain = type.startsWith('rain_');
+                rainBtn.classList.toggle('text-primary-900', isRain);
+                rainBtn.classList.toggle('dark:text-blue-300', isRain);
+            }
+            const seaBtn = document.getElementById('sea-group-btn');
+            if (seaBtn) {
+                const isSea = type.startsWith('sea_');
+                seaBtn.classList.toggle('text-primary-900', isSea);
+                seaBtn.classList.toggle('dark:text-blue-300', isSea);
+            }
+            const fireBtn = document.getElementById('fire-group-btn');
+            if (fireBtn) {
+                const isFire = type.startsWith('fire_');
+                fireBtn.classList.toggle('text-primary-900', isFire);
+                fireBtn.classList.toggle('dark:text-blue-300', isFire);
+            }
+            const cafeBtn = document.getElementById('cafe-group-btn');
+            if (cafeBtn) {
+                const isCafe = type.startsWith('cafe_');
+                cafeBtn.classList.toggle('text-primary-900', isCafe);
+                cafeBtn.classList.toggle('dark:text-blue-300', isCafe);
+            }
+            const libBtn = document.getElementById('lib-group-btn');
+            if (libBtn) {
+                const isLib = type.startsWith('lib_');
+                libBtn.classList.toggle('text-primary-900', isLib);
+                libBtn.classList.toggle('dark:text-blue-300', isLib);
+            }
+            const focusBtn = document.getElementById('focus-group-btn');
+            if (focusBtn) {
+                const isFocus = type.startsWith('focus_');
+                focusBtn.classList.toggle('text-primary-900', isFocus);
+                focusBtn.classList.toggle('dark:text-blue-300', isFocus);
+            }
 
             const btn = document.getElementById('ambient-toggle-btn');
             if (btn) {
@@ -952,6 +1160,26 @@
             stopAmbientNodes();
             const type = ambActiveType;
             if (!type || type === 'off') return;
+
+            // Gerçek MP3 loop dosyaları (lazy-load: sadece seçildiğinde indirilir)
+            if (AMBIENT_AUDIO_FILES[type]) {
+                try {
+                    const track = AMBIENT_AUDIO_FILES[type];
+                    if (!ambAudioEl) {
+                        ambAudioEl = new Audio();
+                        ambAudioEl.loop = true;
+                        ambAudioEl.preload = 'auto';
+                    }
+                    if (!ambAudioEl.src.endsWith(track.src)) {
+                        ambAudioEl.src = track.src;
+                    }
+                    ambAudioEl.volume = ambVolume;
+                    ambAudioEl.play().catch(() => {});
+                } catch (e) {
+                    showToast('Ses başlatılamadı.');
+                }
+                return;
+            }
 
             try {
                 const AudioCtx = window.AudioContext || window.webkitAudioContext;
@@ -1081,6 +1309,9 @@
 
         function setAmbientVolume(val) {
             ambVolume = Math.max(0, Math.min(1, (parseInt(val, 10) || 0) / 100));
+            if (ambAudioEl) {
+                ambAudioEl.volume = ambVolume;
+            }
             if (ambMasterGain && ambCtx) {
                 ambMasterGain.gain.setTargetAtTime(ambVolume * 0.45, ambCtx.currentTime, 0.08);
             }
