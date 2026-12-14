@@ -24,6 +24,19 @@
 
 const PRODIL_DUYURULAR = [
     {
+        "id": "afs-test-book-test-1",
+        "tur": "sinav",
+        "sinavTuru": "ydt",
+        "baslik": "YDT (AFS Test BOOK Test 1)",
+        "tarih": "14.12.2026",
+        "yayinZamani": "",
+        "kilitliGoster": true,
+        "kategori": "YDT Deneme",
+        "aciklama": "AFS Grade 12 Practice Test Book - Practice Test 1 (80 Soru) YDT cevap anahtarı.",
+        "cevaplarA": "CAACECCBBBCCDDDACBBDAEDBDAEEDDBADDBADCDECABEDCEDDAECEDDCBEACCCECECCACDBEDBCDCACD",
+        "cevaplarB": ""
+    },
+    {
         "id": "orijinal-ayt-tg-1",
         "tur": "sinav",
         "sinavTuru": "ayt",
