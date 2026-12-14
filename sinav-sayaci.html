@@ -1228,16 +1228,21 @@
                         <button type="button" onclick="selectStopwatchCustom()" data-q="custom" class="sw-dd-item w-full px-2 py-1.5 rounded-lg text-[11px] sm:text-xs font-bold border transition-all cursor-pointer whitespace-nowrap text-center"><i class="fa-solid fa-sliders text-[10px] mr-1 opacity-75"></i>Özel</button>
                     </div>
 
-                    <!-- Opsiyonel Ders Etiketi (Pomodoro & Hız Ölçer modlarında görünür) -->
-                    <div id="study-subject-row" class="hidden flex items-center justify-center flex-wrap gap-1 pt-0.5">
-                        <span class="text-[10.5px] font-bold text-slate-400 dark:text-slate-500 mr-0.5">Ders:</span>
-                        <button type="button" onclick="selectStudySubject('Genel')" data-subj="Genel" class="subj-chip px-2 py-0.5 rounded-full text-[10.5px] font-bold border transition-all cursor-pointer">Genel</button>
-                        <button type="button" onclick="selectStudySubject('YDT')" data-subj="YDT" class="subj-chip px-2 py-0.5 rounded-full text-[10.5px] font-bold border transition-all cursor-pointer">YDT</button>
-                        <button type="button" onclick="selectStudySubject('Matematik')" data-subj="Matematik" class="subj-chip px-2 py-0.5 rounded-full text-[10.5px] font-bold border transition-all cursor-pointer">Matematik</button>
-                        <button type="button" onclick="selectStudySubject('Türkçe')" data-subj="Türkçe" class="subj-chip px-2 py-0.5 rounded-full text-[10.5px] font-bold border transition-all cursor-pointer">Türkçe</button>
-                        <button type="button" onclick="selectStudySubject('Fen')" data-subj="Fen" class="subj-chip px-2 py-0.5 rounded-full text-[10.5px] font-bold border transition-all cursor-pointer">Fen</button>
-                        <button type="button" onclick="selectStudySubject('Sosyal')" data-subj="Sosyal" class="subj-chip px-2 py-0.5 rounded-full text-[10.5px] font-bold border transition-all cursor-pointer">Sosyal</button>
-                        <button type="button" onclick="selectStudySubject('Kelime')" data-subj="Kelime" class="subj-chip px-2 py-0.5 rounded-full text-[10.5px] font-bold border transition-all cursor-pointer">Kelime</button>
+                    <!-- Opsiyonel Ders Seçici: İkili Açılır Liste (Pomodoro & Hız Ölçer modlarında görünür) -->
+                    <div id="study-subject-row" class="hidden flex items-center justify-center gap-1.5 pt-0.5">
+                        <span class="text-[11px] font-bold text-slate-400 dark:text-slate-500 shrink-0">Ders:</span>
+                        <select id="study-group-select" onchange="onStudyGroupChange(this.value)" aria-label="Sınav veya Alan Seç"
+                            class="px-2.5 py-1 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-[11px] sm:text-xs font-bold text-slate-700 dark:text-slate-200 cursor-pointer focus:outline-none focus:ring-2 focus:ring-primary-900">
+                            <option value="Genel">Genel</option>
+                            <option value="TYT">TYT</option>
+                            <option value="AYT">AYT</option>
+                            <option value="YDT">YDT / Dil</option>
+                            <option value="LGS">LGS</option>
+                            <option value="KPSS">KPSS / DGS / ALES</option>
+                        </select>
+                        <select id="study-subject-select" onchange="onStudySubjectChange(this.value)" aria-label="Ders Seç"
+                            class="px-2.5 py-1 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-[11px] sm:text-xs font-bold text-primary-900 dark:text-blue-300 cursor-pointer focus:outline-none focus:ring-2 focus:ring-primary-900 max-w-[175px] sm:max-w-[210px]">
+                        </select>
                     </div>
                 </div>
 
@@ -1741,6 +1746,63 @@
                     </div>
                 </div>
 
+                <!-- Açılır Belirgin "Deneme Net Geçmişi" Kartı (Bugün Ne Çalışacağım?'ın hemen altında) -->
+                <div id="exam-history-section" class="rounded-2xl bg-blue-50/70 dark:bg-blue-950/30 border border-blue-200/80 dark:border-blue-900/70 px-3.5 py-2.5">
+                    <button type="button" onclick="toggleExamHistoryPanel()" class="w-full flex items-center justify-between gap-3 text-[11.5px] sm:text-xs font-extrabold text-primary-900 dark:text-blue-200 cursor-pointer">
+                        <span class="flex items-center gap-2 min-w-0">
+                            <span class="w-6 h-6 rounded-lg bg-primary-900 dark:bg-blue-600 text-white flex items-center justify-center text-[11px] shrink-0">
+                                <i class="fa-solid fa-file-circle-check"></i>
+                            </span>
+                            <span class="truncate">Deneme Net Geçmişi</span>
+                            <span id="exam-history-count" class="hidden px-1.5 py-0.5 rounded-md bg-white dark:bg-slate-900 border border-blue-200 dark:border-blue-800 text-primary-900 dark:text-blue-300 text-[10px] font-extrabold timer-digits shrink-0">0</span>
+                        </span>
+                        <span class="inline-flex items-center gap-1 text-[11px] font-bold text-primary-900 dark:text-blue-300 shrink-0 whitespace-nowrap">
+                            <span>Net Ekle</span>
+                            <i id="exam-history-chevron" class="fa-solid fa-chevron-down text-[10px] transition-transform duration-200"></i>
+                        </span>
+                    </button>
+                    <div id="exam-history-panel" class="hidden mt-2.5 pt-2.5 border-t border-blue-200/60 dark:border-blue-900/60 space-y-2.5">
+                        <!-- Hızlı Manuel Deneme Neti Ekleme Formu -->
+                        <form id="quick-exam-net-form" onsubmit="submitQuickExamNet(event)" class="p-2.5 rounded-xl bg-white/90 dark:bg-slate-900/80 border border-blue-200/70 dark:border-blue-900/60 space-y-2">
+                            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+                                <div>
+                                    <label class="block text-[10px] font-bold text-slate-500 dark:text-slate-400 mb-0.5">Sınav</label>
+                                    <select id="qnet-exam" class="w-full px-2 py-1.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-xs font-bold text-slate-800 dark:text-slate-100 focus:outline-none">
+                                        <option value="tyt">TYT</option>
+                                        <option value="ayt_say">AYT Sayısal</option>
+                                        <option value="ayt_ea">AYT EA</option>
+                                        <option value="ayt_soz">AYT Sözel</option>
+                                        <option value="ydt">YDT</option>
+                                        <option value="lgs_soz">LGS Sözel</option>
+                                        <option value="lgs_say">LGS Sayısal</option>
+                                        <option value="msu">MSÜ</option>
+                                        <option value="yds">YDS</option>
+                                        <option value="yokdil">YÖKDİL</option>
+                                        <option value="custom">Diğer</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-[10px] font-bold text-slate-500 dark:text-slate-400 mb-0.5">Süre (dk)</label>
+                                    <input id="qnet-min" type="number" min="1" max="300" value="165" class="w-full px-2 py-1.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-xs font-bold text-center text-slate-800 dark:text-slate-100 focus:outline-none">
+                                </div>
+                                <div>
+                                    <label class="block text-[10px] font-bold text-slate-500 dark:text-slate-400 mb-0.5">Doğru</label>
+                                    <input id="qnet-correct" type="number" min="0" max="200" placeholder="0" oninput="updateQuickNetPreview()" class="w-full px-2 py-1.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-xs font-bold text-center text-slate-800 dark:text-slate-100 focus:outline-none">
+                                </div>
+                                <div>
+                                    <label class="block text-[10px] font-bold text-slate-500 dark:text-slate-400 mb-0.5">Yanlış</label>
+                                    <input id="qnet-wrong" type="number" min="0" max="200" placeholder="0" oninput="updateQuickNetPreview()" class="w-full px-2 py-1.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-xs font-bold text-center text-slate-800 dark:text-slate-100 focus:outline-none">
+                                </div>
+                            </div>
+                            <div class="flex items-center justify-between gap-2 pt-0.5">
+                                <span class="text-[11px] font-bold text-slate-600 dark:text-slate-300">Hesaplanan: <b id="qnet-preview" class="text-primary-900 dark:text-blue-400 timer-digits">0,00 Net</b></span>
+                                <button type="submit" class="px-3.5 py-1.5 rounded-xl bg-primary-900 hover:bg-primary-800 text-white text-[11px] font-extrabold cursor-pointer transition-colors">Kaydet</button>
+                            </div>
+                        </form>
+                        <div id="exam-history-list" class="space-y-1.5"></div>
+                    </div>
+                </div>
+
                 <!-- Son 7 Gün Mini Grafiği -->
                 <div class="pt-2.5 border-t border-slate-100 dark:border-slate-800 space-y-2">
                     <div class="flex items-center justify-between gap-2 text-[11px]">
@@ -1765,63 +1827,6 @@
                     </div>
                     <div id="weekly-subject-bar" class="h-2 w-full rounded-full overflow-hidden flex bg-slate-100 dark:bg-slate-800"></div>
                     <div id="weekly-subject-legend" class="flex flex-wrap items-center gap-x-3 gap-y-1 text-[10.5px]"></div>
-                </div>
-
-                <!-- Deneme Net Geçmişi (Süre + Net Takibi) -->
-                <div id="exam-history-section" class="pt-2.5 border-t border-slate-100 dark:border-slate-800 space-y-2">
-                    <div class="flex items-center justify-between gap-2 text-[11px]">
-                        <button type="button" onclick="toggleExamHistoryPanel()" class="flex items-center gap-1.5 font-bold text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200 cursor-pointer">
-                            <i class="fa-solid fa-file-circle-check text-primary-900 dark:text-blue-400 text-[11px]"></i>
-                            <span>Deneme Net Geçmişi</span>
-                            <span id="exam-history-count" class="hidden px-1.5 py-0.5 rounded-md bg-blue-50 dark:bg-blue-950/60 text-primary-900 dark:text-blue-300 text-[10px] font-extrabold timer-digits">0</span>
-                        </button>
-                        <button type="button" onclick="toggleQuickExamNetForm()"
-                            class="inline-flex items-center gap-1 px-2 py-0.5 rounded-lg bg-slate-50 dark:bg-slate-800 hover:bg-blue-50 dark:hover:bg-blue-950/50 border border-slate-200/80 dark:border-slate-700 text-primary-900 dark:text-blue-300 text-[10.5px] font-bold transition-colors cursor-pointer whitespace-nowrap">
-                            <i class="fa-solid fa-plus text-[9px]"></i>
-                            <span>Net Ekle</span>
-                        </button>
-                    </div>
-                    <!-- Hızlı Manuel Deneme Neti Ekleme Formu -->
-                    <form id="quick-exam-net-form" onsubmit="submitQuickExamNet(event)" class="hidden p-3 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-700 space-y-2">
-                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
-                            <div>
-                                <label class="block text-[10px] font-bold text-slate-500 dark:text-slate-400 mb-0.5">Sınav</label>
-                                <select id="qnet-exam" class="w-full px-2 py-1.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-xs font-bold text-slate-800 dark:text-slate-100 focus:outline-none">
-                                    <option value="tyt">TYT</option>
-                                    <option value="ayt_say">AYT Sayısal</option>
-                                    <option value="ayt_ea">AYT EA</option>
-                                    <option value="ayt_soz">AYT Sözel</option>
-                                    <option value="ydt">YDT</option>
-                                    <option value="lgs_soz">LGS Sözel</option>
-                                    <option value="lgs_say">LGS Sayısal</option>
-                                    <option value="msu">MSÜ</option>
-                                    <option value="yds">YDS</option>
-                                    <option value="yokdil">YÖKDİL</option>
-                                    <option value="custom">Diğer</option>
-                                </select>
-                            </div>
-                            <div>
-                                <label class="block text-[10px] font-bold text-slate-500 dark:text-slate-400 mb-0.5">Süre (dk)</label>
-                                <input id="qnet-min" type="number" min="1" max="300" value="165" class="w-full px-2 py-1.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-xs font-bold text-center text-slate-800 dark:text-slate-100 focus:outline-none">
-                            </div>
-                            <div>
-                                <label class="block text-[10px] font-bold text-slate-500 dark:text-slate-400 mb-0.5">Doğru</label>
-                                <input id="qnet-correct" type="number" min="0" max="200" placeholder="0" oninput="updateQuickNetPreview()" class="w-full px-2 py-1.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-xs font-bold text-center text-slate-800 dark:text-slate-100 focus:outline-none">
-                            </div>
-                            <div>
-                                <label class="block text-[10px] font-bold text-slate-500 dark:text-slate-400 mb-0.5">Yanlış</label>
-                                <input id="qnet-wrong" type="number" min="0" max="200" placeholder="0" oninput="updateQuickNetPreview()" class="w-full px-2 py-1.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-xs font-bold text-center text-slate-800 dark:text-slate-100 focus:outline-none">
-                            </div>
-                        </div>
-                        <div class="flex items-center justify-between gap-2 pt-0.5">
-                            <span class="text-[11px] font-bold text-slate-600 dark:text-slate-300">Hesaplanan: <b id="qnet-preview" class="text-primary-900 dark:text-blue-400 timer-digits">0,00 Net</b></span>
-                            <div class="flex items-center gap-1.5">
-                                <button type="button" onclick="toggleQuickExamNetForm(false)" class="px-2.5 py-1 rounded-xl text-[11px] font-bold text-slate-500 hover:bg-slate-200/70 dark:hover:bg-slate-700 cursor-pointer">Vazgeç</button>
-                                <button type="submit" class="px-3 py-1 rounded-xl bg-primary-900 hover:bg-primary-800 text-white text-[11px] font-extrabold cursor-pointer transition-colors">Kaydet</button>
-                            </div>
-                        </div>
-                    </form>
-                    <div id="exam-history-list" class="hidden space-y-1.5"></div>
                 </div>
 
                 <div id="daily-logs-wrap" class="hidden pt-2 border-t border-slate-100 dark:border-slate-800 space-y-1.5">
@@ -2343,14 +2348,21 @@
             fsControlsHovered = false;
             fsLastMouseX = null;
             fsLastMouseY = null;
-            hideFullscreenControls();
             if (isFocus) {
                 fsEnteredAt = Date.now();
-                if (document.documentElement.requestFullscreen) {
+                // Tam ekrana girince butonlar hemen kaybolmasın; ~2.2 sn görünür kalıp sonra gizlensin
+                showFullscreenControls(2200);
+                // Mobilde tarayıcının "Tam ekrandan çıkmak için..." sistem uyarısı alttaki butonları kapatmasın diye
+                // yalnızca masaüstünde native requestFullscreen() çağırılır; mobilde tam ekran odak katmanı doğrudan çalışır.
+                const isTouchDevice = window.matchMedia && window.matchMedia('(pointer: coarse)').matches;
+                if (!isTouchDevice && document.documentElement.requestFullscreen) {
                     document.documentElement.requestFullscreen().catch(() => {});
                 }
-            } else if (document.fullscreenElement) {
-                document.exitFullscreen().catch(() => {});
+            } else {
+                hideFullscreenControls();
+                if (document.fullscreenElement) {
+                    document.exitFullscreen().catch(() => {});
+                }
             }
         }
 
@@ -5555,45 +5567,79 @@
         }
 
         // ==========================================
-        // 5.6) DERS ETİKETİ & HAFTALIK DAĞILIM
+        // 5.6) DERS ETİKETİ (İKİLİ AÇILIR LİSTE) & HAFTALIK DAĞILIM
         // ==========================================
-        const ACTIVE_SUBJECT_KEY = 'prodil_active_subject_v1';
+        const ACTIVE_SUBJECT_KEY = 'prodil_active_subject_v2';
         const SUBJECT_HISTORY_KEY = 'prodil_subject_history_v1';
+        const STUDY_SUBJECT_GROUPS = {
+            Genel: ['Genel', 'Kitap Okuma', 'Konu Tekrarı', 'Soru Çözümü', 'Ödev'],
+            TYT: ['TYT Türkçe', 'TYT Paragraf', 'TYT Matematik', 'TYT Problem', 'TYT Geometri', 'TYT Fizik', 'TYT Kimya', 'TYT Biyoloji', 'TYT Tarih', 'TYT Coğrafya', 'TYT Felsefe', 'TYT Din Kültürü'],
+            AYT: ['AYT Matematik', 'AYT Geometri', 'AYT Fizik', 'AYT Kimya', 'AYT Biyoloji', 'AYT Edebiyat', 'AYT Tarih', 'AYT Coğrafya', 'AYT Felsefe Grubu', 'AYT Din Kültürü'],
+            YDT: ['YDT Genel', 'YDT Kelime', 'YDT Gramer', 'YDT Reading / Paragraf', 'YDT Çeviri', 'YDT Cloze Test', 'YDS / YÖKDİL'],
+            LGS: ['LGS Türkçe', 'LGS Matematik', 'LGS Fen Bilimleri', 'LGS İnkılap Tarihi', 'LGS Din Kültürü', 'LGS İngilizce'],
+            KPSS: ['Türkçe / Sözel', 'Matematik / Sayısal', 'Tarih', 'Coğrafya', 'Vatandaşlık', 'Eğitim Bilimleri', 'Genel Kültür']
+        };
+        const SUBJECT_PALETTE = ['#0284c7', '#2563eb', '#7c3aed', '#059669', '#d97706', '#e11d48', '#0d9488', '#9333ea', '#4f46e5', '#0891b2'];
         const SUBJECT_COLORS = {
             YDT: '#0284c7',
             TYT: '#1d4ed8',
             AYT: '#7c3aed',
             LGS: '#0d9488',
-            Matematik: '#2563eb',
-            Türkçe: '#e11d48',
-            Fen: '#059669',
-            Sosyal: '#d97706',
-            Kelime: '#9333ea',
             Genel: '#64748b'
         };
+        let activeStudyGroup = 'Genel';
         let activeStudySubject = 'Genel';
         let pendingSubjectSec = {};
 
+        function getSubjectColor(name) {
+            if (SUBJECT_COLORS[name]) return SUBJECT_COLORS[name];
+            let hash = 0;
+            const s = String(name || '');
+            for (let i = 0; i < s.length; i++) hash = ((hash << 5) - hash) + s.charCodeAt(i);
+            return SUBJECT_PALETTE[Math.abs(hash) % SUBJECT_PALETTE.length];
+        }
+
+        function populateStudySubjectDropdown(groupKey, preferredSubject) {
+            const subSel = document.getElementById('study-subject-select');
+            if (!subSel) return;
+            const list = STUDY_SUBJECT_GROUPS[groupKey] || STUDY_SUBJECT_GROUPS.Genel;
+            subSel.innerHTML = list.map(item => `<option value="${escapeTaskHtml(item)}">${escapeTaskHtml(item)}</option>`).join('');
+            const chosen = (preferredSubject && list.includes(preferredSubject)) ? preferredSubject : list[0];
+            subSel.value = chosen;
+            activeStudySubject = chosen;
+        }
+
         function initStudySubject() {
             try {
-                const saved = localStorage.getItem(ACTIVE_SUBJECT_KEY);
-                if (saved) activeStudySubject = saved;
+                const raw = localStorage.getItem(ACTIVE_SUBJECT_KEY);
+                if (raw) {
+                    const parsed = JSON.parse(raw);
+                    if (parsed && STUDY_SUBJECT_GROUPS[parsed.group]) {
+                        activeStudyGroup = parsed.group;
+                        activeStudySubject = parsed.subject || STUDY_SUBJECT_GROUPS[parsed.group][0];
+                    }
+                }
             } catch (e) {}
-            updateSubjectChipHighlights();
+            const grpSel = document.getElementById('study-group-select');
+            if (grpSel) grpSel.value = activeStudyGroup;
+            populateStudySubjectDropdown(activeStudyGroup, activeStudySubject);
         }
 
-        function selectStudySubject(subj) {
+        function saveStudySubjectPref() {
+            try {
+                localStorage.setItem(ACTIVE_SUBJECT_KEY, JSON.stringify({ group: activeStudyGroup, subject: activeStudySubject }));
+            } catch (e) {}
+        }
+
+        function onStudyGroupChange(groupKey) {
+            activeStudyGroup = STUDY_SUBJECT_GROUPS[groupKey] ? groupKey : 'Genel';
+            populateStudySubjectDropdown(activeStudyGroup, null);
+            saveStudySubjectPref();
+        }
+
+        function onStudySubjectChange(subj) {
             activeStudySubject = subj || 'Genel';
-            try { localStorage.setItem(ACTIVE_SUBJECT_KEY, activeStudySubject); } catch (e) {}
-            updateSubjectChipHighlights();
-        }
-
-        function updateSubjectChipHighlights() {
-            const act = 'subj-chip px-2 py-0.5 rounded-full text-[10.5px] font-extrabold border transition-all cursor-pointer bg-emerald-50 dark:bg-emerald-950/60 text-emerald-800 dark:text-emerald-300 border-emerald-300 dark:border-emerald-700';
-            const inact = 'subj-chip px-2 py-0.5 rounded-full text-[10.5px] font-bold border transition-all cursor-pointer bg-slate-50 dark:bg-slate-800/60 text-slate-500 dark:text-slate-400 border-slate-200/80 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-700';
-            document.querySelectorAll('.subj-chip').forEach(btn => {
-                btn.className = btn.dataset.subj === activeStudySubject ? act : inact;
-            });
+            saveStudySubjectPref();
         }
 
         function getCurrentStudySubject() {
@@ -5680,13 +5726,13 @@
 
             barEl.innerHTML = entries.map(([subj, sec]) => {
                 const pct = Math.max(3, (sec / grandTotal) * 100);
-                const col = SUBJECT_COLORS[subj] || '#64748b';
+                const col = getSubjectColor(subj);
                 return `<div style="width:${pct.toFixed(1)}%; background:${col};" title="${escapeTaskHtml(subj)}: ${formatStudyDurationCompact(sec)}"></div>`;
             }).join('');
 
             legendEl.innerHTML = entries.slice(0, 6).map(([subj, sec]) => {
                 const pct = Math.round((sec / grandTotal) * 100);
-                const col = SUBJECT_COLORS[subj] || '#64748b';
+                const col = getSubjectColor(subj);
                 return `
                     <span class="inline-flex items-center gap-1 text-slate-600 dark:text-slate-300 font-semibold">
                         <span class="w-2 h-2 rounded-full shrink-0" style="background:${col};"></span>
@@ -5790,17 +5836,14 @@
             showToast(`Deneme neti kaydedildi: ${formatNetTr(net)} Net`);
         }
 
-        function toggleExamHistoryPanel() {
-            examHistoryExpanded = !examHistoryExpanded;
-            renderExamHistory();
-        }
-
-        function toggleQuickExamNetForm(forceState) {
-            const form = document.getElementById('quick-exam-net-form');
-            if (!form) return;
-            const show = typeof forceState === 'boolean' ? forceState : form.classList.contains('hidden');
-            form.classList.toggle('hidden', !show);
-            if (show) {
+        function toggleExamHistoryPanel(forceOpen) {
+            const panel = document.getElementById('exam-history-panel');
+            const chev = document.getElementById('exam-history-chevron');
+            if (!panel) return;
+            const willOpen = typeof forceOpen === 'boolean' ? forceOpen : panel.classList.contains('hidden');
+            panel.classList.toggle('hidden', !willOpen);
+            if (chev) chev.classList.toggle('rotate-180', willOpen);
+            if (willOpen) {
                 const examSel = document.getElementById('qnet-exam');
                 const minIn = document.getElementById('qnet-min');
                 if (examSel && EXAM_PRESETS[activeExamKey]) {
@@ -5808,6 +5851,7 @@
                     if (minIn) minIn.value = EXAM_PRESETS[activeExamKey].minutes || 120;
                 }
                 updateQuickNetPreview();
+                renderExamHistory();
             }
         }
 
@@ -5838,7 +5882,7 @@
             });
             if (cIn) cIn.value = '';
             if (wIn) wIn.value = '';
-            toggleQuickExamNetForm(false);
+            updateQuickNetPreview();
             showToast(`${label} kaydedildi: ${formatNetTr(net)} Net`);
         }
 
@@ -5859,12 +5903,10 @@
                 countEl.classList.toggle('hidden', list.length === 0);
             }
             if (!listEl) return;
-            if (list.length === 0 || !examHistoryExpanded) {
-                listEl.classList.add('hidden');
-                listEl.innerHTML = '';
+            if (list.length === 0) {
+                listEl.innerHTML = '<div class="text-[11px] text-slate-400 dark:text-slate-500 px-1 py-0.5">Henüz deneme kaydı yok. Bitirdiğin denemelerin netini ekleyerek gelişimini takip edebilirsin.</div>';
                 return;
             }
-            listEl.classList.remove('hidden');
             listEl.innerHTML = list.slice(0, 6).map((item, idx) => {
                 // Aynı sınavın bir önceki kaydıyla net farkı
                 const prevSame = list.slice(idx + 1).find(x => x.examKey === item.examKey && x.label === item.label);
@@ -5879,7 +5921,7 @@
                 }
                 const shortLabel = String(item.label || 'Deneme').replace(/\s*(Deneme\s*Sınavı|Denemesi|Deneme)$/i, '').trim() || item.label;
                 return `
-                <div class="flex items-center justify-between gap-2 px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800/60 text-xs">
+                <div class="flex items-center justify-between gap-2 px-3 py-2 rounded-xl bg-white/90 dark:bg-slate-900/70 border border-blue-100/80 dark:border-blue-900/50 text-xs">
                     <div class="flex items-center gap-2 min-w-0">
                         <span class="font-extrabold text-slate-800 dark:text-slate-100 truncate">${escapeTaskHtml(shortLabel)}</span>
                         <span class="text-[10.5px] text-slate-400 dark:text-slate-500 shrink-0">${formatShortDateTr(item.date)} • ${item.minutes} dk</span>
