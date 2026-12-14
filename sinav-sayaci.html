@@ -9,6 +9,12 @@
         content="YKS (TYT, AYT, YDT) ve LGS öğrencileri için gerçek sınav simülasyonu, ders geçiş süre ölçer, Pomodoro odaklanma sayacı ve soru hız ölçer.">
     <link rel="canonical" href="https://prodil.net/sinav-sayaci.html">
     <link rel="icon" type="image/png" href="assets/img/png_arsiv/favicon.png">
+    <link rel="apple-touch-icon" href="assets/img/png_arsiv/favicon.png">
+    <link rel="manifest" href="sayac-manifest.json">
+    <meta name="theme-color" id="meta-theme-color" content="#f8fafc">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Prodil Sayaç">
 
     <!-- Google Fonts: Inter & Orbitron (LED) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -110,7 +116,8 @@
         }
         body.focus-fullscreen #fs-live-clock {
             display: inline-flex !important;
-            top: calc(env(safe-area-inset-top, 0px) + 0.85rem) !important;
+            bottom: calc(env(safe-area-inset-bottom, 0px) + 0.45rem) !important;
+            top: auto !important;
         }
         body.focus-fullscreen[data-fs-theme="amoled"] #fs-live-clock { color: rgba(248, 250, 252, 0.55) !important; }
         body.focus-fullscreen[data-fs-theme="paper"] #fs-live-clock { color: rgba(92, 73, 52, 0.65) !important; }
@@ -119,7 +126,7 @@
         @media (max-width: 1024px) {
             body.focus-fullscreen #fs-theme-picker {
                 top: auto !important;
-                bottom: 4.85rem !important;
+                bottom: calc(env(safe-area-inset-bottom, 0px) + 5.55rem) !important;
                 left: 50% !important;
                 transform: translateX(-50%);
             }
@@ -294,8 +301,12 @@
             padding-bottom: 0.5rem !important;
         }
         @media (max-width: 900px) {
-            body.focus-fullscreen #main-timer-tabs-bar {
-                padding-right: 4.75rem !important;
+            body.focus-fullscreen #exit-fullscreen-fab {
+                position: static !important;
+                top: auto !important;
+                right: auto !important;
+                margin-left: auto !important;
+                margin-top: 0.35rem !important;
             }
         }
         body.focus-fullscreen #main-timer-tabs,
@@ -383,12 +394,22 @@
         }
         body.focus-fullscreen #main-action-buttons {
             position: fixed;
-            bottom: 1.25rem;
+            bottom: calc(env(safe-area-inset-bottom, 0px) + 2.25rem);
             left: 0;
             right: 0;
             z-index: 60;
             margin-top: 0 !important;
             padding: 0 1rem;
+            transition: opacity 0.28s ease, bottom 0.35s ease;
+        }
+        /* Mobilde tam ekrana girerken Chrome'un 4 sn'lik alt uyarısı butonları kapatmasın diye geçici yukarı kaydırma */
+        body.focus-fullscreen.fs-mobile-toast-offset #main-action-buttons {
+            bottom: calc(env(safe-area-inset-bottom, 0px) + 5.65rem);
+        }
+        @media (max-width: 1024px) {
+            body.focus-fullscreen.fs-mobile-toast-offset #fs-theme-picker {
+                bottom: calc(env(safe-area-inset-bottom, 0px) + 8.85rem) !important;
+            }
         }
 
         /* ==========================================
@@ -665,6 +686,19 @@
             stroke: #3f3f46;
             stroke-width: 1;
         }
+        @keyframes prodilEqPulse {
+            0%, 100% { height: 4px; }
+            50% { height: 12px; }
+        }
+        .monthly-eq-bar {
+            width: 2.5px;
+            height: 4px;
+            border-radius: 999px;
+            background: currentColor;
+        }
+        .monthly-eq-playing .monthly-eq-bar:nth-child(1) { animation: prodilEqPulse 0.65s ease-in-out infinite; }
+        .monthly-eq-playing .monthly-eq-bar:nth-child(2) { animation: prodilEqPulse 0.65s ease-in-out 0.18s infinite; }
+        .monthly-eq-playing .monthly-eq-bar:nth-child(3) { animation: prodilEqPulse 0.65s ease-in-out 0.34s infinite; }
         #analog-clock-wrap[data-style="minimal"] .analog-num,
         #analog-clock-wrap[data-style="minimal"] .analog-min-tick {
             display: none;
@@ -700,12 +734,6 @@
         <button type="button" onclick="setFsTheme('forest')" data-fs-opt="forest" title="Sakin Orman Yeşili"
             class="fs-theme-dot w-5 h-5 rounded-full bg-[#081c15] border-2 border-emerald-400/80 cursor-pointer transition-transform hover:scale-110"></button>
     </div>
-
-    <!-- Tam Ekrandan Çıkış Butonu (Sadece tam ekran modunda görünür) -->
-    <button type="button" id="exit-fullscreen-fab" onclick="toggleFocusFullscreen()" title="Tam Ekrandan Çık"
-        class="hidden fixed top-4 right-4 z-[200] w-10 h-10 rounded-full bg-slate-900/80 dark:bg-slate-800 text-white shadow-lg items-center justify-center hover:bg-accent-500 transition-colors cursor-pointer">
-        <i class="fa-solid fa-compress text-sm"></i>
-    </button>
 
     <!-- Header / Navigation -->
     <header class="fixed w-full top-0 z-50 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md shadow-sm border-b border-gray-100 dark:border-slate-800 transition-colors">
@@ -1121,6 +1149,8 @@
                                     <i class="fa-solid fa-music w-4 text-center text-purple-500"></i><span>Yumuşak Ambiyans</span>
                                 </button>
                             </div>
+
+                            <!-- Ana Ses Düzeyi (Odak sesleri ve Ayın Şarkısı için ortak) -->
                             <div class="pt-2 border-t border-slate-100 dark:border-slate-800 space-y-1 px-1">
                                 <div class="flex items-center justify-between text-[10px] font-bold text-slate-400">
                                     <span>Ana Ses Düzeyi</span>
@@ -1130,6 +1160,47 @@
                                     <i class="fa-solid fa-volume-low text-slate-400 text-[11px]"></i>
                                     <input id="ambient-vol" type="range" min="0" max="100" value="55" oninput="setAmbientVolume(this.value)" class="flex-1 h-1.5 accent-primary-900 cursor-pointer">
                                     <i class="fa-solid fa-volume-high text-slate-400 text-[11px]"></i>
+                                </div>
+                            </div>
+
+                            <!-- Ayın Şarkısı (Mola & Motivasyon Şarkısı — En altta ayrı, derli toplu kart) -->
+                            <div id="monthly-song-card" class="rounded-2xl bg-gradient-to-br from-amber-50/90 via-white to-blue-50/70 dark:from-amber-950/30 dark:via-slate-900 dark:to-blue-950/30 border border-amber-200/80 dark:border-amber-800/60 p-2.5 space-y-2">
+                                <div class="flex items-center justify-between gap-1.5">
+                                    <span class="inline-flex items-center gap-1 text-[9.5px] font-extrabold uppercase tracking-wider text-amber-700 dark:text-amber-400">
+                                        <i class="fa-solid fa-star text-[8.5px]"></i>
+                                        <span id="monthly-song-badge">Ayın Şarkısı • Mola</span>
+                                    </span>
+                                    <div class="flex items-center gap-1">
+                                        <span id="monthly-eq" class="hidden items-end gap-[2px] h-3 text-amber-600 dark:text-amber-400 mr-0.5" aria-hidden="true">
+                                            <span class="monthly-eq-bar"></span>
+                                            <span class="monthly-eq-bar"></span>
+                                            <span class="monthly-eq-bar"></span>
+                                        </span>
+                                        <button type="button" id="monthly-loop-btn" onclick="toggleMonthlySongLoop(event)" title="Tekrar Çal (Döngü)"
+                                            class="w-6 h-6 rounded-lg border border-slate-200/80 dark:border-slate-700 bg-white/80 dark:bg-slate-800 text-slate-400 hover:text-primary-900 dark:hover:text-blue-300 flex items-center justify-center transition-colors cursor-pointer">
+                                            <i class="fa-solid fa-repeat text-[10px]"></i>
+                                        </button>
+                                        <button type="button" onclick="openMonthlySongLyrics(event)" title="Şarkı Sözlerini Oku"
+                                            class="px-2 py-1 rounded-lg border border-amber-200 dark:border-amber-800 bg-white/90 dark:bg-slate-800 hover:bg-amber-50 dark:hover:bg-amber-950/50 text-amber-800 dark:text-amber-300 text-[10px] font-extrabold flex items-center gap-1 transition-colors cursor-pointer">
+                                            <i class="fa-solid fa-align-left text-[9px]"></i>
+                                            <span>Sözler</span>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="flex items-center gap-2.5">
+                                    <button type="button" id="monthly-play-btn" onclick="toggleMonthlySong(event)" aria-label="Ayın Şarkısını Çal / Duraklat"
+                                        class="w-9 h-9 rounded-xl bg-primary-900 hover:bg-primary-800 text-white shadow-sm flex items-center justify-center shrink-0 transition-transform active:scale-95 cursor-pointer">
+                                        <i id="monthly-play-icon" class="fa-solid fa-play text-xs ml-0.5"></i>
+                                    </button>
+                                    <div class="min-w-0 flex-1">
+                                        <div id="monthly-song-title" class="text-xs font-extrabold text-slate-900 dark:text-white truncate">Yola Çık, Yol Açık</div>
+                                        <div id="monthly-song-tagline" class="text-[10px] italic text-slate-500 dark:text-slate-400 truncate">“Sil yaşını, aç kitabını, kendine inan!”</div>
+                                    </div>
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <input id="monthly-song-seek" type="range" min="0" max="100" value="0" oninput="seekMonthlySong(this.value)"
+                                        class="flex-1 h-1.5 accent-amber-500 cursor-pointer">
+                                    <span id="monthly-song-time" class="text-[9.5px] font-bold text-slate-400 dark:text-slate-500 timer-digits shrink-0">00:00</span>
                                 </div>
                             </div>
                         </div>
@@ -1228,22 +1299,31 @@
                         <button type="button" onclick="selectStopwatchCustom()" data-q="custom" class="sw-dd-item w-full px-2 py-1.5 rounded-lg text-[11px] sm:text-xs font-bold border transition-all cursor-pointer whitespace-nowrap text-center"><i class="fa-solid fa-sliders text-[10px] mr-1 opacity-75"></i>Özel</button>
                     </div>
 
-                    <!-- Opsiyonel Ders Seçici: İkili Açılır Liste (Pomodoro & Hız Ölçer modlarında görünür) -->
-                    <div id="study-subject-row" class="hidden flex items-center justify-center gap-1.5 pt-0.5">
-                        <span class="text-[11px] font-bold text-slate-400 dark:text-slate-500 shrink-0">Ders:</span>
-                        <select id="study-group-select" onchange="onStudyGroupChange(this.value)" aria-label="Sınav veya Alan Seç"
-                            class="px-2.5 py-1 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-[11px] sm:text-xs font-bold text-slate-700 dark:text-slate-200 cursor-pointer focus:outline-none focus:ring-2 focus:ring-primary-900">
-                            <option value="Genel">Genel</option>
-                            <option value="TYT">TYT</option>
-                            <option value="AYT">AYT</option>
-                            <option value="YDT">YDT / Dil</option>
-                            <option value="LGS">LGS</option>
-                            <option value="KPSS">KPSS / DGS / ALES</option>
-                        </select>
-                        <select id="study-subject-select" onchange="onStudySubjectChange(this.value)" aria-label="Ders Seç"
-                            class="px-2.5 py-1 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-[11px] sm:text-xs font-bold text-primary-900 dark:text-blue-300 cursor-pointer focus:outline-none focus:ring-2 focus:ring-primary-900 max-w-[175px] sm:max-w-[210px]">
-                        </select>
+                    <!-- Opsiyonel Ders Seçici: Tek Buton + Yan Yana İki Sütunlu Açılır Menü (Pomodoro & Hız Ölçer) -->
+                    <div id="study-subject-row" class="hidden flex items-center justify-center pt-0.5">
+                        <div class="relative dropdown-group" id="dd-study-cascade-wrap">
+                            <button type="button" id="study-cascade-btn" onclick="toggleStudyCascadeMenu(event)"
+                                class="px-3 py-1 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-[11px] sm:text-xs font-bold text-slate-600 dark:text-slate-300 flex items-center gap-1.5 transition-colors cursor-pointer whitespace-nowrap">
+                                <span class="text-slate-400 dark:text-slate-500 font-semibold">Ders:</span>
+                                <span id="study-cascade-label" class="text-primary-900 dark:text-blue-300 font-extrabold">Genel</span>
+                                <i class="fa-solid fa-chevron-down text-[9px] text-slate-400 ml-0.5"></i>
+                            </button>
+                            <div id="dd-study-cascade-menu" class="mode-dd-menu hidden absolute left-1/2 -translate-x-1/2 top-full mt-1.5 w-[264px] sm:w-[290px] bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-2xl shadow-2xl overflow-hidden z-50 text-slate-700 dark:text-slate-200" onclick="event.stopPropagation()">
+                                <div class="grid grid-cols-[96px_1fr] divide-x divide-slate-100 dark:divide-slate-800">
+                                    <!-- Sol Sütun: Sınav / Alan -->
+                                    <div id="study-cascade-groups" class="bg-slate-50/90 dark:bg-slate-800/60 py-1.5 max-h-64 overflow-y-auto"></div>
+                                    <!-- Sağ Sütun: Seçilen Alanın Dersleri -->
+                                    <div id="study-cascade-subjects" class="bg-white dark:bg-slate-900 py-1.5 max-h-64 overflow-y-auto"></div>
+                                </div>
+                            </div>
+                        </div>
                     </div>
+
+                    <!-- Tam Ekrandan Çıkış Butonu (Masaüstünde sağ üstte fixed; mobilde/tablette üst butonların hemen altında) -->
+                    <button type="button" id="exit-fullscreen-fab" onclick="toggleFocusFullscreen()" title="Tam Ekrandan Çık"
+                        class="hidden fixed top-4 right-4 z-[200] w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-slate-900/80 dark:bg-slate-800 text-white shadow-lg items-center justify-center hover:bg-accent-500 transition-colors cursor-pointer">
+                        <i class="fa-solid fa-compress text-xs sm:text-sm"></i>
+                    </button>
                 </div>
 
                 <!-- Kart İçeriği -->
@@ -1609,13 +1689,26 @@
                                 </button>
                             </div>
 
-                            <!-- Kısa Fiziksel Hatırlatma -->
-                            <div class="pt-2 border-t border-emerald-200/60 dark:border-emerald-900/60 flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-[11px] font-semibold text-emerald-800/80 dark:text-emerald-300/80">
-                                <span><i class="fa-solid fa-droplet text-sky-500 mr-1"></i>Su iç</span>
-                                <span>•</span>
-                                <span><i class="fa-solid fa-person-walking text-emerald-600 mr-1"></i>Omuzlarını esnet</span>
-                                <span>•</span>
-                                <span><i class="fa-solid fa-mobile-screen-button text-rose-500 mr-1"></i>Telefondan uzak dur</span>
+                            <!-- Kısa Fiziksel Hatırlatma + Ayın Şarkısı Kısayolu -->
+                            <div class="pt-2 border-t border-emerald-200/60 dark:border-emerald-900/60 flex flex-col items-center gap-2">
+                                <div class="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-[11px] font-semibold text-emerald-800/80 dark:text-emerald-300/80">
+                                    <span><i class="fa-solid fa-droplet text-sky-500 mr-1"></i>Su iç</span>
+                                    <span>•</span>
+                                    <span><i class="fa-solid fa-person-walking text-emerald-600 mr-1"></i>Omuzlarını esnet</span>
+                                    <span>•</span>
+                                    <span><i class="fa-solid fa-mobile-screen-button text-rose-500 mr-1"></i>Telefondan uzak dur</span>
+                                </div>
+                                <div class="flex items-center gap-1.5">
+                                    <button type="button" id="pomo-monthly-song-btn" onclick="toggleMonthlySong(event)"
+                                        class="px-3 py-1 rounded-full bg-white/90 dark:bg-slate-900/80 hover:bg-amber-50 dark:hover:bg-amber-950/40 border border-amber-300/80 dark:border-amber-800 text-amber-800 dark:text-amber-300 text-[11px] font-extrabold inline-flex items-center gap-1.5 transition-colors cursor-pointer shadow-2xs">
+                                        <i id="pomo-monthly-song-icon" class="fa-solid fa-play text-[9.5px]"></i>
+                                        <span id="pomo-monthly-song-label">Ayın Şarkısı: Yola Çık, Yol Açık</span>
+                                    </button>
+                                    <button type="button" onclick="openMonthlySongLyrics(event)" title="Şarkı Sözleri"
+                                        class="px-2 py-1 rounded-full bg-white/80 dark:bg-slate-900/70 hover:bg-amber-50 border border-amber-200 dark:border-amber-800 text-amber-700 dark:text-amber-300 text-[10.5px] font-bold cursor-pointer transition-colors">
+                                        Sözler
+                                    </button>
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -1803,20 +1896,25 @@
                     </div>
                 </div>
 
-                <!-- Son 7 Gün Mini Grafiği -->
-                <div class="pt-2.5 border-t border-slate-100 dark:border-slate-800 space-y-2">
-                    <div class="flex items-center justify-between gap-2 text-[11px]">
-                        <span class="font-bold text-slate-500 dark:text-slate-400">Son 7 Gün (Net)</span>
-                        <div class="flex items-center gap-2">
-                            <span id="weekly-total-label" class="font-bold text-primary-900 dark:text-blue-400 timer-digits">0 dk</span>
-                            <button type="button" onclick="copyWeeklyReportText()" title="Öğretmen veya koç için WhatsApp haftalık çalışma raporunu kopyala"
-                                class="inline-flex items-center gap-1 px-2 py-0.5 rounded-lg bg-emerald-50 dark:bg-emerald-950/50 hover:bg-emerald-100 dark:hover:bg-emerald-900/60 border border-emerald-200/80 dark:border-emerald-800 text-emerald-700 dark:text-emerald-300 text-[10.5px] font-bold transition-colors cursor-pointer whitespace-nowrap">
-                                <i class="fa-brands fa-whatsapp text-[11px]"></i>
-                                <span>Rapor Kopyala</span>
-                            </button>
-                        </div>
+                <!-- Son 7 Gün (Net) Kartı (Üstteki kartlarla uyumlu, sade anahat çerçeveli tasarım) -->
+                <div class="rounded-2xl bg-transparent border border-slate-200 dark:border-slate-700/80 px-3.5 py-2.5 space-y-2">
+                    <div class="flex items-center justify-between gap-2">
+                        <span class="flex items-center gap-2 min-w-0">
+                            <span class="w-6 h-6 rounded-lg bg-slate-700 dark:bg-slate-600 text-white flex items-center justify-center text-[11px] shrink-0">
+                                <i class="fa-solid fa-chart-column"></i>
+                            </span>
+                            <span class="text-[11.5px] sm:text-xs font-extrabold text-slate-800 dark:text-slate-100 truncate">Son 7 Gün (Net)</span>
+                            <span id="weekly-total-label" class="px-1.5 py-0.5 rounded-md bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-primary-900 dark:text-blue-300 text-[10px] font-extrabold timer-digits shrink-0">0 dk</span>
+                        </span>
+                        <button type="button" onclick="copyWeeklyReportText()" title="Öğretmen veya koç için WhatsApp haftalık çalışma raporunu kopyala"
+                            class="inline-flex items-center gap-1 px-2.5 py-1 rounded-xl bg-white dark:bg-slate-900 hover:bg-emerald-50 dark:hover:bg-emerald-950/60 border border-emerald-200/90 dark:border-emerald-800 text-emerald-700 dark:text-emerald-300 text-[10.5px] font-extrabold transition-colors cursor-pointer whitespace-nowrap shrink-0">
+                            <i class="fa-brands fa-whatsapp text-[11px]"></i>
+                            <span>Rapor Kopyala</span>
+                        </button>
                     </div>
-                    <div id="weekly-bars-grid" class="grid grid-cols-7 gap-1.5 items-end h-16 pt-2"></div>
+                    <div class="pt-1 border-t border-slate-200/60 dark:border-slate-700/60">
+                        <div id="weekly-bars-grid" class="grid grid-cols-7 gap-1.5 items-end h-14 pt-1"></div>
+                    </div>
                 </div>
 
                 <!-- Haftalık Ders Dağılımı (Yalnızca ders süresi biriktiğinde görünür) -->
@@ -1930,21 +2028,21 @@
                     <div class="w-7 h-7 rounded-lg bg-emerald-600 text-white flex items-center justify-center shrink-0 mt-0.5"><i class="fa-solid fa-hourglass-half text-[11px]"></i></div>
                     <div>
                         <div class="font-extrabold text-slate-900 dark:text-white mb-0.5">Pomodoro, Mola Rehberi & Hız Ölçer</div>
-                        <p class="leading-relaxed"><b>Pomodoro</b> ile ders/mola döngüsü kur; molalarda <b>4-4-4 nefes egzersizi</b> ve <b>20 sn göz dinlendirme</b> açılır. <b>Hız Ölçer</b> ile soru başına ortalama süreni anlık gör.</p>
+                        <p class="leading-relaxed"><b>Pomodoro</b> ile ders/mola döngüsü kur; molalarda <b>4-4-4 nefes egzersizi</b>, <b>20 sn göz dinlendirme</b> ve <b>Ayın Şarkısı</b> açılır. <b>Hız Ölçer</b> ile soru başına ortalama süreni anlık gör.</p>
                     </div>
                 </div>
                 <div class="flex items-start gap-3 p-3 rounded-2xl bg-slate-50 dark:bg-slate-800/60">
                     <div class="w-7 h-7 rounded-lg bg-amber-500 text-white flex items-center justify-center shrink-0 mt-0.5"><i class="fa-regular fa-clock text-[11px]"></i></div>
                     <div>
-                        <div class="font-extrabold text-slate-900 dark:text-white mb-0.5">7 Saat Stili & Çoklu Odak Ses Mikseri</div>
-                        <p class="leading-relaxed"><b>Saat</b> menüsünden <b>ÖSYM Duvar Saati</b>, 3D Flip, LED, Halka veya Dilimli seç. <b>Odak Sesi</b>’nde <b>Mix</b> açarak 5’e kadar sesi (ör. ÖSYM Salonu + Yağmur + Şömine) ayrı ses düzeyiyle karıştır.</p>
+                        <div class="font-extrabold text-slate-900 dark:text-white mb-0.5">7 Saat Stili, Odak Ses Mikseri & Ayın Şarkısı</div>
+                        <p class="leading-relaxed"><b>Saat</b> menüsünden (veya saatin yanındaki oklar / yana kaydırma ile) <b>ÖSYM Duvar Saati</b>, 3D Flip, LED, Halka veya Dilimli seç. <b>Odak Sesi</b>’nde <b>Mix</b> ile 5’e kadar sesi karıştır veya alttaki <b>Ayın Şarkısı</b>’nı dinle.</p>
                     </div>
                 </div>
                 <div class="flex items-start gap-3 p-3 rounded-2xl bg-slate-50 dark:bg-slate-800/60">
                     <div class="w-7 h-7 rounded-lg bg-indigo-600 text-white flex items-center justify-center shrink-0 mt-0.5"><i class="fa-solid fa-expand text-[11px]"></i></div>
                     <div>
-                        <div class="font-extrabold text-slate-900 dark:text-white mb-0.5">Tam Ekran, Atmosfer & Katı ÖSYM Modu</div>
-                        <p class="leading-relaxed"><b>Tam Ekran</b>’da saat otomatik büyür, butonlar hareketsizken gizlenir. <b>AMOLED Siyah, Sıcak Kâğıt, Gece Mavisi</b> veya <b>Orman Yeşili</b> temalarından seç.</p>
+                        <div class="font-extrabold text-slate-900 dark:text-white mb-0.5">Tam Ekran, Atmosfer & Uygulama Modu</div>
+                        <p class="leading-relaxed"><b>Tam Ekran</b>’da saat otomatik büyür, butonlar hareketsizken gizlenir ve en altta güncel saat görünür. <b>AMOLED Siyah, Sıcak Kâğıt, Gece Mavisi</b> veya <b>Orman Yeşili</b> temalarından seç.</p>
                     </div>
                 </div>
 
@@ -1960,43 +2058,71 @@
                 <!-- Detaylı Açıklamalar (Devamı'na basılınca açılır) -->
                 <div id="help-more-content" class="hidden space-y-2.5 pt-1 border-t border-slate-100 dark:border-slate-800">
                     <div class="p-3 rounded-2xl bg-slate-50/80 dark:bg-slate-800/40 space-y-1">
+                        <div class="font-extrabold text-slate-900 dark:text-white">Ayın Şarkısı & Şarkı Sözleri</div>
+                        <p class="leading-relaxed"><b>Odak Sesi</b> menüsünün altındaki <b>Ayın Şarkısı</b> kartından veya Pomodoro mola rehberinden motivasyon şarkısını çalabilir, <b>Sözler</b> butonuyla şarkı sözlerini takip edebilir ve tekrar modunu açabilirsin.</p>
+                    </div>
+                    <div class="p-3 rounded-2xl bg-slate-50/80 dark:bg-slate-800/40 space-y-1">
+                        <div class="font-extrabold text-slate-900 dark:text-white">Ders Seçici, Deneme Net Geçmişi & WhatsApp Raporu</div>
+                        <p class="leading-relaxed">Pomodoro ve Hız Ölçer’de iki sütunlu <b>Ders</b> menüsünden sınavını ve dersini seçerek son 7 günün <b>Ders Dağılımı</b>’nı görebilirsin. Biten denemelerinin <b>Doğru/Yanlış netini</b> kaydedip gelişimini takip edebilir, <b>Rapor Kopyala</b> ile haftalık özetini öğretmenine/koçuna tek tıkla gönderebilirsin.</p>
+                    </div>
+                    <div class="p-3 rounded-2xl bg-slate-50/80 dark:bg-slate-800/40 space-y-1">
+                        <div class="font-extrabold text-slate-900 dark:text-white">Günlük Özet, Seri, Planlama & Çalışma Karnesi</div>
+                        <p class="leading-relaxed"><b>Bugünkü Çalışma Özeti</b> kartında <b>Net Çalışma</b> (molalar hariç), <b>Toplam Süre</b> (molalar dahil), masa verimliliği %, <b>Çalışma Serisi (🔥)</b> ve <b>Bugün Ne Çalışacağım?</b> hedef listesi yer alır. <b>Karne</b> butonuyla gün sonu çalışma karneni indirip paylaşabilirsin.</p>
+                    </div>
+                    <div class="p-3 rounded-2xl bg-slate-50/80 dark:bg-slate-800/40 space-y-1">
                         <div class="font-extrabold text-slate-900 dark:text-white">Odak Skoru & Oturum Bitiş Özeti</div>
-                        <p class="leading-relaxed"><b>Ayarlar → Odak Skoru Takibi</b> açıkken çalışma boyunca sekmeden kaç kez çıktığın arka planda (sadece senin cihazında) sayılır. Süre bittiğinde <b>%0–%100 Odak Skoru</b>, ders süreleri ve günlük özet rozetiyle birlikte karşına gelir.</p>
+                        <p class="leading-relaxed"><b>Ayarlar → Odak Skoru Takibi</b> açıkken çalışma boyunca sekmeden kaç kez çıktığın sadece senin cihazında sayılır. Süre bittiğinde <b>%0–%100 Odak Skoru</b>, ders süreleri ve isteğe bağlı deneme neti kayıt ekranı karşına gelir.</p>
                     </div>
                     <div class="p-3 rounded-2xl bg-slate-50/80 dark:bg-slate-800/40 space-y-1">
                         <div class="font-extrabold text-slate-900 dark:text-white">Gözetmen Modu (Muhsin Hoca)</div>
-                        <p class="leading-relaxed"><b>Ayarlar</b>’dan açabilirsin. Portreyi ekranın istediğin yerine <b>sürükle</b>, sağ üstündeki <b>− / + / ×</b> ile boyutlandır veya kapat, tıklayıp yeni motivasyon sözü al. Çalışırken başka sekmeye geçersen geri döndüğünde seni uyarır!</p>
+                        <p class="leading-relaxed"><b>Ayarlar</b>’dan açabilirsin. Portreyi ekranın istediğin yerine <b>sürükle</b>, altındaki <b>− / + / ×</b> ile boyutlandır veya en alttaki çöp kovasına sürükleyip kapat; tıklayıp yeni motivasyon sözü al. Başka sekmeye geçersen geri döndüğünde seni uyarır!</p>
                     </div>
                     <div class="p-3 rounded-2xl bg-slate-50/80 dark:bg-slate-800/40 space-y-1">
-                        <div class="font-extrabold text-slate-900 dark:text-white">Özel Bitiş Alarm Sesleri</div>
-                        <p class="leading-relaxed"><b>Ayarlar → Bitiş Alarm Sesi</b>’nden <b>Yumuşak Gong</b>, <b>Teneffüs Zili</b>, <b>Sınıf Zili (Für Elise)</b> veya <b>Klasik Bip</b> seçip anında dinleyebilirsin.</p>
+                        <div class="font-extrabold text-slate-900 dark:text-white">Özel Bitiş Alarm Sesleri & Atmosfer Renkleri</div>
+                        <p class="leading-relaxed"><b>Ayarlar</b>’dan <b>Yumuşak Gong</b>, <b>Teneffüs Zili</b>, <b>Sınıf Zili</b> veya <b>Klasik Bip</b> seçebilir; tam ekrandaki renk noktalarıyla zemin rengini anında değiştirebilirsin.</p>
                     </div>
                     <div class="p-3 rounded-2xl bg-slate-50/80 dark:bg-slate-800/40 space-y-1">
-                        <div class="font-extrabold text-slate-900 dark:text-white">Tam Ekran Atmosfer Renkleri</div>
-                        <p class="leading-relaxed">Tam ekrandayken sağ üstteki renk noktalarından veya <b>Ayarlar</b>’dan <b>AMOLED Saf Siyah</b>, <b>Sıcak Kâğıt</b>, <b>Derin Gece Mavisi</b> ve <b>Sakin Orman Yeşili</b> zeminlerini tek tıkla değiştirebilirsin.</p>
+                        <div class="font-extrabold text-slate-900 dark:text-white">Diğer Sınavlar, Katı ÖSYM Modu & Motivasyon Mottosu</div>
+                        <p class="leading-relaxed"><b>Diğer</b> listesinden <b>MSÜ, DGS, ALES, KPSS, YDS, YÖKDİL</b> veya <b>Özel</b> süre seçebilirsin. <b>Katı ÖSYM Modu</b> açıkken sınav duraklatılamaz. <b>Motto</b> alanında kendi cümleni ekleyebilir veya <b>Oto Değiş</b> ile otomatik değiştirebilirsin.</p>
                     </div>
                     <div class="p-3 rounded-2xl bg-slate-50/80 dark:bg-slate-800/40 space-y-1">
-                        <div class="font-extrabold text-slate-900 dark:text-white">Diğer Sınavlar & Özel Süre</div>
-                        <p class="leading-relaxed">Deneme sekmesindeki <b>Diğer</b> listesinden <b>MSÜ, DGS, ALES, KPSS, YDS, YÖKDİL</b> seçebilir veya <b>Özel</b> ile istediğin dakikayı girebilirsin.</p>
-                    </div>
-                    <div class="p-3 rounded-2xl bg-slate-50/80 dark:bg-slate-800/40 space-y-1">
-                        <div class="font-extrabold text-slate-900 dark:text-white">Ders Geçiş Süre Kaydı & Katı ÖSYM Modu</div>
-                        <p class="leading-relaxed">Deneme sırasında bitirdiğin dersi <b>Bitirdiğin Ders</b> kutusundan seçerek her derse kaç dakika harcadığını kaydet. <b>Katı ÖSYM Modu</b> açıkken sınav duraklatılamaz.</p>
-                    </div>
-                    <div class="p-3 rounded-2xl bg-slate-50/80 dark:bg-slate-800/40 space-y-1">
-                        <div class="font-extrabold text-slate-900 dark:text-white">Motivasyon Mottosu & Oto Değiş</div>
-                        <p class="leading-relaxed">8 kategoriden hazır motto seçebilir, <b>Düzenle</b> ile kendi hedef cümleni ekleyebilir veya <b>Oto Değiş</b> ile belirli aralıklarla yeni bir sözün ekrana gelmesini sağlayabilirsin.</p>
-                    </div>
-                    <div class="p-3 rounded-2xl bg-slate-50/80 dark:bg-slate-800/40 space-y-1">
-                        <div class="font-extrabold text-slate-900 dark:text-white">Ders Etiketi, Deneme Net Geçmişi & WhatsApp Raporu</div>
-                        <p class="leading-relaxed">Pomodoro ve Hız Ölçer’de <b>Ders</b> etiketi seçerek son 7 günün ders dağılımını görebilir, biten denemelerinin <b>Doğru/Yanlış netini</b> kaydedip gelişimini izleyebilir ve <b>Rapor Kopyala</b> ile haftalık özetini öğretmenine/koçuna tek tıkla gönderebilirsin.</p>
-                    </div>
-                    <div class="p-3 rounded-2xl bg-slate-50/80 dark:bg-slate-800/40 space-y-1">
-                        <div class="font-extrabold text-slate-900 dark:text-white">Ekranı Açık Tut & Günlük Özet</div>
-                        <p class="leading-relaxed"><b>Ayarlar</b>’dan <b>Ekranı Sürekli Açık Tut</b> seçeneğiyle telefon/tabletin kararmasını engelleyebilirsin. Tamamladığın tüm süreler sayfa altındaki <b>Bugünkü Çalışma Özeti</b> kartında sadece senin cihazında saklanır.</p>
+                        <div class="font-extrabold text-slate-900 dark:text-white">Ekranı Açık Tut & Ana Ekrana Ekle (Uygulama Gibi)</div>
+                        <p class="leading-relaxed"><b>Ayarlar → Ekranı Sürekli Açık Tut</b> ile telefon/tabletin kararmasını önleyebilir; telefon tarayıcısından <b>Ana Ekrana Ekle</b> diyerek sayacı adres çubuğu olmadan uygulama gibi kullanabilirsin.</p>
                     </div>
                 </div>
             </div>
+        </div>
+    </div>
+
+    <!-- Ayın Şarkısı Sözleri Modalı -->
+    <div id="monthly-song-lyrics-modal" class="hidden fixed inset-0 z-[330] bg-slate-950/65 backdrop-blur-xs flex items-center justify-center p-4" onclick="if (event.target === this) closeMonthlySongLyrics()">
+        <div class="w-full max-w-md bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl shadow-2xl overflow-hidden flex flex-col max-h-[86vh]" onclick="event.stopPropagation()">
+            <div class="px-5 py-4 border-b border-slate-100 dark:border-slate-800 flex items-center justify-between gap-2 bg-gradient-to-r from-amber-50/70 to-blue-50/50 dark:from-amber-950/30 dark:to-blue-950/20">
+                <div class="flex items-center gap-2.5 min-w-0">
+                    <div class="w-9 h-9 rounded-xl bg-amber-500 text-white flex items-center justify-center text-sm shrink-0 shadow-xs">
+                        <i class="fa-solid fa-music"></i>
+                    </div>
+                    <div class="min-w-0">
+                        <h3 id="lyrics-modal-title" class="text-sm font-extrabold text-slate-900 dark:text-white truncate">Yola Çık, Yol Açık</h3>
+                        <p class="text-[11px] text-amber-700 dark:text-amber-400 font-semibold">Ayın Motivasyon Şarkısı • Prodil</p>
+                    </div>
+                </div>
+                <button type="button" onclick="closeMonthlySongLyrics()" class="w-8 h-8 rounded-xl bg-white/80 dark:bg-slate-800 text-slate-500 hover:text-slate-800 dark:hover:text-white flex items-center justify-center cursor-pointer transition-colors shrink-0" aria-label="Kapat">
+                    <i class="fa-solid fa-xmark text-sm"></i>
+                </button>
+            </div>
+            <!-- Modal İçi Mini Oynatıcı -->
+            <div class="px-5 py-2.5 bg-slate-50 dark:bg-slate-800/60 border-b border-slate-100 dark:border-slate-800 flex items-center gap-2.5">
+                <button type="button" onclick="toggleMonthlySong(event)" aria-label="Çal / Duraklat"
+                    class="w-8 h-8 rounded-xl bg-primary-900 hover:bg-primary-800 text-white flex items-center justify-center shrink-0 cursor-pointer transition-transform active:scale-95">
+                    <i id="lyrics-play-icon" class="fa-solid fa-play text-[11px] ml-0.5"></i>
+                </button>
+                <input id="lyrics-song-seek" type="range" min="0" max="100" value="0" oninput="seekMonthlySong(this.value)"
+                    class="flex-1 h-1.5 accent-amber-500 cursor-pointer">
+                <span id="lyrics-song-time" class="text-[10.5px] font-bold text-slate-500 dark:text-slate-400 timer-digits shrink-0">00:00</span>
+            </div>
+            <!-- Şarkı Sözleri İçeriği -->
+            <div id="monthly-song-lyrics-body" class="p-5 overflow-y-auto space-y-4 text-[13px] leading-relaxed text-slate-700 dark:text-slate-200"></div>
         </div>
     </div>
 
@@ -2189,11 +2315,33 @@
             syncThemeIcon();
         }
 
+        function syncBrowserThemeColor() {
+            const meta = document.getElementById('meta-theme-color');
+            if (!meta) return;
+            const isDark = document.documentElement.classList.contains('dark');
+            const isFs = document.body.classList.contains('focus-fullscreen');
+            if (isFs) {
+                const fsTheme = document.body.dataset.fsTheme || 'default';
+                const fsColors = {
+                    amoled: '#000000',
+                    paper: '#f5efe0',
+                    midnight: '#071426',
+                    forest: '#081c15',
+                    default: isDark ? '#0f172a' : '#ffffff'
+                };
+                meta.setAttribute('content', fsColors[fsTheme] || fsColors.default);
+            } else {
+                meta.setAttribute('content', isDark ? '#020617' : '#f8fafc');
+            }
+        }
+
         function syncThemeIcon() {
             const icon = document.getElementById('theme-toggle-icon');
-            if (!icon) return;
-            const isDark = document.documentElement.classList.contains('dark');
-            icon.className = isDark ? 'fa-solid fa-sun text-sm' : 'fa-solid fa-moon text-sm';
+            if (icon) {
+                const isDark = document.documentElement.classList.contains('dark');
+                icon.className = isDark ? 'fa-solid fa-sun text-sm' : 'fa-solid fa-moon text-sm';
+            }
+            syncBrowserThemeColor();
         }
 
         let wakeLockSentinel = null;
@@ -2341,6 +2489,8 @@
         }
         initFullscreenControlsHandlers();
 
+        let fsMobileToastTimer = null;
+
         function toggleFocusFullscreen() {
             const isFocus = document.body.classList.toggle('focus-fullscreen');
             const icon = document.getElementById('fullscreen-icon');
@@ -2348,15 +2498,28 @@
             fsControlsHovered = false;
             fsLastMouseX = null;
             fsLastMouseY = null;
+            if (fsMobileToastTimer) {
+                clearTimeout(fsMobileToastTimer);
+                fsMobileToastTimer = null;
+            }
+            document.body.classList.remove('fs-mobile-toast-offset');
+
             if (isFocus) {
                 fsEnteredAt = Date.now();
-                // Tam ekrana girince butonlar hemen kaybolmasın; ~2.2 sn görünür kalıp sonra gizlensin
-                showFullscreenControls(2200);
-                // Mobilde tarayıcının "Tam ekrandan çıkmak için..." sistem uyarısı alttaki butonları kapatmasın diye
-                // yalnızca masaüstünde native requestFullscreen() çağırılır; mobilde tam ekran odak katmanı doğrudan çalışır.
+                // Tam ekrana girince butonlar hemen kaybolmasın; ~2.4 sn görünür kalıp sonra gizlensin
+                showFullscreenControls(2400);
+                const isStandalone = (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || window.navigator.standalone === true;
                 const isTouchDevice = window.matchMedia && window.matchMedia('(pointer: coarse)').matches;
-                if (!isTouchDevice && document.documentElement.requestFullscreen) {
-                    document.documentElement.requestFullscreen().catch(() => {});
+                if (!isStandalone && document.documentElement.requestFullscreen) {
+                    document.documentElement.requestFullscreen().then(() => {
+                        if (isTouchDevice) {
+                            document.body.classList.add('fs-mobile-toast-offset');
+                            fsMobileToastTimer = setTimeout(() => {
+                                document.body.classList.remove('fs-mobile-toast-offset');
+                                fsMobileToastTimer = null;
+                            }, 4500);
+                        }
+                    }).catch(() => {});
                 }
             } else {
                 hideFullscreenControls();
@@ -2364,15 +2527,21 @@
                     document.exitFullscreen().catch(() => {});
                 }
             }
+            syncBrowserThemeColor();
         }
 
         document.addEventListener('fullscreenchange', () => {
             if (!document.fullscreenElement && document.body.classList.contains('focus-fullscreen')) {
-                document.body.classList.remove('focus-fullscreen');
+                document.body.classList.remove('focus-fullscreen', 'fs-mobile-toast-offset');
+                if (fsMobileToastTimer) {
+                    clearTimeout(fsMobileToastTimer);
+                    fsMobileToastTimer = null;
+                }
                 fsControlsHovered = false;
                 hideFullscreenControls();
                 const icon = document.getElementById('fullscreen-icon');
                 if (icon) icon.className = 'fa-solid fa-expand text-primary-900 dark:text-blue-400 text-xs';
+                syncBrowserThemeColor();
             }
         });
 
@@ -3831,7 +4000,11 @@
             const btnLbl = document.getElementById('ambient-btn-label');
             const ambIcon = document.getElementById('ambient-icon');
             if (btn) {
-                if (ambMix.length === 0) {
+                if (typeof monthlySongPlaying !== 'undefined' && monthlySongPlaying) {
+                    btn.className = 'h-8 sm:h-9 px-2 sm:px-3.5 rounded-xl bg-amber-50 dark:bg-amber-950/70 border border-amber-400 dark:border-amber-700 text-amber-800 dark:text-amber-300 flex items-center gap-1 sm:gap-1.5 transition-colors cursor-pointer shadow-2xs text-[11px] sm:text-xs font-bold whitespace-nowrap';
+                    if (btnLbl) btnLbl.textContent = MONTHLY_SONG.title;
+                    if (ambIcon) ambIcon.className = 'fa-solid fa-music text-amber-600 dark:text-amber-400 text-[11px] sm:text-xs shrink-0';
+                } else if (ambMix.length === 0) {
                     btn.className = 'h-8 sm:h-9 px-2 sm:px-3.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center gap-1 sm:gap-1.5 transition-colors cursor-pointer shadow-2xs text-[11px] sm:text-xs font-bold whitespace-nowrap';
                     if (btnLbl) btnLbl.textContent = 'Odak Sesi';
                     if (ambIcon) ambIcon.className = 'fa-solid fa-headphones text-primary-900 dark:text-blue-400 text-[11px] sm:text-xs shrink-0';
@@ -3877,8 +4050,13 @@
             if (type === 'off') {
                 ambMix = [];
                 stopAmbientNodes();
+                if (typeof stopMonthlySong === 'function') stopMonthlySong(false);
                 renderAmbientUI();
                 return;
+            }
+            // Odak sesi açıldığında Ayın Şarkısı çakışmasın diye duraklatılır
+            if (typeof stopMonthlySong === 'function' && monthlySongPlaying) {
+                stopMonthlySong(false);
             }
 
             const existingIdx = ambMix.findIndex(t => t.type === type);
@@ -4149,6 +4327,251 @@
             const masterLbl = document.getElementById('ambient-master-pct');
             if (masterLbl) masterLbl.textContent = `%${pct}`;
             ambMix.forEach(item => syncTrackPlayerVolume(item.type));
+            if (typeof syncMonthlySongVolume === 'function') syncMonthlySongVolume();
+        }
+
+        // ==========================================
+        // 3.5) AYIN ŞARKISI (MOLA & MOTİVASYON ŞARKISI)
+        // ==========================================
+        const MONTHLY_SONG = {
+            badge: 'Ayın Şarkısı • Mola',
+            title: 'Yola Çık, Yol Açık',
+            tagline: '“Sil yaşını, aç kitabını, kendine inan!”',
+            src: encodeURI('assets/audio/Yola Çık, Yol Açık.mp3'),
+            stanzas: [
+                {
+                    chorus: false,
+                    lines: [
+                        'Saatler akmış, ekranlar sönmüş',
+                        'Geriye baktım, kaç mevsim dönmüş',
+                        'Ertelediğim o yarınlar nerde?',
+                        'Bir avuç pişmanlık kalmış ellerde',
+                        '“Sonra yaparım” dedim, kendimi kandırdım',
+                        'Boşa geçen günlere şimdi çok yandım'
+                    ]
+                },
+                {
+                    chorus: false,
+                    lines: [
+                        'Ama durmak yok, sızlanmak çare değil',
+                        'Düştüğün yerden kalk, bu son durak değil',
+                        'Elindeki tek an var, o da tam şu an',
+                        'Sil yaşını, aç kitabını, kendine inan!'
+                    ]
+                },
+                {
+                    chorus: true,
+                    lines: [
+                        'Yola çık, yol açık, korkma sakın!',
+                        'Dün geride kaldı, yarın sana yakın',
+                        'Hataların dersin olsun, yükün olmasın',
+                        'Yeni bir sayfa aç, umudun solmasın',
+                        'Yola çık, yol açık, gücün içinde!',
+                        'Zirve seni bekler, pes etme sakın!'
+                    ]
+                },
+                {
+                    chorus: false,
+                    lines: [
+                        'Kaç soru yarım kaldı, kaç deneme boş',
+                        'Bahane aramak kolay, hayallerle koş',
+                        'Uykusuz geceler yorsa da biraz',
+                        'Emeğin karşılığı hiç kaybolmaz',
+                        'Geçmişi değiştiremem, bunu biliyorum',
+                        'Ama bugünü ben, kendi elimle yazıyorum!'
+                    ]
+                },
+                {
+                    chorus: true,
+                    lines: [
+                        'Yola çık, yol açık, korkma sakın!',
+                        'Dün geride kaldı, yarın sana yakın',
+                        'Hataların dersin olsun, yükün olmasın',
+                        'Yeni bir sayfa aç, umudun solmasın',
+                        'Yola çık, yol açık, gücün içinde!',
+                        'Zirve seni bekler, pes etme sakın!'
+                    ]
+                },
+                {
+                    chorus: false,
+                    lines: [
+                        'Bir sayfa daha, bir adım daha',
+                        'Kendi rekorunu kır her yeni sabaha',
+                        'Geç kaldım deme, tam zamanı şimdi!'
+                    ]
+                },
+                {
+                    chorus: true,
+                    lines: [
+                        'Yola çık, yol açık, korkma sakın!',
+                        'Dün geride kaldı, yarın sana yakın',
+                        'Hataların dersin olsun, yükün olmasın',
+                        'Yeni bir sayfa aç, umudun solmasın',
+                        'Yola çık, yol açık, gücün içinde!'
+                    ]
+                },
+                {
+                    chorus: false,
+                    outro: true,
+                    lines: [
+                        'Yola çık... yol açık...',
+                        'Şimdi senin zamanın.'
+                    ]
+                }
+            ]
+        };
+
+        let monthlySongAudio = null;
+        let monthlySongPlaying = false;
+        let monthlySongLoop = false;
+
+        function formatSongTime(sec) {
+            if (!isFinite(sec) || sec < 0) return '00:00';
+            const s = Math.floor(sec);
+            const m = Math.floor(s / 60);
+            const r = s % 60;
+            return `${String(m).padStart(2, '0')}:${String(r).padStart(2, '0')}`;
+        }
+
+        function ensureMonthlySongAudio() {
+            if (monthlySongAudio) return monthlySongAudio;
+            const a = new Audio(MONTHLY_SONG.src);
+            a.preload = 'metadata';
+            a.loop = monthlySongLoop;
+            a.volume = Math.max(0, Math.min(1, ambVolume));
+            a.addEventListener('timeupdate', updateMonthlySongProgressUI);
+            a.addEventListener('loadedmetadata', updateMonthlySongProgressUI);
+            a.addEventListener('ended', () => {
+                if (!monthlySongLoop) {
+                    monthlySongPlaying = false;
+                    updateMonthlySongUI();
+                    renderAmbientUI();
+                }
+            });
+            monthlySongAudio = a;
+            return a;
+        }
+
+        function syncMonthlySongVolume() {
+            if (monthlySongAudio) {
+                monthlySongAudio.volume = Math.max(0, Math.min(1, ambVolume));
+            }
+        }
+
+        function updateMonthlySongProgressUI() {
+            const a = monthlySongAudio;
+            const cur = a ? (a.currentTime || 0) : 0;
+            const dur = (a && isFinite(a.duration) && a.duration > 0) ? a.duration : 0;
+            const pct = dur > 0 ? Math.min(100, Math.round((cur / dur) * 100)) : 0;
+            const timeStr = dur > 0 ? `${formatSongTime(cur)} / ${formatSongTime(dur)}` : formatSongTime(cur);
+
+            ['monthly-song-seek', 'lyrics-song-seek'].forEach(id => {
+                const el = document.getElementById(id);
+                if (el) el.value = String(pct);
+            });
+            ['monthly-song-time', 'lyrics-song-time'].forEach(id => {
+                const el = document.getElementById(id);
+                if (el) el.textContent = timeStr;
+            });
+        }
+
+        function updateMonthlySongUI() {
+            const playIcon = document.getElementById('monthly-play-icon');
+            const lyricsIcon = document.getElementById('lyrics-play-icon');
+            const pomoIcon = document.getElementById('pomo-monthly-song-icon');
+            const pomoLbl = document.getElementById('pomo-monthly-song-label');
+            const eq = document.getElementById('monthly-eq');
+            const loopBtn = document.getElementById('monthly-loop-btn');
+
+            if (playIcon) playIcon.className = monthlySongPlaying ? 'fa-solid fa-pause text-xs' : 'fa-solid fa-play text-xs ml-0.5';
+            if (lyricsIcon) lyricsIcon.className = monthlySongPlaying ? 'fa-solid fa-pause text-[11px]' : 'fa-solid fa-play text-[11px] ml-0.5';
+            if (pomoIcon) pomoIcon.className = monthlySongPlaying ? 'fa-solid fa-pause text-[9.5px]' : 'fa-solid fa-play text-[9.5px]';
+            if (pomoLbl) pomoLbl.textContent = monthlySongPlaying ? `Çalıyor: ${MONTHLY_SONG.title}` : `Ayın Şarkısı: ${MONTHLY_SONG.title}`;
+
+            if (eq) {
+                eq.classList.toggle('hidden', !monthlySongPlaying);
+                eq.classList.toggle('inline-flex', monthlySongPlaying);
+                eq.classList.toggle('monthly-eq-playing', monthlySongPlaying);
+            }
+            if (loopBtn) {
+                loopBtn.className = monthlySongLoop
+                    ? 'w-6 h-6 rounded-lg border border-amber-400 bg-amber-100 dark:bg-amber-950 text-amber-700 dark:text-amber-300 flex items-center justify-center transition-colors cursor-pointer'
+                    : 'w-6 h-6 rounded-lg border border-slate-200/80 dark:border-slate-700 bg-white/80 dark:bg-slate-800 text-slate-400 hover:text-primary-900 dark:hover:text-blue-300 flex items-center justify-center transition-colors cursor-pointer';
+            }
+        }
+
+        function toggleMonthlySong(e) {
+            if (e) e.stopPropagation();
+            const a = ensureMonthlySongAudio();
+            if (monthlySongPlaying) {
+                a.pause();
+                monthlySongPlaying = false;
+                updateMonthlySongUI();
+                renderAmbientUI();
+                return;
+            }
+            // Odak sesleri açıksa çakışmaması için durdur
+            if (ambMix.length > 0) {
+                ambMix = [];
+                stopAmbientNodes();
+            }
+            syncMonthlySongVolume();
+            a.play().then(() => {
+                monthlySongPlaying = true;
+                updateMonthlySongUI();
+                renderAmbientUI();
+            }).catch(() => {
+                showToast('Şarkı oynatılamadı. Lütfen tekrar dokun.');
+            });
+        }
+
+        function stopMonthlySong(resetPos = false) {
+            if (monthlySongAudio) {
+                monthlySongAudio.pause();
+                if (resetPos) monthlySongAudio.currentTime = 0;
+            }
+            monthlySongPlaying = false;
+            updateMonthlySongUI();
+            updateMonthlySongProgressUI();
+        }
+
+        function toggleMonthlySongLoop(e) {
+            if (e) e.stopPropagation();
+            monthlySongLoop = !monthlySongLoop;
+            if (monthlySongAudio) monthlySongAudio.loop = monthlySongLoop;
+            updateMonthlySongUI();
+            showToast(monthlySongLoop ? 'Ayın şarkısı tekrar modunda.' : 'Tekrar modu kapatıldı.');
+        }
+
+        function seekMonthlySong(pctVal) {
+            const a = ensureMonthlySongAudio();
+            if (!a || !isFinite(a.duration) || a.duration <= 0) return;
+            const pct = Math.max(0, Math.min(100, parseFloat(pctVal) || 0));
+            a.currentTime = (pct / 100) * a.duration;
+            updateMonthlySongProgressUI();
+        }
+
+        function openMonthlySongLyrics(e) {
+            if (e) e.stopPropagation();
+            closeAllDropdowns();
+            const modal = document.getElementById('monthly-song-lyrics-modal');
+            const body = document.getElementById('monthly-song-lyrics-body');
+            if (body && body.childElementCount === 0) {
+                body.innerHTML = MONTHLY_SONG.stanzas.map(st => {
+                    const cls = st.chorus
+                        ? 'pl-3.5 border-l-[3px] border-amber-400 bg-amber-50/50 dark:bg-amber-950/20 py-2.5 pr-3 rounded-r-2xl font-bold text-slate-800 dark:text-slate-100'
+                        : (st.outro ? 'text-center italic font-extrabold text-primary-900 dark:text-blue-300 pt-1' : 'px-1');
+                    return `<p class="${cls}">${st.lines.map(l => escapeTaskHtml(l)).join('<br>')}</p>`;
+                }).join('');
+            }
+            updateMonthlySongUI();
+            updateMonthlySongProgressUI();
+            if (modal) modal.classList.remove('hidden');
+        }
+
+        function closeMonthlySongLyrics() {
+            const modal = document.getElementById('monthly-song-lyrics-modal');
+            if (modal) modal.classList.add('hidden');
         }
 
         function toggleSettingsMenu(e) {
@@ -4581,7 +5004,8 @@
             } else if (activeMode === 'pomodoro') {
                 if (pomoPhase === 'work') {
                     const stats = finalizeFocusStats(pomoWorkMin * 60);
-                    const subjTag = (activeStudySubject && activeStudySubject !== 'Genel') ? ` • ${activeStudySubject}` : '';
+                    const combinedSubj = getCombinedStudySubject();
+                    const subjTag = (combinedSubj && combinedSubj !== 'Genel') ? ` • ${combinedSubj}` : '';
                     addDailyLog(`Pomodoro #${pomoRound}${subjTag} (${pomoWorkMin} dk)`, pomoWorkMin, focusScoreEnabled ? stats.score : null);
                     showToast(`${pomoRound}. çalışma tamamlandı! ${pomoBreakMin} dk teneffüs başlıyor.`);
                     openSessionSummaryModal({
@@ -5567,17 +5991,19 @@
         }
 
         // ==========================================
-        // 5.6) DERS ETİKETİ (İKİLİ AÇILIR LİSTE) & HAFTALIK DAĞILIM
+        // 5.6) DERS ETİKETİ (ŞIK İKİLİ AÇILIR MENÜ) & HAFTALIK DAĞILIM
         // ==========================================
-        const ACTIVE_SUBJECT_KEY = 'prodil_active_subject_v2';
+        const ACTIVE_SUBJECT_KEY = 'prodil_active_subject_v3';
         const SUBJECT_HISTORY_KEY = 'prodil_subject_history_v1';
         const STUDY_SUBJECT_GROUPS = {
             Genel: ['Genel', 'Kitap Okuma', 'Konu Tekrarı', 'Soru Çözümü', 'Ödev'],
-            TYT: ['TYT Türkçe', 'TYT Paragraf', 'TYT Matematik', 'TYT Problem', 'TYT Geometri', 'TYT Fizik', 'TYT Kimya', 'TYT Biyoloji', 'TYT Tarih', 'TYT Coğrafya', 'TYT Felsefe', 'TYT Din Kültürü'],
-            AYT: ['AYT Matematik', 'AYT Geometri', 'AYT Fizik', 'AYT Kimya', 'AYT Biyoloji', 'AYT Edebiyat', 'AYT Tarih', 'AYT Coğrafya', 'AYT Felsefe Grubu', 'AYT Din Kültürü'],
-            YDT: ['YDT Genel', 'YDT Kelime', 'YDT Gramer', 'YDT Reading / Paragraf', 'YDT Çeviri', 'YDT Cloze Test', 'YDS / YÖKDİL'],
-            LGS: ['LGS Türkçe', 'LGS Matematik', 'LGS Fen Bilimleri', 'LGS İnkılap Tarihi', 'LGS Din Kültürü', 'LGS İngilizce'],
-            KPSS: ['Türkçe / Sözel', 'Matematik / Sayısal', 'Tarih', 'Coğrafya', 'Vatandaşlık', 'Eğitim Bilimleri', 'Genel Kültür']
+            TYT: ['Türkçe', 'Paragraf', 'Matematik', 'Problem', 'Geometri', 'Fizik', 'Kimya', 'Biyoloji', 'Tarih', 'Coğrafya', 'Felsefe', 'Din Kültürü'],
+            AYT: ['Matematik', 'Geometri', 'Fizik', 'Kimya', 'Biyoloji', 'Edebiyat', 'Tarih', 'Coğrafya', 'Felsefe Grubu', 'Din Kültürü'],
+            YDT: ['Genel', 'Kelime', 'Gramer', 'Reading', 'Çeviri', 'Cloze Test'],
+            LGS: ['Türkçe', 'Matematik', 'Fen Bilimleri', 'İnkılap Tarihi', 'Din Kültürü', 'İngilizce'],
+            KPSS: ['Türkçe', 'Matematik', 'Tarih', 'Coğrafya', 'Vatandaşlık', 'Eğitim Bilimleri', 'Genel Kültür'],
+            DGS: ['Sözel', 'Sayısal', 'Geometri', 'Paragraf', 'Problem'],
+            ALES: ['Sözel', 'Sayısal', 'Sözel Mantık', 'Sayısal Mantık', 'Geometri']
         };
         const SUBJECT_PALETTE = ['#0284c7', '#2563eb', '#7c3aed', '#059669', '#d97706', '#e11d48', '#0d9488', '#9333ea', '#4f46e5', '#0891b2'];
         const SUBJECT_COLORS = {
@@ -5589,6 +6015,7 @@
         };
         let activeStudyGroup = 'Genel';
         let activeStudySubject = 'Genel';
+        let previewStudyGroup = 'Genel';
         let pendingSubjectSec = {};
 
         function getSubjectColor(name) {
@@ -5599,14 +6026,61 @@
             return SUBJECT_PALETTE[Math.abs(hash) % SUBJECT_PALETTE.length];
         }
 
-        function populateStudySubjectDropdown(groupKey, preferredSubject) {
-            const subSel = document.getElementById('study-subject-select');
-            if (!subSel) return;
-            const list = STUDY_SUBJECT_GROUPS[groupKey] || STUDY_SUBJECT_GROUPS.Genel;
-            subSel.innerHTML = list.map(item => `<option value="${escapeTaskHtml(item)}">${escapeTaskHtml(item)}</option>`).join('');
-            const chosen = (preferredSubject && list.includes(preferredSubject)) ? preferredSubject : list[0];
-            subSel.value = chosen;
-            activeStudySubject = chosen;
+        function getCombinedStudySubject() {
+            if (activeStudyGroup === 'Genel') return activeStudySubject || 'Genel';
+            if (!activeStudySubject || activeStudySubject === 'Genel') return activeStudyGroup;
+            return `${activeStudyGroup} ${activeStudySubject}`;
+        }
+
+        function renderStudyCascadeMenu() {
+            const btnLbl = document.getElementById('study-cascade-label');
+            const grpCol = document.getElementById('study-cascade-groups');
+            const subCol = document.getElementById('study-cascade-subjects');
+
+            if (btnLbl) {
+                if (activeStudyGroup === 'Genel') {
+                    btnLbl.textContent = activeStudySubject || 'Genel';
+                } else if (!activeStudySubject || activeStudySubject === 'Genel') {
+                    btnLbl.textContent = activeStudyGroup;
+                } else {
+                    btnLbl.textContent = `${activeStudyGroup} • ${activeStudySubject}`;
+                }
+            }
+
+            if (grpCol) {
+                grpCol.innerHTML = Object.keys(STUDY_SUBJECT_GROUPS).map(g => {
+                    const isPreview = g === previewStudyGroup;
+                    return `<button type="button" onclick="onStudyCascadeGroupClick('${g}')" class="w-full text-left px-3 py-1.5 text-xs flex items-center justify-between gap-1 cursor-pointer transition-colors ${isPreview ? 'bg-white dark:bg-slate-900 text-primary-900 dark:text-blue-300 font-extrabold shadow-2xs' : 'font-semibold text-slate-600 dark:text-slate-300 hover:bg-white/60 dark:hover:bg-slate-800'}">
+                        <span>${escapeTaskHtml(g)}</span>
+                        <i class="fa-solid fa-chevron-right text-[9px] ${isPreview ? 'opacity-90' : 'opacity-30'}"></i>
+                    </button>`;
+                }).join('');
+            }
+
+            if (subCol) {
+                const list = STUDY_SUBJECT_GROUPS[previewStudyGroup] || STUDY_SUBJECT_GROUPS.Genel;
+                subCol.innerHTML = list.map(item => {
+                    const isAct = (previewStudyGroup === activeStudyGroup && item === activeStudySubject);
+                    const safeVal = item.replace(/'/g, "\\'");
+                    return `<button type="button" onclick="onStudyCascadeSubjectSelect('${previewStudyGroup}', '${safeVal}')" class="w-full text-left px-3 py-1.5 text-xs flex items-center justify-between gap-2 cursor-pointer transition-colors ${isAct ? 'bg-blue-50 dark:bg-blue-950/60 text-primary-900 dark:text-blue-300 font-extrabold' : 'font-semibold hover:bg-slate-50 dark:hover:bg-slate-800'}">
+                        <span class="truncate">${escapeTaskHtml(item)}</span>
+                        ${isAct ? '<i class="fa-solid fa-check text-[10px] shrink-0"></i>' : ''}
+                    </button>`;
+                }).join('');
+            }
+        }
+
+        function toggleStudyCascadeMenu(e) {
+            if (e) e.stopPropagation();
+            const menu = document.getElementById('dd-study-cascade-menu');
+            if (!menu) return;
+            const willOpen = menu.classList.contains('hidden');
+            closeAllDropdowns();
+            if (willOpen) {
+                previewStudyGroup = activeStudyGroup;
+                renderStudyCascadeMenu();
+                menu.classList.remove('hidden');
+            }
         }
 
         function initStudySubject() {
@@ -5616,13 +6090,13 @@
                     const parsed = JSON.parse(raw);
                     if (parsed && STUDY_SUBJECT_GROUPS[parsed.group]) {
                         activeStudyGroup = parsed.group;
-                        activeStudySubject = parsed.subject || STUDY_SUBJECT_GROUPS[parsed.group][0];
+                        const list = STUDY_SUBJECT_GROUPS[activeStudyGroup];
+                        activeStudySubject = (parsed.subject && list.includes(parsed.subject)) ? parsed.subject : list[0];
                     }
                 }
             } catch (e) {}
-            const grpSel = document.getElementById('study-group-select');
-            if (grpSel) grpSel.value = activeStudyGroup;
-            populateStudySubjectDropdown(activeStudyGroup, activeStudySubject);
+            previewStudyGroup = activeStudyGroup;
+            renderStudyCascadeMenu();
         }
 
         function saveStudySubjectPref() {
@@ -5631,15 +6105,18 @@
             } catch (e) {}
         }
 
-        function onStudyGroupChange(groupKey) {
-            activeStudyGroup = STUDY_SUBJECT_GROUPS[groupKey] ? groupKey : 'Genel';
-            populateStudySubjectDropdown(activeStudyGroup, null);
-            saveStudySubjectPref();
+        function onStudyCascadeGroupClick(groupKey) {
+            previewStudyGroup = STUDY_SUBJECT_GROUPS[groupKey] ? groupKey : 'Genel';
+            renderStudyCascadeMenu();
         }
 
-        function onStudySubjectChange(subj) {
+        function onStudyCascadeSubjectSelect(groupKey, subj) {
+            activeStudyGroup = STUDY_SUBJECT_GROUPS[groupKey] ? groupKey : 'Genel';
             activeStudySubject = subj || 'Genel';
+            previewStudyGroup = activeStudyGroup;
             saveStudySubjectPref();
+            renderStudyCascadeMenu();
+            closeAllDropdowns();
         }
 
         function getCurrentStudySubject() {
@@ -5650,7 +6127,7 @@
                 if (['lgs_soz', 'lgs_say'].includes(activeExamKey)) return 'LGS';
                 return 'Genel';
             }
-            return activeStudySubject || 'Genel';
+            return getCombinedStudySubject();
         }
 
         function loadSubjectHistory() {
@@ -6535,6 +7012,7 @@
             } else {
                 document.body.dataset.fsTheme = activeFsTheme;
             }
+            syncBrowserThemeColor();
             const lbl = document.getElementById('fs-theme-label');
             if (lbl) lbl.textContent = FS_THEME_LABELS[activeFsTheme] || 'Varsayılan';
 
