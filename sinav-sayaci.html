@@ -8,6 +8,16 @@
     <meta name="description"
         content="YKS (TYT, AYT, YDT) ve LGS öğrencileri için gerçek sınav simülasyonu, ders geçiş süre ölçer, Pomodoro odaklanma sayacı ve soru hız ölçer.">
     <link rel="canonical" href="https://prodil.net/sinav-sayaci.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Prodil">
+    <meta property="og:title" content="Sınav & Çalışma Sayacı (TYT, AYT, YDT, LGS, Pomodoro) | Prodil">
+    <meta property="og:description" content="Gerçek ÖSYM sınav simülasyonu, Pomodoro, hız ölçer, odak sesleri ve ayın motivasyon şarkısı.">
+    <meta property="og:url" content="https://prodil.net/sinav-sayaci.html">
+    <meta property="og:image" content="https://prodil.net/assets/img/png_arsiv/logo.png">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Sınav & Çalışma Sayacı | Prodil">
+    <meta name="twitter:description" content="Gerçek ÖSYM sınav simülasyonu, Pomodoro, hız ölçer, odak sesleri ve ayın motivasyon şarkısı.">
+    <meta name="twitter:image" content="https://prodil.net/assets/img/png_arsiv/logo.png">
     <link rel="icon" type="image/png" href="assets/img/png_arsiv/favicon.png">
     <link rel="apple-touch-icon" href="assets/img/png_arsiv/favicon.png">
     <link rel="manifest" href="sayac-manifest.json">
@@ -83,54 +93,51 @@
         html.dark body.focus-fullscreen {
             background-color: #0f172a;
         }
-        /* Tam ekranda otomatik gizlenen kontroller (çıkış ikonu, butonlar, yazılar) */
-        body.focus-fullscreen #exit-fullscreen-fab,
+        /* Tam ekranda sade odak modu: üst mod/sınav çipleri, özel girişler ve motto düzenleme butonları gizlenir */
+        body.focus-fullscreen #main-timer-tabs-bar,
+        body.focus-fullscreen #exam-custom-row,
+        body.focus-fullscreen #pomo-custom-row,
+        body.focus-fullscreen #sw-custom-row,
+        body.focus-fullscreen #motto-inline-actions {
+            display: none !important;
+        }
+        /* Tam ekranda hareketsizken otomatik gizlenen kontroller */
         body.focus-fullscreen #fs-theme-picker,
         body.focus-fullscreen #proctor-controls,
         body.focus-fullscreen #btn-clock-prev,
         body.focus-fullscreen #btn-clock-next,
-        body.focus-fullscreen #main-timer-tabs-bar,
         body.focus-fullscreen #timer-status-pill,
         body.focus-fullscreen #finish-time-pill,
-        body.focus-fullscreen #motto-inline-actions,
         body.focus-fullscreen #sw-pace-row,
         body.focus-fullscreen #main-action-buttons,
-        body.focus-fullscreen #exam-custom-row,
-        body.focus-fullscreen #pomo-custom-row,
-        body.focus-fullscreen #sw-custom-row,
         body.focus-fullscreen #laps-section {
             opacity: 0;
             pointer-events: none;
             transition: opacity 0.25s ease, transform 0.25s ease, background-color 0.2s ease;
         }
-        body.focus-fullscreen #exit-fullscreen-fab {
-            display: flex !important;
-            transform: scale(0.9);
-            top: calc(env(safe-area-inset-top, 0px) + 3.25rem) !important;
-            right: calc(env(safe-area-inset-right, 0px) + 2rem) !important;
-        }
         body.focus-fullscreen #fs-theme-picker {
             display: flex !important;
-            top: calc(env(safe-area-inset-top, 0px) + 3.45rem) !important;
-            left: calc(env(safe-area-inset-left, 0px) + 1.75rem) !important;
+            top: auto !important;
+            bottom: calc(env(safe-area-inset-bottom, 0px) + 5.05rem) !important;
+            left: 50% !important;
+            transform: translateX(-50%);
+            transition: opacity 0.25s ease, bottom 0.35s ease;
+        }
+        body.focus-fullscreen #timer-status-slot {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.45rem;
         }
         body.focus-fullscreen #fs-live-clock {
             display: inline-flex !important;
-            bottom: calc(env(safe-area-inset-bottom, 0px) + 0.45rem) !important;
-            top: auto !important;
+            position: static !important;
+            opacity: 1 !important;
         }
         body.focus-fullscreen[data-fs-theme="amoled"] #fs-live-clock { color: rgba(248, 250, 252, 0.55) !important; }
         body.focus-fullscreen[data-fs-theme="paper"] #fs-live-clock { color: rgba(92, 73, 52, 0.65) !important; }
         body.focus-fullscreen[data-fs-theme="midnight"] #fs-live-clock { color: rgba(191, 219, 254, 0.60) !important; }
         body.focus-fullscreen[data-fs-theme="forest"] #fs-live-clock { color: rgba(167, 243, 208, 0.60) !important; }
-        @media (max-width: 1024px) {
-            body.focus-fullscreen #fs-theme-picker {
-                top: auto !important;
-                bottom: calc(env(safe-area-inset-bottom, 0px) + 5.55rem) !important;
-                left: 50% !important;
-                transform: translateX(-50%);
-            }
-        }
         /* ==========================================
            TAM EKRAN ATMOSFER RENKLERİ
            ========================================== */
@@ -242,26 +249,17 @@
         body.focus-fullscreen[data-fs-theme="forest"] #timer-progress-bar {
             background-color: #34d399 !important;
         }
-        body.focus-fullscreen.fs-controls-visible #exit-fullscreen-fab,
         body.focus-fullscreen.fs-controls-visible #fs-theme-picker,
         body.focus-fullscreen.fs-controls-visible #proctor-controls,
         body.focus-fullscreen.fs-controls-visible #btn-clock-prev,
         body.focus-fullscreen.fs-controls-visible #btn-clock-next,
-        body.focus-fullscreen.fs-controls-visible #main-timer-tabs-bar,
         body.focus-fullscreen.fs-controls-visible #timer-status-pill,
         body.focus-fullscreen.fs-controls-visible #finish-time-pill,
-        body.focus-fullscreen.fs-controls-visible #motto-inline-actions,
         body.focus-fullscreen.fs-controls-visible #sw-pace-row,
         body.focus-fullscreen.fs-controls-visible #main-action-buttons,
-        body.focus-fullscreen.fs-controls-visible #exam-custom-row,
-        body.focus-fullscreen.fs-controls-visible #pomo-custom-row,
-        body.focus-fullscreen.fs-controls-visible #sw-custom-row,
         body.focus-fullscreen.fs-controls-visible #laps-section {
             opacity: 1;
             pointer-events: auto;
-        }
-        body.focus-fullscreen.fs-controls-visible #exit-fullscreen-fab {
-            transform: scale(1);
         }
         body.focus-fullscreen main {
             padding: 0 !important;
@@ -289,48 +287,14 @@
             min-height: 100dvh;
             position: relative;
         }
-        body.focus-fullscreen #main-timer-tabs-bar {
-            position: fixed;
-            top: 0;
-            left: 0;
-            right: 0;
-            z-index: 60;
-            border-bottom: none !important;
-            background: transparent;
-            padding-top: calc(env(safe-area-inset-top, 0px) + 3.25rem) !important;
-            padding-bottom: 0.5rem !important;
-        }
-        @media (max-width: 900px) {
-            body.focus-fullscreen #exit-fullscreen-fab {
-                position: static !important;
-                top: auto !important;
-                right: auto !important;
-                margin-left: auto !important;
-                margin-top: 0.35rem !important;
-            }
-        }
-        body.focus-fullscreen #main-timer-tabs,
-        body.focus-fullscreen #presets-exam,
-        body.focus-fullscreen #presets-pomodoro,
-        body.focus-fullscreen #presets-stopwatch {
-            max-width: 48rem;
-            margin-left: auto;
-            margin-right: auto;
-            width: 100%;
-        }
         body.focus-fullscreen #main-timer-body {
             flex: 1;
             display: flex;
             flex-direction: column;
             justify-content: center;
-            padding: 10rem 1.25rem 5.25rem;
+            padding: 2.5rem 1.25rem 8.5rem;
             min-height: 100vh;
             min-height: 100dvh;
-        }
-        @media (max-width: 900px) {
-            body.focus-fullscreen #main-timer-body {
-                padding-top: 11.5rem;
-            }
         }
         body.focus-fullscreen #timer-status-pill {
             margin-top: 0.5rem;
@@ -355,20 +319,21 @@
             height: min(68vw, 54vh) !important;
         }
         body.focus-fullscreen #clock-stage {
+            width: 100%;
             max-width: 100%;
-            padding-left: 3rem;
-            padding-right: 3rem;
+            padding-left: 2.5rem;
+            padding-right: 2.5rem;
         }
         body.focus-fullscreen #btn-clock-prev {
-            position: fixed !important;
-            left: 1rem !important;
+            position: absolute !important;
+            left: 0.25rem !important;
             top: 50% !important;
             transform: translateY(-50%) !important;
             z-index: 70 !important;
         }
         body.focus-fullscreen #btn-clock-next {
-            position: fixed !important;
-            right: 1rem !important;
+            position: absolute !important;
+            right: 0.25rem !important;
             top: 50% !important;
             transform: translateY(-50%) !important;
             z-index: 70 !important;
@@ -385,16 +350,25 @@
         body.focus-fullscreen #progress-wrapper > div {
             height: 0.65rem;
         }
+        #motto-display-wrap button {
+            text-wrap: balance;
+        }
+        body.focus-fullscreen #timer-status-slot {
+            order: -2;
+        }
         body.focus-fullscreen #motto-display-wrap {
-            max-width: min(84vw, 760px);
+            order: -1;
+            max-width: min(88vw, 680px);
+            margin-bottom: clamp(0.25rem, 1.5vh, 1rem);
         }
         body.focus-fullscreen #motto-text {
-            font-size: clamp(0.88rem, 1.9vw, 1.25rem);
+            font-size: clamp(0.92rem, 1.9vw, 1.25rem);
             opacity: 0.78;
+            text-wrap: balance;
         }
         body.focus-fullscreen #main-action-buttons {
             position: fixed;
-            bottom: calc(env(safe-area-inset-bottom, 0px) + 2.25rem);
+            bottom: calc(env(safe-area-inset-bottom, 0px) + 1.45rem);
             left: 0;
             right: 0;
             z-index: 60;
@@ -404,12 +378,10 @@
         }
         /* Mobilde tam ekrana girerken Chrome'un 4 sn'lik alt uyarısı butonları kapatmasın diye geçici yukarı kaydırma */
         body.focus-fullscreen.fs-mobile-toast-offset #main-action-buttons {
-            bottom: calc(env(safe-area-inset-bottom, 0px) + 5.65rem);
+            bottom: calc(env(safe-area-inset-bottom, 0px) + 5.25rem);
         }
-        @media (max-width: 1024px) {
-            body.focus-fullscreen.fs-mobile-toast-offset #fs-theme-picker {
-                bottom: calc(env(safe-area-inset-bottom, 0px) + 8.85rem) !important;
-            }
+        body.focus-fullscreen.fs-mobile-toast-offset #fs-theme-picker {
+            bottom: calc(env(safe-area-inset-bottom, 0px) + 8.65rem) !important;
         }
 
         /* ==========================================
@@ -714,15 +686,8 @@
 
 <body class="font-sans bg-slate-50 dark:bg-slate-950 text-slate-800 dark:text-slate-100 antialiased min-h-screen flex flex-col transition-colors duration-200">
 
-    <!-- Tam Ekranda Üst Ortada Göze Batmayan Güncel Gerçek Saat (Her zaman görünür) -->
-    <div id="fs-live-clock" aria-label="Güncel Saat"
-        class="hidden fixed left-1/2 -translate-x-1/2 z-[195] items-center gap-1.5 text-xs sm:text-[13px] font-semibold tracking-wider text-slate-400 dark:text-slate-500 timer-digits select-none pointer-events-none">
-        <i class="fa-regular fa-clock text-[10px] opacity-75"></i>
-        <span id="fs-live-clock-text">--:--</span>
-    </div>
-
-    <!-- Tam Ekranda Sol Üst Hızlı Atmosfer Renk Seçici (Sadece tam ekran kontrolleri açıkken görünür) -->
-    <div id="fs-theme-picker" class="hidden fixed z-[200] items-center gap-1.5 px-2.5 py-1.5 rounded-full bg-slate-900/75 backdrop-blur-md border border-white/15 shadow-lg">
+    <!-- Tam Ekranda Alt Orta Hızlı Atmosfer Renkleri + Tam Ekrandan Çık Çubuğu (Sadece kontroller açıkken görünür) -->
+    <div id="fs-theme-picker" class="hidden fixed z-[200] items-center gap-1.5 px-2.5 py-1.5 rounded-full bg-slate-900/80 backdrop-blur-md border border-white/15 shadow-xl">
         <button type="button" onclick="setFsTheme('default')" data-fs-opt="default" title="Varsayılan Tema"
             class="fs-theme-dot w-5 h-5 rounded-full bg-white border-2 border-slate-300 cursor-pointer transition-transform hover:scale-110"></button>
         <button type="button" onclick="setFsTheme('amoled')" data-fs-opt="amoled" title="AMOLED Saf Siyah"
@@ -733,6 +698,12 @@
             class="fs-theme-dot w-5 h-5 rounded-full bg-[#071426] border-2 border-sky-400/80 cursor-pointer transition-transform hover:scale-110"></button>
         <button type="button" onclick="setFsTheme('forest')" data-fs-opt="forest" title="Sakin Orman Yeşili"
             class="fs-theme-dot w-5 h-5 rounded-full bg-[#081c15] border-2 border-emerald-400/80 cursor-pointer transition-transform hover:scale-110"></button>
+        <span class="w-px h-4 bg-white/25 mx-1"></span>
+        <button type="button" id="exit-fullscreen-fab" onclick="toggleFocusFullscreen()" title="Tam Ekrandan Çık" aria-label="Tam Ekrandan Çık"
+            class="px-2 py-0.5 rounded-full text-white/95 hover:bg-accent-500 text-[11px] font-bold flex items-center gap-1 transition-colors cursor-pointer whitespace-nowrap">
+            <i class="fa-solid fa-compress text-[11px]"></i>
+            <span>Çık</span>
+        </button>
     </div>
 
     <!-- Header / Navigation -->
@@ -1007,7 +978,7 @@
                             <span id="ambient-btn-label" class="truncate max-w-[78px] sm:max-w-none">Odak Sesi</span>
                             <i class="fa-solid fa-chevron-down text-[9px] text-slate-400 shrink-0"></i>
                         </button>
-                        <div id="dd-ambient-menu" class="mode-dd-menu hidden absolute left-1/2 -translate-x-1/2 sm:left-0 sm:translate-x-0 top-full mt-2 w-72 max-h-[74vh] overflow-y-auto bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-2xl shadow-2xl p-3 space-y-2 z-50 text-xs text-slate-700 dark:text-slate-200" onclick="event.stopPropagation()">
+                        <div id="dd-ambient-menu" class="mode-dd-menu hidden absolute left-1/2 -translate-x-1/2 sm:left-0 sm:translate-x-0 top-full mt-2 w-72 max-h-[82dvh] overflow-y-auto bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-2xl shadow-2xl p-2.5 space-y-1.5 z-50 text-xs text-slate-700 dark:text-slate-200" onclick="event.stopPropagation()">
                             <div class="flex items-center justify-between px-1">
                                 <span class="text-[10px] font-extrabold uppercase tracking-wider text-slate-400 dark:text-slate-500">Odak Sesi</span>
                                 <span id="ambient-active-label" class="text-[10px] font-bold text-slate-400">Kapalı</span>
@@ -1034,17 +1005,17 @@
                                 <div id="ambient-mixer-list" class="space-y-2"></div>
                             </div>
 
-                            <div class="space-y-1">
-                                <button type="button" onclick="setAmbientSound('off')" data-amb="off" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-xl font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center gap-2 cursor-pointer">
+                            <div class="space-y-0.5">
+                                <button type="button" onclick="setAmbientSound('off')" data-amb="off" class="amb-dd-item w-full text-left px-2.5 py-1 rounded-xl font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center gap-2 cursor-pointer">
                                     <i class="fa-solid fa-volume-xmark w-4 text-center text-slate-400"></i><span>Kapalı</span>
                                 </button>
-                                <button type="button" onclick="setAmbientSound('osym_hall')" data-amb="osym_hall" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-xl font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center gap-2 cursor-pointer">
+                                <button type="button" onclick="setAmbientSound('osym_hall')" data-amb="osym_hall" class="amb-dd-item w-full text-left px-2.5 py-1 rounded-xl font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center gap-2 cursor-pointer">
                                     <i class="fa-solid fa-building-columns w-4 text-center text-primary-900 dark:text-blue-400"></i><span>ÖSYM Sınav Salonu</span>
                                 </button>
 
                                 <!-- Yağmur Sesleri Alt Menülü Grup -->
                                 <div class="rounded-xl overflow-hidden">
-                                    <button type="button" id="rain-group-btn" onclick="toggleAmbientSubmenu('rain', event)" class="w-full text-left px-2.5 py-1.5 rounded-xl font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center justify-between gap-2 cursor-pointer">
+                                    <button type="button" id="rain-group-btn" onclick="toggleAmbientSubmenu('rain', event)" class="w-full text-left px-2.5 py-1 rounded-xl font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center justify-between gap-2 cursor-pointer">
                                         <span class="flex items-center gap-2">
                                             <i class="fa-solid fa-cloud-rain w-4 text-center text-sky-500"></i>
                                             <span>Yağmur Sesleri</span>
@@ -1052,18 +1023,18 @@
                                         <i id="rain-sub-chevron" class="fa-solid fa-chevron-down text-[10px] text-slate-400 transition-transform duration-200"></i>
                                     </button>
                                     <div id="rain-submenu" class="hidden pl-4 pr-1 py-1 space-y-0.5 border-l-2 border-sky-200 dark:border-sky-900 ml-4 mt-0.5">
-                                        <button type="button" onclick="setAmbientSound('rain_gentle')" data-amb="rain_gentle" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Hafif Yağmur</button>
-                                        <button type="button" onclick="setAmbientSound('rain_chill')" data-amb="rain_chill" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Sakin Yağmur</button>
-                                        <button type="button" onclick="setAmbientSound('rain_window')" data-amb="rain_window" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Pencere Dışı Yağmur</button>
-                                        <button type="button" onclick="setAmbientSound('rain_drops')" data-amb="rain_drops" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Yağmur Damlaları</button>
-                                        <button type="button" onclick="setAmbientSound('rain_nature')" data-amb="rain_nature" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Doğa Sağanağı</button>
-                                        <button type="button" onclick="setAmbientSound('rain_heavy')" data-amb="rain_heavy" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Gök Gürültülü Sağanak</button>
+                                        <button type="button" onclick="setAmbientSound('rain_gentle')" data-amb="rain_gentle" class="amb-dd-item w-full text-left px-2.5 py-1 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Hafif Yağmur</button>
+                                        <button type="button" onclick="setAmbientSound('rain_chill')" data-amb="rain_chill" class="amb-dd-item w-full text-left px-2.5 py-1 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Sakin Yağmur</button>
+                                        <button type="button" onclick="setAmbientSound('rain_window')" data-amb="rain_window" class="amb-dd-item w-full text-left px-2.5 py-1 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Pencere Dışı Yağmur</button>
+                                        <button type="button" onclick="setAmbientSound('rain_drops')" data-amb="rain_drops" class="amb-dd-item w-full text-left px-2.5 py-1 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Yağmur Damlaları</button>
+                                        <button type="button" onclick="setAmbientSound('rain_nature')" data-amb="rain_nature" class="amb-dd-item w-full text-left px-2.5 py-1 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Doğa Sağanağı</button>
+                                        <button type="button" onclick="setAmbientSound('rain_heavy')" data-amb="rain_heavy" class="amb-dd-item w-full text-left px-2.5 py-1 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Gök Gürültülü Sağanak</button>
                                     </div>
                                 </div>
 
                                 <!-- Deniz Sesleri Alt Menülü Grup -->
                                 <div class="rounded-xl overflow-hidden">
-                                    <button type="button" id="sea-group-btn" onclick="toggleAmbientSubmenu('sea', event)" class="w-full text-left px-2.5 py-1.5 rounded-xl font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center justify-between gap-2 cursor-pointer">
+                                    <button type="button" id="sea-group-btn" onclick="toggleAmbientSubmenu('sea', event)" class="w-full text-left px-2.5 py-1 rounded-xl font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center justify-between gap-2 cursor-pointer">
                                         <span class="flex items-center gap-2">
                                             <i class="fa-solid fa-water w-4 text-center text-cyan-500"></i>
                                             <span>Deniz Sesleri</span>
@@ -1071,14 +1042,14 @@
                                         <i id="sea-sub-chevron" class="fa-solid fa-chevron-down text-[10px] text-slate-400 transition-transform duration-200"></i>
                                     </button>
                                     <div id="sea-submenu" class="hidden pl-4 pr-1 py-1 space-y-0.5 border-l-2 border-cyan-200 dark:border-cyan-900 ml-4 mt-0.5">
-                                        <button type="button" onclick="setAmbientSound('sea_seagulls')" data-amb="sea_seagulls" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Sakin Dalga & Martılar</button>
-                                        <button type="button" onclick="setAmbientSound('sea_night')" data-amb="sea_night" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Gece Denizi</button>
-                                        <button type="button" onclick="setAmbientSound('sea_waves')" data-amb="sea_waves" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Kıyı Dalgaları</button>
+                                        <button type="button" onclick="setAmbientSound('sea_seagulls')" data-amb="sea_seagulls" class="amb-dd-item w-full text-left px-2.5 py-1 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Sakin Dalga & Martılar</button>
+                                        <button type="button" onclick="setAmbientSound('sea_night')" data-amb="sea_night" class="amb-dd-item w-full text-left px-2.5 py-1 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Gece Denizi</button>
+                                        <button type="button" onclick="setAmbientSound('sea_waves')" data-amb="sea_waves" class="amb-dd-item w-full text-left px-2.5 py-1 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Kıyı Dalgaları</button>
                                     </div>
                                 </div>
                                 <!-- Ateş Sesleri Alt Menülü Grup -->
                                 <div class="rounded-xl overflow-hidden">
-                                    <button type="button" id="fire-group-btn" onclick="toggleAmbientSubmenu('fire', event)" class="w-full text-left px-2.5 py-1.5 rounded-xl font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center justify-between gap-2 cursor-pointer">
+                                    <button type="button" id="fire-group-btn" onclick="toggleAmbientSubmenu('fire', event)" class="w-full text-left px-2.5 py-1 rounded-xl font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center justify-between gap-2 cursor-pointer">
                                         <span class="flex items-center gap-2">
                                             <i class="fa-solid fa-fire-flame-curved w-4 text-center text-orange-500"></i>
                                             <span>Ateş Sesleri</span>
@@ -1086,17 +1057,17 @@
                                         <i id="fire-sub-chevron" class="fa-solid fa-chevron-down text-[10px] text-slate-400 transition-transform duration-200"></i>
                                     </button>
                                     <div id="fire-submenu" class="hidden pl-4 pr-1 py-1 space-y-0.5 border-l-2 border-orange-200 dark:border-orange-900 ml-4 mt-0.5">
-                                        <button type="button" onclick="setAmbientSound('fire_fireplace')" data-amb="fire_fireplace" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Şömine Ateşi</button>
-                                        <button type="button" onclick="setAmbientSound('fire_relaxing')" data-amb="fire_relaxing" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Sakin Şömine</button>
-                                        <button type="button" onclick="setAmbientSound('fire_crackling')" data-amb="fire_crackling" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Odun Çıtırtısı</button>
-                                        <button type="button" onclick="setAmbientSound('fire_camp')" data-amb="fire_camp" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Kamp Ateşi</button>
-                                        <button type="button" onclick="setAmbientSound('fire_warm')" data-amb="fire_warm" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Sıcak Alevler</button>
-                                        <button type="button" onclick="setAmbientSound('fire_ember')" data-amb="fire_ember" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Kor Çıtırtısı</button>
+                                        <button type="button" onclick="setAmbientSound('fire_fireplace')" data-amb="fire_fireplace" class="amb-dd-item w-full text-left px-2.5 py-1 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Şömine Ateşi</button>
+                                        <button type="button" onclick="setAmbientSound('fire_relaxing')" data-amb="fire_relaxing" class="amb-dd-item w-full text-left px-2.5 py-1 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Sakin Şömine</button>
+                                        <button type="button" onclick="setAmbientSound('fire_crackling')" data-amb="fire_crackling" class="amb-dd-item w-full text-left px-2.5 py-1 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Odun Çıtırtısı</button>
+                                        <button type="button" onclick="setAmbientSound('fire_camp')" data-amb="fire_camp" class="amb-dd-item w-full text-left px-2.5 py-1 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Kamp Ateşi</button>
+                                        <button type="button" onclick="setAmbientSound('fire_warm')" data-amb="fire_warm" class="amb-dd-item w-full text-left px-2.5 py-1 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Sıcak Alevler</button>
+                                        <button type="button" onclick="setAmbientSound('fire_ember')" data-amb="fire_ember" class="amb-dd-item w-full text-left px-2.5 py-1 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Kor Çıtırtısı</button>
                                     </div>
                                 </div>
                                 <!-- Kafe Sesleri Alt Menülü Grup -->
                                 <div class="rounded-xl overflow-hidden">
-                                    <button type="button" id="cafe-group-btn" onclick="toggleAmbientSubmenu('cafe', event)" class="w-full text-left px-2.5 py-1.5 rounded-xl font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center justify-between gap-2 cursor-pointer">
+                                    <button type="button" id="cafe-group-btn" onclick="toggleAmbientSubmenu('cafe', event)" class="w-full text-left px-2.5 py-1 rounded-xl font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center justify-between gap-2 cursor-pointer">
                                         <span class="flex items-center gap-2">
                                             <i class="fa-solid fa-mug-hot w-4 text-center text-amber-600"></i>
                                             <span>Kafe Sesleri</span>
@@ -1104,17 +1075,17 @@
                                         <i id="cafe-sub-chevron" class="fa-solid fa-chevron-down text-[10px] text-slate-400 transition-transform duration-200"></i>
                                     </button>
                                     <div id="cafe-submenu" class="hidden pl-4 pr-1 py-1 space-y-0.5 border-l-2 border-amber-200 dark:border-amber-900 ml-4 mt-0.5">
-                                        <button type="button" onclick="setAmbientSound('cafe_jazz')" data-amb="cafe_jazz" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Caz Kafe</button>
-                                        <button type="button" onclick="setAmbientSound('cafe_guitar')" data-amb="cafe_guitar" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Akustik Gitar Kafe</button>
-                                        <button type="button" onclick="setAmbientSound('cafe_coffee')" data-amb="cafe_coffee" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Kahve Dükkanı</button>
-                                        <button type="button" onclick="setAmbientSound('cafe_soft')" data-amb="cafe_soft" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Sakin Kafe</button>
-                                        <button type="button" onclick="setAmbientSound('cafe_lively')" data-amb="cafe_lively" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Hareketli Kafe</button>
+                                        <button type="button" onclick="setAmbientSound('cafe_jazz')" data-amb="cafe_jazz" class="amb-dd-item w-full text-left px-2.5 py-1 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Caz Kafe</button>
+                                        <button type="button" onclick="setAmbientSound('cafe_guitar')" data-amb="cafe_guitar" class="amb-dd-item w-full text-left px-2.5 py-1 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Akustik Gitar Kafe</button>
+                                        <button type="button" onclick="setAmbientSound('cafe_coffee')" data-amb="cafe_coffee" class="amb-dd-item w-full text-left px-2.5 py-1 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Kahve Dükkanı</button>
+                                        <button type="button" onclick="setAmbientSound('cafe_soft')" data-amb="cafe_soft" class="amb-dd-item w-full text-left px-2.5 py-1 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Sakin Kafe</button>
+                                        <button type="button" onclick="setAmbientSound('cafe_lively')" data-amb="cafe_lively" class="amb-dd-item w-full text-left px-2.5 py-1 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Hareketli Kafe</button>
                                     </div>
                                 </div>
 
                                 <!-- Derin Odak Alt Menülü Grup -->
                                 <div class="rounded-xl overflow-hidden">
-                                    <button type="button" id="focus-group-btn" onclick="toggleAmbientSubmenu('focus', event)" class="w-full text-left px-2.5 py-1.5 rounded-xl font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center justify-between gap-2 cursor-pointer">
+                                    <button type="button" id="focus-group-btn" onclick="toggleAmbientSubmenu('focus', event)" class="w-full text-left px-2.5 py-1 rounded-xl font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center justify-between gap-2 cursor-pointer">
                                         <span class="flex items-center gap-2">
                                             <i class="fa-solid fa-wave-square w-4 text-center text-indigo-500"></i>
                                             <span>Derin Odak</span>
@@ -1122,16 +1093,16 @@
                                         <i id="focus-sub-chevron" class="fa-solid fa-chevron-down text-[10px] text-slate-400 transition-transform duration-200"></i>
                                     </button>
                                     <div id="focus-submenu" class="hidden pl-4 pr-1 py-1 space-y-0.5 border-l-2 border-indigo-200 dark:border-indigo-900 ml-4 mt-0.5">
-                                        <button type="button" onclick="setAmbientSound('focus_pure')" data-amb="focus_pure" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Saf Meditasyon Tonu</button>
-                                        <button type="button" onclick="setAmbientSound('focus_ambient')" data-amb="focus_ambient" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Huzurlu Frekans</button>
-                                        <button type="button" onclick="setAmbientSound('focus_417hz')" data-amb="focus_417hz" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">417 Hz Odak Frekansı</button>
-                                        <button type="button" onclick="setAmbientSound('focus_astral')" data-amb="focus_astral" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Derin Rezonans</button>
-                                        <button type="button" onclick="setAmbientSound('focus_roots')" data-amb="focus_roots" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Zihin Dinginliği</button>
+                                        <button type="button" onclick="setAmbientSound('focus_pure')" data-amb="focus_pure" class="amb-dd-item w-full text-left px-2.5 py-1 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Saf Meditasyon Tonu</button>
+                                        <button type="button" onclick="setAmbientSound('focus_ambient')" data-amb="focus_ambient" class="amb-dd-item w-full text-left px-2.5 py-1 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Huzurlu Frekans</button>
+                                        <button type="button" onclick="setAmbientSound('focus_417hz')" data-amb="focus_417hz" class="amb-dd-item w-full text-left px-2.5 py-1 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">417 Hz Odak Frekansı</button>
+                                        <button type="button" onclick="setAmbientSound('focus_astral')" data-amb="focus_astral" class="amb-dd-item w-full text-left px-2.5 py-1 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Derin Rezonans</button>
+                                        <button type="button" onclick="setAmbientSound('focus_roots')" data-amb="focus_roots" class="amb-dd-item w-full text-left px-2.5 py-1 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Zihin Dinginliği</button>
                                     </div>
                                 </div>
                                 <!-- Kütüphane Sesleri Alt Menülü Grup -->
                                 <div class="rounded-xl overflow-hidden">
-                                    <button type="button" id="lib-group-btn" onclick="toggleAmbientSubmenu('lib', event)" class="w-full text-left px-2.5 py-1.5 rounded-xl font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center justify-between gap-2 cursor-pointer">
+                                    <button type="button" id="lib-group-btn" onclick="toggleAmbientSubmenu('lib', event)" class="w-full text-left px-2.5 py-1 rounded-xl font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center justify-between gap-2 cursor-pointer">
                                         <span class="flex items-center gap-2">
                                             <i class="fa-solid fa-book-open-reader w-4 text-center text-teal-500"></i>
                                             <span>Kütüphane Sesleri</span>
@@ -1139,13 +1110,13 @@
                                         <i id="lib-sub-chevron" class="fa-solid fa-chevron-down text-[10px] text-slate-400 transition-transform duration-200"></i>
                                     </button>
                                     <div id="lib-submenu" class="hidden pl-4 pr-1 py-1 space-y-0.5 border-l-2 border-teal-200 dark:border-teal-900 ml-4 mt-0.5">
-                                        <button type="button" onclick="setAmbientSound('lib_quiet')" data-amb="lib_quiet" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Sessiz Kütüphane</button>
-                                        <button type="button" onclick="setAmbientSound('lib_typing')" data-amb="lib_typing" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Klavye & Sayfa Sesi</button>
-                                        <button type="button" onclick="setAmbientSound('lib_modern')" data-amb="lib_modern" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Okul Kütüphanesi</button>
-                                        <button type="button" onclick="setAmbientSound('lib_serenity')" data-amb="lib_serenity" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Huzurlu Çalışma Salonu</button>
+                                        <button type="button" onclick="setAmbientSound('lib_quiet')" data-amb="lib_quiet" class="amb-dd-item w-full text-left px-2.5 py-1 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Sessiz Kütüphane</button>
+                                        <button type="button" onclick="setAmbientSound('lib_typing')" data-amb="lib_typing" class="amb-dd-item w-full text-left px-2.5 py-1 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Klavye & Sayfa Sesi</button>
+                                        <button type="button" onclick="setAmbientSound('lib_modern')" data-amb="lib_modern" class="amb-dd-item w-full text-left px-2.5 py-1 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Okul Kütüphanesi</button>
+                                        <button type="button" onclick="setAmbientSound('lib_serenity')" data-amb="lib_serenity" class="amb-dd-item w-full text-left px-2.5 py-1 rounded-lg text-[11px] font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer">Huzurlu Çalışma Salonu</button>
                                     </div>
                                 </div>
-                                <button type="button" onclick="setAmbientSound('ambient')" data-amb="ambient" class="amb-dd-item w-full text-left px-2.5 py-1.5 rounded-xl font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center gap-2 cursor-pointer">
+                                <button type="button" onclick="setAmbientSound('ambient')" data-amb="ambient" class="amb-dd-item w-full text-left px-2.5 py-1 rounded-xl font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center gap-2 cursor-pointer">
                                     <i class="fa-solid fa-music w-4 text-center text-purple-500"></i><span>Yumuşak Ambiyans</span>
                                 </button>
                             </div>
@@ -1164,43 +1135,48 @@
                             </div>
 
                             <!-- Ayın Şarkısı (Mola & Motivasyon Şarkısı — En altta ayrı, derli toplu kart) -->
-                            <div id="monthly-song-card" class="rounded-2xl bg-gradient-to-br from-amber-50/90 via-white to-blue-50/70 dark:from-amber-950/30 dark:via-slate-900 dark:to-blue-950/30 border border-amber-200/80 dark:border-amber-800/60 p-2.5 space-y-2">
+                            <div id="monthly-song-card" class="rounded-2xl bg-gradient-to-br from-amber-50/90 via-white to-blue-50/70 dark:from-amber-950/30 dark:via-slate-900 dark:to-blue-950/30 border border-amber-200/80 dark:border-amber-800/60 p-2.5 space-y-1.5">
                                 <div class="flex items-center justify-between gap-1.5">
                                     <span class="inline-flex items-center gap-1 text-[9.5px] font-extrabold uppercase tracking-wider text-amber-700 dark:text-amber-400">
                                         <i class="fa-solid fa-star text-[8.5px]"></i>
                                         <span id="monthly-song-badge">Ayın Şarkısı • Mola</span>
                                     </span>
-                                    <div class="flex items-center gap-1">
-                                        <span id="monthly-eq" class="hidden items-end gap-[2px] h-3 text-amber-600 dark:text-amber-400 mr-0.5" aria-hidden="true">
-                                            <span class="monthly-eq-bar"></span>
-                                            <span class="monthly-eq-bar"></span>
-                                            <span class="monthly-eq-bar"></span>
-                                        </span>
-                                        <button type="button" id="monthly-loop-btn" onclick="toggleMonthlySongLoop(event)" title="Tekrar Çal (Döngü)"
-                                            class="w-6 h-6 rounded-lg border border-slate-200/80 dark:border-slate-700 bg-white/80 dark:bg-slate-800 text-slate-400 hover:text-primary-900 dark:hover:text-blue-300 flex items-center justify-center transition-colors cursor-pointer">
-                                            <i class="fa-solid fa-repeat text-[10px]"></i>
-                                        </button>
-                                        <button type="button" onclick="openMonthlySongLyrics(event)" title="Şarkı Sözlerini Oku"
-                                            class="px-2 py-1 rounded-lg border border-amber-200 dark:border-amber-800 bg-white/90 dark:bg-slate-800 hover:bg-amber-50 dark:hover:bg-amber-950/50 text-amber-800 dark:text-amber-300 text-[10px] font-extrabold flex items-center gap-1 transition-colors cursor-pointer">
-                                            <i class="fa-solid fa-align-left text-[9px]"></i>
-                                            <span>Sözler</span>
-                                        </button>
-                                    </div>
+                                    <span id="monthly-eq" class="hidden items-end gap-[2px] h-3 text-amber-600 dark:text-amber-400" aria-hidden="true">
+                                        <span class="monthly-eq-bar"></span>
+                                        <span class="monthly-eq-bar"></span>
+                                        <span class="monthly-eq-bar"></span>
+                                    </span>
                                 </div>
-                                <div class="flex items-center gap-2.5">
+                                <div class="flex items-center gap-2">
                                     <button type="button" id="monthly-play-btn" onclick="toggleMonthlySong(event)" aria-label="Ayın Şarkısını Çal / Duraklat"
-                                        class="w-9 h-9 rounded-xl bg-primary-900 hover:bg-primary-800 text-white shadow-sm flex items-center justify-center shrink-0 transition-transform active:scale-95 cursor-pointer">
+                                        class="w-9 h-9 rounded-xl bg-primary-900 hover:bg-primary-800 text-white shadow-sm flex items-center justify-center shrink-0 transition-transform active:scale-95 cursor-pointer focus:outline-none">
                                         <i id="monthly-play-icon" class="fa-solid fa-play text-xs ml-0.5"></i>
                                     </button>
-                                    <div class="min-w-0 flex-1">
-                                        <div id="monthly-song-title" class="text-xs font-extrabold text-slate-900 dark:text-white truncate">Yola Çık, Yol Açık</div>
+                                    <div class="min-w-0 flex-1 space-y-0.5">
+                                        <div class="flex items-center justify-between gap-1">
+                                            <div id="monthly-song-title" class="text-[11.5px] font-extrabold text-slate-900 dark:text-white truncate">Yola Çık, Yol Açık</div>
+                                            <div class="flex items-center gap-1 shrink-0">
+                                                <button type="button" id="monthly-loop-btn" onclick="toggleMonthlySongLoop(event)" title="Tekrar Çal (Döngü)" aria-label="Tekrar Çal"
+                                                    class="w-5 h-5 rounded-md border border-slate-200/80 dark:border-slate-700 bg-white/85 dark:bg-slate-800 text-slate-400 hover:text-primary-900 dark:hover:text-blue-300 flex items-center justify-center transition-colors cursor-pointer focus:outline-none">
+                                                    <i class="fa-solid fa-repeat text-[9px]"></i>
+                                                </button>
+                                                <button type="button" onclick="openMonthlySongLyrics(event)" title="Şarkı Sözlerini Oku" aria-label="Şarkı Sözleri"
+                                                    class="w-5 h-5 rounded-md border border-amber-200 dark:border-amber-800 bg-white/90 dark:bg-slate-800 hover:bg-amber-50 dark:hover:bg-amber-950/50 text-amber-700 dark:text-amber-300 flex items-center justify-center transition-colors cursor-pointer focus:outline-none">
+                                                    <i class="fa-solid fa-align-left text-[9px]"></i>
+                                                </button>
+                                                <button type="button" onclick="shareMonthlySong(event)" title="Şarkıyı Arkadaşınla Paylaş" aria-label="Şarkıyı Paylaş"
+                                                    class="w-5 h-5 rounded-md border border-emerald-200 dark:border-emerald-800 bg-white/90 dark:bg-slate-800 hover:bg-emerald-50 dark:hover:bg-emerald-950/50 text-emerald-700 dark:text-emerald-400 flex items-center justify-center transition-colors cursor-pointer focus:outline-none">
+                                                    <i class="fa-solid fa-share-nodes text-[9px]"></i>
+                                                </button>
+                                            </div>
+                                        </div>
                                         <div id="monthly-song-tagline" class="text-[10px] italic text-slate-500 dark:text-slate-400 truncate">“Sil yaşını, aç kitabını, kendine inan!”</div>
                                     </div>
                                 </div>
                                 <div class="flex items-center gap-2">
                                     <input id="monthly-song-seek" type="range" min="0" max="100" value="0" oninput="seekMonthlySong(this.value)"
                                         class="flex-1 h-1.5 accent-amber-500 cursor-pointer">
-                                    <span id="monthly-song-time" class="text-[9.5px] font-bold text-slate-400 dark:text-slate-500 timer-digits shrink-0">00:00</span>
+                                    <span id="monthly-song-time" class="text-[9.5px] font-bold text-slate-400 dark:text-slate-500 timer-digits shrink-0">00:00 / 03:11</span>
                                 </div>
                             </div>
                         </div>
@@ -1318,12 +1294,6 @@
                             </div>
                         </div>
                     </div>
-
-                    <!-- Tam Ekrandan Çıkış Butonu (Masaüstünde sağ üstte fixed; mobilde/tablette üst butonların hemen altında) -->
-                    <button type="button" id="exit-fullscreen-fab" onclick="toggleFocusFullscreen()" title="Tam Ekrandan Çık"
-                        class="hidden fixed top-4 right-4 z-[200] w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-slate-900/80 dark:bg-slate-800 text-white shadow-lg items-center justify-center hover:bg-accent-500 transition-colors cursor-pointer">
-                        <i class="fa-solid fa-compress text-xs sm:text-sm"></i>
-                    </button>
                 </div>
 
                 <!-- Kart İçeriği -->
@@ -1354,9 +1324,17 @@
 
                     <!-- SAYAÇ EKRANI (DİJİTAL veya ANALOG SAAT) -->
                     <div id="timer-display-area" class="text-center py-1 sm:py-2 space-y-2.5">
-                        <div id="timer-status-pill" class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-xs font-bold text-slate-600 dark:text-slate-300">
-                            <span id="status-dot" class="w-2 h-2 rounded-full bg-slate-400"></span>
-                            <span id="status-badge">TYT Deneme Sınavı • Hazır</span>
+                        <div id="timer-status-slot" class="relative inline-flex items-center justify-center">
+                            <div id="timer-status-pill" class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-xs font-bold text-slate-600 dark:text-slate-300">
+                                <span id="status-dot" class="w-2 h-2 rounded-full bg-slate-400"></span>
+                                <span id="status-badge">TYT Deneme Sınavı • Hazır</span>
+                            </div>
+                            <!-- Tam ekranda durum yazısı gizlenince tam aynı yerde beliren güncel saat -->
+                            <div id="fs-live-clock" aria-label="Güncel Saat"
+                                class="hidden items-center gap-1.5 text-xs sm:text-sm font-semibold tracking-wider text-slate-400 dark:text-slate-500 timer-digits select-none pointer-events-none">
+                                <i class="fa-regular fa-clock text-[11px] opacity-75"></i>
+                                <span id="fs-live-clock-text">--:--</span>
+                            </div>
                         </div>
 
                         <!-- Kadran Sahnesi (Sağ/Sol Çerçevesiz Oklar + Dokunmatik Kaydırma) -->
@@ -1896,21 +1874,27 @@
                     </div>
                 </div>
 
-                <!-- Son 7 Gün (Net) Kartı (Üstteki kartlarla uyumlu, sade anahat çerçeveli tasarım) -->
+                <!-- Son 7 Gün / Net Çalışma Sürem Kartı -->
                 <div class="rounded-2xl bg-transparent border border-slate-200 dark:border-slate-700/80 px-3.5 py-2.5 space-y-2">
-                    <div class="flex items-center justify-between gap-2">
-                        <span class="flex items-center gap-2 min-w-0">
+                    <div class="flex items-end justify-between gap-2">
+                        <div class="flex items-center gap-2 min-w-0">
                             <span class="w-6 h-6 rounded-lg bg-slate-700 dark:bg-slate-600 text-white flex items-center justify-center text-[11px] shrink-0">
                                 <i class="fa-solid fa-chart-column"></i>
                             </span>
-                            <span class="text-[11.5px] sm:text-xs font-extrabold text-slate-800 dark:text-slate-100 truncate">Son 7 Gün (Net)</span>
-                            <span id="weekly-total-label" class="px-1.5 py-0.5 rounded-md bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-primary-900 dark:text-blue-300 text-[10px] font-extrabold timer-digits shrink-0">0 dk</span>
-                        </span>
-                        <button type="button" onclick="copyWeeklyReportText()" title="Öğretmen veya koç için WhatsApp haftalık çalışma raporunu kopyala"
-                            class="inline-flex items-center gap-1 px-2.5 py-1 rounded-xl bg-white dark:bg-slate-900 hover:bg-emerald-50 dark:hover:bg-emerald-950/60 border border-emerald-200/90 dark:border-emerald-800 text-emerald-700 dark:text-emerald-300 text-[10.5px] font-extrabold transition-colors cursor-pointer whitespace-nowrap shrink-0">
-                            <i class="fa-brands fa-whatsapp text-[11px]"></i>
-                            <span>Rapor Kopyala</span>
-                        </button>
+                            <div class="min-w-0 leading-tight">
+                                <div class="text-xs font-extrabold text-slate-800 dark:text-slate-100">Son 7 Gün</div>
+                                <div class="text-[10px] font-medium text-slate-400 dark:text-slate-500">Net Çalışma Sürem</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-1.5 shrink-0">
+                            <span class="text-[10.5px] font-semibold text-slate-400 dark:text-slate-500 whitespace-nowrap leading-tight">
+                                Toplam: <b id="weekly-total-label" class="font-extrabold text-primary-900 dark:text-blue-300 timer-digits">0 dk</b>
+                            </span>
+                            <button type="button" onclick="shareWeeklyReportText()" title="Haftalık Çalışma Raporunu Paylaş / Kopyala" aria-label="Haftalık Raporu Paylaş"
+                                class="w-6 h-6 rounded-lg border border-emerald-200/80 dark:border-emerald-800/80 bg-white dark:bg-slate-900 hover:bg-emerald-50 dark:hover:bg-emerald-950/50 text-emerald-700 dark:text-emerald-400 flex items-center justify-center transition-colors cursor-pointer focus:outline-none">
+                                <i class="fa-solid fa-share-nodes text-[10px]"></i>
+                            </button>
+                        </div>
                     </div>
                     <div class="pt-1 border-t border-slate-200/60 dark:border-slate-700/60">
                         <div id="weekly-bars-grid" class="grid grid-cols-7 gap-1.5 items-end h-14 pt-1"></div>
@@ -2107,9 +2091,15 @@
                         <p class="text-[11px] text-amber-700 dark:text-amber-400 font-semibold">Ayın Motivasyon Şarkısı • Prodil</p>
                     </div>
                 </div>
-                <button type="button" onclick="closeMonthlySongLyrics()" class="w-8 h-8 rounded-xl bg-white/80 dark:bg-slate-800 text-slate-500 hover:text-slate-800 dark:hover:text-white flex items-center justify-center cursor-pointer transition-colors shrink-0" aria-label="Kapat">
-                    <i class="fa-solid fa-xmark text-sm"></i>
-                </button>
+                <div class="flex items-center gap-1.5 shrink-0">
+                    <button type="button" onclick="shareMonthlySong(event)" title="Şarkıyı Arkadaşınla Paylaş" aria-label="Şarkıyı Paylaş"
+                        class="w-8 h-8 rounded-xl bg-white/85 dark:bg-slate-800 text-emerald-700 dark:text-emerald-400 hover:bg-emerald-50 dark:hover:bg-emerald-950/50 flex items-center justify-center cursor-pointer transition-colors">
+                        <i class="fa-solid fa-share-nodes text-xs"></i>
+                    </button>
+                    <button type="button" onclick="closeMonthlySongLyrics()" class="w-8 h-8 rounded-xl bg-white/80 dark:bg-slate-800 text-slate-500 hover:text-slate-800 dark:hover:text-white flex items-center justify-center cursor-pointer transition-colors" aria-label="Kapat">
+                        <i class="fa-solid fa-xmark text-sm"></i>
+                    </button>
+                </div>
             </div>
             <!-- Modal İçi Mini Oynatıcı -->
             <div class="px-5 py-2.5 bg-slate-50 dark:bg-slate-800/60 border-b border-slate-100 dark:border-slate-800 flex items-center gap-2.5">
@@ -2119,7 +2109,7 @@
                 </button>
                 <input id="lyrics-song-seek" type="range" min="0" max="100" value="0" oninput="seekMonthlySong(this.value)"
                     class="flex-1 h-1.5 accent-amber-500 cursor-pointer">
-                <span id="lyrics-song-time" class="text-[10.5px] font-bold text-slate-500 dark:text-slate-400 timer-digits shrink-0">00:00</span>
+                <span id="lyrics-song-time" class="text-[10.5px] font-bold text-slate-500 dark:text-slate-400 timer-digits shrink-0">00:00 / 03:11</span>
             </div>
             <!-- Şarkı Sözleri İçeriği -->
             <div id="monthly-song-lyrics-body" class="p-5 overflow-y-auto space-y-4 text-[13px] leading-relaxed text-slate-700 dark:text-slate-200"></div>
@@ -2428,8 +2418,8 @@
 
         function initFullscreenControlsHandlers() {
             const hoverTargets = [
+                document.getElementById('fs-theme-picker'),
                 document.getElementById('exit-fullscreen-fab'),
-                document.getElementById('main-timer-tabs-bar'),
                 document.getElementById('main-action-buttons')
             ].filter(Boolean);
 
@@ -4049,6 +4039,7 @@
         function setAmbientSound(type) {
             if (type === 'off') {
                 ambMix = [];
+                ambMixMode = false;
                 stopAmbientNodes();
                 if (typeof stopMonthlySong === 'function') stopMonthlySong(false);
                 renderAmbientUI();
@@ -4078,10 +4069,11 @@
                 return;
             }
 
-            // Mikser Modu Açık: En fazla 3 sesi üst üste karıştır
+            // Mikser Modu Açık: En fazla 5 sesi üst üste karıştır
             if (existingIdx !== -1) {
                 ambMix.splice(existingIdx, 1);
                 stopTrackPlayer(type);
+                if (ambMix.length === 0) ambMixMode = false;
                 renderAmbientUI();
                 return;
             }
@@ -4103,6 +4095,7 @@
             const idx = ambMix.findIndex(t => t.type === type);
             if (idx !== -1) ambMix.splice(idx, 1);
             stopTrackPlayer(type);
+            if (ambMix.length === 0) ambMixMode = false;
             renderAmbientUI();
         }
 
@@ -4337,6 +4330,8 @@
             badge: 'Ayın Şarkısı • Mola',
             title: 'Yola Çık, Yol Açık',
             tagline: '“Sil yaşını, aç kitabını, kendine inan!”',
+            durationHint: '03:11',
+            shareUrl: 'https://prodil.net/sinav-sayaci.html?sarki=1',
             src: encodeURI('assets/audio/Yola Çık, Yol Açık.mp3'),
             stanzas: [
                 {
@@ -4424,6 +4419,7 @@
         let monthlySongAudio = null;
         let monthlySongPlaying = false;
         let monthlySongLoop = false;
+        let pendingMonthlySeekPct = null;
 
         function formatSongTime(sec) {
             if (!isFinite(sec) || sec < 0) return '00:00';
@@ -4440,7 +4436,13 @@
             a.loop = monthlySongLoop;
             a.volume = Math.max(0, Math.min(1, ambVolume));
             a.addEventListener('timeupdate', updateMonthlySongProgressUI);
-            a.addEventListener('loadedmetadata', updateMonthlySongProgressUI);
+            a.addEventListener('loadedmetadata', () => {
+                if (pendingMonthlySeekPct !== null && isFinite(a.duration) && a.duration > 0) {
+                    a.currentTime = (pendingMonthlySeekPct / 100) * a.duration;
+                    pendingMonthlySeekPct = null;
+                }
+                updateMonthlySongProgressUI();
+            });
             a.addEventListener('ended', () => {
                 if (!monthlySongLoop) {
                     monthlySongPlaying = false;
@@ -4463,7 +4465,8 @@
             const cur = a ? (a.currentTime || 0) : 0;
             const dur = (a && isFinite(a.duration) && a.duration > 0) ? a.duration : 0;
             const pct = dur > 0 ? Math.min(100, Math.round((cur / dur) * 100)) : 0;
-            const timeStr = dur > 0 ? `${formatSongTime(cur)} / ${formatSongTime(dur)}` : formatSongTime(cur);
+            const totalStr = dur > 0 ? formatSongTime(dur) : (MONTHLY_SONG.durationHint || '00:00');
+            const timeStr = `${formatSongTime(cur)} / ${totalStr}`;
 
             ['monthly-song-seek', 'lyrics-song-seek'].forEach(id => {
                 const el = document.getElementById(id);
@@ -4495,8 +4498,8 @@
             }
             if (loopBtn) {
                 loopBtn.className = monthlySongLoop
-                    ? 'w-6 h-6 rounded-lg border border-amber-400 bg-amber-100 dark:bg-amber-950 text-amber-700 dark:text-amber-300 flex items-center justify-center transition-colors cursor-pointer'
-                    : 'w-6 h-6 rounded-lg border border-slate-200/80 dark:border-slate-700 bg-white/80 dark:bg-slate-800 text-slate-400 hover:text-primary-900 dark:hover:text-blue-300 flex items-center justify-center transition-colors cursor-pointer';
+                    ? 'w-5 h-5 rounded-md border border-amber-400 bg-amber-100 dark:bg-amber-950 text-amber-700 dark:text-amber-300 flex items-center justify-center transition-colors cursor-pointer focus:outline-none'
+                    : 'w-5 h-5 rounded-md border border-slate-200/80 dark:border-slate-700 bg-white/85 dark:bg-slate-800 text-slate-400 hover:text-primary-900 dark:hover:text-blue-300 flex items-center justify-center transition-colors cursor-pointer focus:outline-none';
             }
         }
 
@@ -4544,9 +4547,27 @@
         }
 
         function seekMonthlySong(pctVal) {
-            const a = ensureMonthlySongAudio();
-            if (!a || !isFinite(a.duration) || a.duration <= 0) return;
             const pct = Math.max(0, Math.min(100, parseFloat(pctVal) || 0));
+            const a = ensureMonthlySongAudio();
+            if (!a || !isFinite(a.duration) || a.duration <= 0) {
+                pendingMonthlySeekPct = pct;
+                // Metadata yüklenene kadar çubuğu ve zaman önizlemesini yerinde tut
+                const hintParts = (MONTHLY_SONG.durationHint || '03:11').split(':');
+                const hintSec = (parseInt(hintParts[0], 10) || 0) * 60 + (parseInt(hintParts[1], 10) || 0);
+                const previewCur = (pct / 100) * hintSec;
+                const timeStr = `${formatSongTime(previewCur)} / ${MONTHLY_SONG.durationHint || '03:11'}`;
+                ['monthly-song-seek', 'lyrics-song-seek'].forEach(id => {
+                    const el = document.getElementById(id);
+                    if (el) el.value = String(Math.round(pct));
+                });
+                ['monthly-song-time', 'lyrics-song-time'].forEach(id => {
+                    const el = document.getElementById(id);
+                    if (el) el.textContent = timeStr;
+                });
+                try { a.load(); } catch (e) {}
+                return;
+            }
+            pendingMonthlySeekPct = null;
             a.currentTime = (pct / 100) * a.duration;
             updateMonthlySongProgressUI();
         }
@@ -4572,6 +4593,71 @@
         function closeMonthlySongLyrics() {
             const modal = document.getElementById('monthly-song-lyrics-modal');
             if (modal) modal.classList.add('hidden');
+        }
+
+        async function shareMonthlySong(e) {
+            if (e) e.stopPropagation();
+            const url = MONTHLY_SONG.shareUrl;
+            const text = `🎵 Prodil Ayın Motivasyon Şarkısı: "${MONTHLY_SONG.title}"\n${MONTHLY_SONG.tagline} 👇`;
+            try {
+                if (navigator.share) {
+                    await navigator.share({
+                        title: `Prodil — ${MONTHLY_SONG.title}`,
+                        text,
+                        url
+                    });
+                    return;
+                }
+            } catch (err) {
+                if (err && err.name === 'AbortError') return;
+            }
+            const fullCopy = `${text}\n${url}`;
+            try {
+                if (navigator.clipboard && navigator.clipboard.writeText) {
+                    await navigator.clipboard.writeText(fullCopy);
+                    showToast('Şarkı linki kopyalandı! WhatsApp’a yapıştırabilirsin.');
+                    return;
+                }
+            } catch (err) {}
+            try {
+                const ta = document.createElement('textarea');
+                ta.value = fullCopy;
+                ta.style.position = 'fixed';
+                ta.style.opacity = '0';
+                document.body.appendChild(ta);
+                ta.select();
+                document.execCommand('copy');
+                document.body.removeChild(ta);
+                showToast('Şarkı linki kopyalandı! WhatsApp’a yapıştırabilirsin.');
+            } catch (err) {
+                showToast('Link kopyalanamadı.');
+            }
+        }
+
+        function initMonthlySongDeepLink() {
+            try {
+                const params = new URLSearchParams(window.location.search);
+                if (params.get('sarki') !== '1') return;
+                const menu = document.getElementById('dd-ambient-menu');
+                if (menu) menu.classList.remove('hidden');
+                const a = ensureMonthlySongAudio();
+                syncMonthlySongVolume();
+                const playBtn = document.getElementById('monthly-play-btn');
+                a.play().then(() => {
+                    monthlySongPlaying = true;
+                    updateMonthlySongUI();
+                    renderAmbientUI();
+                }).catch(() => {
+                    // Tarayıcı sesli otomatik oynatmayı engellerse oynat butonunu belirginleştir
+                    if (playBtn) {
+                        playBtn.classList.add('ring-2', 'ring-amber-400', 'ring-offset-2', 'animate-pulse');
+                        playBtn.addEventListener('click', () => {
+                            playBtn.classList.remove('ring-2', 'ring-amber-400', 'ring-offset-2', 'animate-pulse');
+                        }, { once: true });
+                    }
+                    showToast(`🎵 "${MONTHLY_SONG.title}" hazır — dinlemek için ▶ butonuna dokun!`);
+                });
+            } catch (e) {}
         }
 
         function toggleSettingsMenu(e) {
@@ -6475,6 +6561,22 @@
             return lines.join('\n');
         }
 
+        async function shareWeeklyReportText() {
+            const text = buildWeeklyReportText();
+            try {
+                if (navigator.share) {
+                    await navigator.share({
+                        title: 'Prodil Haftalık Çalışma Raporu',
+                        text
+                    });
+                    return;
+                }
+            } catch (e) {
+                if (e && e.name === 'AbortError') return;
+            }
+            copyWeeklyReportText();
+        }
+
         async function copyWeeklyReportText() {
             const text = buildWeeklyReportText();
             try {
@@ -7219,6 +7321,7 @@
         populateLapLessonSelect();
         renderTimerUI();
         renderDailySummary();
+        initMonthlySongDeepLink();
     </script>
 </body>
 
