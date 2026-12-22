@@ -1,5 +1,7 @@
 User-agent: *
 Allow: /
+Disallow: /kurumsal-giris.html
+Disallow: /assets/panel/
 
 # Yapay Zeka (AI) Arama ve Öneri Botlarına Tam İzin (ChatGPT, Claude, Gemini, Perplexity, Copilot)
 User-agent: GPTBot

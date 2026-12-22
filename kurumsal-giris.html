@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Gizli alan: arama motorları ve yapay zekâ botları indekslemez -->
+    <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+    <meta name="googlebot" content="noindex, nofollow">
+    <meta name="referrer" content="no-referrer">
+    <title>Kurumsal Giriş</title>
+    <!--OFFLINE_DAMGA-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/panel/panel.css" data-inline>
+</head>
+<body>
+
+    <!-- Giriş Ekranı -->
+    <main id="giris" class="giris">
+        <form id="giris-form" class="giris-kart" autocomplete="off" novalidate>
+            <div class="giris-logolar">
+                <img src="assets/panel/img/prodil_logo.webp" alt="PRODİL Language Center">
+                <span class="giris-ayrac" aria-hidden="true"></span>
+                <img src="assets/panel/img/ph_logo.svg" alt="Sakarya Pratik Hafıza">
+            </div>
+            <h1>Kurumsal Giriş</h1>
+            <p class="giris-alt">Bu alan yalnızca yetkili görüşmeciler içindir.</p>
+            <label for="sifre">Erişim Şifresi</label>
+            <div class="giris-girdi">
+                <input id="sifre" type="password" required autocomplete="current-password" placeholder="••••••••" autofocus>
+                <button type="button" id="sifre-goster" class="sifre-goster" aria-label="Şifreyi göster">Göster</button>
+            </div>
+            <button type="submit" id="giris-btn" class="giris-btn">Giriş Yap</button>
+            <p id="giris-hata" class="giris-hata" role="alert" aria-live="polite"></p>
+            <p class="giris-not">Tüm sunum verileri AES-256 ile şifrelenmiştir.</p>
+        </form>
+    </main>
+
+    <!-- Uygulama (giriş sonrası JS ile doldurulur) -->
+    <div id="uygulama" class="uygulama" hidden></div>
+
+    <script src="assets/panel/sunum_verisi.enc.js" data-inline></script>
+    <script src="assets/panel/panel.js" data-inline></script>
+</body>
+</html>
