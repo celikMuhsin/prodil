@@ -340,6 +340,14 @@
                                     </div>
                                     <span class="font-semibold">Sınav & Çalışma Sayacı</span>
                                 </a>
+                                <a href="osym-cikmis-kelimeler.html"
+                                    class="flex items-center gap-2 pl-2 pr-4 py-2.5 text-[13px] whitespace-nowrap text-gray-700 hover:bg-gray-50 hover:text-primary-900 transition-colors">
+                                    <div
+                                        class="w-8 h-8 rounded-lg shrink-0 bg-blue-50 flex items-center justify-center text-primary-900">
+                                        <i class="fa-solid fa-layer-group"></i>
+                                    </div>
+                                    <span class="font-semibold">ÖSYM Çıkmış Kelimeler</span>
+                                </a>
                             </div>
                         </div>
                     </div>
@@ -436,6 +444,13 @@
                                 class="w-1.5 h-1.5 rounded-full bg-gray-300 group-hover:bg-primary-900 group-hover:scale-125 transition-all mr-3"></span>
                             Sınav & Çalışma Sayacı
                         </a>
+                        <a href="osym-cikmis-kelimeler.html"
+                            class="group flex items-center px-4 py-1.5 rounded-r-xl text-sm font-semibold text-gray-700 hover:text-primary-900 hover:bg-blue-50 transition-all"
+                            onclick="toggleMobileMenu()">
+                            <span
+                                class="w-1.5 h-1.5 rounded-full bg-gray-300 group-hover:bg-primary-900 group-hover:scale-125 transition-all mr-3"></span>
+                            ÖSYM Çıkmış Kelimeler
+                        </a>
                     </div>
                 </div>
                 <a href="#contact"
@@ -458,6 +473,12 @@
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-2.5 sm:pt-3.5">
                 <div class="flex items-start justify-between gap-2">
                     <div class="flex flex-col items-start gap-1.5">
+                        <a href="osym-cikmis-kelimeler.html"
+                            class="pointer-events-auto h-7 sm:h-8 inline-flex items-center gap-1.5 px-3 rounded-full bg-white/95 hover:bg-white active:bg-gray-100 text-gray-800 hover:text-primary-900 text-xs sm:text-[13px] leading-none font-semibold shadow-md hover:shadow-lg transition-all duration-200 active:scale-95 border border-white/40 cursor-pointer whitespace-nowrap select-none"
+                            title="ÖSYM Çıkmış Kelimeler (YDT, LYS-5, YDS 2000–2026)">
+                            <i class="fa-solid fa-layer-group text-primary-900 text-xs shrink-0"></i>
+                            <span>ÖSYM Çıkmış Kelimeler</span>
+                        </a>
                         <a id="yks-live-countdown" href="sinav-sayaci.html"
                             class="pointer-events-auto h-7 sm:h-8 inline-flex items-center gap-1.5 px-3 rounded-full bg-white/95 hover:bg-white active:bg-gray-100 text-gray-800 hover:text-primary-900 text-xs sm:text-[13px] leading-none font-semibold shadow-md hover:shadow-lg transition-all duration-200 active:scale-95 border border-white/40 cursor-pointer whitespace-nowrap select-none"
                             title="Sınav & Çalışma Sayacı (TYT, AYT, YDT, LGS, Pomodoro)">
@@ -3327,6 +3348,42 @@
         </div>
     </div>
 
+    <!-- Tek Seferlik "Yeni Özellik / Yenilikler" Karşılama Modalı (duyurular.js -> PRODIL_YENILIKLER) -->
+    <div id="whats-new-modal"
+        class="fixed inset-0 bg-slate-900/60 backdrop-blur-xs z-[99998] flex items-center justify-center p-3.5 sm:p-5 opacity-0 invisible transition-all duration-300">
+        <div id="whats-new-card"
+            class="bg-white rounded-2xl sm:rounded-3xl shadow-2xl w-full max-w-md overflow-hidden border border-gray-100 transform scale-95 translate-y-2 transition-all duration-300">
+            <div class="bg-gradient-to-br from-primary-900 via-primary-800 to-slate-900 text-white px-5 py-5 relative">
+                <button type="button" onclick="closeWhatsNewModal()"
+                    class="absolute top-3.5 right-3.5 w-8 h-8 rounded-xl bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition-all cursor-pointer"
+                    aria-label="Atla ve kapat" title="Atla">
+                    <i class="fa-solid fa-xmark text-sm"></i>
+                </button>
+                <span id="wn-badge"
+                    class="inline-flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-wider bg-white/15 border border-white/20 text-blue-100 px-2.5 py-1 rounded-full">
+                    <i class="fa-solid fa-sparkles text-amber-300"></i>
+                    <span>Yeni Özellik</span>
+                </span>
+                <h3 id="wn-title" class="mt-3 text-lg sm:text-xl font-extrabold leading-snug text-white pr-6"></h3>
+                <p id="wn-subtitle" class="mt-1.5 text-xs sm:text-[13px] text-blue-100/90 leading-relaxed"></p>
+            </div>
+            <div class="p-5 space-y-4">
+                <ul id="wn-bullets" class="space-y-2 text-[13px] text-gray-700"></ul>
+                <div class="pt-1 flex flex-col sm:flex-row-reverse items-stretch sm:items-center gap-2">
+                    <a id="wn-cta" href="osym-cikmis-kelimeler.html" onclick="markWhatsNewSeen()"
+                        class="flex-1 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-primary-900 hover:bg-primary-800 text-white text-xs sm:text-[13px] font-bold shadow-md transition-all">
+                        <span id="wn-cta-text">Hemen İncele</span>
+                        <i class="fa-solid fa-arrow-right text-[11px]"></i>
+                    </a>
+                    <button type="button" onclick="closeWhatsNewModal()"
+                        class="px-4 py-2.5 rounded-xl border border-gray-200 bg-white hover:bg-gray-50 text-gray-600 text-xs sm:text-[13px] font-semibold transition-all cursor-pointer">
+                        <span id="wn-skip-text">Atla</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
     <!-- Kurumsal Deneme Takvimi Pop-Up Modal (İnteraktif & Filtrelenebilir Şablon) -->
     <div id="schedule-modal"
         class="fixed inset-0 bg-slate-900/65 backdrop-blur-xs z-[99999] flex items-center justify-center p-2.5 sm:p-5 opacity-0 invisible transition-all duration-300 select-none">
@@ -4293,6 +4350,88 @@ function formatDersName(ders) {
         document.getElementById('announcement-detail-modal')?.addEventListener('click', (e) => {
             if (e.target.id === 'announcement-detail-modal') closeAnnouncementDetailModal();
         });
+
+        // Tek Seferlik "Yenilikler" Karşılama Modalı (Her yeni sürümde kullanıcıya yalnızca 1 kez gösterilir)
+        const WHATS_NEW_STORAGE_KEY = 'prodil_seen_whats_new_id';
+        let activeWhatsNewItem = null;
+
+        function markWhatsNewSeen() {
+            if (!activeWhatsNewItem || !activeWhatsNewItem.id) return;
+            try { localStorage.setItem(WHATS_NEW_STORAGE_KEY, String(activeWhatsNewItem.id)); } catch (e) {}
+        }
+
+        function closeWhatsNewModal() {
+            markWhatsNewSeen();
+            const modal = document.getElementById('whats-new-modal');
+            const card = document.getElementById('whats-new-card');
+            if (!modal || !card) return;
+            modal.classList.add('opacity-0');
+            modal.classList.remove('opacity-100');
+            card.classList.add('scale-95', 'translate-y-2');
+            card.classList.remove('scale-100', 'translate-y-0');
+            setTimeout(() => modal.classList.add('invisible'), 300);
+        }
+
+        function initWhatsNewModal() {
+            if (typeof PRODIL_YENILIKLER === 'undefined' || !Array.isArray(PRODIL_YENILIKLER) || !PRODIL_YENILIKLER.length) return;
+            // Doğrudan sınav veya duyuru linkiyle gelen kullanıcıyı bölme
+            const params = new URLSearchParams(window.location.search);
+            if (params.has('duyuru') || params.has('sinav') || params.has('takvim')) return;
+
+            const latest = PRODIL_YENILIKLER[0];
+            if (!latest || !latest.id) return;
+            let seenId = '';
+            try { seenId = localStorage.getItem(WHATS_NEW_STORAGE_KEY) || ''; } catch (e) {}
+            if (seenId === String(latest.id)) return;
+
+            activeWhatsNewItem = latest;
+            const badgeEl = document.querySelector('#wn-badge span');
+            if (badgeEl) badgeEl.textContent = latest.etiket || 'Yeni Özellik';
+            const titleEl = document.getElementById('wn-title');
+            if (titleEl) titleEl.textContent = latest.baslik || '';
+            const subEl = document.getElementById('wn-subtitle');
+            if (subEl) subEl.textContent = latest.altBaslik || '';
+            const listEl = document.getElementById('wn-bullets');
+            if (listEl) {
+                listEl.innerHTML = (latest.maddeler || []).map(m =>
+                    `<li class="flex items-start gap-2.5 leading-snug"><i class="fa-solid fa-circle-check text-emerald-600 text-xs mt-1 shrink-0"></i><span>${String(m).replace(/</g, '&lt;')}</span></li>`
+                ).join('');
+            }
+            const ctaEl = document.getElementById('wn-cta');
+            if (ctaEl) {
+                if (latest.link) {
+                    ctaEl.href = latest.link;
+                    ctaEl.classList.remove('hidden');
+                } else {
+                    ctaEl.classList.add('hidden');
+                }
+            }
+            const ctaTxt = document.getElementById('wn-cta-text');
+            if (ctaTxt) ctaTxt.textContent = latest.butonMetni || 'Hemen İncele';
+            const skipTxt = document.getElementById('wn-skip-text');
+            if (skipTxt) skipTxt.textContent = latest.atlaMetni || 'Atla';
+
+            setTimeout(() => {
+                const modal = document.getElementById('whats-new-modal');
+                const card = document.getElementById('whats-new-card');
+                if (!modal || !card) return;
+                modal.classList.remove('invisible', 'opacity-0');
+                modal.classList.add('opacity-100');
+                card.classList.remove('scale-95', 'translate-y-2');
+                card.classList.add('scale-100', 'translate-y-0');
+            }, 650);
+        }
+
+        document.getElementById('whats-new-modal')?.addEventListener('click', (e) => {
+            if (e.target.id === 'whats-new-modal') closeWhatsNewModal();
+        });
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                const m = document.getElementById('whats-new-modal');
+                if (m && !m.classList.contains('invisible')) closeWhatsNewModal();
+            }
+        });
+        window.addEventListener('DOMContentLoaded', initWhatsNewModal);
 
         // Kurumsal Deneme Takvimi Modalı Mantığı
         let currentScheduleObj = null;

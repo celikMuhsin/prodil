@@ -22,7 +22,46 @@
  *    - Tek kitapçıklı sınavlarda "cevaplarB": "" şeklinde boş bırakın.
  */
 
+/**
+ * ============================================================================
+ * 4. SİTEYE İLK GİREN KULLANICILARA TEK SEFERLİK "YENİLİKLER" BİLDİRİMİ
+ *    - Her yeni özellik/güncelleme eklendiğinde bu listenin EN ÜSTÜNE yeni bir
+ *      "id" ile kayıt ekleyin.
+ *    - Her kullanıcı o "id"yi yalnızca 1 kez görür ("Atla" veya "İncele"
+ *      dediğinde tarayıcısında kaydedilir, bir daha karşısına çıkmaz).
+ * ============================================================================
+ */
+const PRODIL_YENILIKLER = [
+    {
+        id: "yenilik-2026-12-osym-kelimeler",
+        etiket: "Yeni Özellik · Çalışma Odası",
+        baslik: "ÖSYM Çıkmış Kelimeler Yayında!",
+        altBaslik: "2000–2026 arasındaki 27 ÖSYM İngilizce sınavından (YDT, LYS-5, YDS) çıkarılan gerçek sınav verileri artık tek yerde.",
+        maddeler: [
+            "7.626 temiz kelime kökü ve 6.234 B2–C1 sınav çekirdeği",
+            "100'lük Ezber Paketleri ve 3D çalışma kartları",
+            "Ayrı sekmelerde 140 Phrasal Verb, 64 Edat ve 60 Bağlaç",
+            "11 farklı egzersiz türüyle kişiselleştirilebilir test stüdyosu"
+        ],
+        link: "osym-cikmis-kelimeler.html",
+        butonMetni: "Hemen İncele",
+        atlaMetni: "Atla, siteye devam et"
+    }
+];
+
 const PRODIL_DUYURULAR = [
+    {
+        "id": "osym-cikmis-kelimeler-2026",
+        "tur": "duyuru",
+        "baslik": "Yeni: ÖSYM Çıkmış Kelimeler (2000–2026)",
+        "tarih": "25.12.2026",
+        "yayinZamani": "",
+        "kategori": "Yeni Özellik",
+        "aciklama": "27 yıllık ÖSYM İngilizce sınavlarından çıkarılan 7.626 kelime, 100'lük ezber paketleri ve 11 farklı test türü Çalışma Odası'na eklendi.",
+        "detayMetni": "2000–2026 yılları arasındaki 27 gerçek ÖSYM İngilizce sınavından (YDT, LYS-5, YDS) derlenen ÖSYM Çıkmış Kelimeler bölümü Çalışma Odası'nda yayında!\n\n• ÖSYM Kelime Havuzu: 7.626 temiz kelime, 6.234 B2–C1 çekirdek ve yıl yıl doğru/çeldirici analizi\n• 100'lük Ezber Paketleri: Önem sırasına göre 100'erli gruplar ve 3D çalışma kartları\n• Phrasal Verbs, Edatlar & Bağlaçlar: Ayrı sekmelerde 264 çok kelimeli ifade\n• Çıkmış Kelime Çalışması: Sınav, Kelime, Eş/Zıt Anlam, Benzer Yazım, Phrasal Verb Edatı, Bağlaç Yönü, Kelime Ailesi, ÖSYM Kalıp, 60 Sn Hız Testi ve Yanlışlarım dahil 11 farklı test türü\n\nÜst menüdeki Çalışma Odası > ÖSYM Çıkmış Kelimeler bölümünden hemen başlayabilirsiniz.",
+        "link": "osym-cikmis-kelimeler.html",
+        "linkButonMetni": "ÖSYM Çıkmış Kelimelere Git"
+    },
     {
         "id": "orijinal-tyt-tg-1",
         "tur": "sinav",
