@@ -4,29 +4,47 @@ Disallow: /kurumsal-giris.html
 Disallow: /assets/panel/
 
 # Yapay Zeka (AI) Arama ve Öneri Botlarına Tam İzin (ChatGPT, Claude, Gemini, Perplexity, Copilot)
+# Not: RFC 9309 gereği özel User-agent blokları '*' altındaki Disallow kurallarını miras almaz;
+# bu nedenle gizli kurumsal giriş alanı her blokta açıkça hariç tutulur.
 User-agent: GPTBot
 Allow: /
+Disallow: /kurumsal-giris.html
+Disallow: /assets/panel/
 
 User-agent: OAI-SearchBot
 Allow: /
+Disallow: /kurumsal-giris.html
+Disallow: /assets/panel/
 
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /kurumsal-giris.html
+Disallow: /assets/panel/
 
 User-agent: ClaudeBot
 Allow: /
+Disallow: /kurumsal-giris.html
+Disallow: /assets/panel/
 
 User-agent: Claude-Web
 Allow: /
+Disallow: /kurumsal-giris.html
+Disallow: /assets/panel/
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /kurumsal-giris.html
+Disallow: /assets/panel/
 
 User-agent: Google-Extended
 Allow: /
+Disallow: /kurumsal-giris.html
+Disallow: /assets/panel/
 
 User-agent: Applebot-Extended
 Allow: /
+Disallow: /kurumsal-giris.html
+Disallow: /assets/panel/
 
 Sitemap: https://prodil.net/sitemap.xml
 # AI Context File: https://prodil.net/llms.txt
