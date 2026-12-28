@@ -1,0 +1,624 @@
+{
+    "id": "begin",
+    "meta": {
+        "cefr_level": "A1",
+        "frequency_band": "High Frequency",
+        "part_of_speech": [
+            "verb"
+        ]
+    },
+    "phonetics": {
+        "ipa": "/bɪˈɡɪn/",
+        "syllabification": [
+            "be",
+            "gin"
+        ]
+    },
+    "definitions": [
+        {
+            "sense_id": "def_1",
+            "core_meaning_en": "To start doing something or to perform the first part of an action, speech, or activity.",
+            "core_meaning_tr": "Bir eylemi yapmaya başlamak; bir işi, konuşmayı veya süreci başlatmak.",
+            "context_tags": [
+                "General",
+                "Action",
+                "Daily Life"
+            ],
+            "grammar_pattern": "begin + to V1 / V-ing / Noun",
+            "example": {
+                "sentence": "I have so much to tell you; however, I don't know where to <b>begin</b>.",
+                "translation": "Sana anlatacak o kadar çok şeyim var ki; ancak nereden <b>başlayacağımı</b> bilmiyorum."
+            }
+        },
+        {
+            "sense_id": "def_2",
+            "core_meaning_en": "To start to happen, exist, or take place; to enter the opening stage of an event or time period.",
+            "core_meaning_tr": "Başlamak, meydana gelmeye başlamak, baş göstermek (olay, dönem veya süreç için).",
+            "context_tags": [
+                "Time",
+                "Events",
+                "Academic"
+            ],
+            "grammar_pattern": "Subject + begin (+ at / in / on + time)",
+            "example": {
+                "sentence": "The autumn semester officially <b>begins</b> in the third week of September.",
+                "translation": "Güz dönemi resmî olarak eylül ayının üçüncü haftasında <b>başlıyor</b>."
+            }
+        },
+        {
+            "sense_id": "def_3",
+            "core_meaning_en": "To have a particular element, point, or feature as the first part of a sequence, text, or physical boundary.",
+            "core_meaning_tr": "Belli bir unsur, nokta veya bölümle başlamak; başlangıç noktasına sahip olmak.",
+            "context_tags": [
+                "Writing",
+                "Sequence",
+                "Spatial"
+            ],
+            "grammar_pattern": "begin with + Noun / begin at + Point",
+            "example": {
+                "sentence": "Every formal essay should <b>begin with</b> a clear thesis statement that guides the reader.",
+                "translation": "Her akademik makale, okuyucuya rehberlik eden net bir tez cümlesi <b>ile başlamalıdır</b>."
+            }
+        },
+        {
+            "sense_id": "def_4",
+            "core_meaning_en": "Used in negative structures with 'can' or 'could' to emphasize that something is completely impossible to imagine, understand, or express.",
+            "core_meaning_tr": "Olumsuz yapılarda bir şeyi hayal etmenin, anlamanın veya ifade etmenin zerre kadar mümkün olmadığını vurgulamak (hayal bile edememek).",
+            "context_tags": [
+                "Emphatic",
+                "Idiomatic",
+                "Spoken"
+            ],
+            "grammar_pattern": "cannot (even) begin to + V1",
+            "example": {
+                "sentence": "I cannot even <b>begin to</b> thank you for the kindness you showed my family during the crisis.",
+                "translation": "Kriz boyunca aileme gösterdiğin nezaket için sana nasıl teşekkür etmeye <b>başlayacağımı</b> bilemiyorum."
+            }
+        }
+    ],
+    "grammar_profile": {
+        "structures": [
+            {
+                "pattern": "begin (V1) - began (V2) - begun (V3) / beginning",
+                "usage_level": "Core",
+                "notes_tr": "<b>begin</b> düzensiz bir fiildir (irregular verb). V2 hâli <b>began</b>, V3 hâli <b>begun</b> şeklindedir. Vurgulu son hecesi ünsüz-ünlü-ünsüz (g-i-n) diziliminde olduğu için <b>-ing</b> ve <b>-er</b> ekleri gelirken sondaki <b>'n'</b> harfi ikizleşir: <b>beginning</b>, <b>beginner</b>.",
+                "example": "The orchestra had already <b>begun</b> playing when we quietly entered the hall.",
+                "example_tr": "Biz sessizce salona girdiğimizde orkestra çalmaya çoktan <b>başlamıştı</b>."
+            },
+            {
+                "pattern": "begin + to V1  /  begin + V-ing",
+                "usage_level": "Core",
+                "notes_tr": "Genel zamanlarda (Simple Present, Simple Past, Future, Perfect) <b>begin</b> fiili hem <b>to V1</b> (infinitive) hem de <b>V-ing</b> (gerund) alabilir ve aralarında belirgin bir anlam farkı oluşmaz. Ancak <b>stative verbs</b> (understand, realize, know, see) ile <b>to V1</b> tercih edilir.",
+                "example": "She <b>began to write</b> / <b>began writing</b> her memoirs shortly after retiring.",
+                "example_tr": "Emekli olduktan kısa bir süre sonra anılarını <b>yazmaya başladı</b>."
+            },
+            {
+                "pattern": "be beginning + to V1 (ASLA V-ing değil!)",
+                "usage_level": "Advanced",
+                "notes_tr": "<b>begin</b> fiilinin kendisi sürerlik kipinde (<b>is/are/was/were beginning</b>) kullanıldığında, arkasından gelen fiil kesinlikle <b>to V1</b> olmalıdır. Arka arkaya iki <b>-ing</b> sesinden kaçınmak için <b>*is beginning raining</b> yapısı dilbilgisel olarak yanlıştır.",
+                "example": "Consumers are finally <b>beginning to notice</b> the hidden costs of fast fashion.",
+                "example_tr": "Tüketiciler hızlı modanın gizli maliyetlerini nihayet <b>fark etmeye başlıyor</b>."
+            },
+            {
+                "pattern": "begin by + V-ing  vs.  begin with + Noun",
+                "usage_level": "Core",
+                "notes_tr": "Bir işin hangi <b>eylemle</b> başladığını söylerken <b>begin by + V-ing</b> (... yaparak başlamak), hangi <b>isim/unsurla</b> başladığını söylerken <b>begin with + Noun</b> (... ile başlamak) kullanılır.",
+                "example": "The keynote speaker <b>began by sharing</b> a personal anecdote and <b>began with</b> a striking statistic.",
+                "example_tr": "Açılış konuşmacısı kişisel bir anekdot <b>paylaşarak başladı</b> ve çarpıcı bir istatistik <b>ile açılış yaptı</b>."
+            },
+            {
+                "pattern": "cannot (even) begin to + V1",
+                "usage_level": "Advanced",
+                "notes_tr": "Özellikle <b>imagine, understand, describe, explain, comprehend, thank</b> fiilleriyle kullanılır ve 'bunun yanına bile yaklaşamamak / aklın ucundan bile geçirememek' anlamında güçlü bir vurgu katar.",
+                "example": "Outsiders <b>cannot begin to comprehend</b> the emotional toll of prolonged displacement.",
+                "example_tr": "Dışarıdakiler, uzun süreli yerinden edilmenin duygusal yükünü <b>kavramaya bile yaklaşamaz</b>."
+            }
+        ],
+        "tense_logic": {
+            "why_use_it": "<b>begin</b>, bir eylemin veya durumun 'sıfır noktasından harekete geçişini' (inchoative aspect) bildirir. Basit zamanlarda (<b>began</b>, <b>has begun</b>) başlangıç anının gerçekleştiğini vurgular. Sürerlik zamanında (<b>is/was beginning to</b>) ise değişimin henüz başlangıç aşamasında olduğunu ve kademeli biçimde hız kazandığını ifade eder; ancak bu kullanımda ikinci fiil zorunlu olarak <b>to V1</b> alır.",
+            "critical_comparison": {
+                "context": "Sürerlik Kipinde (Continuous) 'begin' Sonrası Fiil Seçimi (YDT / YDS Klasik Tuzağı)",
+                "rule": "Simple Past veya Simple Present'ta <b>begin + V-ing</b> doğru olsa da, fiilin kendisi <b>beginning</b> biçiminde sürerlik kipindeyse ardından kesinlikle <b>to V1</b> gelmelidir. İki <b>-ing</b> eki art arda getirilmez.",
+                "example_wrong": "Look at those dark clouds; it <b>is beginning raining</b> heavily.",
+                "example_wrong_tr": "(Yanlış) Şu kara bulutlara bak; şiddetli yağmur yağmaya başlıyor.",
+                "example_right": "Look at those dark clouds; it <b>is beginning to rain</b> heavily.",
+                "example_right_tr": "(Doğru) Şu kara bulutlara bak; şiddetli yağmur <b>yağmaya başlıyor</b>."
+            }
+        }
+    },
+    "sentence_progression": {
+        "description": "Kelimenin seviyelere göre kullanım karmaşıklığı",
+        "levels": [
+            {
+                "cefr": "A1",
+                "en": "Our English class <b>begins</b> at nine o'clock every Monday.",
+                "tr": "İngilizce dersimiz her pazartesi saat dokuzda <b>başlar</b>.",
+                "grammar_focus": "Simple Present (3rd person singular -s) + time preposition"
+            },
+            {
+                "cefr": "A2",
+                "en": "When the film <b>began</b>, everyone stopped talking and turned off their phones.",
+                "tr": "Film <b>başladığında</b> herkes konuşmayı bıraktı ve telefonlarını kapattı.",
+                "grammar_focus": "Irregular Simple Past (began) + when-clause"
+            },
+            {
+                "cefr": "B1",
+                "en": "The city council has <b>begun</b> to renovate the historic train station downtown.",
+                "tr": "Belediye meclisi şehir merkezindeki tarihî tren istasyonunu yenilemeye <b>başladı</b>.",
+                "grammar_focus": "Present Perfect (has begun) + to-infinitive"
+            },
+            {
+                "cefr": "B2",
+                "en": "Researchers are only now <b>beginning to understand</b> how microplastics affect marine ecosystems.",
+                "tr": "Araştırmacılar mikroplastiklerin deniz ekosistemlerini nasıl etkilediğini ancak şimdi <b>anlamaya başlıyor</b>.",
+                "grammar_focus": "Present Continuous (are beginning) + mandatory to-infinitive + stative verb"
+            },
+            {
+                "cefr": "C1",
+                "en": "<b>To begin with</b>, the treaty failed to address the territorial disputes that had <b>begun</b> simmering decades earlier.",
+                "tr": "<b>Her şeyden önce</b> antlaşma, onlarca yıl önce için için kaynamaya <b>başlamış</b> olan toprak anlaşmazlıklarını çözmekte yetersiz kaldı.",
+                "grammar_focus": "Discourse marker (To begin with) + Past Perfect (had begun) + gerund"
+            }
+        ]
+    },
+    "collocations": {
+        "modifiers_adverbs": [
+            {
+                "turkish": "kademeli olarak / yavaş yavaş başlamak",
+                "word": "gradually begin",
+                "strength": "strong",
+                "example": "As spring approached, the frozen river <b>gradually began</b> to thaw.",
+                "example_tr": "Bahar yaklaştıkça donmuş nehir <b>yavaş yavaş</b> çözülmeye <b>başladı</b>."
+            },
+            {
+                "turkish": "resmî olarak başlamak",
+                "word": "officially begin",
+                "strength": "strong",
+                "example": "The international climate summit will <b>officially begin</b> tomorrow morning.",
+                "example_tr": "Uluslararası iklim zirvesi yarın sabah <b>resmî olarak başlayacak</b>."
+            },
+            {
+                "turkish": "nihayet / en sonunda başlamak",
+                "word": "finally begin",
+                "strength": "medium",
+                "example": "After months of negotiations, construction has <b>finally begun</b> on the new bridge.",
+                "example_tr": "Aylar süren müzakerelerin ardından yeni köprünün inşaatı <b>nihayet başladı</b>."
+            },
+            {
+                "turkish": "aniden / birdenbire başlamak",
+                "word": "abruptly begin",
+                "strength": "medium",
+                "example": "The calm afternoon ended when the storm <b>abruptly began</b> sweeping across the valley.",
+                "example_tr": "Fırtına vadiyi <b>aniden</b> kasıp kavurmaya <b>başlayınca</b> sakin öğleden sonra sona erdi."
+            },
+            {
+                "turkish": "yeni yeni / henüz başlamak",
+                "word": "just begin",
+                "strength": "strong",
+                "example": "We have <b>just begun</b> analyzing the preliminary data from the clinical trial.",
+                "example_tr": "Klinik deneyden elde edilen ön verileri analiz etmeye <b>henüz başladık</b>."
+            }
+        ],
+        "verbs_preceding": [
+            {
+                "turkish": "başlamak üzere olmak",
+                "word": "be about to begin",
+                "example": "Please take your seats; the ceremony <b>is about to begin</b>.",
+                "example_tr": "Lütfen yerlerinize geçin; tören <b>başlamak üzere</b>."
+            },
+            {
+                "turkish": "başlaması planlanmak / takvime bağlanmak",
+                "word": "be scheduled to begin",
+                "example": "Direct flights between the two capitals <b>are scheduled to begin</b> in June.",
+                "example_tr": "İki başkent arasındaki doğrudan uçuşların haziran ayında <b>başlaması planlanıyor</b>."
+            },
+            {
+                "turkish": "başlamaya hazır olmak",
+                "word": "be set to begin",
+                "example": "The parliamentary debate on the energy bill <b>is set to begin</b> at noon.",
+                "example_tr": "Enerji tasarısına ilişkin meclis görüşmesinin öğlen <b>başlaması bekleniyor</b>."
+            },
+            {
+                "turkish": "başlamasını beklemek",
+                "word": "wait for ... to begin",
+                "example": "Thousands of fans stood in the rain, <b>waiting for</b> the concert <b>to begin</b>.",
+                "example_tr": "Binlerce hayran yağmurun altında konserin <b>başlamasını bekledi</b>."
+            },
+            {
+                "turkish": "başlaması öngörülmek / vadesi gelmek",
+                "word": "be due to begin",
+                "example": "Phase two of the archaeological excavation <b>is due to begin</b> next week.",
+                "example_tr": "Arkeolojik kazının ikinci aşamasının gelecek hafta <b>başlaması öngörülüyor</b>."
+            }
+        ]
+    },
+    "lexical_nuance": {
+        "synonym_scale": {
+            "concept": "Starting an Action, Event, or Process",
+            "turkishConcept": "Bir Eylemi, Olayı veya Süreci Başlatma Derecesi",
+            "description": "İngilizcede 'başlamak/başlatmak' anlamındaki fiiller gündelik konuşmadan resmî, kurumsal ve akademik bağlamlara doğru belirgin bir üslup (register) ölçeği izler.",
+            "scale": [
+                {
+                    "value": 3,
+                    "word": "start",
+                    "turkish": "başlamak / çalıştırmak",
+                    "note": "En yaygın ve gündelik tercih; motor, makine ve iş kurma için zorunludur.",
+                    "usage": "Spoken, Neutral, Practical",
+                    "description_tr": "Günlük konuşmada en doğal seçenektir. 'start a car' (araba çalıştırmak) veya 'start a business' (iş kurmak) gibi kalıplarda <b>begin</b> yerine mutlaka <b>start</b> kullanılır.",
+                    "example_en": "Turn the key gently to <b>start</b> the engine.",
+                    "example_tr": "Motoru <b>çalıştırmak</b> için anahtarı nazikçe çevirin.",
+                    "strength": "Düşük"
+                },
+                {
+                    "value": 5,
+                    "word": "begin",
+                    "turkish": "başlamak / başlatmak",
+                    "note": "Start'tan bir basamak daha derli toplu ve yazılı dile yakın nötr fiil.",
+                    "usage": "Neutral, Written, Academic",
+                    "description_tr": "Hem günlük hem akademik metinlerde rahatça kullanılır; süreç, dönem, hikâye veya konuşma başlangıçlarında zarif ve akıcı bir ton sunar.",
+                    "example_en": "Let us <b>begin</b> the workshop with a brief overview of the agenda.",
+                    "example_tr": "Atölyeye gündemin kısa bir özetiyle <b>başlayalım</b>.",
+                    "strength": "Orta"
+                },
+                {
+                    "value": 7,
+                    "word": "launch",
+                    "turkish": "başlatmak / piyasaya sürmek",
+                    "note": "Büyük ölçekli kampanya, ürün, soruşturma veya proje başlatmak.",
+                    "usage": "Business, Media, Strategic",
+                    "description_tr": "Planlı, görünür ve yüksek enerjili bir başlangıç bildirir; ürün lansmanı, reform paketi veya soruşturma açmak için sık kullanılır.",
+                    "example_en": "The startup decided to <b>launch</b> its new language app across Europe.",
+                    "example_tr": "Girişim, yeni dil uygulamasını Avrupa genelinde <b>piyasaya sürmeye</b> karar verdi.",
+                    "strength": "Yüksek"
+                },
+                {
+                    "value": 8,
+                    "word": "initiate",
+                    "turkish": "başlatmak / önayak olmak",
+                    "note": "Kurumsal, bilimsel veya hukuki bir süreci resmen tetiklemek.",
+                    "usage": "Formal, Academic, Legal",
+                    "description_tr": "Genellikle geçişli (transitive) kullanılır; müzakere, diyalog, reform veya yasal işlem gibi sistematik süreçleri başlatan faili vurgular.",
+                    "example_en": "The ministry will <b>initiate</b> a comprehensive review of curriculum standards.",
+                    "example_tr": "Bakanlık, müfredat standartlarına ilişkin kapsamlı bir inceleme <b>başlatacak</b>.",
+                    "strength": "Yüksek"
+                },
+                {
+                    "value": 9,
+                    "word": "commence",
+                    "turkish": "başlamak / resmen açılmak",
+                    "note": "Yüksek resmîlik; hukuk, tören, sözleşme ve akademik duyurularda kullanılır.",
+                    "usage": "Very Formal, Legal, Ceremonial",
+                    "description_tr": "<b>begin</b> fiilinin en resmî karşılığıdır. Mahkeme oturumları, sözleşme yürürlük tarihleri ve resmî törenlerde tercih edilir.",
+                    "example_en": "Court proceedings will <b>commence</b> promptly at 9:30 a.m.",
+                    "example_tr": "Mahkeme oturumu tam saat 09.30'da <b>başlayacaktır</b>.",
+                    "strength": "En Üst"
+                }
+            ]
+        },
+        "antonyms": [
+            {
+                "value": 2,
+                "word": "finish",
+                "turkish": "bitirmek / bitmek",
+                "note": "Tamamlanmış bir görevin sonuna gelmek.",
+                "description_tr": "Özellikle bir işi, ödevi veya aktiviteyi eksiksiz biçimde tamamlayıp bitirmek anlamında en yaygın zıt anlamlıdır.",
+                "example_en": "Make sure you <b>finish</b> the report before the Friday deadline.",
+                "example_tr": "Cuma günkü son teslim tarihinden önce raporu <b>bitirdiğinden</b> emin ol."
+            },
+            {
+                "value": 4,
+                "word": "end",
+                "turkish": "sona ermek / sonlandırmak",
+                "note": "Bir dönem, ilişki, olay veya sürecin bitiş noktasına ulaşması.",
+                "description_tr": "Bir zaman diliminin, toplantının veya durumun artık devam etmediğini nötr ve net biçimde bildirir.",
+                "example_en": "The truce <b>ended</b> abruptly after border tensions resurfaced.",
+                "example_tr": "Sınır gerilimlerinin yeniden alevlenmesiyle ateşkes aniden <b>sona erdi</b>."
+            },
+            {
+                "value": 7,
+                "word": "conclude",
+                "turkish": "sonuçlandırmak / sonlandırmak",
+                "note": "Resmî toplantı, konuşma veya anlaşmayı karara bağlayarak bitirmek.",
+                "description_tr": "<b>commence</b> ve akademik <b>begin</b> kullanımının resmî karşıtıdır; konuşmayı, araştırmayı veya müzakereyi toparlayarak bitirmeyi anlatır.",
+                "example_en": "The chairperson <b>concluded</b> the session by summarizing the key resolutions.",
+                "example_tr": "Oturum başkanı, temel kararları özetleyerek oturumu <b>sonlandırdı</b>."
+            },
+            {
+                "value": 9,
+                "word": "cease",
+                "turkish": "durmak / kesilmek / son vermek",
+                "note": "Resmî ve kesin bir duruş; faaliyetin tamamen kesilmesi.",
+                "description_tr": "Hukuki ve akademik metinlerde bir eylemin veya varoluşun bütünüyle sona erdiğini belirtir (ör. cease to exist, cease operations).",
+                "example_en": "The factory was forced to <b>cease</b> operations due to severe supply shortages.",
+                "example_tr": "Fabrika, ciddi tedarik sıkıntıları nedeniyle faaliyetlerini <b>durdurmak</b> zorunda kaldı."
+            }
+        ]
+    },
+    "pragmatics": {
+        "idioms_and_phrases": [
+            {
+                "phrase": "to begin with",
+                "meaning_tr": "ilk olarak, her şeyden önce (sıralama bağlacı); başlangıçta (zaman zarfı)",
+                "register": "neutral",
+                "example": "<b>To begin with</b>, we lacked sufficient funding; moreover, the timeline was unrealistic.",
+                "example_tr": "<b>Her şeyden önce</b> yeterli finansmanımız yoktu; üstelik zaman çizelgesi gerçekçi değildi."
+            },
+            {
+                "phrase": "at the beginning (of sth)",
+                "meaning_tr": "(bir şeyin) başında, başlangıç noktasında",
+                "register": "neutral",
+                "example": "<b>At the beginning of</b> the semester, every student receives a detailed reading list.",
+                "example_tr": "Dönemin <b>başında</b> her öğrenci ayrıntılı bir okuma listesi alır."
+            },
+            {
+                "phrase": "in the beginning",
+                "meaning_tr": "başlangıçta, başlarda (daha sonra durumun değiştiğini ima eder)",
+                "register": "neutral",
+                "example": "<b>In the beginning</b>, remote work felt isolating, but I eventually adapted to it.",
+                "example_tr": "<b>Başlangıçta</b> uzaktan çalışma izole hissettiriyordu ama zamanla buna alıştım."
+            },
+            {
+                "phrase": "beginner's luck",
+                "meaning_tr": "acemi şansı (bir işe yeni başlayan kişinin beklenmedik başarısı)",
+                "register": "idiomatic",
+                "example": "She won her very first chess match against a club veteran—pure <b>beginner's luck</b>!",
+                "example_tr": "Bir kulüp emektarına karşı ilk satranç maçını kazandı—tam bir <b>acemi şansı</b>!"
+            },
+            {
+                "phrase": "from beginning to end",
+                "meaning_tr": "başından sonuna kadar, baştan sona",
+                "register": "neutral",
+                "example": "The documentary kept the entire audience captivated <b>from beginning to end</b>.",
+                "example_tr": "Belgesel, tüm izleyicileri <b>başından sonuna kadar</b> büyüledi."
+            },
+            {
+                "phrase": "charity begins at home",
+                "meaning_tr": "iyilik ve yardım önce kişinin kendi ailesinden / yakın çevresinden başlar",
+                "register": "idiomatic",
+                "example": "Before lecturing others on community service, remember that <b>charity begins at home</b>.",
+                "example_tr": "Başkalarına toplumsal hizmet dersi vermeden önce <b>iyiliğin önce yakın çevreden başladığını</b> hatırla."
+            }
+        ],
+        "sociolinguistics": {
+            "topic": "Günlük Konuşmada 'Start' vs. Yazılı ve Özenli Dilde 'Begin'",
+            "note_en": "Although 'begin' and 'start' overlap in most general contexts, native speakers strongly favor 'start' in spontaneous conversation and physical actions (starting a car, starting a company, starting a fire). Choosing 'begin' subtly elevates the tone, giving speech or writing a calmer, more deliberate, narrative, or academic resonance.",
+            "note_tr": "<b>begin</b> ve <b>start</b> pek çok genel bağlamda örtüşse de, ana dili İngilizce olanlar spontane konuşmalarda ve fiziksel/pratik eylemlerde (araba çalıştırmak, şirket kurmak, ateş yakmak) ağırlıklı olarak <b>start</b> kullanır. <b>begin</b> seçimi ise anlatıma hafifçe daha dingin, bilinçli, edebî veya akademik bir ton kazandırır."
+        }
+    },
+    "cultural_context": {
+        "register": {
+            "level": "neutral",
+            "description": "<b>begin</b>, A1'den C2'ye kadar her düzeyde karşımıza çıkan nötr, ancak <b>start</b>'a kıyasla bir kademe daha özenli ve yazılı dile yatkın temel bir İngilizce fiildir."
+        },
+        "inclusive_language": null,
+        "grammar_nuance": {
+            "title": "Begin vs. Start ve 'At the Beginning' vs. 'In the Beginning'",
+            "content": "İki kritik tuzak mutlaka birlikte öğrenilmelidir: (1) <b>Motorlar, makineler ve iş kurma</b> söz konusu olduğunda sadece <b>start</b> kullanılır; <b>start the engine / start a business</b> doğrudur, <b>*begin the car / *begin a company</b> yanlıştır. (2) Bir şeyin tam başlangıç noktasını belirtirken (<b>of + isim</b> ile) mutlaka <b>at the beginning of</b> (ör. <b>at the beginning of the year</b>) kullanılır; <b>in the beginning</b> ise arkasından <b>of</b> almaz ve 'başlarda öyleydi ama sonra değişti' anlamında tek başına zarf olarak görev yapar."
+        },
+        "business_english": {
+            "title": "İş İngilizcesinde Sunum Açılışları ve Proje Takvimi",
+            "content": "Kurumsal toplantılarda, e-postalarda ve sunumlarda <b>begin</b> profesyonel bir akış sağlar. Konuşmacılar argümanlarını sıralarken <b>To begin with</b>, gündemi açarken <b>Let's begin by reviewing...</b> kalıplarını tercih eder. Proje takvimlerinde ise <b>be scheduled to begin</b> ve <b>commence</b> (resmî sözleşmelerde) sıkça yer alır.",
+            "keywords": [
+                "to begin with",
+                "begin by reviewing",
+                "scheduled to begin",
+                "fiscal quarter begins",
+                "commence operations"
+            ]
+        },
+        "trivia": {
+            "title": "Neden 'Begin'de Kaybolmuş Bir Kök ve 'i - a - u' Ritmi Var?",
+            "content": "Eski İngilizce <b>beginnan</b> fiili, <b>be-</b> ön eki ile Proto-Cermence <b>*ginnaną</b> ('açmak, başlatmak') kökünün birleşimidir; ancak yalın hâldeki <b>*ginnan</b> kökü tek başına yaşamayıp dilden silinmiş, yalnızca <b>begin</b> içinde fosilleşmiştir. Ayrıca <b>begin - began - begun</b> çekimi, <b>sing - sang - sung</b>, <b>drink - drank - drunk</b> ve <b>swim - swam - swum</b> ile aynı Cermence güçlü fiil ünlü değişimi (ablaut) ailesine aittir."
+        }
+    },
+    "exam_strategies": {
+        "frequency": {
+            "yds": 88,
+            "yokdil": 90,
+            "ydt": 95,
+            "description": "YDT, YDS ve YÖKDİL sınavlarında hem fiil/türev (<b>beginning</b>, <b>beginner</b>) hem de bağlaç (<b>to begin with</b>), edat (<b>at the beginning of</b> vs. <b>in the beginning</b>) ve Gerund/Infinitive tuzaklarıyla (<b>is beginning to V1</b>) son derece sık test edilir."
+        },
+        "vocabulary": [
+            {
+                "title": "Bağlaç ve Söylem İşaretleyici: 'To begin with'",
+                "content": "Cümle tamamlama, cloze test ve paragraf bütünlüğü sorularında <b>To begin with</b> iki farklı işlevle çıkar: (1) <b>First of all / Firstly</b> anlamında ilk gerekçeyi sunarken; (2) <b>Initially / At first</b> anlamında geçmişteki başlangıç durumunu sonradan değişen durumla kıyaslarken. Arkasından <b>secondly, moreover, in addition</b> veya zıtlık bağlacı <b>however / eventually</b> gelmesi güçlü ipucudur.",
+                "example": "<b>To begin with</b>, the study relied solely on self-reported surveys; later, clinical tests were added.",
+                "example_tr": "<b>Başlangıçta</b> çalışma yalnızca öz bildirim anketlerine dayanıyordu; sonradan klinik testler eklendi."
+            },
+            {
+                "title": "Akademik Eş Anlamlı Eşleştirme (YDS / YÖKDİL)",
+                "content": "Paragraf ve yakın anlam (restatement) sorularında metindeki <b>begin</b> fiili şıklarda sıklıkla <b>commence, initiate, originate, embark on</b> veya <b>usher in</b> ifadeleriyle yeniden yazılır.",
+                "example": "The Industrial Revolution <b>began</b> in Britain in the late 18th century (= <b>originated / commenced</b> in Britain).",
+                "example_tr": "Sanayi Devrimi 18. yüzyılın sonlarında Britanya'da <b>başladı</b> (= Britanya'da <b>ortaya çıktı / başladı</b>)."
+            }
+        ],
+        "grammar": [
+            {
+                "title": "Continuous + Infinitive Zorunluluğu (is beginning + to V1)",
+                "content": "YDT/YDS Gerund & Infinitive sorularında en meşhur çeldiricilerden biri <b>is/are/was/were beginning</b> sonrasında <b>V-ing</b> vermektir. <b>begin</b> sürerlik kipindeyse doğru yanıt her zaman <b>to V1</b> (veya edilgen anlamda <b>to be V3</b>) olmalıdır.",
+                "example": "Economists warn that inflation <b>is beginning to erode</b> household purchasing power.",
+                "example_tr": "Ekonomistler enflasyonun hane halkı alım gücünü <b>aşındırmaya başladığı</b> uyarısında bulunuyor."
+            },
+            {
+                "title": "Edat Tuzağı: 'at the beginning of' vs. 'in the beginning' & 'begin by' vs. 'begin with'",
+                "content": "Boşluktan hemen sonra <b>the beginning of + [İsim]</b> varsa doğru edat <b>at</b>'tir (<b>at the beginning of the century</b>). <b>of</b> yoksa ve cümlede 'başlarda' anlamı varsa <b>in the beginning</b> seçilir. Ayrıca <b>begin by + V-ing</b> (yaparak başlamak) ve <b>begin with + Noun</b> (isim ile başlamak) ayrımı cloze testlerde sık sorulur.",
+                "example": "<b>At the beginning of</b> the experiment, scientists <b>began by</b> calibrating the sensors.",
+                "example_tr": "Deneyin <b>başında</b> bilim insanları sensörleri kalibre <b>ederek başladı</b>."
+            },
+            {
+                "title": "Düzensiz Çekim: 'began' (V2) vs. 'begun' (V3)",
+                "content": "<b>began</b> tek başına Past Simple yüklemi olur; önüne asla <b>has/have/had</b> gelmez. <b>begun</b> ise Past Participle'dır; Perfect zamanlarda (<b>has/have/had begun</b>) veya pasif/kısaltma yapılarında kullanılır.",
+                "example": "By the time the rescue team arrived, the floodwaters <b>had already begun</b> to recede.",
+                "example_tr": "Kurtarma ekibi ulaştığında sel suları çoktan çekilmeye <b>başlamıştı</b>."
+            }
+        ],
+        "reading": [
+            {
+                "title": "Tarihsel Kırılma ve Süreç Başlangıcını Yakalamak",
+                "content": "YÖKDİL Sosyal ve Fen parçalarında <b>marks the beginning of, began to decline, began to emerge</b> gibi ifadeler tarihsel bir dönüm noktasını veya neden-sonuç zincirinin ilk halkasını işaret eder; kronoloji sorularının cevabı genellikle bu cümlede saklıdır.",
+                "example": "The invention of the printing press marked the <b>beginning</b> of mass literacy across Europe.",
+                "example_tr": "Matbaanın icadı, Avrupa genelinde kitlesel okuryazarlığın <b>başlangıcına</b> işaret etti."
+            }
+        ]
+    },
+    "morphology_tree": {
+        "root": "begin",
+        "family_members": [
+            {
+                "pos": "verb",
+                "word": "begin",
+                "level": "A1",
+                "suffix": "(kök / root)",
+                "note": "Düzensiz fiil çekimi: begin (V1) - began (V2) - begun (V3); sürerlik biçimi: beginning.",
+                "example": "We should <b>begin</b> the meeting before everyone loses focus.",
+                "example_tr": "Herkesin dikkati dağılmadan toplantıya <b>başlamalıyız</b>."
+            },
+            {
+                "pos": "noun",
+                "word": "beginning",
+                "level": "A1",
+                "suffix": "-ing (çift 'n')",
+                "note": "Başlangıç, baş, köken; genellikle 'at the beginning of' veya 'from beginning to end' kalıplarında görülür.",
+                "example": "Every great scientific breakthrough has a humble <b>beginning</b>.",
+                "example_tr": "Her büyük bilimsel atılımın mütevazı bir <b>başlangıcı</b> vardır."
+            },
+            {
+                "pos": "noun",
+                "word": "beginner",
+                "level": "A1",
+                "suffix": "-er (çift 'n')",
+                "note": "Acemi, yeni başlayan kişi; 'absolute beginner' (sıfırdan başlayan) sık kullanılan bir eşdizimdir.",
+                "example": "This yoga studio offers a gentle morning class specifically for <b>beginners</b>.",
+                "example_tr": "Bu yoga stüdyosu, özellikle <b>yeni başlayanlar</b> için yumuşak bir sabah dersi sunuyor."
+            },
+            {
+                "pos": "adjective",
+                "word": "beginner's",
+                "level": "B1",
+                "suffix": "-er's (iyelik / niteleyici)",
+                "note": "'Yeni başlayanlara yönelik' veya deyimsel kullanımlarda niteleyici olarak kullanılır: beginner's guide, beginner's luck.",
+                "example": "I bought a <b>beginner's</b> guide to astronomy to learn the major constellations.",
+                "example_tr": "Başlıca takımyıldızları öğrenmek için astronomiye yönelik bir <b>başlangıç</b> rehberi aldım."
+            },
+            {
+                "pos": "adjective",
+                "word": "beginning",
+                "level": "B1",
+                "suffix": "-ing (sıfat işlevi)",
+                "note": "Özellikle Amerikan İngilizcesinde 'başlangıç düzeyindeki / ilk aşamadaki' anlamında isimlerin önünde sıfat olarak kullanılır.",
+                "example": "The textbook is carefully graded for <b>beginning</b> learners of English.",
+                "example_tr": "Ders kitabı, İngilizceye <b>yeni başlayan</b> öğrenciler için özenle derecelendirilmiştir."
+            }
+        ]
+    },
+    "pedagogy_engine": {
+        "common_errors": [
+            {
+                "error_id": "err_1",
+                "incorrect": "It is beginning snowing outside.",
+                "correction": "It is beginning to snow outside.",
+                "explanation": "<b>begin</b> fiili sürerlik zamanında (<b>is/was beginning</b>) kullanıldığında arkasından <b>V-ing</b> değil, mutlaka <b>to V1</b> gelir."
+            },
+            {
+                "error_id": "err_2",
+                "incorrect": "My car wouldn't begin this morning because of the cold.",
+                "correction": "My car wouldn't start this morning because of the cold.",
+                "explanation": "Motor, araba, makine çalıştırmak ve iş kurmak için <b>begin</b> değil, her zaman <b>start</b> kullanılır."
+            },
+            {
+                "error_id": "err_3",
+                "incorrect": "The conference has already began in the main auditorium.",
+                "correction": "The conference has already begun in the main auditorium.",
+                "explanation": "<b>have/has/had</b> yardımcı fiilleriyle fiilin 3. hâli (V3) kullanılmalıdır: <b>began</b> (V2) yerine <b>begun</b> (V3) yazılır."
+            },
+            {
+                "error_id": "err_4",
+                "incorrect": "In the beginning of the lecture, the professor shared the syllabus.",
+                "correction": "At the beginning of the lecture, the professor shared the syllabus.",
+                "explanation": "Arkasına <b>of + [isim]</b> geldiğinde edat <b>in</b> değil <b>at</b> olmalıdır (<b>at the beginning of</b>). <b>In the beginning</b> tek başına kullanılır."
+            },
+            {
+                "error_id": "err_5",
+                "incorrect": "Don't worry about making mistakes; you are still a beginer.",
+                "correction": "Don't worry about making mistakes; you are still a beginner.",
+                "explanation": "<b>begin</b> kelimesinin son hecesi vurgulu ve CVC (g-i-n) yapısında olduğundan <b>-er</b> ve <b>-ing</b> eklenirken <b>'n'</b> çift yazılır: <b>beginner</b>, <b>beginning</b>."
+            }
+        ],
+        "exam_prep": {
+            "ielts_tag": "Task 1 Process & Task 2 Cohesion",
+            "tip": "IELTS Writing Task 1 süreç (process diagram) sorularında ilk aşamayı tanıtırken <b>The process begins when...</b> veya <b>The cycle begins with + [Noun]</b> kalıplarını kullanmak hem akıcılığı hem de Lexical Resource puanını artırır. Task 2 denemelerinde ise <b>To begin with, ...</b> argüman girişi için doğal ve güçlü bir bağlaçtır.",
+            "keywords": [
+                "The process begins when...",
+                "To begin with",
+                "at the beginning of the period",
+                "is beginning to shift"
+            ]
+        },
+        "gamification": {
+            "challenge_type": "multiple_choice",
+            "question": "Due to rising energy costs, many European households are now beginning ______ heavily in solar panels.",
+            "answer": "to invest",
+            "distractors": [
+                "investing",
+                "invest",
+                "invested"
+            ]
+        }
+    },
+    "word_journey": {
+        "timeline": [
+            {
+                "era": "Proto-Germanic (~MÖ 500)",
+                "word": "*bi-ginnaną",
+                "meaning": "açmak, harekete geçirmek, başlamak ('bi-' ön eki + '*ginnaną' kökü)"
+            },
+            {
+                "era": "Old English (450–1066)",
+                "word": "beginnan / onginnan",
+                "meaning": "bir eyleme girişmek, başlamak (güçlü fiil çekimi: beginnan – begonn – begunnen)"
+            },
+            {
+                "era": "Middle English (1150–1500)",
+                "word": "biginnen / beginnen",
+                "meaning": "başlamak, başlatmak; 'onginnan' formunun yerini tamamen alarak standart fiil hâline gelmesi"
+            },
+            {
+                "era": "Modern English (1500–Günümüz)",
+                "word": "begin",
+                "meaning": "başlamak, başlatmak; 'beginning', 'beginner' türevleri ve 'to begin with' söylem kalıbıyla temel fiil"
+            }
+        ],
+        "turkish_cognate_hint": {
+            "word": "İ-A-U Ritmi ve Çift 'N' Kilidi",
+            "connection_type": "Mnemonic",
+            "story": "<b>begin - began - begun</b> çekimini hiç karıştırmamak için İngilizcedeki meşhur <b>İ - A - U</b> melodi ailesini hatırla: <b>sing - sang - sung</b>, <b>drink - drank - drunk</b>, <b>swim - swam - swum</b> ve <b>begin - began - begun</b>! Yazım kuralı içinse '<b>Be-gin</b>' kelimesinin sonundaki <b>N</b> harfini başlangıç çizgisindeki iki direk gibi düşün: <b>-ing</b> veya <b>-er</b> gelince o direk ikizleşir (<b>begi<u>nn</u>ing</b>, <b>begi<u>nn</u>er</b>).",
+            "example": "V1: beg<b>i</b>n → V2: beg<b>a</b>n → V3: beg<b>u</b>n | Çift N: begi<b>nn</b>ing, begi<b>nn</b>er"
+        }
+    },
+    "stories": {
+        "A1": {
+            "tr": "Elif bugün yeni bir kursa <strong>başlıyor</strong>. O, gitarda tam bir <strong>acemi</strong> ama çok mutlu. Ders saat onda <strong>başlıyor</strong> ve öğretmen kolay bir şarkıyla <strong>başlıyor</strong>. Elif ilk notayı çalmaya <strong>başladığında</strong> elleri biraz titriyor. Yine de her <strong>başlangıç</strong> biraz zordur diye düşünüyor ve gülümsüyor.",
+            "en": "Today, Elif <strong>begins</strong> a new course. She is a complete <strong>beginner</strong> on the guitar, but she is very happy. The lesson <strong>begins</strong> at ten o'clock, and the teacher <strong>begins</strong> with an easy song. When Elif <strong>begins</strong> to play the first note, her hands shake a little. Still, she thinks every <strong>beginning</strong> is a bit hard, and she smiles."
+        },
+        "A2": {
+            "tr": "Geçen hafta sonu Murat ilk kez satranç kulübüne gitti. Bir <strong>yeni başlayan</strong> olarak oldukça gergindi, bu yüzden önce sadece diğer oyuncuları izledi. İlk maçı <strong>başladığında</strong> rakibi çok deneyimli görünüyordu. Ancak Murat sakin kaldı ve beklenmedik bir şekilde oyunu kazandı. Herkes gülüp bunun harika bir <strong>acemi şansı</strong> olduğunu söyledi. O günden sonra Murat her akşam çalışmaya <strong>başladı</strong> ve bu hobi onun için güzel bir <strong>başlangıç</strong> oldu.",
+            "en": "Last weekend, Murat went to the chess club for the first time. As a <strong>beginner</strong>, he felt quite nervous, so he just watched the other players at first. When his first match <strong>began</strong>, his opponent looked very experienced. However, Murat stayed calm and unexpectedly won the game. Everyone laughed and called it great <strong>beginner's</strong> luck. After that day, Murat <strong>began</strong> practicing every evening, and this hobby became a wonderful <strong>beginning</strong> for him."
+        },
+        "B1": {
+            "tr": "Selin, maraton için antrenman yapmaya karar verdiğinde sonbahar henüz yeni <strong>başlamıştı</strong>. <strong>Başlangıçta</strong> iki kilometre bile koşmakta zorlanıyordu çünkü uzun mesafe koşusunda tam bir <strong>acemiydi</strong>. Antrenörü ona bir <strong>başlangıç</strong> rehberi verdi ve yürüyüşle koşuyu birleştirerek <strong>başlamasını</strong> tavsiye etti. Haftalar geçtikçe Selin kendini çok daha güçlü hissetmeye <strong>başladı</strong>. Kış ortasına gelindiğinde on kilometreyi durmadan koşmaya çoktan <strong>başlamıştı</strong> bile.",
+            "en": "Autumn had only just <strong>begun</strong> when Selin decided to train for a marathon. In the <strong>beginning</strong>, she struggled to run even two kilometers because she was a total <strong>beginner</strong> at long-distance running. Her coach gave her a <strong>beginner's</strong> guide and advised her to <strong>begin</strong> by mixing walking with jogging. As the weeks passed, Selin was finally <strong>beginning</strong> to feel much stronger. By mid-winter, she had already <strong>begun</strong> running ten kilometers without stopping."
+        },
+        "B2": {
+            "tr": "Projenin <strong>başında</strong> ekip üyeleri nereden <strong>başlayacaklarını</strong> bilemiyordu. <strong>Her şeyden önce</strong> eski yazılım sistemi sürekli hata veriyordu; üstelik bütçe de oldukça sınırlıydı. Takım lideri Deniz, en kritik sorunları listeleyerek işe <strong>başlamalarını</strong> önerdi. Önce tereddüt etseler de, veriler netleştikçe herkes planın işe yarayacağına inanmaya <strong>başladı</strong>. Yazılım mühendisliğinde <strong>acemi</strong> olan iki stajyer bile cesur fikirler üretmeye <strong>başlamıştı</strong>. İki ay sonra proje yalnızca rayına oturmakla kalmamış, şirket için yepyeni bir çalışma kültürünün <strong>başlangıcı</strong> olmuştu.",
+            "en": "At the <strong>beginning</strong> of the project, the team members did not know where to <strong>begin</strong>. To <strong>begin</strong> with, the outdated software kept crashing; moreover, the budget was quite tight. Deniz, the team leader, suggested that they <strong>begin</strong> by listing the most critical bugs. Although they hesitated at first, everyone was <strong>beginning</strong> to believe the plan would work as the data became clearer. Even two interns who were <strong>beginners</strong> in software engineering had <strong>begun</strong> contributing bold ideas. Two months later, the project was not only back on track, but it had also marked the <strong>beginning</strong> of a brand-new work culture for the company."
+        },
+        "C1": {
+            "tr": "Eski liman mahallesinde arkeolojik kazı <strong>başladığında</strong>, kimse toprağın altında bir ticaret kentinin yattığını hayal etmeye bile <strong>başlayamazdı</strong>. <strong>Başlangıçta</strong> buluntular sıradan çömlek parçalarından ibaret görünüyordu; ancak üçüncü haftada uzmanlar karmaşık bir liman duvarının izlerini ortaya çıkarmaya <strong>başladı</strong>. Ekibin başındaki profesör, saha çalışmasında <strong>acemi</strong> sayılabilecek genç doktora öğrencilerinin dahi olağanüstü bir titizlik sergilediğini vurguladı. Basın toplantısı, bu keşfin bölgenin bilinen tarihini yeniden yazmaya çoktan <strong>başlamış</strong> olduğunu duyuran çarpıcı bir haritayla <strong>başladı</strong>. Akademik çevreler, bu kazının Akdeniz ticaret tarihine dair yeni bir dönemin <strong>başlangıcı</strong> olduğu konusunda hemfikirdi.",
+            "en": "When the archaeological excavation <strong>began</strong> in the old harbor district, no one could even <strong>begin</strong> to imagine that an entire trading town lay beneath the soil. In the <strong>beginning</strong>, the findings appeared to consist of ordinary pottery shards; however, by the third week, specialists were <strong>beginning</strong> to uncover the contours of an intricate harbor wall. The lead professor emphasized that even the young doctoral students, who were relative <strong>beginners</strong> in fieldwork, had displayed remarkable rigor. The press briefing <strong>began</strong> with a striking map announcing that the discovery had already <strong>begun</strong> to rewrite the region's recorded history. Academic circles agreed that the dig signaled the <strong>beginning</strong> of a new era in Mediterranean trade historiography."
+        },
+        "C2": {
+            "tr": "Dönüşümler nadiren bir gürültüyle <strong>başlar</strong>; çoğu zaman fark edilmeyen çatlakların derinleşmesiyle usulca <strong>baş gösterir</strong>. <strong>Her şeyden önce</strong>, on dokuzuncu yüzyılın sonunda bilimsel kesinlik inancı sarsılmaya <strong>başladığında</strong>, fizikçiler evrenin deterministik bir saat gibi işlediğine dair köklü varsayımlarını sorgulamak zorunda kaldı. En deneyimli kuramcılar bile yeni kuantum olguları karşısında kendilerini birer <strong>acemi</strong> gibi hissettiklerini itiraf ediyor, eski kavramsal araçların bu gizemi açıklamaya <strong>yaklaşamadığını</strong> bile görüyordu. Ne var ki bir <strong>aceminin</strong> önyargısız merakıyla sorulan o temel sorular, modern fiziğin en radikal kırılmasını tetikledi. Yüzyılın <strong>başında</strong> yalnızca marjinal bir tartışma sayılan bu kuramlar, çok geçmeden insanlığın gerçeklik algısını kökten yeniden biçimlendirmeye <strong>başlamıştı</strong>.",
+            "en": "Transformations rarely <strong>begin</strong> with fanfare; more often, they quietly <strong>begin</strong> to take shape as unnoticed fractures deepen. To <strong>begin</strong> with, when faith in scientific certainty <strong>began</strong> to falter at the close of the nineteenth century, physicists were forced to question their entrenched assumption that the universe operated like deterministic clockwork. Even the most seasoned theorists confessed to feeling like <strong>beginners</strong> in the face of emerging quantum phenomena, realizing that classical frameworks could not even <strong>begin</strong> to account for such anomalies. Yet it was precisely those foundational questions—asked with a <strong>beginner's</strong> unencumbered curiosity—that catalyzed the most radical rupture in modern physics. What had seemed a marginal debate at the <strong>beginning</strong> of the century had soon <strong>begun</strong> to reshape humanity's very conception of reality."
+        }
+    }
+}

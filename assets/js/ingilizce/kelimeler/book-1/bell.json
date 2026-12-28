@@ -1,0 +1,626 @@
+{
+    "id": "bell",
+    "meta": {
+        "cefr_level": "A1",
+        "frequency_band": "High Frequency",
+        "part_of_speech": [
+            "noun"
+        ]
+    },
+    "phonetics": {
+        "ipa": "/bel/",
+        "syllabification": [
+            "bell"
+        ]
+    },
+    "definitions": [
+        {
+            "sense_id": "def_1",
+            "core_meaning_en": "A hollow metal object, typically shaped like an inverted cup, that makes a clear ringing sound when struck by a clapper or hammer.",
+            "core_meaning_tr": "İçi boş, genellikle ters çevrilmiş kupa biçiminde, vurulduğunda çınlayan metal çan veya çıngırak.",
+            "context_tags": [
+                "architecture",
+                "religion",
+                "daily_life"
+            ],
+            "grammar_pattern": "a/the + [modifier] + bell (countable)",
+            "example": {
+                "sentence": "The old bronze church <b>bell</b> echoed across the quiet valley at sunset.",
+                "translation": "Eski tunç kilise <b>çanı</b> gün batımında sessiz vadide yankılandı."
+            }
+        },
+        {
+            "sense_id": "def_2",
+            "core_meaning_en": "An electrical or mechanical device that makes a ringing or buzzing sound to alert someone, announce a visitor, or signal the start and end of a period.",
+            "core_meaning_tr": "Birini uyarmak, gelen kişiyi haber vermek veya bir sürenin başlangıcını/bitişini bildirmek için ses çıkaran zil.",
+            "context_tags": [
+                "daily_life",
+                "education",
+                "safety"
+            ],
+            "grammar_pattern": "ring/press/answer the bell | the bell rings / goes off",
+            "example": {
+                "sentence": "I hate standing at the front door and ringing the <b>bell</b> several times.",
+                "translation": "Ön kapıda dikilip <b>zili</b> birkaç kez çalmaktan nefret ediyorum."
+            }
+        },
+        {
+            "sense_id": "def_3",
+            "core_meaning_en": "The ringing sound produced by a bell, often marking a decisive moment in a match, lesson, or financial trading session.",
+            "core_meaning_tr": "Bir maçın, dersin veya borsa seansının başlangıç ya da bitişini belirleyen zil veya çan sesi.",
+            "context_tags": [
+                "sports",
+                "education",
+                "finance"
+            ],
+            "grammar_pattern": "the bell + for + [event] | wait for / saved by the bell",
+            "example": {
+                "sentence": "The students packed their notebooks seconds before the final <b>bell</b>.",
+                "translation": "Öğrenciler son <b>zil</b> çalmadan saniyeler önce defterlerini topladı."
+            }
+        },
+        {
+            "sense_id": "def_4",
+            "core_meaning_en": "The flared, cup-shaped open end of a brass or woodwind instrument, or any structure or graph resembling the shape of a bell.",
+            "core_meaning_tr": "Üflemeli bir çalgının çan biçiminde genişleyen ağız kısmı ya da çan formunu andıran herhangi bir yapı veya grafik.",
+            "context_tags": [
+                "music",
+                "science",
+                "statistics"
+            ],
+            "grammar_pattern": "the bell of a + [instrument] | bell curve",
+            "example": {
+                "sentence": "The jazz musician placed a mute inside the <b>bell</b> of his trumpet to soften the tone.",
+                "translation": "Caz müzisyeni tonu yumuşatmak için trompetinin <b>çan ağzına</b> bir susturucu yerleştirdi."
+            }
+        }
+    ],
+    "grammar_profile": {
+        "structures": [
+            {
+                "pattern": "ring the bell",
+                "usage_level": "Core",
+                "notes_tr": "Zili veya çanı çalmak anlamındaki en temel eşdizimdir. Türkçedeki 'çalmak' fiilinin etkisiyle asla <b>play the bell</b> kullanılmaz; elektrikli kapı zili düğmesi için <b>press/push the doorbell</b> de kullanılabilir ancak en doğal ve yaygın kullanım <b>ring the bell</b> yapısıdır.",
+                "example": "Please <b>ring the bell</b> once and wait for the receptionist to unlock the gate.",
+                "example_tr": "Lütfen <b>zili</b> bir kez <b>çalın</b> ve resepsiyonistin kapıyı açmasını bekleyin."
+            },
+            {
+                "pattern": "the bell + rings / goes off",
+                "usage_level": "Core",
+                "notes_tr": "Zilin kendi kendine çalması durumunda <b>ring</b> geçişsiz fiil olarak kullanılır. Özellikle alarm, okul veya yangın zillerinin aniden ve yüksek sesle devreye girmesi için <b>go off</b> deyimsel fiili çok yaygındır.",
+                "example": "Just as I was about to finish the last essay paragraph, the school <b>bell went off</b>.",
+                "example_tr": "Tam son kompozisyon paragrafını bitirmek üzereyken okul <b>zili çaldı</b>."
+            },
+            {
+                "pattern": "[noun] + bell (Compound Nouns)",
+                "usage_level": "Core",
+                "notes_tr": "<b>Bell</b> sözcüğü sık sık başka bir isimle birleşerek türü belirtir. <b>Doorbell</b> ve <b>dumbbell</b> bitişik yazılırken; <b>school bell</b>, <b>church bell</b>, <b>alarm bell</b> ve <b>fire bell</b> ayrı yazılır.",
+                "example": "Make sure the <b>fire bell</b> is tested every month according to building regulations.",
+                "example_tr": "Bina yönetmeliğine göre <b>yangın zilinin</b> her ay test edildiğinden emin olun."
+            },
+            {
+                "pattern": "set alarm bells ringing / sound the alarm bells",
+                "usage_level": "Advanced",
+                "notes_tr": "Akademik, finansal ve gazetecilik metinlerinde 'tehlike çanlarını çaldırmak, ciddi şüphe veya endişe uyandırmak' anlamında kullanılan mecaz yapıdır. Genellikle çoğul <b>alarm bells</b> biçiminde görülür.",
+                "example": "A sudden drop in quarterly exports <b>set alarm bells ringing</b> across the ministry.",
+                "example_tr": "Üç aylık ihracattaki ani düşüş bakanlık genelinde <b>tehlike çanlarının çalmasına yol açtı</b>."
+            },
+            {
+                "pattern": "ring a bell (with someone)",
+                "usage_level": "Core",
+                "notes_tr": "Bir ismin, yüzün veya bilginin bir yerden tanıdık gelmesi anlamında kullanılır. Belirsiz tanımlık <b>a</b> sabit olup asla <b>the</b> ile değiştirilmez; genellikle soru ve olumsuz cümlelerde çok sık geçer.",
+                "example": "That author's surname <b>rings a bell</b>, though I cannot recall which novel she wrote.",
+                "example_tr": "O yazarın soyadı <b>bir yerden tanıdık geliyor</b> ama hangi romanı yazdığını hatırlayamıyorum."
+            }
+        ],
+        "tense_logic": {
+            "why_use_it": "Türkçe konuşan öğrenciler <b>bell</b> kelimesini kullanırken iki temel hata yapar: Birincisi 'çalmak' fiilini <b>play</b> olarak çevirmek; ikincisi ise zilin çalma anını (anlık eylem: Past Simple) devam eden bir arka plan eylemiyle (Past Continuous) kurgularken fiilin geçişli/geçişsiz yapısını karıştırmaktır.",
+            "critical_comparison": {
+                "context": "Zili Çalmak: 'Ring' vs. 'Play' ve Geçişli / Geçişsiz Kullanım",
+                "rule": "Müzik aletleri için <b>play</b> kullanılır (play the piano), ancak zil ve çan için mutlaka <b>ring</b> kullanılır. Üstelik <b>ring</b> hem etken-geçişli (<i>He rang the bell</i> = Zili o çaldı) hem geçişsiz (<i>The bell rang</i> = Zil çaldı) kullanılabilir.",
+                "example_wrong": "When we were eating dinner, someone played the bell loudly.",
+                "example_wrong_tr": "Akşam yemeği yerken biri zili yüksek sesle çaldı. (Hatalı: zil için 'play' kullanılmaz)",
+                "example_right": "While we were having dinner, someone rang the bell loudly.",
+                "example_right_tr": "Akşam yemeği yerken biri zili yüksek sesle çaldı."
+            }
+        }
+    },
+    "sentence_progression": {
+        "description": "Kelimenin seviyelere göre kullanım karmaşıklığı",
+        "levels": [
+            {
+                "cefr": "A1",
+                "en": "The school bell rings at eight thirty every morning.",
+                "tr": "Okul zili her sabah sekiz buçukta çalar.",
+                "grammar_focus": "Present Simple + noun + intransitive verb (ring)"
+            },
+            {
+                "cefr": "A2",
+                "en": "I rang the doorbell twice, but nobody came to open the door.",
+                "tr": "Kapı zilini iki kez çaldım ama kimse kapıyı açmaya gelmedi.",
+                "grammar_focus": "Past Simple + compound noun (doorbell) + coordinating conjunction"
+            },
+            {
+                "cefr": "B1",
+                "en": "Does this melody ring a bell, or is it the first time you have heard it?",
+                "tr": "Bu melodi sana bir yerden tanıdık geliyor mu, yoksa ilk kez mi duyuyorsun?",
+                "grammar_focus": "Idiomatic expression (ring a bell) + Present Perfect contrast"
+            },
+            {
+                "cefr": "B2",
+                "en": "The unexplained gaps in the financial report immediately set alarm bells ringing among the auditors.",
+                "tr": "Mali rapordaki açıklanamayan boşluklar denetçiler arasında derhal tehlike çanlarının çalmasına neden oldu.",
+                "grammar_focus": "Metaphorical collocation (set alarm bells ringing) + participial adjective"
+            },
+            {
+                "cefr": "C1",
+                "en": "Although standardized test scores theoretically conform to a symmetrical bell curve, socioeconomic disparities frequently skew the distribution.",
+                "tr": "Standart sınav puanları kuramsal olarak simetrik bir çan eğrisine uysa da sosyoekonomik eşitsizlikler dağılımı sıklıkla çarpıtır.",
+                "grammar_focus": "Concessive clause (Although) + academic noun phrase (bell curve)"
+            }
+        ]
+    },
+    "collocations": {
+        "modifiers_adverbs": [
+            {
+                "turkish": "kapı zili",
+                "word": "doorbell",
+                "strength": "strong",
+                "example": "Could you check who is at the gate? I just heard the <b>doorbell</b>.",
+                "example_tr": "Kapıda kim var bakabilir misin? Az önce <b>kapı zilini</b> duydum."
+            },
+            {
+                "turkish": "alarm / tehlike zili",
+                "word": "alarm bell",
+                "strength": "strong",
+                "example": "Rising inflation rates should ring <b>alarm bells</b> for every central banker.",
+                "example_tr": "Yükselen enflasyon oranları her merkez bankacısı için <b>tehlike çanlarını</b> çaldırmalı."
+            },
+            {
+                "turkish": "kilise çanı",
+                "word": "church bell",
+                "strength": "strong",
+                "example": "Every Sunday morning, the <b>church bells</b> can be heard from three miles away.",
+                "example_tr": "Her pazar sabahı <b>kilise çanları</b> üç mil öteden duyulabilir."
+            },
+            {
+                "turkish": "düğün çanları (evlilik habercisi)",
+                "word": "wedding bells",
+                "strength": "strong",
+                "example": "After five years together, their friends are finally hearing <b>wedding bells</b>.",
+                "example_tr": "Beş yıllık birliktelikten sonra arkadaşları nihayet <b>düğün çanlarının</b> sesini duymaya başladı."
+            },
+            {
+                "turkish": "tiz / keskin (zil sesi)",
+                "word": "shrill",
+                "strength": "medium",
+                "example": "A <b>shrill bell</b> interrupted the silence of the examination hall.",
+                "example_tr": "<b>Tiz bir zil sesi</b> sınav salonunun sessizliğini böldü."
+            },
+            {
+                "turkish": "pirinç / tunç (çan)",
+                "word": "brass",
+                "strength": "medium",
+                "example": "The captain tapped the polished <b>brass bell</b> hanging beside the ship's wheel.",
+                "example_tr": "Kaptan, geminin dümeninin yanında asılı duran cilalı <b>pirinç çana</b> vurdu."
+            }
+        ],
+        "verbs_preceding": [
+            {
+                "turkish": "zili / çanı çalmak",
+                "word": "ring",
+                "example": "Don't forget to <b>ring</b> the bell before stepping off the tram.",
+                "example_tr": "Tramvaydan inmeden önce zili <b>çalmayı</b> unutma."
+            },
+            {
+                "turkish": "kapı zilinin düğmesine basmak",
+                "word": "press",
+                "example": "She hesitated for a moment before <b>pressing</b> the doorbell.",
+                "example_tr": "Kapı ziline <b>basmadan</b> önce bir an tereddüt etti."
+            },
+            {
+                "turkish": "zil çalınca kapıya bakmak",
+                "word": "answer",
+                "example": "I was in the middle of a shower and could not <b>answer</b> the bell.",
+                "example_tr": "Duşun ortasındaydım ve <b>kapı ziline bakamadım</b>."
+            },
+            {
+                "turkish": "(çanı) ağır ve ritmik çalmak",
+                "word": "toll",
+                "example": "The cathedral <b>tolled</b> its great bell in memory of the late poet.",
+                "example_tr": "Katedral, merhum şairin anısına büyük çanını <b>ağır ağır çaldı</b>."
+            },
+            {
+                "turkish": "(tehlike çanlarını) çaldırmak / harekete geçirmek",
+                "word": "sound",
+                "example": "Climate scientists have been <b>sounding</b> alarm bells about melting glaciers for decades.",
+                "example_tr": "İklim bilimciler on yıllardır eriyen buzullar konusunda tehlike çanlarını <b>çalıyor</b>."
+            },
+            {
+                "turkish": "zil sesini duymak",
+                "word": "hear",
+                "example": "Did you <b>hear</b> the bell, or was it just my phone vibrating?",
+                "example_tr": "Zili <b>duydun</b> mu yoksa sadece telefonumun titreşimi miydi?"
+            }
+        ]
+    },
+    "lexical_nuance": {
+        "synonym_scale": {
+            "concept": "Ringing & Signaling Sound Devices",
+            "turkishConcept": "Zil, Çan ve Uyarı Sesi Araçları",
+            "description": "Yumuşak ve melodik bir tınlamadan günlük kapı zillerine, derin rezonanslı metal gonglardan acil durum sirenlerine uzanan ses şiddeti ve işlev skalası.",
+            "scale": [
+                {
+                    "value": 2,
+                    "word": "chime",
+                    "turkish": "melodik çan sesi / rüzgâr çanı",
+                    "note": "Yumuşak, ahenkli ve müzikal bir tınlama taşır.",
+                    "usage": "Saat başı çalan duvar saatleri, rüzgâr çanları veya nazik kapı melodileri için kullanılır.",
+                    "description_tr": "Keskin bir uyarıdan ziyade hoş, ahenkli ve genellikle birden fazla notadan oluşan çan tınlamasıdır.",
+                    "example_en": "The gentle <b>chime</b> of the grandfather clock marked midnight.",
+                    "example_tr": "Büyük duvar saatinin yumuşak <b>çan tınlaması</b> gece yarısını haber verdi.",
+                    "strength": "Düşük"
+                },
+                {
+                    "value": 4,
+                    "word": "ring",
+                    "turkish": "zil sesi / çınlama",
+                    "note": "Aracın kendisinden çok çıkardığı sese odaklanır.",
+                    "usage": "Telefon, kapı zili veya okul zilinin tekil ya da sürekli çalma sesini ifade eder.",
+                    "description_tr": "Fiziksel nesneden ziyade zil çaldığında duyulan berrak çınlama sesini belirtir; 'give someone a ring' deyiminde telefon açmak anlamındadır.",
+                    "example_en": "After a single sharp <b>ring</b>, the front door swung open.",
+                    "example_tr": "Tek bir keskin <b>zil sesinin</b> ardından ön kapı ardına kadar açıldı.",
+                    "strength": "Orta"
+                },
+                {
+                    "value": 5,
+                    "word": "buzzer",
+                    "turkish": "elektronik vızıltılı zil",
+                    "note": "Metalik çınlama yerine elektronik vızıltı sesi verir.",
+                    "usage": "Apartman diafonları, bilgi yarışmaları ve basketbol maç bitişlerinde kullanılır.",
+                    "description_tr": "Çan benzeri tınıdan çok keskin, kısa ve elektronik bir 'bzz' uyarısı üreten mekanizmadır.",
+                    "example_en": "The player sank a three-pointer right before the final <b>buzzer</b>.",
+                    "example_tr": "Oyuncu, son <b>süre zili</b> çalmadan hemen önce üçlüğü gönderdi.",
+                    "strength": "Orta"
+                },
+                {
+                    "value": 6,
+                    "word": "bell",
+                    "turkish": "zil / çan",
+                    "note": "Hem geleneksel çanı hem modern elektrikli zili kapsayan temel şemsiye kelimedir.",
+                    "usage": "Okul zili, kapı zili, kilise çanı, resepsiyon zili ve mecazi deyimler için en yaygın kelimedir.",
+                    "description_tr": "Günlük konuşmadan akademik metinlere kadar en geniş kullanım alanına sahip standart sözcüktür.",
+                    "example_en": "Ring the brass <b>bell</b> on the counter if no clerk is present.",
+                    "example_tr": "Tezgâhta görevli yoksa masadaki pirinç <b>zili</b> çalın.",
+                    "strength": "Orta"
+                },
+                {
+                    "value": 8,
+                    "word": "gong",
+                    "turkish": "gong / büyük metal levha çan",
+                    "note": "Düz disk biçiminde, vurulduğunda çok derin ve uzun titreşimli ses çıkarır.",
+                    "usage": "Törenler, orkestralar, meditasyon ve geleneksel Doğu Asya ritüellerinde kullanılır.",
+                    "description_tr": "Kupa biçimli çandan farklı olarak geniş dairesel metal diskten oluşur; bas ve yankılı bir ses üretir.",
+                    "example_en": "A deep strike on the bronze <b>gong</b> signaled the start of the ceremony.",
+                    "example_tr": "Tunç <b>gonga</b> vurulan derin bir darbe törenin başlangıcını işaret etti.",
+                    "strength": "Yüksek"
+                },
+                {
+                    "value": 10,
+                    "word": "siren",
+                    "turkish": "siren / yüksek acil uyarı sesi",
+                    "note": "Acil tehlike ve kriz durumlarına özgü, dalgalı ve çok yüksek uyarı sesidir.",
+                    "usage": "Ambulans, polis, itfaiye araçları ve afet uyarı sistemleri için kullanılır.",
+                    "description_tr": "Sıradan bir haber verme aracının ötesinde, acil müdahale ve hayati tehlike bildiren en güçlü işitsel uyarıcıdır.",
+                    "example_en": "Distant ambulance <b>sirens</b> pierced the quiet night air.",
+                    "example_tr": "Uzaklardan gelen ambulans <b>sirenleri</b> sessiz gece havasını yardı.",
+                    "strength": "En Üst"
+                }
+            ]
+        },
+        "antonyms": [
+            {
+                "value": 1,
+                "word": "silence",
+                "turkish": "sessizlik",
+                "note": "Somut bir nesne olan 'bell'in birebir yapısal zıttı yoktur; işitsel ve işlevsel bağlamda zıt kutbudur.",
+                "description_tr": "Zil veya çanın ürettiği uyarı ve ses ortamının tamamen yokluğu.",
+                "example_en": "Once the warning <b>bell</b> stopped, an eerie <b>silence</b> settled over the hallway.",
+                "example_tr": "Uyarı <b>zili</b> durunca koridora ürkütücü bir <b>sessizlik</b> çöktü."
+            },
+            {
+                "value": 2,
+                "word": "mute",
+                "turkish": "susturucu / sessiz mod",
+                "note": "Özellikle üflemeli çalgıların çan ağzı (bell) veya elektronik bildirim zilleri bağlamında zıt işlev görür.",
+                "description_tr": "Sesi duyurmak ve yaymak yerine bastıran ya da tamamen kapatan araç veya durum.",
+                "example_en": "She switched the notification chime to <b>mute</b> before the lecture began.",
+                "example_tr": "Ders başlamadan önce bildirim zilini <b>sessiz moda</b> aldı."
+            }
+        ]
+    },
+    "pragmatics": {
+        "idioms_and_phrases": [
+            {
+                "phrase": "ring a bell",
+                "meaning_tr": "bir yerden tanıdık gelmek, çağrışım yapmak",
+                "register": "idiomatic",
+                "example": "I haven't met Dr. Karahan, but his name definitely <b>rings a bell</b>.",
+                "example_tr": "Dr. Karahan ile tanışmadım ama adı kesinlikle <b>bir yerden tanıdık geliyor</b>."
+            },
+            {
+                "phrase": "saved by the bell",
+                "meaning_tr": "son anda kurtulmak (tam zamanında yetişen bir olayla zor durumdan sıyrılmak)",
+                "register": "idiomatic",
+                "example": "The teacher was about to ask me the hardest question, but I was <b>saved by the bell</b>.",
+                "example_tr": "Öğretmen bana en zor soruyu sormak üzereydi ama <b>son anda zille kurtuldum</b>."
+            },
+            {
+                "phrase": "with bells on",
+                "meaning_tr": "büyük bir hevesle, koşa koşa, seve seve",
+                "register": "informal",
+                "example": "Of course I'll come to your graduation party—I'll be there <b>with bells on</b>!",
+                "example_tr": "Elbette mezuniyet partine geleceğim—oraya <b>koşa koşa / büyük bir hevesle</b> gelirim!"
+            },
+            {
+                "phrase": "clear as a bell",
+                "meaning_tr": "cam gibi net, son derece berrak ve anlaşılır (ses veya açıklama)",
+                "register": "idiomatic",
+                "example": "Despite the stormy weather, the pilot's voice came through the radio <b>clear as a bell</b>.",
+                "example_tr": "Fırtınalı havaya rağmen pilotun sesi telsizden <b>cam gibi net</b> geliyordu."
+            },
+            {
+                "phrase": "bell curve",
+                "meaning_tr": "çan eğrisi (istatistikte normal dağılım grafiği)",
+                "register": "formal",
+                "example": "University grades in large introductory courses are often adjusted to fit a <b>bell curve</b>.",
+                "example_tr": "Büyük giriş derslerindeki üniversite notları genellikle bir <b>çan eğrisine</b> uyacak şekilde düzenlenir."
+            },
+            {
+                "phrase": "bells and whistles",
+                "meaning_tr": "gösterişli yan özellikler, tüm süslü ekstralar",
+                "register": "informal",
+                "example": "We need a reliable laptop for coding, not an overpriced model packed with unnecessary <b>bells and whistles</b>.",
+                "example_tr": "Kodlama için gereksiz <b>süslü ekstralarla</b> dolu aşırı pahalı bir model değil, güvenilir bir dizüstü bilgisayar lazım."
+            }
+        ],
+        "sociolinguistics": {
+            "topic": "Günlük İletişimde Hafıza, Zaman ve Uyarı Metaforları",
+            "note_en": "In English-speaking cultures, bell idioms smoothly soften social awkwardness. Saying 'Your name rings a bell' politely acknowledges familiarity without pretending full recollection, while 'saved by the bell' (born in 19th-century boxing rings) humorously describes narrowly escaping an awkward question or deadline.",
+            "note_tr": "İngilizce konuşulan kültürlerde <b>bell</b> deyimleri sosyal nezaketi yumuşatmak için sık kullanılır. Birinin adını tam hatırlayamadığınızda doğrudan 'Unuttum' demek yerine <b>'That name rings a bell'</b> demek nazik bir köprü kurar. 19. yüzyıl boks ringlerinden doğan <b>'saved by the bell'</b> ise sıkıcı bir sohbetten veya zor bir sorudan son anda sıyrılmayı esprili biçimde anlatır."
+        }
+    },
+    "cultural_context": {
+        "register": {
+            "level": "neutral",
+            "description": "<b>Bell</b> günlük konuşma, edebiyat, gazetecilik ve akademik metinlerin tamamında doğal biçimde yer alan nötr bir kelimedir. Deyimsel ifadeleri (<b>with bells on</b>, <b>bells and whistles</b>) konuşma diline yakınken; <b>bell curve</b> ve <b>alarm bells</b> akademik/profesyonel bağlamlarda üst düzey etki yaratır."
+        },
+        "inclusive_language": {
+            "title": "Otelcilikte Cinsiyetsiz Kullanım: Bellboy Yerine Bellhop / Bell Attendant",
+            "content": "Tarihsel olarak otel kapılarında bavul taşıyan görevliler için <b>bellboy</b> terimi kullanılsa da modern uluslararası konaklama sektöründe yaş ve cinsiyet çağrışımını kaldırmak amacıyla <b>bellhop</b> veya daha profesyonel olarak <b>bell attendant / luggage porter</b> ifadeleri tercih edilir."
+        },
+        "grammar_nuance": {
+            "title": "Bitişik ve Ayrı Yazılan Bileşik İsimler (Compound Nouns)",
+            "content": "İngilizcede <b>bell</b> içeren bileşik isimlerin yazımı sabit kurallara oturmuştur: <b>doorbell</b> (kapı zili), <b>dumbbell</b> (dambıl), <b>cowbell</b> (inek çanı) ve <b>bellhop</b> bitişik yazılır. Buna karşın <b>school bell</b>, <b>church bell</b>, <b>alarm bell</b>, <b>fire bell</b> ve <b>bell curve</b> ayrı yazılır. Sıfat olarak isimden önce gelen <b>bell-shaped</b> ise tireli kullanılır (<i>a bell-shaped graph</i>)."
+        },
+        "business_english": {
+            "title": "Finans, Risk Yönetimi ve Ürün Pazarlamasında 'Bell'",
+            "content": "İş dünyasında <b>bell</b> dört kritik bağlamda karşınıza çıkar: (1) New York Borsası'nda (NYSE) işlem gününün başlangıç ve bitişini simgeleyen <b>opening bell / closing bell</b>; (2) İnsan kaynakları ve veri analizinde normal dağılımı gösteren <b>bell curve</b>; (3) Risk ve denetim toplantılarında tehlike işareti veren <b>ring alarm bells</b>; (4) Yazılım veya ürün sunumlarında ana işlevin dışındaki ek özellikleri tanımlayan <b>bells and whistles</b>.",
+            "keywords": [
+                "opening bell",
+                "closing bell",
+                "bell curve",
+                "alarm bells",
+                "bells and whistles"
+            ]
+        },
+        "trivia": {
+            "title": "Big Ben Aslında Saat Kulesi Değil, İçindeki Dev Çandır!",
+            "content": "Londra'nın simgesi <b>Big Ben</b> pek çok kişi tarafından saat kulesinin adı sanılır; oysa kulenin resmi adı <b>Elizabeth Tower</b>'dır. <b>Big Ben</b>, aslında kulenin içinde asılı duran yaklaşık 13,7 tonluk dev çanın (Great Bell) lakabıdır. Benzer şekilde spor salonlarındaki <b>dumbbell</b> (dambıl) kelimesi de 18. yüzyılda İngilizlerin kol kası çalıştırmak için dilsiz yani ses çıkarmayan ('dumb') el çanlarını sallamasından doğmuştur."
+        }
+    },
+    "exam_strategies": {
+        "frequency": {
+            "yds": 55,
+            "yokdil": 50,
+            "ydt": 78,
+            "description": "YDT'de doğrudan diyalog, deyim (<b>ring a bell</b>, <b>saved by the bell</b>) ve eşdizim sorularında sık görülür. YDS ve YÖKDİL'de ise özellikle Sosyal Bilimler ve Fen Bilimleri okuma parçalarında <b>bell curve</b>, <b>bell-shaped</b> ve <b>set alarm bells ringing</b> kalıplarıyla öne çıkar."
+        },
+        "vocabulary": [
+            {
+                "title": "Deyim Tuzağı: 'Ring a Bell' vs. Kelimesi Kelimesine Çeviri",
+                "content": "YDT diyalog tamamlama ve anlam bütünlüğü sorularında <b>ring a bell</b> ifadesi kesinlikle fiziksel bir zil çalma eylemi değildir; 'hafızada çağrışım yapmak / tanıdık gelmek' anlamını taşır. Çeldiricilerde genellikle kapı veya telefon ziliyle ilgili yanıltıcı seçenekler bulunur.",
+                "example": "A: Do you know Professor Vance? — B: The name <b>rings a bell</b>, I think I read one of his articles last year.",
+                "example_tr": "A: Profesör Vance'i tanıyor musun? — B: Adı <b>bir yerden tanıdık geliyor</b>, sanırım geçen yıl bir makalesini okumuştum."
+            },
+            {
+                "title": "Akademik İstatistik ve Tanımlama: 'Bell Curve' & 'Bell-Shaped'",
+                "content": "YÖKDİL Fen, Sağlık ve Sosyal Bilimler metinlerinde veri dağılımlarını anlatırken <b>bell-shaped distribution</b> veya <b>bell curve</b> ifadeleri sıklıkla 'normal distribution' (normal dağılım) ile eş anlamlı kullanılır.",
+                "example": "When plotted on a graph, adult human height typically forms a smooth <b>bell-shaped</b> curve.",
+                "example_tr": "Grafiğe döküldüğünde yetişkin insan boyu tipik olarak düzgün bir <b>çan biçimli</b> eğri oluşturur."
+            }
+        ],
+        "grammar": [
+            {
+                "title": "Fiil Seçimi ve Tanımlık Hassasiyeti",
+                "content": "Cloze testlerde <b>bell</b> ile birlikte <b>ring</b> fiili seçilir (<b>play</b> değil). Ayrıca <b>ring a bell</b> deyiminde belirsiz tanımlık <b>a</b> sabittir; <b>ring the bell</b> ise kelimenin gerçek anlamıyla kapı veya okul zilini çalmak demektir.",
+                "example": "Her face didn't <b>ring a bell</b> at first, until she reminded me we had attended the same seminar.",
+                "example_tr": "Aynı seminere katıldığımızı bana hatırlatana kadar yüzü ilk başta <b>hiç tanıdık gelmedi</b>."
+            }
+        ],
+        "reading": [
+            {
+                "title": "Metin İçi İpucu: 'Alarm Bells' ile Yazar Tutumunu Yakalama",
+                "content": "YDS ve IELTS okuma parçalarında yazarın bir gelişmeyi tehlikeli, şüpheli veya acil bulduğunu gösteren en net ifadelerden biri <b>set alarm bells ringing</b> ya da <b>sound alarm bells</b> kalıbıdır. Bu ifadeyi gördüğünüz paragrafın devamında mutlaka bir risk, kriz veya uyarı gerekçesi yer alır.",
+                "example": "The rapid decline in pollinator populations has <b>sounded alarm bells</b> among agricultural ecologists worldwide.",
+                "example_tr": "Tozlayıcı popülasyonlarındaki hızlı azalma, dünya çapındaki tarım ekologları arasında <b>tehlike çanlarının çalmasına neden oldu</b>."
+            }
+        ]
+    },
+    "morphology_tree": {
+        "root": "bell",
+        "family_members": [
+            {
+                "pos": "noun",
+                "word": "bell",
+                "level": "A1",
+                "suffix": "root",
+                "note": "Temel kök isim: zil, çan veya zil sesi.",
+                "example": "Wait until the <b>bell</b> rings before leaving the classroom.",
+                "example_tr": "Sınıftan çıkmadan önce <b>zilin</b> çalmasını bekle."
+            },
+            {
+                "pos": "noun",
+                "word": "doorbell",
+                "level": "A2",
+                "suffix": "door- + bell (compound)",
+                "note": "Kapı zili; tek kelime olarak bitişik yazılır.",
+                "example": "Our smart <b>doorbell</b> sends a video alert directly to my phone.",
+                "example_tr": "Akıllı <b>kapı zilimiz</b> doğrudan telefonuma görüntülü uyarı gönderiyor."
+            },
+            {
+                "pos": "noun",
+                "word": "alarm bell",
+                "level": "B1",
+                "suffix": "alarm + bell (compound)",
+                "note": "Hem fiziksel uyarı zili hem mecazi 'tehlike çanı' anlamında kullanılır.",
+                "example": "Two missing signatures on the contract immediately rang <b>alarm bells</b>.",
+                "example_tr": "Sözleşmedeki iki eksik imza derhal <b>tehlike çanlarını</b> çaldırdı."
+            },
+            {
+                "pos": "noun",
+                "word": "bellboy",
+                "level": "B1",
+                "suffix": "bell + -boy (compound)",
+                "note": "Geleneksel otel bagaj görevlisi (modern ve cinsiyetsiz karşılığı: bellhop / bell attendant).",
+                "example": "The <b>bellboy</b> carried our heavy suitcases up to the fourth floor.",
+                "example_tr": "<b>Otel görevlisi</b> ağır valizlerimizi dördüncü kata çıkardı."
+            },
+            {
+                "pos": "noun",
+                "word": "bellhop",
+                "level": "B2",
+                "suffix": "bell + -hop (compound)",
+                "note": "Özellikle Amerikan İngilizcesinde yaygın, zil çağrısına koşan otel bagaj görevlisi.",
+                "example": "We tipped the courteous <b>bellhop</b> after he showed us how the room thermostat worked.",
+                "example_tr": "Kibar <b>bagaj görevlisine</b> oda termostatının nasıl çalıştığını gösterdikten sonra bahşiş verdik."
+            },
+            {
+                "pos": "noun",
+                "word": "dumbbell",
+                "level": "B2",
+                "suffix": "dumb- + bell (compound)",
+                "note": "Ağırlık antrenmanlarında kullanılan el ağırlığı (dambıl); tarihsel olarak 'ses çıkarmayan çan' anlamından gelir.",
+                "example": "She started with five-kilogram <b>dumbbells</b> to strengthen her shoulders safely.",
+                "example_tr": "Omuzlarını güvenli biçimde güçlendirmek için beş kiloluk <b>dambıllarla</b> başladı."
+            },
+            {
+                "pos": "adjective",
+                "word": "bell-shaped",
+                "level": "B2",
+                "suffix": "bell + -shaped (compound)",
+                "note": "Çan biçiminde olan; botanik (çiçekler), mimari ve istatistik grafiklerinde çok sık geçer.",
+                "example": "Foxgloves are easily recognized by their tall stems and purple, <b>bell-shaped</b> flowers.",
+                "example_tr": "Yüksükotları uzun sapları ve mor, <b>çan biçimli</b> çiçekleriyle kolayca tanınır."
+            }
+        ]
+    },
+    "pedagogy_engine": {
+        "common_errors": [
+            {
+                "error_id": "err_1",
+                "incorrect": "I played the bell three times, but nobody answered.",
+                "correction": "I rang the bell three times, but nobody answered.",
+                "explanation": "Türkçede 'zili çalmak' ve 'gitar çalmak' aynı fiille ifade edilir; ancak İngilizcede zil ve çan için asla <b>play</b> kullanılmaz. Doğru eşdizim <b>ring the bell</b> (veya kapı düğmesi için <b>press the doorbell</b>) şeklindedir."
+            },
+            {
+                "error_id": "err_2",
+                "incorrect": "His face rings the bell, but I can't remember his name.",
+                "correction": "His face rings a bell, but I can't remember his name.",
+                "explanation": "'Bir yerden tanıdık gelmek' anlamındaki deyim mutlaka belirsiz tanımlık <b>a</b> ile kurulur (<b>ring a bell</b>). <b>The</b> kullanıldığında deyimsel anlam kaybolur ve fiziksel bir zili çalmak anlamına döner."
+            },
+            {
+                "error_id": "err_3",
+                "incorrect": "The exam scores formed a classic bell-shape curve.",
+                "correction": "The exam scores formed a classic bell-shaped curve.",
+                "explanation": "Bir ismin önüne gelen biçim bildiren bileşik sıfatlarda mutlaka <b>-ed</b> eki gerekir: <b>bell-shaped</b> (çan biçimli)."
+            }
+        ],
+        "exam_prep": {
+            "ielts_tag": "IELTS Speaking & Academic Writing Task 1/2",
+            "tip": "IELTS Speaking'de tanıdık bir konu veya isim sorulduğunda <b>'That definitely rings a bell'</b> demek doğal akıcılık puanınızı (Lexical Resource) anında yükseltir. Academic Writing Task 1'de dağılım grafiği betimlerken <b>'bell-shaped distribution'</b>, Task 2'de ise toplumsal riskleri vurgularken <b>'should set alarm bells ringing for policymakers'</b> ifadesini kullanabilirsiniz.",
+            "keywords": [
+                "ring a bell",
+                "bell-shaped distribution",
+                "set alarm bells ringing",
+                "clear as a bell"
+            ]
+        },
+        "gamification": {
+            "challenge_type": "multiple_choice",
+            "question": "Although I couldn't recall where we had met before, the detective's unusual surname immediately ______ a bell.",
+            "answer": "rang",
+            "distractors": [
+                "played",
+                "knocked",
+                "struck"
+            ]
+        }
+    },
+    "word_journey": {
+        "timeline": [
+            {
+                "era": "Proto-Germanic (M.Ö. ~500)",
+                "word": "*bellō / *bellaną",
+                "meaning": "Gürlemek, yankılanmak, yüksek sesle çınlamak (Modern İngilizcedeki 'bellow' = kükremek fiiliyle aynı kök)."
+            },
+            {
+                "era": "Old English (700–1100)",
+                "word": "belle",
+                "meaning": "Vurulduğunda yüksek ve berrak ses çıkaran içi boş metal çan; özellikle kilise ve manastır çanları."
+            },
+            {
+                "era": "Middle English (1150–1500)",
+                "word": "belle",
+                "meaning": "Şehir yaşamında saatleri, pazar başlangıçlarını ve tehlikeyi duyuran çanlar; el çanları ve çıngıraklar."
+            },
+            {
+                "era": "Modern English (1600–Günümüz)",
+                "word": "bell",
+                "meaning": "Elektrikli kapı ve okul zilleri, boks/borsa zilleri, istatistiksel çan eğrisi (bell curve) ve zengin mecazi deyimler."
+            }
+        ],
+        "turkish_cognate_hint": {
+            "word": "Belli Etmek & Bellow (Gürlemek)",
+            "connection_type": "Mnemonic",
+            "story": "Köken olarak <b>bell</b>, Eski İngilizcede 'yüksek sesle yankılanmak / kükremek' anlamındaki <b>bellow</b> fiiliyle akrabadır. Türkçe hafıza çengeli olarak ise kelimenin sesini <b>'belli etmek'</b> ifadesiyle eşleştirebilirsiniz: Kapıya gelen biri <b>bell</b> (zil) çalarak geldiğini <b>belli eder</b>; bir isim zihninizde <b>ring a bell</b> yaptığında ise tanıdık olduğunu <b>belli eder</b>!",
+            "example": "<b>Bell</b> çaldı → Misafir geldiğini <b>belli</b> etti!"
+        }
+    },
+    "stories": {
+        "A1": {
+            "tr": "Cumartesi sabahı Elif evde sıcak çayını içiyordu. Saat onda kapıdaki <strong>kapı zili</strong> çaldı. Elif gülümsedi çünkü büyükannesi gelecekti. Kapıyı açtı ve büyükannesini elinde taze kekle gördü. Birlikte balkonda oturdular. Uzaktaki eski okulun <strong>zili</strong> bile sessiz sokakta duyuluyordu. Büyükannesi küçük bir pirinç <strong>çan</strong> çıkardı ve Elif'e hediye etti. 'Bu küçük <strong>zil</strong> çok güzel çalıyor,' dedi Elif mutlu bir şekilde.",
+            "en": "On Saturday morning, Elif was drinking hot tea at home. At ten o'clock, the <strong>doorbell</strong> rang. Elif smiled because her grandmother was coming. She opened the door and saw her grandmother with a fresh cake. They sat together on the balcony. Even the <strong>bell</strong> of the old school far away was heard on the quiet street. Her grandmother took out a small brass <strong>bell</strong> and gave it to Elif as a gift. 'This little <strong>bell</strong> sounds so lovely,' Elif said happily."
+        },
+        "A2": {
+            "tr": "Mert yeni apartmanına taşındığı ilk gün çok yorgundu. Ağır kutularını ve iki küçük <strong>dambılını</strong> oturma odasına bıraktı. Tam koltuğa oturmuştu ki <strong>kapı zili</strong> çaldı. Kapıda elinde kurabiye tabağıyla gülümseyen komşusu Deniz duruyordu. 'Hoş geldin! Ben üst katta oturuyorum,' dedi Deniz. Deniz'in yüzü Mert'e <strong>bir yerden tanıdık geldi</strong>. Bir dakika sonra ikisi de gülmeye başladı; yıllar önce aynı lisede okumuşlar ve her sabah aynı okul <strong>zilinin</strong> sesiyle sınıfa koşmuşlardı!",
+            "en": "On the first day Mert moved into his new apartment, he was very tired. He left his heavy boxes and two small <strong>dumbbells</strong> in the living room. Just as he sat on the sofa, the <strong>doorbell</strong> rang. At the door stood his neighbor Deniz, smiling with a plate of cookies. 'Welcome! I live upstairs,' Deniz said. Deniz's face <strong>rang a bell</strong> for Mert. A minute later, they both started laughing; years ago they had gone to the same high school and run to class every morning at the sound of the same school <strong>bell</strong>!"
+        },
+        "B1": {
+            "tr": "Tarihi otelde hafta sonu tatiline çıkan Selin, resepsiyondaki parlak pirinç <strong>zile</strong> hafifçe bastı. Kibar bir <strong>bagaj görevlisi</strong> hemen yanına gelip valizlerini aldı ve ona <strong>çan biçimli</strong> cam lambalarla süslü koridoru gösterdi. Odasına çıktığında pencereden şehrin eski saat kulesini izledi. Tam akşam yemeğine hazırlanırken lobi telefonundan gelen bir mesaj <strong>tehlike çanlarını</strong> çaldırdı: Kredi kartı resepsiyonda kalmıştı. Neyse ki <strong>bagaj görevlisi</strong> kartı hemen fark edip güvenle saklamıştı; Selin rahat bir nefes alıp aşağı indi.",
+            "en": "Arriving at a historic hotel for a weekend getaway, Selin gently tapped the shiny brass <strong>bell</strong> at the reception desk. A polite <strong>bellhop</strong> immediately walked over, took her suitcases, and guided her down a corridor decorated with <strong>bell-shaped</strong> glass lamps. Once in her room, she watched the city's old clock tower from the window. Just as she was getting ready for dinner, a message from the lobby phone set <strong>alarm bells</strong> ringing: her credit card had been left at reception. Fortunately, the <strong>bellhop</strong> had noticed it right away and kept it safe; Selin breathed a sigh of relief and went downstairs."
+        },
+        "B2": {
+            "tr": "Üniversitenin veri bilimi dersinde Profesör Aydın, tahtaya kusursuz bir <strong>çan eğrisi</strong> çizdi ve öğrencilere yıl sonu anket sonuçlarını gösterdi. İlk bakışta veriler tamamen normal görünüyordu; ancak Arda grafiğin sağ ucundaki tuhaf sıçramayı fark edince zihninde hemen <strong>tehlike çanları</strong> çalmaya başladı. Bu hatalı ölçüm deseni ona geçen dönem okuduğu bir araştırma makalesinden <strong>tanıdık geliyordu</strong>. Tam profesör zor bir istatistik sorusuyla Arda'yı köşeye sıkıştırmak üzereydi ki koridorda yankılanan tiz ders <strong>zili</strong> onu adeta <strong>son anda kurtardı</strong>. Dersten çıkarken profesör gülümseyerek, 'Yarınki laboratuvara <strong>çan biçimli</strong> bu dağılımı düzelterek gel,' dedi.",
+            "en": "In the university data science lecture, Professor Aydın drew a textbook <strong>bell curve</strong> on the board and showed the students the end-of-year survey results. At first glance, the data looked completely normal, yet when Arda noticed an odd spike on the right tail of the graph, <strong>alarm bells</strong> immediately began ringing in his mind. That flawed measurement pattern <strong>rang a bell</strong> from a research paper he had read the previous semester. Just as the professor was about to corner Arda with a tough statistical question, the shrill classroom <strong>bell</strong> echoing down the hall practically left him <strong>saved by the bell</strong>. Walking out of class, the professor smiled and said, 'Come to tomorrow's lab ready to fix this <strong>bell-shaped</strong> distribution.'"
+        },
+        "C1": {
+            "tr": "Finans gazetecisi Leyla, Wall Street'in açılış <strong>zili</strong> çalmadan önce son bilançoyu incelerken dipnotlardaki belirsiz bir borç aktarımı tüm mesleki içgüdülerinde <strong>tehlike çanlarını</strong> çaldırdı. Şirketin paravan ortağının adı ona yıllar önceki bir denizcilik skandalından silik de olsa <strong>tanıdık geliyordu</strong>. Gece boyunca eski arşivleri taradıktan sonra bağlantı <strong>cam gibi net</strong> hale geldi: Görünürde kusursuz bir <strong>çan biçimli</strong> büyüme grafiği sunan firma, aslında risklerini gölge hesaplara gizlemişti. Ertesi sabah yayımlanan makalesi, piyasalarda kapanış <strong>ziline</strong> dek sürecek sert bir sorgulama dalgasını tetikledi.",
+            "en": "While reviewing the latest balance sheet before the Wall Street opening <strong>bell</strong>, financial journalist Leyla spotted an obscure debt transfer in the footnotes that set <strong>alarm bells</strong> ringing across all her professional instincts. The name of the company's shell partner faintly <strong>rang a bell</strong> from a maritime scandal years earlier. After combing through old archives all night, the connection became <strong>clear as a bell</strong>: the firm, which boasted a seemingly flawless <strong>bell-shaped</strong> growth chart, had actually been concealing its liabilities in shadow accounts. Published the next morning, her investigative piece triggered a wave of fierce scrutiny across the markets that lasted until the closing <strong>bell</strong>."
+        },
+        "C2": {
+            "tr": "Akşam sisinin limana çöktüğü saatlerde, eski şamandıranın boğuk pirinç <strong>çanı</strong> dalgaların ritmiyle düzensiz aralıklarla yankılanıyordu. Deniz tarihçisi Dr. Kaya, 19. yüzyıl seyir defterlerini çözümlerken bu sesin yalnızca gemilere yön veren fiziksel bir uyarı değil, insan belleğini geçmişle buluşturan sessiz bir köprü olduğunu düşündü. Defterin kenarına düşülmüş soluk bir not, yıllar önce bir kıyı kasabasında dinlediği yerel efsaneden <strong>tanıdık geldi</strong>; oysa akademideki meslektaşları bu anlatıyı sıradan bir folklor süsü olarak görmüştü. Dr. Kaya, birbiriyle örtüşen batık koordinatlarını haritaya işledikçe tarihsel kayıtlar arasındaki tutarsızlıklar keskin birer <strong>tehlike çanı</strong> gibi zihninde çınladı. Gün ağarırken elindeki bulgular, o dönemin ticaret rotalarının sanıldığı gibi simetrik bir <strong>çan eğrisine</strong> değil, fırtınalarla şekillenmiş öngörülemez akıntılara tabi olduğunu <strong>cam gibi net</strong> biçimde kanıtlıyordu.",
+            "en": "As evening fog settled over the harbor, the muffled brass <strong>bell</strong> of the old buoy resounded at irregular intervals to the rhythm of the swells. Deciphering nineteenth-century logbooks, maritime historian Dr. Kaya reflected that this sound was not merely a physical warning guiding vessels, but a quiet bridge linking human memory to the past. A faded marginal note <strong>rang a bell</strong> from a local legend he had heard years ago in a coastal town, though his academic peers had dismissed the tale as mere folkloric ornament. As Dr. Kaya plotted the overlapping shipwreck coordinates onto the chart, the discrepancies in the official records tolled in his mind like urgent <strong>alarm bells</strong>. By daybreak, his findings demonstrated <strong>clear as a bell</strong> that the era's trade routes had never conformed to a tidy <strong>bell curve</strong>, but rather to unpredictable currents forged by tempests."
+        }
+    }
+}

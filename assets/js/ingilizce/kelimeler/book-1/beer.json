@@ -1,0 +1,560 @@
+{
+    "id": "beer",
+    "meta": {
+        "cefr_level": "A1",
+        "frequency_band": "High Frequency",
+        "part_of_speech": [
+            "noun"
+        ]
+    },
+    "phonetics": {
+        "ipa": "/bɪə(r)/",
+        "syllabification": [
+            "beer"
+        ]
+    },
+    "definitions": [
+        {
+            "sense_id": "def_1",
+            "core_meaning_en": "An alcoholic drink made from malted grain (typically barley), water, and yeast, and usually flavored with hops.",
+            "core_meaning_tr": "Genellikle arpa gibi tahılların su ve maya ile fermente edilip şerbetçiotuyla tatlandırılmasıyla yapılan alkollü içecek; bira (sayılamayan madde anlamı).",
+            "context_tags": [
+                "Food & Drink",
+                "Everyday Life",
+                "Uncountable"
+            ],
+            "grammar_pattern": "[Uncountable] beer + singular verb",
+            "example": {
+                "sentence": "It is forbidden to buy <b>beer</b> if you are under 18.",
+                "translation": "18 yaşından küçükseniz <b>bira</b> satın almanız yasaktır."
+            }
+        },
+        {
+            "sense_id": "def_2",
+            "core_meaning_en": "A single serving, glass, bottle, or can of beer.",
+            "core_meaning_tr": "Bir bardak, şişe veya kutu bira (sayılabilen porsiyon anlamı).",
+            "context_tags": [
+                "Ordering",
+                "Hospitality",
+                "Countable"
+            ],
+            "grammar_pattern": "[Countable] a beer / two beers",
+            "example": {
+                "sentence": "Could we have two non-alcoholic <b>beers</b> and a bottle of mineral water, please?",
+                "translation": "İki alkolsüz <b>bira</b> ve bir şişe maden suyu alabilir miyiz lütfen?"
+            }
+        },
+        {
+            "sense_id": "def_3",
+            "core_meaning_en": "A particular type, style, or brand of beer.",
+            "core_meaning_tr": "Belirli bir bira türü, çeşidi veya markası (sayılabilen çeşit anlamı).",
+            "context_tags": [
+                "Culinary",
+                "Culture",
+                "Countable"
+            ],
+            "grammar_pattern": "[Countable] craft/local/traditional beers",
+            "example": {
+                "sentence": "Belgium is internationally recognized for its centuries-old monastic <b>beers</b>.",
+                "translation": "Belçika, yüzyıllara dayanan manastır <b>biralarıyla</b> uluslararası alanda tanınır."
+            }
+        },
+        {
+            "sense_id": "def_4",
+            "core_meaning_en": "A carbonated or lightly fermented non-alcoholic drink made from roots, herbs, or ginger (such as ginger beer or root beer).",
+            "core_meaning_tr": "Zencefil, bitki kökleri veya aromatik otlardan yapılan gazlı ya da hafif fermente alkolsüz içecek (ör. zencefil gazozu / kök birası).",
+            "context_tags": [
+                "Beverages",
+                "Non-Alcoholic",
+                "Compound"
+            ],
+            "grammar_pattern": "[Uncountable/Countable] ginger beer / root beer",
+            "example": {
+                "sentence": "Homemade ginger <b>beer</b> is a spicy, refreshing non-alcoholic drink for hot summer afternoons.",
+                "translation": "Ev yapımı zencefil <b>gazozu (ginger beer)</b>, sıcak yaz öğleden sonraları için baharatlı ve ferahlatıcı bir alkolsüz içecektir."
+            }
+        }
+    ],
+    "grammar_profile": {
+        "structures": [
+            {
+                "pattern": "[Uncountable] beer (no a/an, singular verb)",
+                "usage_level": "Core",
+                "notes_tr": "İçeceğin kendisinden genel bir madde/sıvı olarak bahsederken sayılamayan isim (uncountable noun) olarak kullanılır; önüne 'a/an' almaz, çoğul '-s' takısı gelmez ve tekil fiille çekimlenir.",
+                "example": "<b>Beer</b> is traditionally brewed from malted barley, water, yeast, and hops.",
+                "example_tr": "<b>Bira</b> geleneksel olarak maltlanmış arpa, su, maya ve şerbetçiotundan üretilir."
+            },
+            {
+                "pattern": "[Countable] a beer / two beers (serving/portion)",
+                "usage_level": "Core",
+                "notes_tr": "Kafe, restoran veya sosyal ortamlarda 'bir bardak/şişe/kutu bira' anlamında porsiyon belirtirken sayılabilen isme dönüşür; 'a/an' ve sayı sıfatlarıyla çoğul olarak kullanılabilir.",
+                "example": "He ordered <b>a cold non-alcoholic beer</b> to go with his grilled sandwich.",
+                "example_tr": "Izgara sandviçinin yanında <b>soğuk bir alkolsüz bira</b> sipariş etti."
+            },
+            {
+                "pattern": "[Countable Plural] [adjective] + beers (types/varieties)",
+                "usage_level": "Advanced",
+                "notes_tr": "Farklı bira türlerini, yöresel çeşitleri veya markaları sınıflandırırken çoğul (beers) biçiminde kullanılır. Akademik okumalarda ve gastronomi metinlerinde sık görülür.",
+                "example": "Modern consumers increasingly compare traditional lagers with small-batch craft <b>beers</b>.",
+                "example_tr": "Modern tüketiciler, geleneksel lager türlerini küçük ölçekli butik <b>biralarla</b> giderek daha fazla karşılaştırıyor."
+            },
+            {
+                "pattern": "[Compound Noun] beer + Noun",
+                "usage_level": "Core",
+                "notes_tr": "'Beer' kelimesi başka bir ismin önüne gelerek isim tamlaması kurar (beer bottle, beer glass, beer garden, beer festival, beer belly) ve bu konumda daima tekil kalır.",
+                "example": "Families gathered under the chestnut trees in the historic <b>beer garden</b> to eat pretzels.",
+                "example_tr": "Aileler tuzlu simit yemek için tarihi <b>bira bahçesindeki</b> kestane ağaçlarının altında toplandı."
+            }
+        ],
+        "tense_logic": {
+            "why_use_it": "Bir isim (noun) olarak <b>beer</b> kelimesinin cümledeki fiil çekimini (is / are) ve miktar belirleyicilerini (much / little vs. many / few) belirleyen temel unsur, kelimenin genel bir sıvı (uncountable) mı yoksa belirli bir porsiyon/çeşit (countable) mi olarak kullanıldığıdır.",
+            "critical_comparison": {
+                "context": "Sayılamayan Madde (Uncountable Substance) vs. Sayılabilen Porsiyon/Çeşit (Countable Serving/Type)",
+                "rule": "Genel tanım, üretim süreci veya yasal düzenlemelerden söz ederken <b>beer</b> sayılamaz (a/an almaz, tekil fiil alır). Ancak 'bir bardak/şişe' siparişi verirken veya 'farklı türler' sayılırken sayılabilir hale gelir.",
+                "example_wrong": "A <b>beer</b> is made from barley and water, and it is forbidden to buy many <b>beer</b> under 18.",
+                "example_wrong_tr": "Yanlış: Genel maddeden bahsederken 'a beer' ve sayılamayan isimle 'many beer' kullanılmaz.",
+                "example_right": "<b>Beer</b> is made from barley and water, whereas ordering 'two <b>beers</b>' refers to two glasses or bottles.",
+                "example_right_tr": "Doğru: <b>Bira</b> arpa ve sudan yapılır; buna karşılık 'two <b>beers</b>' siparişi iki bardak veya şişe anlamına gelir."
+            }
+        }
+    },
+    "sentence_progression": {
+        "description": "Kelimenin seviyelere göre kullanım karmaşıklığı",
+        "levels": [
+            {
+                "cefr": "A1",
+                "en": "My uncle likes cold <b>beer</b>, but I always drink orange juice.",
+                "tr": "Amcam soğuk <b>bira</b> sever ama ben her zaman portakal suyu içerim.",
+                "grammar_focus": "Uncountable noun (zero article) + Present Simple"
+            },
+            {
+                "cefr": "A2",
+                "en": "It is forbidden to buy <b>beer</b> if you are under 18.",
+                "tr": "18 yaşından küçükseniz <b>bira</b> satın almanız yasaktır.",
+                "grammar_focus": "It is + adjective + to-infinitive + First Conditional (if)"
+            },
+            {
+                "cefr": "B1",
+                "en": "After the long hike, the adult travelers stopped at a riverside cafe to order two non-alcoholic <b>beers</b>.",
+                "tr": "Uzun doğa yürüyüşünden sonra yetişkin gezginler, iki alkolsüz <b>bira</b> sipariş etmek için nehir kenarındaki bir kafede durdular.",
+                "grammar_focus": "Countable shift (two beers = servings) + Infinitive of purpose"
+            },
+            {
+                "cefr": "B2",
+                "en": "Archaeologists have discovered ceramic vessels suggesting that ancient Mesopotamians brewed thick <b>beer</b> from barley over 5,000 years ago.",
+                "tr": "Arkeologlar, antik Mezopotamyalıların 5.000 yılı aşkın bir süre önce arpadan koyu kıvamlı <b>bira</b> ürettiğini düşündüren seramik kaplar keşfetti.",
+                "grammar_focus": "Present Perfect + Participle clause (suggesting that...) + Academic context"
+            },
+            {
+                "cefr": "C1",
+                "en": "Not only has demand for low-calorie and zero-alcohol <b>beers</b> reshaped global beverage marketing, but it has also prompted traditional breweries to invest heavily in filtration technology.",
+                "tr": "Düşük kalorili ve sıfır alkollü <b>biralara</b> yönelik talep yalnızca küresel içecek pazarlamasını yeniden şekillendirmekle kalmadı, aynı zamanda geleneksel bira fabrikalarını filtrasyon teknolojisine büyük yatırım yapmaya yöneltti.",
+                "grammar_focus": "Inversion (Not only has...) + Countable plural (varieties/types)"
+            }
+        ]
+    },
+    "collocations": {
+        "modifiers_adverbs": [
+            {
+                "turkish": "fıçı bira (ABD: draft, Birleşik Krallık: draught)",
+                "word": "draft / draught",
+                "strength": "strong",
+                "example": "Many restaurants serve both bottled and <b>draft beer</b> on tap.",
+                "example_tr": "Birçok restoran hem şişe hem de musluktan <b>fıçı bira</b> servis eder."
+            },
+            {
+                "turkish": "butik / zanaat birası",
+                "word": "craft",
+                "strength": "strong",
+                "example": "Small independent producers have sparked global interest in <b>craft beer</b>.",
+                "example_tr": "Küçük bağımsız üreticiler, <b>butik biraya</b> yönelik küresel bir ilgi başlattı."
+            },
+            {
+                "turkish": "alkolsüz bira",
+                "word": "non-alcoholic",
+                "strength": "strong",
+                "example": "Drivers often choose <b>non-alcoholic beer</b> or sparkling water at social dinners.",
+                "example_tr": "Sürücüler sosyal akşam yemeklerinde genellikle <b>alkolsüz bira</b> veya maden suyu tercih eder."
+            },
+            {
+                "turkish": "buz gibi bira",
+                "word": "ice-cold",
+                "strength": "medium",
+                "example": "The documentary showed workers resting in the shade with <b>ice-cold</b> root <b>beer</b>.",
+                "example_tr": "Belgesel, gölgede <b>buz gibi</b> kök <b>birasıyla</b> dinlenen işçileri gösterdi."
+            },
+            {
+                "turkish": "şişe bira",
+                "word": "bottled",
+                "strength": "medium",
+                "example": "Glass recycling programs collect millions of empty <b>bottled beer</b> containers every year.",
+                "example_tr": "Cam geri dönüşüm programları her yıl milyonlarca boş <b>şişe bira</b> kabını toplar."
+            },
+            {
+                "turkish": "gazı kaçmış bira",
+                "word": "flat",
+                "strength": "strong",
+                "example": "If you leave the glass uncovered for an hour, the <b>beer</b> will quickly go <b>flat</b>.",
+                "example_tr": "Bardağı bir saat ağzı açık bırakırsan <b>biranın gazı</b> çabucak <b>kaçar</b>."
+            }
+        ],
+        "verbs_preceding": [
+            {
+                "turkish": "bira mayalamak / üretmek",
+                "word": "brew",
+                "example": "Monasteries in medieval Europe began to <b>brew beer</b> using carefully preserved recipes.",
+                "example_tr": "Orta Çağ Avrupa'sındaki manastırlar, özenle saklanan tariflerle <b>bira üretmeye</b> başladı."
+            },
+            {
+                "turkish": "bir bira içmeye gitmek / buluşmak (günlük dil)",
+                "word": "grab (a)",
+                "example": "In casual British and American English, 'let's <b>grab a beer</b>' often simply means meeting up to chat after work.",
+                "example_tr": "Günlük İngiliz ve Amerikan İngilizcesinde 'let's <b>grab a beer</b>' ifadesi genellikle sadece iş çıkışı sohbet etmek için buluşmak anlamına gelir."
+            },
+            {
+                "turkish": "bira doldurmak",
+                "word": "pour",
+                "example": "Tilt the glass slightly as you <b>pour</b> the <b>beer</b> so that it does not produce too much foam.",
+                "example_tr": "Çok fazla köpük oluşmaması için <b>birayı doldururken</b> bardağı hafifçe eğin."
+            },
+            {
+                "turkish": "bira sipariş etmek",
+                "word": "order",
+                "example": "Customers must show valid identification before they can <b>order a beer</b>.",
+                "example_tr": "Müşteriler <b>bir bira sipariş etmeden</b> önce geçerli kimlik göstermek zorundadır."
+            },
+            {
+                "turkish": "bira satışını yasaklamak",
+                "word": "prohibit / ban (the sale of)",
+                "example": "Local regulations strictly <b>prohibit the sale of beer</b> near schools and to minors.",
+                "example_tr": "Yerel yönetmelikler, okulların yakınında ve reşit olmayanlara <b>bira satışını</b> kesin olarak <b>yasaklar</b>."
+            }
+        ]
+    },
+    "lexical_nuance": {
+        "synonym_scale": {
+            "concept": "Fermented Grain Beverages & Beer Varieties",
+            "turkishConcept": "Fermente Tahıl İçecekleri ve Bira Türleri",
+            "description": "'Beer' tüm malt bazlı fermente içecekleri kapsayan şemsiye terimdir. Günlük kullanımdaki genel ifadelerden (brew) üretim tekniğine göre ayrılan alt türlere (lager, ale, stout) kadar yoğunluk ve özgüllük derecesine göre sıralanır.",
+            "scale": [
+                {
+                    "value": 3,
+                    "word": "brew",
+                    "turkish": "demleme içecek / bira (günlük)",
+                    "note": "Günlük ve samimi dilde bira için kullanılır; ancak kahve ve çay için de kullanılabilen daha genel bir kelimedir.",
+                    "usage": "Informal / General",
+                    "description_tr": "'Brew' fiil olarak demlemek/mayalamak anlamına gelir; isim olarak özellikle Amerikan İngilizcesinde 'a cold brew' şeklinde hem soğuk kahve hem de bira anlamında bağlama göre kullanılır.",
+                    "example_en": "The local festival featured a refreshing seasonal <b>brew</b> made with regional barley.",
+                    "example_tr": "Yerel festivalde, bölge arpasıyla yapılan ferahlatıcı bir mevsimlik <b>üretim (bira)</b> tanıtıldı.",
+                    "strength": "Düşük"
+                },
+                {
+                    "value": 5,
+                    "word": "lager",
+                    "turkish": "lager bira (hafif ve berrak tür)",
+                    "note": "Düşük sıcaklıkta fermente edilen, hafif, berrak ve dünya genelinde en yaygın bira türüdür.",
+                    "usage": "Specific Beverage Type",
+                    "description_tr": "Almanca 'depolamak' anlamına gelen 'lagern' kökünden gelir. Soğukta dinlendirildiği için tadı daha hafif ve berraktır.",
+                    "example_en": "Crisp pale <b>lager</b> accounts for the largest share of commercial beverage sales worldwide.",
+                    "example_tr": "Ferah ve açık renkli <b>lager</b>, dünya çapındaki ticari içecek satışlarının en büyük payını oluşturur.",
+                    "strength": "Orta"
+                },
+                {
+                    "value": 6,
+                    "word": "beer",
+                    "turkish": "bira (genel çatı terim)",
+                    "note": "Hem lager hem ale hem de alkolsüz türleri kapsayan en temel, nötr ve standart kelimedir.",
+                    "usage": "Standard Umbrella Term",
+                    "description_tr": "Yasal metinlerde, tarih kitaplarında, akademik makalelerde ve günlük konuşmalarda tüm alt türleri kapsayan ana sözcüktür.",
+                    "example_en": "It is forbidden to buy <b>beer</b> if you are under 18.",
+                    "example_tr": "18 yaşından küçükseniz <b>bira</b> satın almanız yasaktır.",
+                    "strength": "Orta"
+                },
+                {
+                    "value": 7,
+                    "word": "ale",
+                    "turkish": "ale bira (geleneksel, aromatik tür)",
+                    "note": "Daha yüksek sıcaklıkta üst fermantasyonla üretilen, meyvemsi ve yoğun aromalı geleneksel İngiliz/Avrupa türüdür.",
+                    "usage": "Traditional / Culinary",
+                    "description_tr": "Tarihsel olarak şerbetçiotu eklenmeden önce İngiltere'de tüketilen temel tahıl içeceğiydi; günümüzde lager'a kıyasla daha dolgun ve aromatik bir türdür.",
+                    "example_en": "Historical novels set in medieval England frequently mention inns serving warm <b>ale</b>.",
+                    "example_tr": "Orta Çağ İngiltere'sinde geçen tarihi romanlar sık sık sıcak <b>ale</b> servis eden hanlardan söz eder.",
+                    "strength": "Yüksek"
+                },
+                {
+                    "value": 9,
+                    "word": "stout",
+                    "turkish": "stout (koyu ve yoğun gövdeli bira)",
+                    "note": "Kavrulmuş maltla üretilen, koyu renkli, kahve/kakao notaları taşıyan en yoğun gövdeli geleneksel türlerden biridir.",
+                    "usage": "Niche / Specialized",
+                    "description_tr": "Özellikle İrlanda ve Birleşik Krallık mutfak kültürüyle özdeşleşen, ağır ve yoğun aromalı koyu bira çeşididir; yemek tariflerinde (ör. et güveçlerinde) sos bileşeni olarak da kullanılır.",
+                    "example_en": "The traditional Irish beef stew is slow-cooked with onions, carrots, and dark <b>stout</b>.",
+                    "example_tr": "Geleneksel İrlanda usulü dana güveç; soğan, havuç ve koyu <b>stout</b> ile ağır ateşte pişirilir.",
+                    "strength": "En Üst"
+                }
+            ]
+        },
+        "antonyms": [
+            {
+                "value": 1,
+                "word": "soft drink",
+                "turkish": "alkolsüz içecek / meşrubat",
+                "note": "Kategori karşıtlığı (somut bir içecek adı olan 'beer' kelimesinin doğrudan zıt anlamlısı yoktur; yasal ve sosyal bağlamlarda alkolsüz içecek kategorisiyle karşılaştırılır).",
+                "description_tr": "İngilizcede 'soft drink' (alkolsüz meşrubat), alkollü içeceklerin (alcoholic beverages / hard drinks) karşısındaki temel kategoriyi ifade eder.",
+                "example_en": "Underage guests are only permitted to purchase <b>soft drinks</b> such as lemonade or iced tea.",
+                "example_tr": "Reşit olmayan misafirlerin yalnızca limonata veya soğuk çay gibi <b>alkolsüz içecekler</b> satın almasına izin verilir."
+            }
+        ]
+    },
+    "pragmatics": {
+        "idioms_and_phrases": [
+            {
+                "phrase": "not all beer and skittles",
+                "meaning_tr": "hayat her zaman güllük gülistanlık değil; her şey keyif ve eğlenceden ibaret değil",
+                "register": "idiomatic",
+                "example": "Running your own business sounds exciting, but it is <b>not all beer and skittles</b>—it requires constant discipline.",
+                "example_tr": "Kendi işini kurmak heyecan verici geliyor ama <b>hayat her zaman güllük gülistanlık değil</b>; sürekli disiplin gerektiriyor."
+            },
+            {
+                "phrase": "beer belly",
+                "meaning_tr": "bira göbeği (özellikle yüksek kalorili beslenme ve bira tüketimiyle ilişkilendirilen karın bölgesi yağlanması)",
+                "register": "informal",
+                "example": "Regular exercise and a balanced diet can help prevent developing a <b>beer belly</b> in middle age.",
+                "example_tr": "Düzenli egzersiz ve dengeli beslenme, orta yaşta <b>bira göbeği</b> oluşmasını önlemeye yardımcı olabilir."
+            },
+            {
+                "phrase": "hold my beer",
+                "meaning_tr": "\"bir dakika, şunu tut da izle!\" (birinin daha iddialı, riskli veya komik bir iş yapmaya kalkışacağını mizahi biçimde ifade eden modern kalıp)",
+                "register": "informal",
+                "example": "Whenever someone says a math puzzle is impossible to solve in two minutes, my competitive friend jokes, '<b>Hold my beer</b>!'",
+                "example_tr": "Biri bir matematik bulmacasının iki dakikada çözülemeyeceğini ne zaman söylese, rekabetçi arkadaşım şakayla '<b>Çekil kenara, şimdi beni izle!</b>' der."
+            },
+            {
+                "phrase": "cry in one's beer",
+                "meaning_tr": "kendi derdine yanıp sızlanmak, kendini acındırmak",
+                "register": "idiomatic",
+                "example": "Instead of <b>crying in your beer</b> over a low mock-exam score, analyze your mistakes and revise.",
+                "example_tr": "Düşük bir deneme sınavı puanı yüzünden <b>oturup sızlanmak</b> yerine hatalarını analiz et ve tekrar yap."
+            },
+            {
+                "phrase": "small beer",
+                "meaning_tr": "önemsiz mesele, ufak tefek iş (özellikle İngiliz İngilizcesi)",
+                "register": "idiomatic",
+                "example": "Compared to climate change, minor traffic delays are <b>small beer</b>.",
+                "example_tr": "İklim değişikliğiyle kıyaslandığında, küçük trafik gecikmeleri <b>önemsiz meselelerdir</b>."
+            }
+        ],
+        "sociolinguistics": {
+            "topic": "Legal Age Standards, Cultural Contexts, and Social Idioms",
+            "note_en": "In academic, legal, and journalistic English, 'beer' is treated as a completely neutral vocabulary item—frequently appearing in discussions of public health policy, age restrictions (typically 18 in Europe/Türkiye and 21 in the US), agriculture, and ancient history. In everyday English-speaking cultures, informal invitations like 'let's grab a beer' often function primarily as a social cue for catching up with friends or colleagues rather than placing literal emphasis on alcohol, and it is socially normal to attend and order a non-alcoholic beverage.",
+            "note_tr": "Akademik, hukuki ve basın dilinde <b>beer</b> tamamen nötr bir kavramdır; halk sağlığı politikaları, yaş sınırları (Avrupa ve Türkiye'de genellikle 18, ABD'de 21), tarım ekonomisi ve antik tarih metinlerinde sıkça geçer. Günlük konuşma kültüründe 'let's grab a beer' gibi kalıplar çoğu zaman alkol vurgusundan ziyade iş veya okul çıkışı sohbet etmek için sosyalleşme davetini ifade eder; bu tür ortamlarda alkolsüz içecek tercih etmek tamamen doğaldır."
+        }
+    },
+    "cultural_context": {
+        "register": {
+            "level": "neutral",
+            "description": "Standart ve nötr bir isimdir. Hem günlük konuşmada hem de hukuk, ekonomi, gıda mühendisliği, tarih ve halk sağlığı gibi akademik alanlarda doğrudan kullanılır."
+        },
+        "inclusive_language": null,
+        "grammar_nuance": {
+            "title": "Sayılamayan Sıvıdan Sayılabilen Porsiyona Geçiş (Countable / Uncountable Shift)",
+            "content": "İngilizcede <b>beer</b>, tıpkı <b>coffee</b>, <b>tea</b> ve <b>water</b> gibi ikili dilbilgisi davranışı (dual noun behavior) gösterir. Genel bir sıvı veya madde olarak kullanıldığında <b>sayılamaz</b> (<i>Beer is made from barley</i> — 'a' almaz, fiil tekildir). Ancak bir kafede porsiyon/bardak/şişe siparişi verirken (<i>Two beers, please</i>) veya farklı üretim çeşitlerinden söz ederken (<i>local craft beers</i>) <b>sayılabilir</b> hale gelir. Sınavlarda ve IELTS Writing bölümünde bu ayrımı doğru kurmak yüksek dilbilgisi hakimiyeti göstergesidir."
+        },
+        "business_english": {
+            "title": "İçecek Endüstrisi, Vergilendirme ve Alkolsüz Pazar Trendleri",
+            "content": "İş İngilizcesi ve ekonomi haberlerinde <b>beer</b>; tarımsal tedarik zinciri (arpa ve şerbetçiotu fiyatları), özel tüketim vergileri (excise taxes), perakende düzenlemeleri ve son yıllarda hızla büyüyen alkolsüz içecek (zero-alcohol / non-alcoholic) pazarı bağlamında incelenir.",
+            "keywords": [
+                "beverage industry",
+                "craft brewery",
+                "excise tax",
+                "non-alcoholic market",
+                "agricultural supply chain"
+            ]
+        },
+        "trivia": {
+            "title": "Antik Mezopotamya'dan Louis Pasteur'ün Mikrobiyoloji Devrimine",
+            "content": "Arkeolojik kazılar, tahıldan fermente edilen ilk içeceklerin 5.000 yılı aşkın süre önce antik Mezopotamya ve Mısır'da günlük beslenmenin bir parçası olduğunu göstermektedir. Modern bilim açısından ise 19. yüzyılda Fransız bilim insanı <b>Louis Pasteur</b>'ün şarap ve biranın bozulmasını önlemek amacıyla yaptığı maya araştırmaları, mikroorganizmaların rolünü ortaya çıkarmış ve bugün süt ile meyve sularında güvenle kullandığımız <b>pastörizasyon (pasteurization)</b> yönteminin temelini atmıştır."
+        }
+    },
+    "exam_strategies": {
+        "frequency": {
+            "yds": 35,
+            "yokdil": 40,
+            "ydt": 55,
+            "description": "YDT, YÖKDİL Sosyal ve IELTS okuma parçalarında özellikle antik uygarlıklar (Mezopotamya/Mısır tarımı), fermantasyon bilimi, yasal yaş sınırlamaları (prohibit/forbid) ve sayılabilen/sayılamayan isim (countable/uncountable) dilbilgisi sorularında karşınıza çıkabilir."
+        },
+        "vocabulary": [
+            {
+                "title": "Yasaklama ve Yasal Düzenleme Kalıpları",
+                "content": "YDT ve YDS'de yaş sınırı veya ticari düzenleme cümlelerinde <b>beer</b> kelimesi sıkça <b>forbidden to</b>, <b>prohibited from</b>, <b>illegal to</b> ve <b>minimum legal age</b> yapılarıyla birlikte kullanılır.",
+                "example": "It is strictly <b>forbidden to</b> sell <b>beer</b> to anyone under the legal age of 18.",
+                "example_tr": "18 yaş sınırının altındaki herhangi birine <b>bira</b> satmak kesinlikle <b>yasaktır</b>."
+            }
+        ],
+        "grammar": [
+            {
+                "title": "Uncountable vs. Countable Miktar Belirleyicileri",
+                "content": "Genel anlamda <b>beer</b> sayılamadığı için <b>much, little, a great deal of</b> gibi miktar belirleyicileri ve tekil fiil (<b>is / has</b>) alır. Çoğul biçimi (<b>beers</b>) yalnızca belirli bardak/şişe sayısını veya farklı bira türlerini ifade ederken <b>many / several</b> ile kullanılır.",
+                "example": "Too <b>much beer</b> consumption can harm public health, whereas non-alcoholic <b>beers</b> offer a safer alternative.",
+                "example_tr": "Aşırı <b>bira</b> tüketimi halk sağlığına zarar verebilir; buna karşılık alkolsüz <b>biralar</b> daha güvenli bir alternatif sunar."
+            }
+        ],
+        "reading": [
+            {
+                "title": "Tarih, Arkeoloji ve Gıda Bilimi Paragrafları",
+                "content": "YÖKDİL Sosyal ve IELTS Reading metinlerinde <b>beer</b> kelimesini <b>barley</b> (arpa), <b>fermentation</b> (fermantasyon), <b>yeast</b> (maya), <b>nutrition</b> (beslenme) ve <b>ancient civilization</b> kavramlarıyla aynı bağlamda görmeye hazırlıklı olun.",
+                "example": "Excavations in ancient Sumer revealed cuneiform tablets recording daily rations of bread and <b>beer</b> given to temple workers.",
+                "example_tr": "Antik Sümer'deki kazılar, tapınak işçilerine verilen günlük ekmek ve <b>bira</b> istihkaklarını kaydeden çivi yazılı tabletleri ortaya çıkardı."
+            }
+        ]
+    },
+    "morphology_tree": {
+        "root": "beer",
+        "family_members": [
+            {
+                "pos": "noun",
+                "word": "beer",
+                "level": "A1",
+                "suffix": "-",
+                "note": "Kök isim: Genel sıvı anlamında sayılamaz; porsiyon veya çeşit anlamında sayılabilir.",
+                "example": "It is forbidden to buy <b>beer</b> if you are under 18.",
+                "example_tr": "18 yaşından küçükseniz <b>bira</b> satın almanız yasaktır."
+            },
+            {
+                "pos": "adjective",
+                "word": "beery",
+                "level": "C1",
+                "suffix": "-y",
+                "note": "Bira kokan, biraya benzeyen veya bira içmiş etkisi taşıyan (edebi ve betimleyici metinlerde görülür).",
+                "example": "A warm, <b>beery</b> scent of fermenting grain drifted out of the historic production hall.",
+                "example_tr": "Tarihi üretim salonundan dışarıya fermente olan tahılın sıcak, <b>biramsı</b> kokusu yayılıyordu."
+            },
+            {
+                "pos": "noun",
+                "word": "beer garden",
+                "level": "B1",
+                "suffix": "compound (beer + garden)",
+                "note": "Özellikle Almanya ve Orta Avrupa kültüründe ağaçların altında yiyecek ve içecek servis edilen açık hava bahçesi.",
+                "example": "In Munich, a traditional <b>beer garden</b> is a shaded outdoor space where families enjoy lunch together.",
+                "example_tr": "Münih'te geleneksel bir <b>bira bahçesi</b>, ailelerin birlikte öğle yemeği yediği gölgeli bir açık hava alanıdır."
+            },
+            {
+                "pos": "noun",
+                "word": "brewery",
+                "level": "B2",
+                "suffix": "lexical field (brew + -ery)",
+                "note": "Biçimbilimsel olarak 'brew' (mayalamak) kökünden türese de 'beer' ile doğrudan aynı sözcüksel alanda (lexical field) yer alır: bira fabrikası / imalathanesi.",
+                "example": "The food science students toured a modern <b>brewery</b> to observe the fermentation tanks.",
+                "example_tr": "Gıda bilimi öğrencileri, fermantasyon tanklarını incelemek için modern bir <b>bira fabrikasını</b> gezdi."
+            },
+            {
+                "pos": "noun",
+                "word": "beer belly",
+                "level": "B2",
+                "suffix": "compound (beer + belly)",
+                "note": "Günlük dilde yüksek kalorili tüketimle ilişkilendirilen belirgin göbek; sağlık ve yaşam tarzı metinlerinde geçer.",
+                "example": "Nutritionists explain that a <b>beer belly</b> results from excess total calories rather than a single beverage alone.",
+                "example_tr": "Beslenme uzmanları, <b>bira göbeğinin</b> tek bir içecekten ziyade toplam kalori fazlasından kaynaklandığını açıklıyor."
+            }
+        ]
+    },
+    "pedagogy_engine": {
+        "common_errors": [
+            {
+                "error_id": "err_1",
+                "incorrect": "A beer is made from barley and water.",
+                "correction": "<b>Beer</b> is made from barley and water.",
+                "explanation": "Genel bir sıvıdan veya üretim maddesinden bahsederken <b>beer</b> sayılamayan isimdir; başına 'a' getirilmez."
+            },
+            {
+                "error_id": "err_2",
+                "incorrect": "How many beer is needed for this sauce recipe?",
+                "correction": "How <b>much beer</b> is needed for this sauce recipe?",
+                "explanation": "Sıvı miktarını sorarken sayılabilir çoğullarla kullanılan 'many' değil, sayılamayan isimlerle kullanılan <b>much</b> seçilmelidir."
+            },
+            {
+                "error_id": "err_3",
+                "incorrect": "It is forbidden buying beer if you are under 18.",
+                "correction": "It is forbidden <b>to buy</b> beer if you are under 18.",
+                "explanation": "'It is + adjective (forbidden/illegal)' kalıbından sonra fiil <b>to + V1</b> (infinitive) biçiminde gelir, '-ing' (gerund) almaz."
+            }
+        ],
+        "exam_prep": {
+            "ielts_tag": "Public Health, Culture & Food History (Reading / Writing Task 2)",
+            "tip": "IELTS Writing ve Speaking bölümlerinde genel ifadeler kurarken sıfır artikel (zero article) kullanın (ör. <b>Beer consumption</b> has declined among young adults). Bir araştırma veya tarih metninde ise <b>fermentation</b>, <b>barley</b>, <b>regulation</b> ve <b>non-alcoholic alternatives</b> gibi akademik eşdizimlerle puanınızı artırın.",
+            "keywords": [
+                "uncountable noun",
+                "beverage consumption",
+                "minimum legal age",
+                "fermentation",
+                "non-alcoholic alternatives"
+            ]
+        },
+        "gamification": {
+            "challenge_type": "gap_fill",
+            "question": "According to the national law, it is strictly forbidden to sell ____ to anyone under the age of 18.",
+            "answer": "beer",
+            "distractors": [
+                "a beers",
+                "many beer",
+                "beery"
+            ]
+        }
+    },
+    "word_journey": {
+        "timeline": [
+            {
+                "era": "Antik & Manastır Latincesi (MS 4.–8. Yüzyıl)",
+                "word": "bibere / biber",
+                "meaning": "Latince 'içmek' (bibere) fiilinden türeyen manastır Latincesi 'biber' (içecek) sözcüğü; birçok dilbilimciye göre Orta Çağ Avrupa'sında tahıl içeceğinin adlandırılmasında temel etkenlerden biri olmuştur."
+            },
+            {
+                "era": "Batı Cermence & Eski İngilizce (MS 700–1000)",
+                "word": "*beurą → bēor",
+                "meaning": "Fermente tahıl içeceği. Eski İngilizce 'bēor' ve Eski Yüksek Almanca 'bior' aynı ortak Cermen kökten dallanmıştır."
+            },
+            {
+                "era": "Orta & Erken Modern İngilizce / Almanca (15.–16. Yüzyıl)",
+                "word": "beer / Bier",
+                "meaning": "Şerbetçiotu (hops) eklenerek üretilen içecekleri geleneksel şerbetçiotusuz 'ale' türünden ayırmak için standartlaşan modern biçim."
+            },
+            {
+                "era": "İtalyanca & Türkçeye Geçiş (16.–19. Yüzyıl)",
+                "word": "birra → bira",
+                "meaning": "Almanca 'Bier' sözcüğü İtalyancaya 'birra' olarak geçmiş, Akdeniz ticareti ve Osmanlı dönemi etkileşimiyle Türkçeye doğrudan 'bira' olarak yerleşmiştir."
+            }
+        ],
+        "turkish_cognate_hint": {
+            "word": "Bira (Doğrudan Etimolojik Akraba)",
+            "connection_type": "Etymological",
+            "story": "İngilizce <b>beer</b> ile Türkçe <b>bira</b> tamamen aynı dilsel ailenin çocuklarıdır! Latince 'içmek' anlamındaki <b>bibere</b> kökü ve Batı Cermence <b>*beurą</b> geleneği, İngilizcede <b>beer</b>, Almancada <b>Bier</b>, İtalyancada <b>birra</b> biçimini almış; İtalyanca <b>birra</b> da doğrudan Türkçeye <b>bira</b> olarak geçmiştir. Üstelik İngilizcedeki 'içecek' anlamındaki <b>beverage</b> kelimesi de aynı Latince <b>bibere</b> kökünden gelir!",
+            "example": "Latince bibere (içmek) / Cermence *beurą → İngilizce <b>beer</b> = Almanca <b>Bier</b> = İtalyanca <b>birra</b> = Türkçe <b>bira</b>."
+        }
+    },
+    "stories": {
+        "A1": {
+            "en": "Tom is in Munich with his older sister in July. It is a warm, sunny afternoon. They sit in a big <strong>beer garden</strong> under tall green trees. Many families eat fresh bread and cheese at long wooden tables. Some adults drink cold <strong>beer</strong>, while children drink apple juice. Tom is sixteen years old, so he cannot buy <strong>beer</strong>. He orders lemonade and smiles because the music in the <strong>beer garden</strong> is very cheerful.",
+            "tr": "Tom temmuz ayında ablasıyla birlikte Münih'te. Sıcak ve güneşli bir öğleden sonra. Uzun yeşil ağaçların altında büyük bir <strong>bira bahçesinde</strong> oturuyorlar. Birçok aile uzun ahşap masalarda taze ekmek ve peynir yiyor. Bazı yetişkinler soğuk <strong>bira</strong> içerken çocuklar elma suyu içiyor. Tom on altı yaşında, bu yüzden <strong>bira</strong> satın alamıyor. Limonata sipariş ediyor ve gülümsüyor çünkü <strong>bira bahçesindeki</strong> müzik çok neşeli."
+        },
+        "A2": {
+            "en": "Last weekend, Elena and her adult cousin visited a famous historic <strong>brewery</strong> in Prague. A friendly guide explained how workers make <strong>beer</strong> from barley, water, and hops. Inside the old hall, the air had a slightly sweet, <strong>beery</strong> smell from the warm grain. After the tour ended, they walked outside to a quiet <strong>beer garden</strong> near the river. They ordered two non-alcoholic <strong>beers</strong> and shared a plate of warm pretzels while watching the sunset.",
+            "tr": "Geçen hafta sonu Elena ve yetişkin kuzeni Prag'da ünlü ve tarihi bir <strong>bira fabrikasını</strong> ziyaret etti. Güler yüzlü bir rehber, işçilerin arpa, su ve şerbetçiotundan nasıl <strong>bira</strong> yaptığını anlattı. Eski salonun içinde, sıcak tahıldan gelen hafif tatlı ve <strong>biramsı</strong> bir koku vardı. Tur bittikten sonra dışarı çıkıp nehrin yakınındaki sakin bir <strong>bira bahçesine</strong> yürüdüler. İki alkolsüz <strong>bira</strong> sipariş ettiler ve gün batımını izlerken bir tabak sıcak tuzlu simidi paylaştılar."
+        },
+        "B1": {
+            "en": "During his university exchange program in Germany, Mert was surprised to discover that a traditional <strong>beer garden</strong> is actually a relaxed community space for people of all ages. Although many adults sit there to enjoy a glass of local <strong>beer</strong> after work, Mert also learned the strict local rules: it is forbidden to buy <strong>beer</strong> if you are under the legal age. One Saturday, his host family took him to a centuries-old <strong>brewery</strong> that had a shaded <strong>beer garden</strong> next door. While walking past the fermentation room with its warm, <strong>beery</strong> aroma, Mert realized how deeply culinary traditions shape everyday European life.",
+            "tr": "Almanya'daki üniversite değişim programı sırasında Mert, geleneksel bir <strong>bira bahçesinin</strong> aslında her yaştan insan için rahat bir sosyalleşme alanı olduğunu keşfedince şaşırdı. Birçok yetişkin iş çıkışı bir bardak yöresel <strong>bira</strong> içmek için orada otursa da Mert katı yerel kuralları da öğrendi: yasal yaşın altındaysanız <strong>bira</strong> satın almanız yasaktır. Bir cumartesi günü, yanında kaldığı aile onu hemen bitişiğinde gölgeli bir <strong>bira bahçesi</strong> bulunan asırlık bir <strong>bira fabrikasına</strong> götürdü. Sıcak ve <strong>biramsı</strong> kokusuyla fermantasyon odasının önünden geçerken Mert, mutfak geleneklerinin gündelik Avrupa yaşamını ne kadar derinden şekillendirdiğini fark etti."
+        },
+        "B2": {
+            "en": "As part of their food engineering course, Selin and her classmates toured a modern craft <strong>brewery</strong> to study fermentation at an industrial scale. Stepping beside the gleaming stainless-steel tanks, the students immediately noticed the rich, <strong>beery</strong> fragrance of malted barley converting into liquid under carefully controlled temperatures. The head technician explained that while traditional <strong>beer</strong> has remained popular for generations, consumer preferences are shifting rapidly toward low-calorie and zero-alcohol <strong>beers</strong>. Afterward, the class gathered in the facility's sunlit <strong>beer garden</strong> for a Q&A session over iced tea, discussing how innovation allows historic industries to adapt to modern health awareness.",
+            "tr": "Gıda mühendisliği derslerinin bir parçası olarak Selin ve sınıf arkadaşları, fermantasyonu endüstriyel ölçekte incelemek üzere modern bir butik <strong>bira fabrikasını</strong> gezdi. Parlayan paslanmaz çelik tankların yanına adım atan öğrenciler, özenle kontrol edilen sıcaklıklar altında sıvıya dönüşen maltlanmış arpanın yoğun ve <strong>biramsı</strong> kokusunu hemen fark etti. Baş teknisyen, geleneksel <strong>bira</strong> nesiller boyu popülerliğini korusa da tüketici tercihlerinin hızla düşük kalorili ve sıfır alkollü <strong>biralara</strong> doğru kaydığını açıkladı. Ardından sınıf, buzlu çay eşliğinde soru-cevap yapmak üzere tesisin güneşli <strong>bira bahçesinde</strong> toplandı ve yenilikçiliğin tarihi sektörlerin modern sağlık bilincine uyum sağlamasına nasıl imkân verdiğini tartıştı."
+        },
+        "C1": {
+            "en": "In nineteenth-century France, a commercial crisis quietly paved the way for one of modern medicine's greatest breakthroughs. Whenever batches of wine or <strong>beer</strong> spoiled unexpectedly inside a <strong>brewery</strong>, producers suffered devastating financial losses without understanding the invisible cause. Commissioned to investigate the problem, Louis Pasteur examined samples of cloudy, <strong>beery</strong> sediment under his microscope and demonstrated that living microorganisms—not spontaneous chemical decay—drove both fermentation and contamination. What began as a pragmatic effort to stabilize <strong>beer</strong> production ultimately transformed microbiology and gave the world pasteurization, proving that even the simplest beverage served in a neighborhood <strong>beer garden</strong> can conceal profound scientific mysteries.",
+            "tr": "On dokuzuncu yüzyıl Fransa'sında ticari bir kriz, modern tıbbın en büyük atılımlarından birinin önünü sessizce açtı. Bir <strong>bira fabrikasının</strong> içindeki şarap veya <strong>bira</strong> partileri beklenmedik biçimde bozulduğunda, üreticiler görünmeyen nedeni anlamadan ağır mali kayıplara uğruyordu. Sorunu araştırmakla görevlendirilen Louis Pasteur, bulanık ve <strong>biramsı</strong> tortu örneklerini mikroskobu altında inceledi; hem fermantasyonu hem de bozulmayı kendiliğinden gerçekleşen kimyasal çürümenin değil, canlı mikroorganizmaların yönlendirdiğini kanıtladı. <strong>Bira</strong> üretimini kararlı hale getirmeye yönelik pratik bir çaba olarak başlayan bu çalışma, nihayetinde mikrobiyolojiyi dönüştürdü ve dünyaya pastörizasyonu kazandırdı; böylece mahalledeki bir <strong>bira bahçesinde</strong> servis edilen en sade içeceğin bile derin bilimsel gizemler barındırabileceğini gösterdi."
+        },
+        "C2": {
+            "en": "Archaeobotanists investigating the dawn of agriculture frequently contend that the domestication of wild barley owed nearly as much to fermented grain beverages as to bread, placing archaic forms of <strong>beer</strong> at the very heart of early Mesopotamian urbanism. Far removed from the casual, <strong>beery</strong> conviviality associated with a contemporary European <strong>beer garden</strong>, thick Sumerian <strong>beer</strong> functioned simultaneously as a reliable source of hydration, a ritual offering, and a standardized daily wage recorded meticulously on clay tablets. Tracing this unbroken arc from ancient earthen jars to the precision biochemistry of a twenty-first-century craft <strong>brewery</strong>—where non-alcoholic <strong>beers</strong> are engineered to preserve aroma without intoxication—reveals how a single commonplace noun encapsulates five millennia of economic, legal, and scientific evolution.",
+            "tr": "Tarımın şafağını araştıran arkeobotanikçiler, yabani arpanın evcilleştirilmesinin ekmek kadar fermente tahıl içeceklerine de borçlu olduğunu sıklıkla savunarak <strong>biranın</strong> arkaik biçimlerini erken dönem Mezopotamya kentleşmesinin tam merkezine yerleştirir. Çağdaş bir Avrupa <strong>bira bahçesiyle</strong> özdeşleştirilen o rahat ve <strong>biramsı</strong> sohbet atmosferinden oldukça uzak olan koyu kıvamlı Sümer <strong>birası</strong>; aynı anda güvenilir bir sıvı kaynağı, ritüel sunusu ve kil tabletlere titizlikle kaydedilen standart bir günlük ücret işlevi görüyordu. Antik toprak küplerden, sarhoşluk yaratmadan aromayı koruyacak biçimde alkolsüz <strong>biraların</strong> tasarlandığı yirmi birinci yüzyıl butik <strong>bira fabrikalarının</strong> hassas biyokimyasına uzanan bu kesintisiz çizgiyi takip etmek, sıradan tek bir ismin beş bin yıllık ekonomik, hukuki ve bilimsel bir evrimi nasıl özetlediğini gözler önüne serer."
+        }
+    }
+}

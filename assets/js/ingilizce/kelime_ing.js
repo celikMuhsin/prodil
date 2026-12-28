@@ -88,6 +88,66 @@
         word: "be",
         path: "assets/js/ingilizce/kelimeler/book-1/be.json",
         definitions: [{ core_meaning_tr: "olmak, var olmak" }]
+    },
+    {
+        id: "beat",
+        word: "beat",
+        path: "assets/js/ingilizce/kelimeler/book-1/beat.json",
+        definitions: [{ core_meaning_tr: "yenmek, dövmek, vurmak" }]
+    },
+    {
+        id: "become",
+        word: "become",
+        path: "assets/js/ingilizce/kelimeler/book-1/become.json",
+        definitions: [{ core_meaning_tr: "olmak, hâline gelmek" }]
+    },
+    {
+        id: "beef",
+        word: "beef",
+        path: "assets/js/ingilizce/kelimeler/book-1/beef.json",
+        definitions: [{ core_meaning_tr: "sığır eti, dana eti" }]
+    },
+    {
+        id: "beer",
+        word: "beer",
+        path: "assets/js/ingilizce/kelimeler/book-1/beer.json",
+        definitions: [{ core_meaning_tr: "bira" }]
+    },
+    {
+        id: "beg",
+        word: "beg",
+        path: "assets/js/ingilizce/kelimeler/book-1/beg.json",
+        definitions: [{ core_meaning_tr: "yalvarmak, dilenmek" }]
+    },
+    {
+        id: "begin",
+        word: "begin",
+        path: "assets/js/ingilizce/kelimeler/book-1/begin.json",
+        definitions: [{ core_meaning_tr: "başlamak, başlatmak" }]
+    },
+    {
+        id: "behalf",
+        word: "behalf",
+        path: "assets/js/ingilizce/kelimeler/book-1/behalf.json",
+        definitions: [{ core_meaning_tr: "adına, namına, temsilen" }]
+    },
+    {
+        id: "believe",
+        word: "believe",
+        path: "assets/js/ingilizce/kelimeler/book-1/believe.json",
+        definitions: [{ core_meaning_tr: "inanmak, güvenmek" }]
+    },
+    {
+        id: "bell",
+        word: "bell",
+        path: "assets/js/ingilizce/kelimeler/book-1/bell.json",
+        definitions: [{ core_meaning_tr: "zil, çan" }]
+    },
+    {
+        id: "belong",
+        word: "belong",
+        path: "assets/js/ingilizce/kelimeler/book-1/belong.json",
+        definitions: [{ core_meaning_tr: "ait olmak, üyesi olmak" }]
     }
 ];
 

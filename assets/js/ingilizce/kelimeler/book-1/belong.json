@@ -1,0 +1,604 @@
+{
+    "id": "belong",
+    "meta": {
+        "cefr_level": "A2",
+        "frequency_band": "High Frequency",
+        "part_of_speech": [
+            "verb"
+        ]
+    },
+    "phonetics": {
+        "ipa": "/bɪˈlɒŋ/",
+        "syllabification": [
+            "be",
+            "long"
+        ]
+    },
+    "definitions": [
+        {
+            "sense_id": "def_1",
+            "core_meaning_en": "to be the property or possession of someone",
+            "core_meaning_tr": "birine ait olmak, birinin malı veya mülkü olmak",
+            "context_tags": [
+                "general",
+                "ownership"
+            ],
+            "grammar_pattern": "belong to + person / organization",
+            "example": {
+                "sentence": "Excuse me, does this blue umbrella belong to you?",
+                "translation": "Affedersiniz, bu mavi şemsiye size mi ait?"
+            }
+        },
+        {
+            "sense_id": "def_2",
+            "core_meaning_en": "to be a member of a group, club, organization, or a part of a particular category",
+            "core_meaning_tr": "bir grubun, kulübün veya kategorinin üyesi olmak; o sınıfa dahil olmak",
+            "context_tags": [
+                "social",
+                "academic",
+                "classification"
+            ],
+            "grammar_pattern": "belong to + group / club / category",
+            "example": {
+                "sentence": "Dolphins belong to the mammal family, even though they live in the ocean.",
+                "translation": "Yunuslar okyanusta yaşamalarına rağmen memeliler familyasına dahildir."
+            }
+        },
+        {
+            "sense_id": "def_3",
+            "core_meaning_en": "to feel happy, comfortable, accepted, and truly connected in a particular place or community",
+            "core_meaning_tr": "bir yere veya topluluğa ait hissetmek, oraya yakışmak, uyum sağlamak",
+            "context_tags": [
+                "emotional",
+                "identity",
+                "social"
+            ],
+            "grammar_pattern": "belong + here / there / in + place",
+            "example": {
+                "sentence": "After five years in Ağrı, I eventually feel as though I belong here.",
+                "translation": "Ağrı'da geçirdiğim beş yılın ardından, sonunda buraya aitmişim gibi hissediyorum."
+            }
+        },
+        {
+            "sense_id": "def_4",
+            "core_meaning_en": "to be in the right, usual, or most suitable physical place",
+            "core_meaning_tr": "(bir nesne için) olması gereken yerde olmak, bir yere ait olmak / yakışmak",
+            "context_tags": [
+                "everyday",
+                "location"
+            ],
+            "grammar_pattern": "belong + in / on / at / under + place",
+            "example": {
+                "sentence": "These ceramic plates belong in the top cupboard, not on the dining table.",
+                "translation": "Bu seramik tabaklar yemek masasında değil, üst dolapta durmalı (oraya ait)."
+            }
+        }
+    ],
+    "grammar_profile": {
+        "structures": [
+            {
+                "pattern": "belong to + someone / something",
+                "usage_level": "Core",
+                "notes_tr": "Mülkiyet, üyelik veya bilimsel sınıflandırma bildirirken daima <b>to</b> edatı ile kullanılır.",
+                "example": "This historic mansion belongs to the city municipality.",
+                "example_tr": "Bu tarihi konak belediyeye aittir."
+            },
+            {
+                "pattern": "belong + in / on / at / under + place",
+                "usage_level": "Core",
+                "notes_tr": "Bir nesnenin veya kişinin 'olması gereken doğru yer' vurgulanırken <b>to</b> yerine yer edatları (in, on, at, under) kullanılır.",
+                "example": "A rare artifact like this belongs in a museum.",
+                "example_tr": "Bunun gibi nadir bir eser bir müzeye aittir (müzede olmalıdır)."
+            },
+            {
+                "pattern": "belong + here / there / somewhere / nowhere",
+                "usage_level": "Core",
+                "notes_tr": "<b>here, there, somewhere, nowhere</b> gibi yer zarflarından önce ASLA <b>to</b> edatı getirilmez.",
+                "example": "Put that dictionary back where it belongs; it doesn't belong here.",
+                "example_tr": "O sözlüğü ait olduğu yere geri koy; buraya ait değil."
+            },
+            {
+                "pattern": "Noun + belonging to + Noun (Reduced Relative Clause)",
+                "usage_level": "Advanced",
+                "notes_tr": "<b>belong</b> Continuous zamanlarda çekimlenemez ama sıfat cümleciği kısaltmasında (which belongs to → belonging to) <b>-ing</b> alabilir. YDS/YÖKDİL'de sık test edilir.",
+                "example": "All luggage belonging to transit passengers will be transferred automatically.",
+                "example_tr": "Transit yolculara ait tüm bagajlar otomatik olarak aktarılacaktır."
+            },
+            {
+                "pattern": "belong together / belong with + someone or something",
+                "usage_level": "Advanced",
+                "notes_tr": "İki kişinin veya nesnenin birbirine çok yakıştığını ya da birlikte olması gerektiğini ifade eder.",
+                "example": "Cheese and warm simit truly belong together at a Turkish breakfast.",
+                "example_tr": "Peynir ve sıcak simit, Türk kahvaltısında gerçekten birbirine çok yakışır."
+            }
+        ],
+        "tense_logic": {
+            "why_use_it": "<b>belong</b> İngilizcede çifte kurala tabi özel bir fiildir: Hem <b>Stative Verb</b> (durum fiili) olduğu için Continuous (is belonging, was belonging) zamanlarda kullanılmaz; hem de <b>Intransitive Verb</b> (geçişsiz fiil) olduğu için Passive (is belonged, was belonged) yapıya kesinlikle çevrilemez. Daima Active (etken) ve Simple/Perfect zamanlarda çekimlenir.",
+            "critical_comparison": {
+                "context": "Double Grammar Trap: Continuous & Passive Prohibition",
+                "rule": "Türkçede 'bana ait' veya 'bana ait olunuyor' gibi edilgen/süreç çağrışımları nedeniyle yapılan 'is belonging' ve 'is belonged' hatalarından kaçının; her zaman etken basit zaman (belongs / belonged / has belonged) kullanın.",
+                "example_wrong": "This book is belonging to me. / This book is belonged to me.",
+                "example_wrong_tr": "Bu kitap bana ait. (Her iki İngilizce cümle de kesinlikle YANLIŞTIR!)",
+                "example_right": "This book belongs to me.",
+                "example_right_tr": "Bu kitap bana ait. (Doğru: Active + Simple Tense)"
+            }
+        }
+    },
+    "sentence_progression": {
+        "description": "Kelimenin seviyelere göre kullanım karmaşıklığı",
+        "levels": [
+            {
+                "cefr": "A1",
+                "en": "This red bag belongs to my sister.",
+                "tr": "Bu kırmızı çanta kız kardeşime ait.",
+                "grammar_focus": "Simple Present + belong to (Ownership)"
+            },
+            {
+                "cefr": "A2",
+                "en": "Where do these clean towels belong? Do they belong in the bathroom?",
+                "tr": "Bu temiz havlular nereye ait? Banyoya mı konmalı?",
+                "grammar_focus": "Question Form + belong in (Right Place)"
+            },
+            {
+                "cefr": "B1",
+                "en": "Before moving abroad, I belonged to a local photography club for three years.",
+                "tr": "Yurt dışına taşınmadan önce üç yıl boyunca yerel bir fotoğrafçılık kulübünün üyesiydim.",
+                "grammar_focus": "Simple Past + belong to (Membership)"
+            },
+            {
+                "cefr": "B2",
+                "en": "After five years in Ağrı, I eventually feel as though I belong here.",
+                "tr": "Ağrı'da geçirdiğim beş yılın ardından, sonunda buraya aitmişim gibi hissediyorum.",
+                "grammar_focus": "as though + belong here (No 'to' before 'here')"
+            },
+            {
+                "cefr": "C1",
+                "en": "Manuscripts belonging to the Ottoman archival collection must be preserved under strict climate control.",
+                "tr": "Osmanlı arşiv koleksiyonuna ait el yazmaları sıkı iklim kontrolü altında korunmalıdır.",
+                "grammar_focus": "Reduced Relative Clause (Participle: belonging to)"
+            }
+        ]
+    },
+    "collocations": {
+        "modifiers_adverbs": [
+            {
+                "turkish": "haklı olarak, meşru biçimde",
+                "word": "rightfully",
+                "strength": "strong",
+                "example": "The trophy rightfully belongs to the team that played with the most discipline.",
+                "example_tr": "Kupa haklı olarak en disiplinli oynayan takıma aittir."
+            },
+            {
+                "turkish": "gerçekten, hakikaten",
+                "word": "truly",
+                "strength": "strong",
+                "example": "For the first time in my life, I felt like I truly belonged.",
+                "example_tr": "Hayatımda ilk kez gerçekten bir yere ait olduğumu hissettim."
+            },
+            {
+                "turkish": "münhasıran, yalnızca",
+                "word": "exclusively",
+                "strength": "strong",
+                "example": "The broadcasting rights belong exclusively to the national network.",
+                "example_tr": "Yayın hakları yalnızca ulusal yayın kuruluşuna aittir."
+            },
+            {
+                "turkish": "başlangıçta, aslında",
+                "word": "originally",
+                "strength": "medium",
+                "example": "This wooden violin originally belonged to a street musician in Vienna.",
+                "example_tr": "Bu ahşap keman aslında Viyana'daki bir sokak müzisyenine aitti."
+            },
+            {
+                "turkish": "yasal olarak, hukuken",
+                "word": "legally",
+                "strength": "neutral",
+                "example": "Until the final payment is made, the vehicle legally belongs to the bank.",
+                "example_tr": "Son ödeme yapılana kadar araç hukuken bankaya aittir."
+            }
+        ],
+        "verbs_preceding": [
+            {
+                "turkish": "gibi hissetmek",
+                "word": "feel like (you)",
+                "example": "Every student should feel like they belong in their classroom.",
+                "example_tr": "Her öğrenci kendi sınıfına ait olduğunu hissetmelidir."
+            },
+            {
+                "turkish": "gibi görünmek",
+                "word": "seem to",
+                "example": "That modern glass sculpture doesn't seem to belong in such a traditional room.",
+                "example_tr": "O modern cam heykel böylesine geleneksel bir odaya pek yakışmıyor (ait değilmiş) gibi görünüyor."
+            },
+            {
+                "turkish": "artık ... olmamak",
+                "word": "cease to",
+                "example": "Once published in the public domain, the work ceases to belong to a single owner.",
+                "example_tr": "Kamu malı olarak yayımlandığında eser artık tek bir sahibe ait olmaktan çıkar."
+            },
+            {
+                "turkish": "hak etmek",
+                "word": "deserve to",
+                "example": "With her remarkable talent, she deserves to belong to the national orchestra.",
+                "example_tr": "Olağanüstü yeteneğiyle ulusal orkestranın bir parçası olmayı hak ediyor."
+            }
+        ]
+    },
+    "lexical_nuance": {
+        "synonym_scale": {
+            "concept": "Ownership, Membership & Pertinence",
+            "turkishConcept": "Aidiyet, Üyelik ve İlgililik Düzeyi",
+            "description": "Bir yere uyum sağlamaktan resmi mülkiyet ve akademik ilgililiğe kadar uzanan eş anlamlılar skalası",
+            "scale": [
+                {
+                    "value": 3,
+                    "word": "fit in",
+                    "turkish": "uyum sağlamak, kaynaşmak",
+                    "note": "Sosyal çevreye ayak uydurma (phrasal verb)",
+                    "usage": "Günlük konuşma: 'He tried hard to fit in at his new school.'",
+                    "description_tr": "Bir ortamın kurallarına veya insanlarına uyum sağlamak, sırıtmamak anlamında günlük kullanımdır.",
+                    "example_en": "It took a few months for the new transfer student to fit in with her classmates.",
+                    "example_tr": "Yeni nakil gelen öğrencinin sınıf arkadaşlarıyla kaynaşması birkaç ay sürdü.",
+                    "strength": "Düşük"
+                },
+                {
+                    "value": 5,
+                    "word": "be part of",
+                    "turkish": "parçası olmak, içinde yer almak",
+                    "note": "Geniş kapsamlı bütün-parça veya katılım ilişkisi",
+                    "usage": "Genel/sosyal: 'I'm proud to be part of this project.'",
+                    "description_tr": "Bir grubun, sürecin veya daha büyük bir yapının bileşeni olmayı ifade eder.",
+                    "example_en": "Volunteers love to be part of a community effort that helps local shelters.",
+                    "example_tr": "Gönüllüler yerel barınaklara yardım eden bir topluluk çabasının parçası olmayı seviyor.",
+                    "strength": "Orta"
+                },
+                {
+                    "value": 7,
+                    "word": "belong (to)",
+                    "turkish": "ait olmak, üyesi olmak",
+                    "note": "Hem mülkiyet hem üyelik hem duygusal aidiyet",
+                    "usage": "Temel ve çok yönlü: 'This key belongs to the front door.'",
+                    "description_tr": "Doğrudan mülkiyet, resmi üyelik veya derin duygusal aidiyet bağını en doğal biçimde anlatan ana fiildir.",
+                    "example_en": "The ancient gold coins belong to the state museum.",
+                    "example_tr": "Antik altın sikkeler devlet müzesine aittir.",
+                    "strength": "Yüksek"
+                },
+                {
+                    "value": 8,
+                    "word": "be owned by",
+                    "turkish": "mülkiyetinde olmak, sahibi ... olmak",
+                    "note": "Resmi/ticari mülkiyet (Edilgen yapı alır!)",
+                    "usage": "Ticaret/hukuk: 'The chain is owned by a family holding.'",
+                    "description_tr": "<b>belong</b> fiilinin aksine edilgen (passive) kurulabilir ve özellikle yasal/ticari sahipliği vurgular.",
+                    "example_en": "The small bookstore on the corner is owned by two retired literature teachers.",
+                    "example_tr": "Köşedeki küçük kitapçı iki emekli edebiyat öğretmeninin mülkiyetindedir.",
+                    "strength": "Yüksek"
+                },
+                {
+                    "value": 10,
+                    "word": "pertain to",
+                    "turkish": "ilişkin olmak, alakalı olmak, ait olmak",
+                    "note": "İleri akademik ve hukuki dil (YDS/YÖKDİL)",
+                    "usage": "Resmi/akademik: 'The new rules pertain to all employees.'",
+                    "description_tr": "Resmi, hukuki ve akademik metinlerde bir konuya doğrudan ilişkin veya o alanın kapsamına ait olmayı ifade eder.",
+                    "example_en": "The clauses in section four pertain specifically to intellectual property rights.",
+                    "example_tr": "Dördüncü bölümdeki maddeler özellikle fikri mülkiyet haklarına ilişkindir.",
+                    "strength": "En Üst"
+                }
+            ]
+        },
+        "antonyms": [
+            {
+                "value": 3,
+                "word": "withdraw (from)",
+                "turkish": "çekilmek, üyelikten ayrılmak",
+                "note": "Bir gruba veya kuruma ait olmayı sonlandırmak",
+                "description_tr": "Daha önce üyesi olunan bir organizasyondan, dernekten veya süreçten resmen ayrılmayı ifade eder.",
+                "example_en": "Several members decided to withdraw from the association after the policy change.",
+                "example_tr": "Politika değişikliğinin ardından birkaç üye dernekten ayrılmaya karar verdi."
+            },
+            {
+                "value": 2,
+                "word": "clash (with)",
+                "turkish": "uyuşmamak, sırıtmak, çatışmak",
+                "note": "Bir yere yakışmama / uyumsuzluk",
+                "description_tr": "Bir nesnenin, rengin veya davranışın bulunduğu ortamla hiç uyuşmadığını ve oraya ait durmadığını belirtir.",
+                "example_en": "The bright neon sign clashes badly with the historic stone facade of the building.",
+                "example_tr": "Parlak neon tabela, binanın tarihi taş cephesiyle fena halde uyumsuzluk yaratıyor."
+            },
+            {
+                "value": 1,
+                "word": "be alienated (from)",
+                "turkish": "yabancılaşmak, aidiyetini yitirmek",
+                "note": "Duygusal ve sosyal kopuş",
+                "description_tr": "Bir topluluktan veya yerden duygusal olarak kopmuş, dışlanmış ve oraya hiç ait değilmiş gibi hissetme durumudur.",
+                "example_en": "Rapid urban gentrification can cause longtime residents to feel alienated from their own neighborhood.",
+                "example_tr": "Hızlı kentsel soylulaştırma, uzun süredir orada yaşayanların kendi mahallelerine yabancılaşmasına yol açabilir."
+            }
+        ]
+    },
+    "pragmatics": {
+        "idioms_and_phrases": [
+            {
+                "phrase": "a sense of belonging",
+                "meaning_tr": "aidiyet duygusu, bir yere/gruba ait olma hissi",
+                "register": "neutral",
+                "example": "Shared family traditions give children a strong sense of belonging.",
+                "example_tr": "Paylaşılan aile gelenekleri çocuklara güçlü bir aidiyet duygusu verir."
+            },
+            {
+                "phrase": "belong together",
+                "meaning_tr": "birbirine ait olmak, birbirine çok yakışmak",
+                "register": "neutral",
+                "example": "Everyone could tell from their very first conversation that they belonged together.",
+                "example_tr": "İlk sohbetlerinden itibaren herkes onların birbirine ait olduğunu anlayabiliyordu."
+            },
+            {
+                "phrase": "belong in a museum",
+                "meaning_tr": "müzelik olmak (hem aşırı eski hem de çok değerli anlamında)",
+                "register": "idiomatic",
+                "example": "Your laptop is so slow that it practically belongs in a museum!",
+                "example_tr": "Dizüstü bilgisayarın o kadar yavaş ki neredeyse müzelik olmuş!"
+            },
+            {
+                "phrase": "belong to the past",
+                "meaning_tr": "geçmişte kalmak, tarihe karışmak, hükmünü yitirmek",
+                "register": "formal",
+                "example": "Such rigid workplace hierarchies now belong to the past.",
+                "example_tr": "Bu denli katı iş yeri hiyerarşileri artık geçmişte kaldı."
+            }
+        ],
+        "sociolinguistics": {
+            "topic": "Identity, Migration, and the Language of Home",
+            "note_en": "In English-speaking societies, saying 'I belong here' is a powerful assertion of identity and legitimacy, often used by immigrants, newcomers, or marginalized groups claiming their rightful space in a community.",
+            "note_tr": "İngilizce konuşulan kültürlerde 'I belong here' (Ben buraya aidim) cümlesi yalnızca coğrafi bir yerleşimi değil; kimlik, kabul görme ve bir topluluğun meşru bir parçası olma hakkını güçlü biçimde ifade eder."
+        }
+    },
+    "cultural_context": {
+        "register": {
+            "level": "neutral",
+            "description": "<b>belong</b> her bağlamda doğal karşılanan nötr ve temel bir fiildir. Günlük konuşmada sahiplik ve yer bildirirken, psikoloji, sosyoloji ve akademide <b>sense of belonging</b> ve <b>belongingness</b> türevleriyle derin kavramsal ağırlık kazanır."
+        },
+        "inclusive_language": {
+            "title": "Kapsayıcı İş Kültüründe DEIB: 'Belonging'",
+            "content": "Küresel kurumlar son yıllarda çeşitlilik, eşitlik ve kapsayıcılık anlamına gelen DEI çerçevesini <b>DEIB (Diversity, Equity, Inclusion, and Belonging)</b> olarak genişletmiştir. Kapsayıcılık 'masaya davet edilmek' iken, <b>belonging</b> (aidiyet) 'o masada kendi özgün kimliğinizle güvende ve değerli hissetmek' olarak tanımlanır."
+        },
+        "grammar_nuance": {
+            "title": "Çifte Gramer Tuzağı: Ne Continuous Ne de Passive!",
+            "content": "Türkçe düşünen öğrencilerin en sık yaptığı iki hata, 'Bu ev bana ait' derken edilgen yapıya (<s>is belonged</s>) veya şimdiki zamana (<s>is belonging</s>) kaymaktır. Oysa <b>belong</b> hem geçişsiz (intransitive) hem de durum (stative) fiilidir. Tek istisna <b>-ing</b> takısının zaman çekimi değil sıfat kısaltması olarak kullanıldığı yapılardır: <b>items belonging to passengers</b> (yolculara ait eşyalar)."
+        },
+        "business_english": {
+            "title": "Kurum Kültürü ve Fikri Mülkiyet (IP)",
+            "content": "İş dünyasında kelime iki kritik alanda öne çıkar: İnsan kaynaklarında çalışan bağlılığını ölçen <b>sense of belonging</b> (kurumsal aidiyet) ve sözleşmelerde patent, yazılım kodu veya tasarım haklarını belirleyen <b>belong exclusively to the company</b> (münhasıran şirkete aittir) ifadeleri.",
+            "keywords": [
+                "sense of belonging",
+                "belong exclusively to",
+                "personal belongings",
+                "intellectual property"
+            ]
+        },
+        "trivia": {
+            "title": "Psikolojide 'Need to Belong' Hipotezi",
+            "content": "Abraham Maslow'un ünlü İhtiyaçlar Hiyerarşisi'nin üçüncü basamağı <b>Love and Belongingness</b> (Sevgi ve Aidiyet) olarak adlandırılır. Sosyal psikologlar Baumeister ve Leary'nin 1995 tarihli klasik çalışması da <b>need to belong</b> (ait olma ihtiyacı) dürtüsünün yemek ve barınma kadar temel bir insan motivasyonu olduğunu kanıtlamıştır."
+        }
+    },
+    "exam_strategies": {
+        "frequency": {
+            "yds": 82,
+            "yokdil": 78,
+            "ydt": 90,
+            "description": "YDT'de stative/passive gramer sorularının ve kelime ayrımlarının (belonging vs belongings) gözdesidir; YDS ve YÖKDİL'de ise kısaltma (belonging to) ve bilimsel sınıflandırma cümlelerinde çok sık görülür."
+        },
+        "vocabulary": [
+            {
+                "title": "Kritik İsim Tuzağı: belonging vs. belongings",
+                "content": "Sınavlarda en çok karıştırılan ikilidir! <b>belonging</b> (tekil, sayılamaz) 'aidiyet duygusu' demektir. <b>belongings</b> (her zaman çoğul -s ile) ise 'kişisel eşyalar, şahsi mal mülk' anlamına gelir.",
+                "example": "Passengers must not leave their personal <b>belongings</b> unattended.",
+                "example_tr": "Yolcular kişisel eşyalarını gözetimsiz bırakmamalıdır."
+            },
+            {
+                "title": "Edat Seçimi: belong TO vs. belong IN / ON / HERE",
+                "content": "Boşluktan sonra bir kişi, kulüp veya bilimsel tür geliyorsa <b>belong to</b>; eşyanın konacağı mekan geliyorsa <b>belong in/on/at</b>; <b>here/there</b> geliyorsa EDATSIZ kullanım seçilmelidir.",
+                "example": "This coat <b>belongs to</b> Ali, and it <b>belongs in</b> the hallway closet.",
+                "example_tr": "Bu palto Ali'ye ait ve antredeki dolapta durmalı."
+            },
+            {
+                "title": "Özne-Yüklem Uyumu: belongings + Çoğul Fiil",
+                "content": "<b>belongings</b> tıpkı <i>clothes, goods, savings</i> gibi her zaman çoğul kabul edilir ve ardından mutlaka çoğul fiil (<b>are / were / have</b>) alır.",
+                "example": "All of her <b>belongings were</b> safely delivered to her new apartment.",
+                "example_tr": "Tüm kişisel eşyaları yeni dairesine güvenle teslim edildi."
+            },
+            {
+                "title": "Akademik Eş Anlamlı: belong to ≈ pertain to",
+                "content": "YDS ve YÖKDİL kelime sorularında <b>belong to</b> ifadesinin daha resmi karşılığı olarak <b>pertain to</b> (ilişkin/ait olmak) doğru cevap olarak sıkça çıkar.",
+                "example": "These regulations <b>pertain to</b> all vehicles registered after 2020.",
+                "example_tr": "Bu yönetmelikler 2020 sonrası tescil edilen tüm araçları ilgilendirir (onlara ilişkindir)."
+            }
+        ],
+        "grammar": [
+            {
+                "title": "YDS/YDT Altın Kuralı: Asla Passive, Asla Continuous!",
+                "content": "Şıklarda <b>is belonged, was belonged, has been belonged</b> veya <b>is belonging, was belonging</b> gördüğünüz anda o şıkkı doğrudan eleyin! <b>belong</b> ne edilgen ne de şimdiki zaman (-ing) çekimi alabilir.",
+                "example": "The medieval castle on the hill <b>belongs</b> to a noble family. (NOT <s>is belonged</s> / <s>is belonging</s>)",
+                "example_tr": "Tepedeki orta çağ kalesi soylu bir aileye aittir."
+            },
+            {
+                "title": "Kısaltma (Reduction) İstisnası: belonging to",
+                "content": "Öğrenciler 'belong -ing almaz' kuralını ezberleyip kısaltma sorularında yanılabiliyor. Boşluk bir ismin hemen arkasındaysa ve 'which belongs to / which belonged to' kısaltmasıysa <b>belonging to</b> DOĞRUDUR!",
+                "example": "Artifacts <b>belonging to</b> the Hittite period were unearthed near Çorum.",
+                "example_tr": "Hitit dönemine ait eserler Çorum yakınlarında gün yüzüne çıkarıldı."
+            },
+            {
+                "title": "Soru Yapısı: Who ... belong to?",
+                "content": "Sahiplik sorarken 'Whose is this?' yerine <b>Who does this belong to?</b> (resmi: <b>To whom does this belong?</b>) kalıbı kullanılır; sondaki <b>to</b> edatı unutulmamalıdır.",
+                "example": "Do you have any idea <b>who</b> these keys <b>belong to</b>?",
+                "example_tr": "Bu anahtarların kime ait olduğuna dair bir fikrin var mı?"
+            }
+        ],
+        "reading": [
+            {
+                "title": "YÖKDİL Fen/Sağlık: Bilimsel Sınıflandırma",
+                "content": "Biyoloji, tıp ve kimya pasajlarında <b>belong to the same family/genus/group</b> kalıbı canlıların veya bileşiklerin taksonomik grubunu verir; bu cümlelerden sıkça detay sorusu üretilir.",
+                "example": "Both viruses <b>belong to</b> the same genetic lineage, yet they cause different symptoms.",
+                "example_tr": "Her iki virüs de aynı genetik soya aittir ancak farklı semptomlara yol açarlar."
+            },
+            {
+                "title": "Paraphrase (Yeniden İfade) Avı",
+                "content": "Paragrafta <b>X belongs to Y</b> yazıyorsa doğru cevap şıkkında <b>X is owned by Y</b>, <b>Y possesses X</b> veya <b>X is a member of Y</b> ifadelerini arayın.",
+                "example": "The island <b>belongs to</b> Greece. → The island <b>is under Greek ownership</b>.",
+                "example_tr": "Ada Yunanistan'a aittir. → Ada Yunan mülkiyeti altındadır."
+            },
+            {
+                "title": "Mecazi Zaman İfadesi: belong to the past",
+                "content": "Okuma parçalarında bir teknolojinin veya geleneğin artık geçerliliğini yitirdiği anlatılırken <b>belong to the past</b> (geçmişte kalmak) ifadesi sıkça kullanılır.",
+                "example": "With instant digital messaging, handwritten telegrams firmly <b>belong to the past</b>.",
+                "example_tr": "Anlık dijital mesajlaşmayla birlikte el yazısı telgraflar kesin olarak geçmişte kaldı."
+            }
+        ]
+    },
+    "morphology_tree": {
+        "root": "gelang / longen (Old & Middle English)",
+        "family_members": [
+            {
+                "pos": "verb",
+                "word": "belong",
+                "level": "A2",
+                "suffix": "",
+                "note": "ait olmak, üyesi olmak, bir yere yakışmak (Stative & Intransitive)",
+                "example": "That antique clock has <b>belonged</b> to our family for over a century.",
+                "example_tr": "O antika saat bir asırdan fazla süredir ailemize ait."
+            },
+            {
+                "pos": "noun",
+                "word": "belongings",
+                "level": "B1",
+                "suffix": "-ings",
+                "note": "kişisel eşyalar, şahsi mal mülk (Daima çoğul kullanılır!)",
+                "example": "Make sure you have all your <b>belongings</b> before leaving the train.",
+                "example_tr": "Trenden inmeden önce tüm kişisel eşyalarınızın yanınızda olduğundan emin olun."
+            },
+            {
+                "pos": "noun",
+                "word": "belonging",
+                "level": "B2",
+                "suffix": "-ing",
+                "note": "aidiyet, bir yere veya gruba ait olma duygusu (Sayılamaz isim)",
+                "example": "Joining the university choir gave him a genuine sense of <b>belonging</b>.",
+                "example_tr": "Üniversite korosuna katılmak ona gerçek bir aidiyet duygusu kazandırdı."
+            },
+            {
+                "pos": "noun",
+                "word": "belongingness",
+                "level": "C1",
+                "suffix": "-ingness",
+                "note": "aidiyet hissi, bir topluluğa bağlı olma niteliği (Psikoloji & Sosyoloji)",
+                "example": "Psychologists emphasize that <b>belongingness</b> is vital for adolescent mental health.",
+                "example_tr": "Psikologlar aidiyet hissinin ergen ruh sağlığı için hayati olduğunu vurgular."
+            }
+        ]
+    },
+    "pedagogy_engine": {
+        "common_errors": [
+            {
+                "error_id": "err_1",
+                "incorrect": "This car is belonged to my uncle.",
+                "correction": "This car belongs to my uncle.",
+                "explanation": "<b>belong</b> geçişsiz (intransitive) bir fiildir; bu nedenle ASLA edilgen (Passive: is/was belonged) yapıda kullanılamaz."
+            },
+            {
+                "error_id": "err_2",
+                "incorrect": "These keys are belonging to Zeynep.",
+                "correction": "These keys belong to Zeynep.",
+                "explanation": "<b>belong</b> bir durum fiilidir (stative verb); bu nedenle şimdiki zaman (-ing / Continuous) çekimi almaz."
+            },
+            {
+                "error_id": "err_3",
+                "incorrect": "I finally feel that I belong to here.",
+                "correction": "I finally feel that I belong here.",
+                "explanation": "<b>here</b> ve <b>there</b> zarflarından önce <b>to</b> edatı kullanılmaz. Doğrusu <b>belong here / belong there</b> şeklindedir."
+            },
+            {
+                "error_id": "err_4",
+                "incorrect": "My personal belonging is inside the locker.",
+                "correction": "My personal belongings are inside the locker.",
+                "explanation": "'Kişisel eşyalar' anlamında kelime daima çoğul <b>belongings</b> biçimindedir ve çoğul fiil (<b>are/were</b>) alır. Tekil <b>belonging</b> ise 'aidiyet' demektir."
+            }
+        ],
+        "exam_prep": {
+            "ielts_tag": "Lexical Resource & Grammatical Accuracy",
+            "tip": "IELTS Writing Task 2 ve Speaking Part 3'te toplum, göç veya eğitim konularında <b>foster a strong sense of belonging</b> (güçlü bir aidiyet duygusu geliştirmek) kalıbını kullanmak kelime puanınızı yükseltir; ancak <b>belong</b> fiilini asla pasif veya continuous çekimlememeye dikkat edin.",
+            "keywords": [
+                "sense of belonging",
+                "personal belongings",
+                "stative verb",
+                "intransitive verb"
+            ]
+        },
+        "gamification": {
+            "challenge_type": "gap_fill",
+            "question": "The silver pocket watch we discovered in the attic ___ to my great-grandfather, who bought it in 1924.",
+            "answer": "belonged",
+            "distractors": [
+                "was belonged",
+                "was belonging",
+                "has been belonged"
+            ]
+        }
+    },
+    "word_journey": {
+        "timeline": [
+            {
+                "era": "Old English (c. 900)",
+                "word": "gelang",
+                "meaning": "at hand, along with, dependent on, suitable to"
+            },
+            {
+                "era": "Middle English (c. 1340)",
+                "word": "bilongen / belongen",
+                "meaning": "to go along with, be appropriate to, pertain to"
+            },
+            {
+                "era": "Early Modern English (c. 1550)",
+                "word": "belong",
+                "meaning": "to be the property of; to be a member of"
+            },
+            {
+                "era": "Modern English",
+                "word": "belong",
+                "meaning": "ait olmak, üyesi olmak, bir yere yakışmak / uyum sağlamak"
+            }
+        ],
+        "turkish_cognate_hint": {
+            "word": "Be + Along = Birlikte Uzanmak ve Ait Olmak",
+            "connection_type": "Mnemonic",
+            "story": "İngilizce <b>belong</b> kelimesi, köken olarak <b>along</b> (boyunca, birlikte) ve <b>long</b> (uzun, uzanmak) kelimeleriyle aynı Germen kökünden gelir. Başındaki <b>be-</b> eki pekiştirme katar. Yani <b>belong</b> kelimesinin özündeki hikâye şudur: Bir şeyin 'yanında uzanmak, onunla birlikte yürümek ve ona tam uymak'. Eşya sahibinin yanında yürür (ona aittir), insan da kendini bulduğu şehrin yanında yürür (oraya aittir).",
+            "example": "A-long (birlikte/boyunca) → Be-long (birinin/bir yerin yanında olup ona ait olmak). İki kelime hem kök kardeşi hem de harika bir hafıza çengelidir!"
+        }
+    },
+    "stories": {
+        "A1": {
+            "tr": "Bugün okulda yeni bir çanta buldum. Bu çanta kime <strong>ait</strong>? Öğretmenime sordum. Çantanın içinde birkaç <strong>kişisel eşya</strong> vardı: bir defter ve mavi bir kalem. Sonra arkadaşım Emre geldi. 'Bu çanta bana <strong>ait</strong>!' dedi. Emre tüm <strong>eşyalarını</strong> aldı ve çok mutlu oldu. Defterler yere değil, çantaya <strong>ait</strong>.",
+            "en": "Today I found a new bag at school. Who does this bag <strong>belong</strong> to? I asked my teacher. There were a few <strong>belongings</strong> inside the bag: a notebook and a blue pen. Then my friend Emre came. 'This bag <strong>belongs</strong> to me!' he said. Emre took all his <strong>belongings</strong> and was very happy. Notebooks <strong>belong</strong> in a bag, not on the floor."
+        },
+        "A2": {
+            "tr": "Selin geçen ay yeni bir şehre taşındı. Küçük bir otobüse bindi ve tüm <strong>eşyalarını</strong> iki büyük valize koydu. İlk hafta kendini biraz yalnız hissetti. Bu yeni mahalleye <strong>ait olup olmadığını</strong> bilmiyordu. Sonra yerel bir kitap kulübüne katıldı. Artık harika bir gruba <strong>üye</strong>. Bugün dairesini düzenledi ve eski fotoğraflarını duvara astı; o fotoğraflar kesinlikle oraya <strong>yakışıyor</strong>. Selin artık buraya <strong>ait olduğunu</strong> hissediyor.",
+            "en": "Selin moved to a new city last month. She took a small bus and packed all her <strong>belongings</strong> into two big suitcases. In the first week, she felt a little lonely. She did not know if she <strong>belonged</strong> in this new neighborhood. Then she joined a local book club. Now she <strong>belongs</strong> to a wonderful group. Today she organized her apartment and put her old photos on the wall; those photos definitely <strong>belong</strong> there. Now Selin feels that she <strong>belongs</strong> here."
+        },
+        "B1": {
+            "tr": "Kerem üniversite için Ağrı'ya atandığında, kışların ne kadar uzun olacağını düşünüp endişelenmişti. İlk gece lojmanda <strong>kişisel eşyalarını</strong> yerleştirirken pencereden karlı dağlara baktı. Başta sadece geçici bir misafir gibi hissediyor, gerçek bir <strong>aidiyet</strong> duygusu kuramıyordu. Ancak zamanla mahalledeki esnafla dost oldu ve okulun satranç kulübüne <strong>üye oldu</strong>. Öğrencilerinin ona hediye ettiği el yapımı fincan hâlâ masasının en güzel köşesinde duruyor; tam da olması gereken yere <strong>ait</strong>. Ağrı'da geçirdiği beş yılın ardından Kerem, sonunda gerçekten buraya <strong>aitmiş</strong> gibi hissediyor.",
+            "en": "When Kerem was appointed to Ağrı for university work, he worried about how long the winters would be. On his first night, while unpacking his <strong>belongings</strong> in the residence, he looked out at the snowy mountains. At first, he felt like a temporary guest and could not build a real sense of <strong>belonging</strong>. Over time, however, he made friends with local shopkeepers and came to <strong>belong</strong> to the school chess club. The handmade mug his students gave him still sits in the best corner of his desk, right where it <strong>belongs</strong>. After five years in Ağrı, Kerem eventually feels as though he truly <strong>belongs</strong> here."
+        },
+        "B2": {
+            "tr": "Tarihi bir konağın restorasyonu sırasında mimar Leyla, tavan arasında kilitli bir sandık buldu. Sandık, bir zamanlar bu kasabada yaşamış ünlü bir denizciye <strong>aitti</strong>. İçinde denizciye <strong>ait</strong> eski haritalar, mektuplar ve çeşitli <strong>kişisel eşyalar</strong> vardı. Bazı koleksiyoncular bu parçaları satın almak istedi, ancak Leyla itiraz etti: 'Bu belgeler özel bir koleksiyona değil, halk müzesine <strong>ait</strong>.' Sergi açıldığında kasaba halkı geçmişleriyle güçlü bir <strong>aidiyet</strong> bağı kurdu. Leyla, tarihin tek bir kişiye değil, onu yaşatan tüm topluma <strong>ait olduğuna</strong> inanıyordu.",
+            "en": "During the restoration of a historic mansion, architect Leyla discovered a locked chest in the attic. The chest <strong>belonged</strong> to a famous sailor who had once lived in the town. Inside were personal <strong>belongings</strong>, faded letters, and nautical charts <strong>belonging</strong> to the sailor. Several private collectors wanted to buy the items, but Leyla objected: 'These documents <strong>belong</strong> in a public museum, not in a private vault.' When the exhibition opened, the townspeople felt a deep sense of <strong>belonging</strong> to their shared past. Leyla believed that history does not <strong>belong</strong> to a single owner, but to the entire community that keeps it alive."
+        },
+        "C1": {
+            "tr": "Göç sosyolojisi üzerine çalışan Dr. Defne, yeni bir ülkeye yerleşen gençlerin <strong>aidiyet</strong> inşasını inceliyordu. Görüşme yaptığı birçok kişi, yanlarında yalnızca bir sırt çantası dolusu <strong>kişisel eşya</strong> getirmiş ama geride bıraktıkları kültürle yeni çevreleri arasında sıkışıp kalmıştı. Defne'nin araştırması, insanın bir yere <strong>ait hissetmesinin</strong> pasaportla değil, günlük etkileşimlerle şekillendiğini ortaya koydu. Topluluk projelerine katılan ve yerel sanat derneklerine <strong>üye olan</strong> gençlerde <strong>aidiyet hissi</strong> belirgin biçimde güçleniyordu. Defne makalesinde şu çarpıcı sonuca yer verdi: 'İnsan, yalnızca mülkiyetin değil, anlamlı ilişkilerin kurulduğu yere <strong>aittir</strong>.'",
+            "en": "Dr. Defne, a researcher in migration sociology, was studying how young newcomers construct a sense of <strong>belonging</strong> in a foreign country. Many of her interviewees had arrived with only a backpack full of <strong>belongings</strong>, caught between the culture they left behind and their unfamiliar surroundings. Defne's findings demonstrated that feeling you <strong>belong</strong> is shaped not by a passport, but by everyday social recognition. Among youth who joined neighborhood initiatives and came to <strong>belong</strong> to local art collectives, psychological <strong>belongingness</strong> grew significantly stronger. In her paper, Defne offered a striking conclusion: 'People <strong>belong</strong> not merely where their property lies, but where meaningful relationships take root.'"
+        },
+        "C2": {
+            "tr": "Kültürel antropolog Profesör Sinan, küreselleşme çağında 'ev' ve <strong>aidiyet</strong> kavramlarının nasıl dönüşüme uğradığını ele alan bir konferans veriyordu. Dijital göçebelerin tüm <strong>kişisel eşyalarını</strong> tek bir kabin bavuluna sığdırarak kıtalar arasında dolaştığı bu dönemde, geleneksel mekân bağlılığı giderek geçmişe <strong>ait</strong> bir olgu gibi algılanıyordu. Ne var ki Sinan, insan zihninin köklü bir <strong>aidiyet hissi</strong> arayışından asla vazgeçmediğini savundu. 'Farklı coğrafyalara <strong>ait</strong> dilleri ve alışkanlıkları harmanlasak da,' dedi kürsüden, 'zihnimiz daima kendini eksiksiz ifade edebileceği bir topluluğa <strong>ait olmayı</strong> arzular.' Ona göre gerçek <strong>aidiyet</strong>, sınırlı bir toprağa hapsedilmek değil; insanın hem kendi köklerine hem de insanlığın ortak mirasına aynı anda <strong>ait olabilme</strong> olgunluğuydu.",
+            "en": "Cultural anthropologist Professor Sinan was delivering a keynote lecture on how the concepts of home and <strong>belonging</strong> are being reshaped in an era of hyper-mobility. In a world where digital nomads fit all their worldly <strong>belongings</strong> into a single carry-on suitcase as they cross continents, rooted attachment to a single place is often dismissed as something that <strong>belongs</strong> to the past. Yet Sinan argued that the human psyche never outgrows its primal need for <strong>belongingness</strong>. 'Even as we blend languages and customs <strong>belonging</strong> to diverse geographies,' he declared from the podium, 'the mind continually yearns to <strong>belong</strong> to a community where it is fully understood.' In his view, authentic <strong>belonging</strong> is not confinement to a narrow piece of land, but the maturity to <strong>belong</strong> simultaneously to one's own roots and to the shared heritage of humanity."
+        }
+    }
+}

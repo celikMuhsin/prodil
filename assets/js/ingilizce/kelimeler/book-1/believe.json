@@ -1,0 +1,653 @@
+{
+    "id": "believe",
+    "meta": {
+        "cefr_level": "A1",
+        "frequency_band": "High Frequency",
+        "part_of_speech": [
+            "verb"
+        ]
+    },
+    "phonetics": {
+        "ipa": "/bɪˈliːv/",
+        "syllabification": [
+            "be",
+            "lieve"
+        ]
+    },
+    "definitions": [
+        {
+            "sense_id": "def_1",
+            "core_meaning_en": "To accept that something is true, genuine, or accurate, or that someone is telling the truth.",
+            "core_meaning_tr": "İnanmak, bir şeyin doğru olduğunu veya birinin doğru söylediğini kabul etmek.",
+            "context_tags": [
+                "everyday",
+                "communication",
+                "trust"
+            ],
+            "grammar_pattern": "believe + sb / sth; believe + (that) + clause",
+            "example": {
+                "sentence": "I want to <b>believe</b> you in this project, so please be completely honest with me about the budget.",
+                "translation": "Bu projede sana <b>inanmak</b> istiyorum, o yüzden lütfen bütçe konusunda bana karşı tamamen dürüst ol."
+            }
+        },
+        {
+            "sense_id": "def_2",
+            "core_meaning_en": "To hold an opinion, suppose, or think that something is true, often without absolute proof.",
+            "core_meaning_tr": "Kanısında olmak, düşünmek, zannetmek, bir görüşü benimsemek.",
+            "context_tags": [
+                "opinion",
+                "academic",
+                "formal"
+            ],
+            "grammar_pattern": "believe + (that) + clause; believe + sb/sth + to be + adj/noun",
+            "example": {
+                "sentence": "Most climate scientists <b>believe</b> that immediate policy changes are essential to slow global warming.",
+                "translation": "İklim bilimcilerin çoğu, küresel ısınmayı yavaşlatmak için acil politika değişikliklerinin şart olduğu <b>kanısındadır</b>."
+            }
+        },
+        {
+            "sense_id": "def_3",
+            "core_meaning_en": "To have confidence in someone's abilities, character, or worth, or to regard an idea or principle as valuable and right (used with 'in').",
+            "core_meaning_tr": "Güvenmek, birinin başarabileceğine veya bir ilkenin değerine inanmak ('believe in' yapısıyla).",
+            "context_tags": [
+                "encouragement",
+                "values",
+                "relationships"
+            ],
+            "grammar_pattern": "believe in + sb / sth / V-ing",
+            "example": {
+                "sentence": "Even when everyone else doubted her plan, her mentor always <b>believed in</b> her potential.",
+                "translation": "Herkes onun planından şüphe duyduğunda bile, mentoru her zaman onun potansiyeline <b>güvendi</b>."
+            }
+        },
+        {
+            "sense_id": "def_4",
+            "core_meaning_en": "To feel certain that someone or something exists, especially in religious or philosophical contexts (used with 'in').",
+            "core_meaning_tr": "Varlığına inanmak, iman etmek ('believe in' yapısıyla).",
+            "context_tags": [
+                "religion",
+                "philosophy",
+                "existence"
+            ],
+            "grammar_pattern": "believe in + God / fate / ghosts / life on other planets",
+            "example": {
+                "sentence": "Do you <b>believe in</b> coincidence, or do you think everything happens for a reason?",
+                "translation": "Tesadüflere <b>inanır mısın</b>, yoksa her şeyin bir sebebi olduğunu mu düşünürsün?"
+            }
+        }
+    ],
+    "grammar_profile": {
+        "structures": [
+            {
+                "pattern": "believe + sb / sth (EDATSIZ!)",
+                "usage_level": "Core",
+                "notes_tr": "Birinin söylediğinin doğru olduğuna inanmak anlamına gelir. Türkçe'deki '-e inanmak' nedeniyle yapılan '*believe to someone' hatasından kesinlikle kaçınılmalıdır; nesneyi doğrudan alır.",
+                "example": "I want to <b>believe</b> you in this project.",
+                "example_tr": "Bu projede sana <b>inanmak</b> istiyorum."
+            },
+            {
+                "pattern": "believe in + sb / sth / V-ing",
+                "usage_level": "Core",
+                "notes_tr": "Bir şeyin varlığına inanmak, bir ilkeyi savunmak veya bir kişinin yeteneğine/başarısına güvenmek için 'in' edatı zorunludur. Edat sonrası fiil gelirse V-ing alır.",
+                "example": "She deeply <b>believes in</b> giving every student a second chance.",
+                "example_tr": "Her öğrenciye ikinci bir şans vermeye derinden <b>inanır</b>."
+            },
+            {
+                "pattern": "believe + (that) + clause (Negative Raising)",
+                "usage_level": "Core",
+                "notes_tr": "Olumsuz bir kanı bildirirken İngilizcede olumsuzluk genellikle yan cümleden ana fiile taşınır: 'I believe he won't come' yerine doğal olarak 'I don't believe he will come' tercih edilir.",
+                "example": "I don't <b>believe</b> that the meeting will finish before six.",
+                "example_tr": "Toplantının altıdan önce biteceğini <b>sanmıyorum</b>."
+            },
+            {
+                "pattern": "It is believed that + clause / Subject + be + believed + to V1 / to have V3",
+                "usage_level": "Advanced",
+                "notes_tr": "YDS ve YÖKDİL'in en sevdiği edilgen aktarım (passive reporting) yapısıdır. Olay şimdiki veya genel zamanlıysa 'to V1', geçmişte tamamlanmışsa 'to have V3' kullanılır.",
+                "example": "The ancient city is <b>believed</b> to have been abandoned after a severe drought.",
+                "example_tr": "Antik kentin şiddetli bir kuraklıktan sonra terk edildiğine <b>inanılmaktadır</b>."
+            },
+            {
+                "pattern": "believe + sb/sth + to be + adj / noun",
+                "usage_level": "Advanced",
+                "notes_tr": "Özellikle haber dilinde, hukukta ve akademik metinlerde sık görülen resmi yapıdır.",
+                "example": "Investigators <b>believe</b> the painting to be an authentic sixteenth-century work.",
+                "example_tr": "Araştırmacılar tablonun on altıncı yüzyıla ait özgün bir eser olduğu <b>kanısındalar</b>."
+            }
+        ],
+        "tense_logic": {
+            "why_use_it": "<b>Believe</b> tipik bir <b>durum fiilidir (stative verb)</b>; fiziksel bir eylemi değil, zihinsel bir kabulü, inancı veya kanıyı ifade eder. Bu nedenle eylem şu anda geçerli olsa bile <b>Continuous (-ing) zamanlarla kullanılmaz</b> (Present Continuous, Past Continuous, Present Perfect Continuous yasaktır). Şimdiki andaki inancınızı anlatırken mutlaka <b>Present Simple</b> ('I believe you') kullanırsınız. YDT, YDS ve YÖKDİL tense sorularında seçeneklerde 'am/is/are believing' görürseniz doğrudan eleyebilirsiniz.",
+            "critical_comparison": {
+                "context": "Stative Verb Kuralı (Present Simple vs. Present Continuous)",
+                "rule": "Türkçede 'Şu an sana inanıyorum' derken şimdiki zaman (-yor) kullandığımız için öğrenciler İngilizcede 'I am believing you' tuzağına düşer. Oysa 'believe' bir durum fiili olduğu için zaman zarfı 'right now' olsa bile Simple tense ile çekimlenir.",
+                "example_wrong": "I am believing every word you say right now.",
+                "example_wrong_tr": "Şu an söylediğin her kelimeye inanıyorum. (YANLIŞ: 'believe' durum fiilidir, -ing almaz!)",
+                "example_right": "I <b>believe</b> every word you say right now.",
+                "example_right_tr": "Şu an söylediğin her kelimeye <b>inanıyorum</b>."
+            }
+        }
+    },
+    "sentence_progression": {
+        "description": "Kelimenin seviyelere göre kullanım karmaşıklığı",
+        "levels": [
+            {
+                "cefr": "A1",
+                "en": "I <b>believe</b> my best friend because she never lies.",
+                "tr": "En iyi arkadaşıma <b>inanıyorum</b> çünkü o asla yalan söylemez.",
+                "grammar_focus": "Present Simple (stative verb) + direct object (edatsız)"
+            },
+            {
+                "cefr": "A2",
+                "en": "My brother didn't <b>believe</b> me when I told him the exciting news.",
+                "tr": "Kardeşim ona heyecan verici haberi verdiğimde bana <b>inanmadı</b>.",
+                "grammar_focus": "Past Simple negative (didn't believe) + time clause"
+            },
+            {
+                "cefr": "B1",
+                "en": "If you truly <b>believe in</b> yourself, you can overcome almost any obstacle.",
+                "tr": "Eğer kendine gerçekten <b>inanırsan</b>, neredeyse her engelin üstesinden gelebilirsin.",
+                "grammar_focus": "believe in + reflexive pronoun (First Conditional)"
+            },
+            {
+                "cefr": "B2",
+                "en": "It is widely <b>believed</b> that early exposure to multiple languages enhances cognitive flexibility.",
+                "tr": "Birden fazla dile erken yaşta maruz kalmanın bilişsel esnekliği artırdığına yaygın olarak <b>inanılmaktadır</b>.",
+                "grammar_focus": "Impersonal passive reporting (It is widely believed that...)"
+            },
+            {
+                "cefr": "C1",
+                "en": "The manuscripts are <b>believed</b> to have been smuggled out of the monastery centuries before its collapse.",
+                "tr": "El yazmalarının, manastırın yıkılmasından yüzyıllar önce gizlice dışarı çıkarıldığına <b>inanılmaktadır</b>.",
+                "grammar_focus": "Personal passive reporting + Perfect Passive Infinitive (to have been V3)"
+            }
+        ]
+    },
+    "collocations": {
+        "modifiers_adverbs": [
+            {
+                "turkish": "kesinlikle / sıkı sıkıya inanmak",
+                "word": "firmly",
+                "strength": "strong",
+                "example": "We <b>firmly believe</b> that education should be accessible to every child.",
+                "example_tr": "Eğitimin her çocuk için erişilebilir olması gerektiğine <b>kesinlikle inanıyoruz</b>."
+            },
+            {
+                "turkish": "yaygın olarak inanılmak",
+                "word": "widely",
+                "strength": "strong",
+                "example": "The summit is <b>widely believed</b> to mark a turning point in trade relations.",
+                "example_tr": "Zirvenin ticari ilişkilerde bir dönüm noktası olduğuna <b>yaygın olarak inanılıyor</b>."
+            },
+            {
+                "turkish": "güçlü bir şekilde inanmak",
+                "word": "strongly",
+                "strength": "strong",
+                "example": "She <b>strongly believes</b> in transparency at every level of management.",
+                "example_tr": "Yönetimin her kademesinde şeffaflığa <b>güçlü bir şekilde inanıyor</b>."
+            },
+            {
+                "turkish": "gerçekten / yürekten inanmak",
+                "word": "truly",
+                "strength": "medium",
+                "example": "Do you <b>truly believe</b> that technology can solve loneliness?",
+                "example_tr": "Teknolojinin yalnızlığı çözebileceğine <b>gerçekten inanıyor musun</b>?"
+            },
+            {
+                "turkish": "körükörüne inanmak",
+                "word": "blindly",
+                "strength": "strong",
+                "example": "Critical thinkers never <b>blindly believe</b> everything they read on social media.",
+                "example_tr": "Eleştirel düşünenler sosyal medyada okudukları her şeye asla <b>körükörüne inanmazlar</b>."
+            },
+            {
+                "turkish": "neredeyse hiç inanamamak",
+                "word": "hardly",
+                "strength": "medium",
+                "example": "I could <b>hardly believe</b> my eyes when the old stadium appeared completely rebuilt.",
+                "example_tr": "Eski stadyumun tamamen yenilenmiş halini görünce gözlerime <b>neredeyse hiç inanamadım</b>."
+            }
+        ],
+        "verbs_preceding": [
+            {
+                "turkish": "inanmak istemek",
+                "word": "want to",
+                "example": "I <b>want to believe</b> you in this project.",
+                "example_tr": "Bu projede sana <b>inanmak istiyorum</b>."
+            },
+            {
+                "turkish": "inanmayı reddetmek",
+                "word": "refuse to",
+                "example": "Despite the clear evidence, he <b>refused to believe</b> that the company was failing.",
+                "example_tr": "Açık kanıtlara rağmen şirketin batmakta olduğuna <b>inanmayı reddetti</b>."
+            },
+            {
+                "turkish": "inanma eğiliminde olmak",
+                "word": "tend to",
+                "example": "People <b>tend to believe</b> information that confirms their existing opinions.",
+                "example_tr": "İnsanlar mevcut görüşlerini doğrulayan bilgilere <b>inanma eğilimindedir</b>."
+            },
+            {
+                "turkish": "birini ... olduğuna inandırmak / yanlış yönlendirmek",
+                "word": "lead sb to",
+                "example": "His calm tone <b>led us to believe</b> that everything was under control.",
+                "example_tr": "Sakin ses tonu bizi her şeyin kontrol altında olduğuna <b>inandırdı</b>."
+            },
+            {
+                "turkish": "inanmayı seçmek",
+                "word": "choose to",
+                "example": "Even in dark times, I <b>choose to believe</b> in human kindness.",
+                "example_tr": "Karanlık zamanlarda bile insan iyiliğine <b>inanmayı seçiyorum</b>."
+            }
+        ]
+    },
+    "lexical_nuance": {
+        "synonym_scale": {
+            "concept": "Degrees of Mental Acceptance, Conviction, and Trust",
+            "turkishConcept": "Zihinsel Kabul, Kanaat ve Güven Dereceleri",
+            "description": "Bir bilginin doğruluğunu geçici olarak varsaymaktan (assume), onu doğru kabul etmeye (believe), bir kişiye güvenip sırtını dayamaya (trust, rely on, count on) ve sarsılmaz iman/inanç duymaya (have faith in) kadar uzanan anlam yoğunluğu ölçeği.",
+            "scale": [
+                {
+                    "value": 3,
+                    "word": "assume",
+                    "turkish": "varsaymak, farz etmek",
+                    "note": "Kanıt olmadan geçici kabul",
+                    "usage": "Formal / Neutral",
+                    "description_tr": "Kesin kanıtı olmadan bir şeyin öyle olduğunu düşünmek veya ön kabulle hareket etmek; çoğu zaman yanılma payı taşır.",
+                    "example_en": "I <b>assumed</b> the store was open because the lights were on.",
+                    "example_tr": "Işıklar açık olduğu için mağazanın açık olduğunu <b>varsaydım</b>.",
+                    "strength": "Düşük"
+                },
+                {
+                    "value": 5,
+                    "word": "believe",
+                    "turkish": "inanmak, kanısında olmak",
+                    "note": "Doğru kabul etme veya kanaat",
+                    "usage": "Core / Neutral",
+                    "description_tr": "Bir ifadenin doğruluğunu kabul etmek ya da kişisel bir kanaat taşımak; hem bilgi hem de değer/varlık bağlamında en geniş kapsama sahip fiildir.",
+                    "example_en": "I <b>believe</b> she gave us the most accurate report available.",
+                    "example_tr": "Bize mevcut en doğru raporu verdiğine <b>inanıyorum</b>.",
+                    "strength": "Orta"
+                },
+                {
+                    "value": 7,
+                    "word": "trust",
+                    "turkish": "güvenmek, itimat etmek",
+                    "note": "Kişisel dürüstlüğe ve karaktere güven",
+                    "usage": "Core / Emotional & Professional",
+                    "description_tr": "Sadece tek bir söze değil, bir kişinin dürüstlüğüne, niyetine ve güvenilirliğine derin itimat duymayı anlatır.",
+                    "example_en": "You can <b>trust</b> him with confidential client data.",
+                    "example_tr": "Gizli müşteri verileri konusunda ona <b>güvenebilirsin</b>.",
+                    "strength": "Yüksek"
+                },
+                {
+                    "value": 8,
+                    "word": "rely on",
+                    "turkish": "bel bağlamak, dayanmak, güvenmek",
+                    "note": "Pratik bağımlılık ve istikrar",
+                    "usage": "Neutral / Academic",
+                    "description_tr": "Bir kişi, sistem veya kaynağa işin yürümesi için pratik olarak bağımlı olmak ve destek beklemek anlamına gelir.",
+                    "example_en": "Small towns often <b>rely on</b> seasonal tourism for their local economy.",
+                    "example_tr": "Küçük kasabalar yerel ekonomileri için genellikle mevsimlik turizme <b>bel bağlar</b>.",
+                    "strength": "Yüksek"
+                },
+                {
+                    "value": 9,
+                    "word": "count on",
+                    "turkish": "hesaba katmak, sırtını dayamak, kesin güvenmek",
+                    "note": "Zor anda kesin destek beklentisi",
+                    "usage": "Neutral / Informal",
+                    "description_tr": "Birinin sözünü tutacağından ve kritik bir anda seni yarı yolda bırakmayacağından emin olmayı vurgular.",
+                    "example_en": "Whatever happens tomorrow, you can always <b>count on</b> my support.",
+                    "example_tr": "Yarın ne olursa olsun, desteğime her zaman <b>güvenebilirsin</b>.",
+                    "strength": "Yüksek"
+                },
+                {
+                    "value": 10,
+                    "word": "have faith in",
+                    "turkish": "sarsılmaz inanç duymak, tam güvenmek",
+                    "note": "Kanıt ötesi derin bağlılık",
+                    "usage": "Formal / Emphatic",
+                    "description_tr": "Şüpheye yer bırakmayan, çoğu zaman kanıtların ötesine geçen güçlü ve köklü bir güveni veya inancı ifade eder.",
+                    "example_en": "Despite the setbacks, the citizens still <b>have faith in</b> the justice system.",
+                    "example_tr": "Aksaklıklara rağmen vatandaşlar adalet sistemine hâlâ <b>tam inanç duyuyor</b>.",
+                    "strength": "En Üst"
+                }
+            ]
+        },
+        "antonyms": [
+            {
+                "value": 2,
+                "word": "doubt",
+                "turkish": "şüphe etmek, kuşkulanmak",
+                "note": "Emin olamama durumu",
+                "description_tr": "Bir bilginin doğruluğundan veya bir şeyin gerçekleşeceğinden tam emin olamamak; kesin redden ziyade kararsızlık ve kuşku taşır.",
+                "example_en": "I <b>doubt</b> whether the train will arrive on time in this storm.",
+                "example_tr": "Bu fırtınada trenin zamanında varacağından <b>şüphe ediyorum</b>."
+            },
+            {
+                "value": 1,
+                "word": "disbelieve",
+                "turkish": "inanmamak, doğru kabul etmemek",
+                "note": "Doğrudan zıt anlamlı",
+                "description_tr": "Birinin söylediğinin veya bir iddianın doğru olmadığını düşünmek, aktif olarak inanmayı reddetmek.",
+                "example_en": "There is no reason to <b>disbelieve</b> her account of the accident.",
+                "example_tr": "Kaza hakkındaki anlatımına <b>inanmamak</b> için hiçbir sebep yok."
+            },
+            {
+                "value": 1,
+                "word": "distrust",
+                "turkish": "güvenmemek, itimat etmemek",
+                "note": "Niyete ve güvenilirliğe karşı kuşku",
+                "description_tr": "Bir kişi, kurum veya sistemin dürüstlüğüne güven duymamak ve temkinli yaklaşmak.",
+                "example_en": "After two broken promises, voters began to <b>distrust</b> the committee.",
+                "example_tr": "Tutulmayan iki sözün ardından seçmenler komiteye <b>güvenmemeye</b> başladı."
+            },
+            {
+                "value": 3,
+                "word": "question",
+                "turkish": "sorgulamak",
+                "note": "Eleştirel şüphe yöneltmek",
+                "description_tr": "Kabul görmüş bir iddianın doğruluğunu veya geçerliliğini kanıt isteyerek sorgulamak.",
+                "example_en": "Several historians <b>question</b> the traditional date of the treaty.",
+                "example_tr": "Birkaç tarihçi antlaşmanın geleneksel tarihini <b>sorguluyor</b>."
+            }
+        ]
+    },
+    "pragmatics": {
+        "idioms_and_phrases": [
+            {
+                "phrase": "believe it or not",
+                "meaning_tr": "İnan ister inanma / inansan da inanmasan da",
+                "register": "informal",
+                "example": "<b>Believe it or not</b>, he learned to play the cello in just one year.",
+                "example_tr": "<b>İnan ister inanma</b>, çello çalmayı sadece bir yılda öğrendi."
+            },
+            {
+                "phrase": "seeing is believing",
+                "meaning_tr": "Görmeden inanmam / gözle görmek inanmaktır",
+                "register": "idiomatic",
+                "example": "Everyone says the new prototype runs silently, but for me, <b>seeing is believing</b>.",
+                "example_tr": "Herkes yeni prototipin sessiz çalıştığını söylüyor ama bana göre <b>görmeden inanmam</b>."
+            },
+            {
+                "phrase": "beyond belief",
+                "meaning_tr": "Akıl almaz / inanılmaz derecede",
+                "register": "neutral",
+                "example": "The generosity shown by the volunteers during the crisis was <b>beyond belief</b>.",
+                "example_tr": "Kriz sırasında gönüllülerin gösterdiği cömertlik <b>akıl almaz derecedeydi</b>."
+            },
+            {
+                "phrase": "make-believe",
+                "meaning_tr": "Hayali, uydurma, -mış gibi yapma (çocuk oyunu veya gerçek dışı dünya)",
+                "register": "neutral",
+                "example": "Children develop empathy when they play games of <b>make-believe</b>.",
+                "example_tr": "Çocuklar <b>hayali (-mış gibi yapma)</b> oyunları oynarken empati geliştirirler."
+            },
+            {
+                "phrase": "can't believe one's eyes / ears",
+                "meaning_tr": "Gözlerine / kulaklarına inanamamak",
+                "register": "informal",
+                "example": "She <b>couldn't believe her ears</b> when her name was announced as the winner.",
+                "example_tr": "Kazanan olarak kendi adı anons edildiğinde <b>kulaklarına inanamadı</b>."
+            }
+        ],
+        "sociolinguistics": {
+            "topic": "Polite Hedging and Diplomatic Phrasing in English",
+            "note_en": "In British and formal American English, 'I believe' is frequently used as a politeness softener (hedge) rather than an expression of uncertainty. Saying 'I believe there has been a misunderstanding' or 'I don't believe we've been introduced' sounds far more diplomatic and refined than blunt factual statements.",
+            "note_tr": "İngiliz İngilizcesinde ve resmi Amerikan İngilizcesinde <b>'I believe'</b> çoğu zaman belirsizlik değil, nezaket yumuşatıcısı (hedge) olarak kullanılır. Doğrudan 'You made a mistake' (Hata yaptınız) demek yerine <b>'I believe there has been a mistake'</b> (Sanırım bir hata olmuş) demek çok daha diplomatik ve kibar bir ton oluşturur. Aynı şekilde tanışma ortamlarında <b>'I don't believe we've met'</b> (Sanırım henüz tanışmadık) zarif bir başlangıç kalıbıdır."
+        }
+    },
+    "cultural_context": {
+        "register": {
+            "level": "neutral",
+            "description": "Hem en temel gündelik konuşmada ('I believe you') hem de üst düzey akademik, hukuki ve diplomatik metinlerde ('It is widely believed that...') sorunsuzca kullanılabilen çekirdek bir fiildir."
+        },
+        "inclusive_language": {
+            "title": "İnanç ve Dünya Görüşü Çeşitliliğinde Kapsayıcı Kullanım",
+            "content": "Akademik metinlerde ve çok kültürlü ortamlarda farklı dini veya felsefi yaklaşımlardan söz ederken <b>'people of different beliefs'</b> veya <b>'belief systems'</b> ifadeleri kapsayıcı ve tarafsızdır. Buna karşılık bir grubun inancını küçümseyici bir tonla 'mere belief' (sadece bir inanç) şeklinde sunmaktan kaçınmak, nesnel akademik dil açısından önemlidir."
+        },
+        "grammar_nuance": {
+            "title": "believe someone vs. believe in someone: Tek Bir Edat Anlamı Nasıl Değiştirir?",
+            "content": "İngilizce öğrenen Türklerin en sık karıştırdığı ayrım budur:<br>1) <b>believe someone</b> (edatsız): O kişinin o an söylediğinin <b>doğru olduğuna inanmak</b>. Örn: <b>'I believe you.'</b> (Söylediğine inanıyorum, yalan söylemiyorsun.)<br>2) <b>believe in someone</b> ('in' ile): O kişinin <b>yeteneğine, karakterine ve başarabileceğine güvenmek</b>. Örn: <b>'I believe in you.'</b> (Sana güveniyorum, başarabilirsin!)<br>3) <b>believe in something</b> ('in' ile): Bir şeyin <b>varlığına inanmak</b> ('believe in aliens') ya da bir ilkenin <b>doğru/değerli olduğunu savunmak</b> ('believe in equal rights')."
+        },
+        "business_english": {
+            "title": "Kurumsal İletişimde Vizyon ve Güven Vurgusu",
+            "content": "İş İngilizcesinde şirket vizyonları, yatırımcı sunumları ve strateji raporları sıkça <b>'We firmly believe that...'</b> veya <b>'core beliefs'</b> (temel ilkeler/inançlar) kalıplarıyla çerçevelenir. Bu kullanım sıradan bir 'I think' ifadesinden çok daha güçlü bir kurumsal kararlılık ve liderlik duruşu yansıtır.",
+            "keywords": [
+                "core beliefs",
+                "firmly believe",
+                "it is widely believed",
+                "stakeholder belief",
+                "contrary to popular belief"
+            ]
+        },
+        "trivia": {
+            "title": "'Believe' ve 'Love' Kelimelerinin Şaşırtıcı Akrabalığı",
+            "content": "Modern İngilizcede farklı görünseler de <b>believe</b> (inanmak) ve <b>love</b> (sevmek) kelimeleri aynı Proto-Hint-Avrupa kökünden (<b>*leubh-</b>: sevmek, değer vermek) gelir! Eski Cermen dillerinde birine 'inanmak' kelimesi kelimenin tam anlamıyla onu 'değerli ve aziz tutmak' anlamına geliyordu. Almanca 'inanmak' fiili olan <b>glauben</b> da aynı ailenin üyesidir."
+        }
+    },
+    "exam_strategies": {
+        "frequency": {
+            "yds": 85,
+            "yokdil": 80,
+            "ydt": 92,
+            "description": "YDT'de özellikle durum fiili (stative verb) tense soruları ve edat ayrımlarıyla; YDS ve YÖKDİL'de ise edilgen aktarım (passive reporting + perfect infinitive) ve okuma parçalarında 'yaygın kanı vs. yeni bulgu' zıtlık sinyalleriyle çok sık karşımıza çıkar."
+        },
+        "vocabulary": [
+            {
+                "title": "Kelime Ailesi ve Çeldirici Ayrımı (belief / believable / disbelief)",
+                "content": "Sınavlarda fiil olan <b>believe</b> (v ile) ile isim olan <b>belief</b> (f ile) arasındaki yazım farkı ve çoğul hali (<b>beliefs</b> — asla '*believes' değil!) sıkça test edilir. Ayrıca <b>in disbelief</b> (inanamaz bir halde, şaşkınlıkla) kalıbı okuma ve cümle tamamlama sorularında yüksek değer taşır.",
+                "example": "She stared at the unexpected test results in utter <b>disbelief</b>.",
+                "example_tr": "Beklenmedik test sonuçlarına tam bir <b>şaşkınlık (inanamama)</b> içinde bakakaldı."
+            }
+        ],
+        "grammar": [
+            {
+                "title": "1. Altın Kural: Stative Verb (-ing Yasağı) Tuzağı",
+                "content": "YDT ve YDS zaman (tense) sorularında boşluğun olduğu fiil <b>believe</b> ise <b>is believing / was believing / has been believing</b> içeren tüm şıkları tek hamlede eleyebilirsiniz. Durum fiili olduğundan Continuous biçimde kullanılmaz.",
+                "example": "Many economists still <b>believe</b> (NOT are believing) that inflation will stabilize next quarter.",
+                "example_tr": "Birçok ekonomist hâlâ enflasyonun gelecek çeyrekte dengeleneceğine <b>inanıyor</b>."
+            },
+            {
+                "title": "2. Altın Kural: Passive Reporting + Infinitive Zaman Uyumu",
+                "content": "YDS ve YÖKDİL'in klasik gramer sorusudur: <b>Subject + is/was believed + ...</b> yapısından sonra 'that' gelmez, mutlaka <b>to-infinitive</b> gelir! Aktarılan eylem daha geçmişte gerçekleşmişse <b>to have V3</b> (aktif) veya <b>to have been V3</b> (edilgen) seçilir.",
+                "example": "Viking explorers are <b>believed to have reached</b> North America centuries before Columbus.",
+                "example_tr": "Viking kaşiflerinin Kolomb'dan yüzyıllar önce Kuzey Amerika'ya <b>ulaştığına inanılmaktadır</b>."
+            }
+        ],
+        "reading": [
+            {
+                "title": "Okuma Parçalarında 'Yaygın Kanı → Çürütme' Sinyali",
+                "content": "YDS/YÖKDİL paragrafları <b>'It was long believed that...'</b> veya <b>'Contrary to popular belief...'</b> ile başlıyorsa hemen ardından <b>however / yet / recent studies reveal</b> gelerek o eski inancın yanlış olduğu kanıtlanacaktır. Paragrafın ana fikri ve 'author's attitude' soruları tam bu kırılma noktasından çıkar.",
+                "example": "It was long <b>believed</b> that adult brains could not form new neurons; however, modern neuroscience has overturned this view.",
+                "example_tr": "Yetişkin beyinlerinin yeni nöron üretemeyeceğine uzun süre <b>inanıldı</b>; ancak modern sinirbilim bu görüşü tersine çevirdi."
+            }
+        ]
+    },
+    "morphology_tree": {
+        "root": "believe",
+        "family_members": [
+            {
+                "pos": "noun",
+                "word": "belief",
+                "level": "B1",
+                "suffix": "-f (v → f değişimi)",
+                "note": "İnanç, kanı, kanaat (çoğulu: beliefs)",
+                "example": "Contrary to popular <b>belief</b>, bats are not actually blind.",
+                "example_tr": "Yaygın <b>inanışın</b> aksine, yarasalar aslında kör değildir."
+            },
+            {
+                "pos": "noun",
+                "word": "believer",
+                "level": "B2",
+                "suffix": "-er",
+                "note": "İnanan kişi, mümin, bir fikrin güçlü savunucusu ('a firm believer in...')",
+                "example": "My grandfather was a firm <b>believer</b> in waking up before sunrise.",
+                "example_tr": "Dedem gün doğumundan önce uyanmanın sıkı bir <b>savunucusuydu (inananıydı)</b>."
+            },
+            {
+                "pos": "adjective",
+                "word": "believable",
+                "level": "B2",
+                "suffix": "-able",
+                "note": "İnandırıcı, inanılır, akla yatkın, güvenilir",
+                "example": "The actor made even the most dramatic scenes feel completely <b>believable</b>.",
+                "example_tr": "Oyuncu en dramatik sahneleri bile tamamen <b>inandırıcı</b> hissettirdi."
+            },
+            {
+                "pos": "adjective",
+                "word": "unbelievable",
+                "level": "B1",
+                "suffix": "un- ... -able",
+                "note": "İnanılmaz, akıl almaz (hem hayranlık hem şok/kuşku için)",
+                "example": "The view from the mountain peak at dawn was truly <b>unbelievable</b>.",
+                "example_tr": "Şafak vakti dağın zirvesinden görünen manzara gerçekten <b>inanılmazdı</b>."
+            },
+            {
+                "pos": "adverb",
+                "word": "unbelievably",
+                "level": "B2",
+                "suffix": "un- ... -ably",
+                "note": "İnanılmaz derecede, akıl almaz biçimde",
+                "example": "The team remained <b>unbelievably</b> calm during the last minute of the final.",
+                "example_tr": "Takım finalin son dakikasında <b>inanılmaz derecede</b> sakin kaldı."
+            },
+            {
+                "pos": "noun",
+                "word": "disbelief",
+                "level": "C1",
+                "suffix": "dis- ... -f",
+                "note": "İnanamama, şaşkınlık, kuşku ('in disbelief' kalıbıyla çok sık)",
+                "example": "He shook his head in <b>disbelief</b> after reading the referee's decision.",
+                "example_tr": "Hakemin kararını okuduktan sonra <b>inanamaz bir halde</b> başını salladı."
+            },
+            {
+                "pos": "verb",
+                "word": "disbelieve",
+                "level": "C1",
+                "suffix": "dis-",
+                "note": "İnanmamak, doğru bulmamak, reddetmek",
+                "example": "Why would you <b>disbelieve</b> someone who has never broken your trust?",
+                "example_tr": "Güvenini hiç kırmamış birine neden <b>inanmayasın</b>?"
+            },
+            {
+                "pos": "noun",
+                "word": "unbeliever",
+                "level": "C1",
+                "suffix": "un- ... -er",
+                "note": "İnanmayan kimse, şüpheci",
+                "example": "Even the most skeptical <b>unbelievers</b> were impressed by the live demonstration.",
+                "example_tr": "En kuşkucu <b>inanmayanlar</b> bile canlı gösteriden etkilendi."
+            }
+        ]
+    },
+    "pedagogy_engine": {
+        "common_errors": [
+            {
+                "error_id": "err_1",
+                "incorrect": "I am believing you, please don't worry.",
+                "correction": "I <b>believe</b> you, please don't worry.",
+                "explanation": "'Believe' bir durum fiilidir (stative verb). 'Şu an inanıyorum' anlamında bile Present Continuous (-ing) ile değil, Present Simple ile kullanılır."
+            },
+            {
+                "error_id": "err_2",
+                "incorrect": "I believe to my teacher.",
+                "correction": "I <b>believe</b> my teacher. / I <b>believe in</b> my teacher.",
+                "explanation": "Türkçedeki '-e inanmak' yapısından kaynaklanan klasik ana dil transferi hatasıdır. 'Believe' asla 'to' edatı almaz! Söylediğine inanmak için edatsız 'believe sb', yeteneğine güvenmek için 'believe in sb' kullanılır."
+            },
+            {
+                "error_id": "err_3",
+                "incorrect": "The treasure is believed that it was hidden in the cave.",
+                "correction": "The treasure is <b>believed to have been hidden</b> in the cave. / It is <b>believed that</b> the treasure was hidden in the cave.",
+                "explanation": "Cümle 'It' yerine gerçek özneyle ('The treasure') başlıyorsa edilgen aktarım yapısından sonra 'that' gelmez; mutlaka 'to-infinitive' (geçmiş eylem için 'to have V3 / to have been V3') kullanılır."
+            },
+            {
+                "error_id": "err_4",
+                "incorrect": "We must respect different cultural believes.",
+                "correction": "We must respect different cultural <b>beliefs</b>.",
+                "explanation": "'Believes' fiilin 3. tekil şahıs çekimidir (he/she believes). İsim olan 'belief' kelimesinin çoğulu '-ves' olmaz; düzenli şekilde <b>beliefs</b> yazılır."
+            }
+        ],
+        "exam_prep": {
+            "ielts_tag": "IELTS Academic Writing Task 2 & Speaking Part 3",
+            "tip": "IELTS Writing Task 2 denemelerinde her paragrafa 'I believe that...' diye başlamak tekrar (repetition) nedeniyle Lexical Resource puanını düşürür. Bunun yerine bir kez <b>'I firmly believe that...'</b> kullanıp diğer paragraflarda <b>'It is widely believed that...'</b>, <b>'Contrary to popular belief...'</b> ve <b>'This belief stems from...'</b> gibi çeşitlendirilmiş kalıplara geçin.",
+            "keywords": [
+                "firmly believe",
+                "widely believed",
+                "contrary to popular belief",
+                "deeply held belief",
+                "suspension of disbelief"
+            ]
+        },
+        "gamification": {
+            "challenge_type": "multiple_choice",
+            "question": "Archaeologists have found new pottery fragments; the settlement is widely _______ around 3,000 BCE.",
+            "answer": "believed to have been founded",
+            "distractors": [
+                "believing to be founded",
+                "believed that it was founded",
+                "believing to have founded"
+            ]
+        }
+    },
+    "word_journey": {
+        "timeline": [
+            {
+                "era": "Proto-Hint-Avrupa (MÖ ~3500)",
+                "word": "*leubh-",
+                "meaning": "Sevmek, değer vermek, gönülden arzulamak (İngilizce 'love' kelimesinin de ortak kökü)."
+            },
+            {
+                "era": "Proto-Cermence (MÖ ~500)",
+                "word": "*galaubjaną",
+                "meaning": "Değerli tutmak, güvenmek, doğru saymak (Almanca 'glauben' fiilinin atası)."
+            },
+            {
+                "era": "Eski İngilizce (MS 800-1100)",
+                "word": "gelīefan / belīefan",
+                "meaning": "İnanmak, güven beslemek, iman etmek."
+            },
+            {
+                "era": "Orta İngilizce (12.-15. yy)",
+                "word": "bileven / beleven",
+                "meaning": "'ge-' öneki yerini 'be-' önekine bıraktı; kelime hem dini inancı hem de gündelik 'doğru kabul etme' anlamını kazandı."
+            },
+            {
+                "era": "Modern İngilizce (16. yy - Günümüz)",
+                "word": "believe",
+                "meaning": "Doğru kabul etmek, kanısında olmak, güvenmek; modern İngilizcenin en temel durum fiillerinden biri."
+            }
+        ],
+        "turkish_cognate_hint": {
+            "word": "Be-lieve = 'Love' (Sevmek / Değer Vermek) ile Aynı Kökten!",
+            "connection_type": "Etymological",
+            "story": "<b>Believe</b> kelimesinin içindeki <b>-lieve</b> parçası, İngilizce <b>love</b> (sevmek) ve Almanca <b>lieben</b> (sevmek) / <b>glauben</b> (inanmak) kelimeleriyle aynı tarihsel kökten gelir. Eski insanlara göre birine inanmak, onu 'değerli ve sevgili görmek' demekti. Kısacası zihninizde <b>be + love = believe</b> bağını kurduğunuzda hem yazımını hem de 'güven ve değer verme' anlamını ömür boyu unutmazsınız!",
+            "example": "Birine değer vermek (love) ona inanmanın (believe) temelidir: 'I truly believe in you.'"
+        }
+    },
+    "stories": {
+        "A1": {
+            "tr": "Küçük Ece her akşam pencereden yıldızlara bakar. Bir gece gökyüzünde çok parlak bir ışık görür. Annesine koşar ve \"Anne, kayan bir yıldız gördüm!\" der. Annesi gülümser ve \"Sana <strong>inanıyorum</strong>, Ece\" der. Ece çok mutlu olur. Ertesi gün okulda arkadaşı Kerem'e bunu anlatır. Kerem önce şaşırır ve \"Gerçekten mi? Bu <strong>inanılmaz</strong>!\" der. Ece ona kendi çizdiği resmi gösterir. Kerem resme bakar ve \"Şimdi sana <strong>inanıyorum</strong>, ben de bu gece gökyüzüne bakacağım\" der.",
+            "en": "Little Ece looks at the stars from her window every evening. One night, she sees a very bright light in the sky. She runs to her mother and says, \"Mom, I saw a shooting star!\" Her mother smiles and says, \"I <strong>believe</strong> you, Ece.\" Ece is very happy. The next day at school, she tells her friend Kerem about it. At first, Kerem is surprised and says, \"Really? That is <strong>unbelievable</strong>!\" Ece shows him her drawing. Kerem looks at the picture and says, \"Now I <strong>believe</strong> you; I will look at the sky tonight too.\""
+        },
+        "A2": {
+            "tr": "Okulumuzun küçük basketbol takımı turnuvaya katıldığında kimse kazanacağımıza <strong>inanmıyordu</strong>. Diğer takımlar daha uzun ve daha deneyimliydi. Ancak koçumuz bize her antrenmanda aynı şeyi söylüyordu: \"Eğer kendinize <strong>inanırsanız</strong>, büyük sürprizler yapabilirsiniz.\" Bu güçlü <strong>inanç</strong> bizi her gün daha çok çalışmaya teşvik etti. Final maçının son saniyesinde kaptanımız uzak bir şut attı ve top çemberden geçti! Tribünlerdeki herkes sevinçle ayağa kalktı. Gerçekten <strong>inanılmaz</strong> bir zaferdi ve o gün takım çalışmasının gücüne yürekten <strong>inandık</strong>.",
+            "en": "When our school's small basketball team joined the tournament, nobody <strong>believed</strong> we would win. The other teams were taller and more experienced. However, our coach told us the same thing at every practice: \"If you <strong>believe</strong> in yourselves, you can create big surprises.\" This strong <strong>belief</strong> encouraged us to train harder every day. In the final second of the championship game, our captain took a long shot and the ball went through the hoop! Everyone in the stands jumped up in joy. It was a truly <strong>unbelievable</strong> victory, and that day we genuinely <strong>believed</strong> in the power of teamwork."
+        },
+        "B1": {
+            "tr": "Mert, güneş enerjisiyle çalışan bir su arıtma cihazı tasarladığında yatırımcıları ikna etmek kolay olmadı. Toplantıda sunumunu bitirince şirket yöneticisi ona dikkatle baktı ve \"Bu projede sana <strong>inanmak</strong> istiyorum, ama verilerinin gerçekten <strong>inandırıcı</strong> olması gerekiyor\" dedi. Mert sıkı bir temiz enerji <strong>inananı (savunucusu)</strong> olduğu için vazgeçmedi. İki hafta boyunca laboratuvarda gece gündüz çalışarak canlı bir deney hazırladı. Cihaz kirli suyu saniyeler içinde berrak içme suyuna çevirdiğinde yöneticinin gözlerindeki şaşkınlık <strong>inanılmazdı</strong>. Artık bu genç mühendisin fikrine ve taşıdığı <strong>inanca</strong> tam anlamıyla <strong>inanıyorlardı</strong>.",
+            "en": "When Mert designed a solar-powered water purification device, convincing investors was not easy. After he finished his presentation, the company director looked closely at him and said, \"I want to <strong>believe</strong> you in this project, but your data has to be truly <strong>believable</strong>.\" Because Mert was a firm <strong>believer</strong> in clean energy, he did not give up. For two weeks, he worked day and night in the lab to prepare a live demonstration. When the device turned dirty water into crystal-clear drinking water in seconds, the astonishment in the director's eyes was <strong>unbelievable</strong>. Now they completely <strong>believed</strong> in the young engineer's idea and the <strong>belief</strong> that drove him."
+        },
+        "B2": {
+            "tr": "Arkeolog Dr. Selin Kaya, Anadolu'nun unutulmuş bir vadisinde antik bir ticaret haritası bulduğunu açıkladığında meslektaşlarının çoğu haberi <strong>inanamaz bir halde</strong> karşıladı. Yıllardır o bölgenin ıssız bir dağ geçidi olduğuna yaygın olarak <strong>inanılıyordu</strong>. Bazı tarihçiler haritanın fazla iyi korunduğunu, bu yüzden <strong>inandırıcı</strong> olmadığını öne sürdü. Ancak Selin, kanıtlara dayalı bilimin sıkı bir <strong>savunucusuydu</strong> ve ekibine sonuna kadar <strong>güveniyordu (inanıyordu)</strong>. Karbon testleri haritanın üç bin yıllık olduğunu doğruladığında salon <strong>inanılmaz</strong> bir sessizliğe büründü. Eski <strong>inanışlar</strong> bir günde değişti; artık herkes bu keşfin tarih kitaplarını yeniden yazacağına <strong>inanıyordu</strong>.",
+            "en": "When archaeologist Dr. Selin Kaya announced that she had uncovered an ancient trade map in a forgotten Anatolian valley, most of her colleagues reacted in <strong>disbelief</strong>. For decades, the region had been widely <strong>believed</strong> to be an uninhabited mountain pass. Several historians argued that the map was too well preserved to be <strong>believable</strong>. Yet Selin was a staunch <strong>believer</strong> in evidence-based science and deeply <strong>believed</strong> in her team. When carbon dating confirmed that the map was three thousand years old, an <strong>unbelievable</strong> silence fell over the conference hall. Old <strong>beliefs</strong> shifted overnight; everyone now <strong>believed</strong> that the discovery would rewrite the history books."
+        },
+        "C1": {
+            "tr": "Dijital çağda yanlış bilginin neden bu kadar hızlı yayıldığını inceleyen bilişsel psikologlar, insanların gerçeklerden çok duygularını doğrulayan hikayelere <strong>inanma</strong> eğiliminde olduğunu vurguluyor. İyi kurgulanmış bir yalan, kulağa <strong>inandırıcı</strong> geldiği sürece milyonlarca kişiyi <strong>inanılmaz derecede</strong> kolay etkileyebiliyor. Geçen yıl yürütülen kapsamlı bir deneyde, katılımcılar kendi siyasi <strong>inançlarıyla</strong> çelişen somut istatistikleri bile aktif olarak <strong>reddettiler (inanmadılar)</strong>. Araştırma ekibinin başkanı, sonuçları gördüğünde duyduğu <strong>şaşkınlığı (inanamama halini)</strong> gizleyemedi. Yine de eleştirel okuryazarlığın uzun vadeli bir <strong>savunucusu</strong> olarak, doğru eğitimle toplumun kanıt temelli düşünceye yeniden <strong>inanabileceğini</strong> savunuyor; bu umut kimilerine <strong>inanılmaz</strong> gelse de o bunu tek çıkış yolu görüyor.",
+            "en": "Cognitive psychologists studying why misinformation spreads so rapidly in the digital age emphasize that people tend to <strong>believe</strong> stories that validate their emotions rather than objective facts. As long as a well-crafted falsehood sounds <strong>believable</strong>, it can sway millions with <strong>unbelievably</strong> little resistance. In a comprehensive experiment conducted last year, participants actively <strong>disbelieved</strong> concrete statistics simply because the figures clashed with their existing <strong>beliefs</strong>. The lead researcher could not hide her <strong>disbelief</strong> upon reviewing the data. Even so, as a lifelong <strong>believer</strong> in critical literacy, she maintains that with proper education society can once again <strong>believe</strong> in evidence-based reasoning; though this optimism strikes some as <strong>unbelievable</strong>, she considers it the only way forward."
+        },
+        "C2": {
+            "tr": "Venedik'teki küçük bir restorasyon atölyesinde çalışan usta konservatör Matteo, önüne getirilen kararmış Rönesans tablosuna baktığında ilk tepkisi soğukkanlı bir <strong>kuşku (inanamama)</strong> oldu. Sanat dünyasında uzun süredir kayıp olduğuna <strong>inanılan</strong> bir başyapıtın tesadüfen bir tavan arasında ortaya çıkması akla sığmayacak kadar <strong>inanılmaz</strong> görünüyordu. Meslektaşlarının çoğu satıcının anlattığı köken hikayesini baştan <strong>reddetti (inanmadı)</strong>; anlatı fazla kusursuz, dolayısıyla neredeyse <strong>inandırıcı</strong> değildi. Ne var ki Matteo, mikroskop altındaki pigment katmanlarının yalan söylemeyeceğine dair sarsılmaz bir <strong>inanca</strong> sahipti ve sezgiden ziyade maddi kanıtın sıkı bir <strong>inananıydı</strong>. Haftalar süren kimyasal analizlerin ardından boyanın <strong>inanılmaz derecede</strong> nadir bulunan on altıncı yüzyıl lapis lazuli minerali içerdiği kanıtlandığında, en katı şüpheciler bile gözlerinin önündeki mucizeye <strong>inanmak</strong> zorunda kaldı.",
+            "en": "Working in a quiet restoration studio in Venice, master conservator Matteo met the darkened Renaissance canvas placed before him with calm <strong>disbelief</strong>. That a masterpiece long <strong>believed</strong> to have perished in a fire could resurface in an attic seemed too <strong>unbelievable</strong> to entertain. Most of his peers immediately <strong>disbelieved</strong> the dealer's provenance story; the narrative was too neat to feel genuinely <strong>believable</strong>. Yet Matteo held an unshakable <strong>belief</strong> that pigment layers under a microscope never lie, being a devoted <strong>believer</strong> in material proof over institutional rumor. When weeks of chemical analysis revealed an <strong>unbelievably</strong> rare sixteenth-century lapis lazuli compound beneath the varnish, even the fiercest skeptics had to <strong>believe</strong> the quiet miracle resting before their eyes."
+        }
+    }
+}

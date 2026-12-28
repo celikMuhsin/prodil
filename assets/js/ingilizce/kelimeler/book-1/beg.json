@@ -1,0 +1,600 @@
+{
+    "id": "beg",
+    "meta": {
+        "cefr_level": "B1",
+        "frequency_band": "High Frequency",
+        "part_of_speech": [
+            "verb"
+        ]
+    },
+    "phonetics": {
+        "ipa": "/beɡ/",
+        "syllabification": [
+            "beg"
+        ]
+    },
+    "definitions": [
+        {
+            "sense_id": "def_1",
+            "core_meaning_en": "To ask someone very anxiously, earnestly, or desperately for something, or to urge them strongly to do something.",
+            "core_meaning_tr": "Yalvarmak, yakarmak, hararetle ve çaresizce rica etmek.",
+            "context_tags": [
+                "emotion",
+                "daily_life",
+                "urgency"
+            ],
+            "grammar_pattern": "beg (someone) to do something / beg (someone) for something",
+            "example": {
+                "sentence": "She <b>begged</b> the doctor to save her father's life after the accident.",
+                "translation": "Kazadan sonra babasının hayatını kurtarması için doktora <b>yalvardı</b>."
+            }
+        },
+        {
+            "sense_id": "def_2",
+            "core_meaning_en": "To ask people in the street or in public places for money, food, or help because you are very poor.",
+            "core_meaning_tr": "Dilenmek, sadaka veya yardım istemek.",
+            "context_tags": [
+                "society",
+                "poverty",
+                "daily_life"
+            ],
+            "grammar_pattern": "beg (for something) (from someone)",
+            "example": {
+                "sentence": "The poor lady <b>begged</b> for some money for her children's education.",
+                "translation": "Yoksul kadın, çocuklarının eğitimi için biraz para <b>dilendi</b>."
+            }
+        },
+        {
+            "sense_id": "def_3",
+            "core_meaning_en": "Used in polite, formal fixed expressions to ask for permission, forgiveness, or to express courteous disagreement.",
+            "core_meaning_tr": "Resmî ve kibar kalıplarda af dilemek, müsaade istemek veya nezaketle farklı görüş bildirmek.",
+            "context_tags": [
+                "formal",
+                "politeness",
+                "communication"
+            ],
+            "grammar_pattern": "I beg your pardon / I beg to differ / beg leave to do something",
+            "example": {
+                "sentence": "I <b>beg</b> to differ with your assessment, as the recent quarterly figures tell a very different story.",
+                "translation": "Değerlendirmenize <b>katılamayacağım</b> (farklı düşünüyorum); zira son çeyrek verileri bambaşka bir tablo ortaya koyuyor."
+            }
+        },
+        {
+            "sense_id": "def_4",
+            "core_meaning_en": "To make a particular question or issue seem unavoidable (or, in formal logic, to assume the very conclusion one is trying to prove).",
+            "core_meaning_tr": "Bir soruyu kaçınılmaz olarak gündeme getirmek; mantıkta ise kanıtlanması gereken sonucu öncül olarak varsaymak (kısır döngü safsatası yapmak).",
+            "context_tags": [
+                "academic",
+                "logic",
+                "journalism"
+            ],
+            "grammar_pattern": "beg the question (of + noun / wh-clause)",
+            "example": {
+                "sentence": "The abrupt cancellation of the audit <b>begs</b> the question of what the management is trying to conceal.",
+                "translation": "Denetimin aniden iptal edilmesi, yönetimin neyi gizlemeye çalıştığı sorusunu <b>gündeme getiriyor</b>."
+            }
+        }
+    ],
+    "grammar_profile": {
+        "structures": [
+            {
+                "pattern": "beg (someone) to + V1",
+                "usage_level": "Core",
+                "notes_tr": "Bir kişiye bir şeyi yapması için yalvarmak. Dikkat: Kişiden önce asla <b>to</b> edatı gelmez (<s>beg to him</s> değil, <b>beg him</b>).",
+                "example": "He <b>begged</b> his sister <b>to keep</b> the news a secret until Friday.",
+                "example_tr": "Kız kardeşine haberi cumaya kadar sır olarak saklaması için <b>yalvardı</b>."
+            },
+            {
+                "pattern": "beg (someone) for + noun",
+                "usage_level": "Core",
+                "notes_tr": "Birinden belirli bir şey (para, merhamet, af, yardım) için yalvarmak veya dilenmek. İstenen şeyden önce mutlaka <b>for</b> kullanılır.",
+                "example": "The stranded hikers <b>begged for</b> water when the rescue helicopter finally arrived.",
+                "example_tr": "Mahsur kalan yürüyüşçüler, kurtarma helikopteri nihayet geldiğinde su için <b>yalvardılar</b>."
+            },
+            {
+                "pattern": "CVC Çift Ünsüz Yazım Kuralı: beg → begged / begging",
+                "usage_level": "Core",
+                "notes_tr": "Tek heceli ve <b>ünsüz + tek kısa ünlü + ünsüz</b> (b-e-g) yapısıyla bittiği için <b>-ed</b> ve <b>-ing</b> ekleri getirilirken sondaki <b>g</b> harfi çift yazılır: <b>begged</b>, <b>begging</b>.",
+                "example": "The child stood by the window, <b>begging</b> to go out and play in the snow.",
+                "example_tr": "Çocuk pencerenin yanında durmuş, dışarı çıkıp karda oynamak için <b>yalvarıyordu</b>."
+            },
+            {
+                "pattern": "beg off (doing something / from something)",
+                "usage_level": "Advanced",
+                "notes_tr": "Öbek fiil (phrasal verb): Bir mazeret bildirerek bir davetten, toplantıdan veya görevden kibarca affını istemek.",
+                "example": "I was supposed to join the committee dinner, but I had to <b>beg off</b> because of a severe migraine.",
+                "example_tr": "Komite yemeğine katılmam gerekiyordu ama şiddetli bir migren yüzünden <b>affımı istemek</b> zorunda kaldım."
+            },
+            {
+                "pattern": "beg to + V1 (Resmî kalıplar: differ, disagree, inform)",
+                "usage_level": "Advanced",
+                "notes_tr": "Resmî ve diplomatik İngilizcede kişinin kendi tutumunu kibarca bildirdiği kalıp yapıdır (özellikle <b>I beg to differ</b>).",
+                "example": "With all due respect, I <b>beg to disagree</b> with the proposed budget cuts.",
+                "example_tr": "Tüm saygımla birlikte, önerilen bütçe kesintilerine <b>katılmadığımı belirtmek isterim</b>."
+            }
+        ],
+        "tense_logic": {
+            "why_use_it": "<b>beg</b> fiili şimdiki zamanda (<b>I'm begging you!</b>) o anki çaresizliği ve aciliyeti dramatik biçimde vurgulamak için kullanılır. Geniş zamanda ise (<b>I beg your pardon</b>, <b>I beg to differ</b>) sözü söylediğiniz anda eylemi gerçekleştiren 'edimsel fiil' (performative verb) işlevi görür ve son derece kibar bir ton taşır.",
+            "critical_comparison": {
+                "context": "beg vs. plead vs. ask — Şiddet ve Edat (Preposition) Farkı",
+                "rule": "<b>ask</b> nötr istemedir (<b>ask sb for sth</b> / <b>ask sb to do sth</b>). <b>beg</b> çaresiz, alçakgönüllü yalvarmadır ve kişiden önce edat almaz (<b>beg sb for sth</b> / <b>beg sb to do sth</b>). <b>plead</b> ise duygusal veya hukukî yakarıştır ve kişiden önce mutlaka <b>with</b> edatı ister (<b>plead with sb to do sth</b>).",
+                "example_wrong": "She begged to the judge for mercy, and her lawyer pleaded the jury to reconsider.",
+                "example_wrong_tr": "(Yanlış: 'beg' kişiden önce 'to' almaz; 'plead' ise kişiden önce 'with' edatı gerektirir.)",
+                "example_right": "She <b>begged</b> the judge for mercy, and her lawyer <b>pleaded with</b> the jury to reconsider.",
+                "example_right_tr": "Yargıca merhamet için <b>yalvardı</b> ve avukatı jüriye yeniden değerlendirmeleri için <b>yakardı</b>."
+            }
+        }
+    },
+    "sentence_progression": {
+        "description": "Kelimenin seviyelere göre kullanım karmaşıklığı",
+        "levels": [
+            {
+                "cefr": "A1",
+                "en": "Our little dog <b>begs</b> for food near the kitchen table every evening.",
+                "tr": "Küçük köpeğimiz her akşam mutfak masasının yanında yemek için <b>yalvarıyor</b>.",
+                "grammar_focus": "Present Simple + beg for + noun"
+            },
+            {
+                "cefr": "A2",
+                "en": "The poor lady <b>begged</b> for some money for her children's education.",
+                "tr": "Yoksul kadın, çocuklarının eğitimi için biraz para <b>dilendi</b>.",
+                "grammar_focus": "Past Simple (çift 'g': begged) + beg for"
+            },
+            {
+                "cefr": "B1",
+                "en": "I am <b>begging</b> you to stay calm and listen to my explanation before you make a decision.",
+                "tr": "Karar vermeden önce sakin kalman ve açıklamamı dinlemen için sana <b>yalvarıyorum</b>.",
+                "grammar_focus": "Present Continuous + beg someone to do something"
+            },
+            {
+                "cefr": "B2",
+                "en": "Although she had promised to speak at the conference, she had to <b>beg off</b> at the last minute due to a family emergency.",
+                "tr": "Konferansta konuşma sözü vermiş olmasına rağmen acil bir ailevi durum nedeniyle son anda <b>affını istemek</b> zorunda kaldı.",
+                "grammar_focus": "Concessive clause (Although) + Phrasal Verb (beg off)"
+            },
+            {
+                "cefr": "C1",
+                "en": "Asserting that a policy is fair merely because it conforms to tradition <b>begs</b> the question and evades genuine ethical scrutiny.",
+                "tr": "Bir politikanın sırf geleneğe uyduğu için adil olduğunu öne sürmek <b>kanıtlanması gerekeni varsaymak</b> (kısır döngüye düşmek) demektir ve gerçek etik incelemeden kaçınır.",
+                "grammar_focus": "Gerund subject + Academic idiom (beg the question)"
+            }
+        ]
+    },
+    "collocations": {
+        "modifiers_adverbs": [
+            {
+                "turkish": "çaresizce yalvarmak",
+                "word": "desperately",
+                "strength": "strong",
+                "example": "The stranded passengers <b>begged desperately</b> for accurate information about their flight.",
+                "example_tr": "Mahsur kalan yolcular uçuşları hakkında doğru bilgi almak için <b>çaresizce yalvardılar</b>."
+            },
+            {
+                "turkish": "içtenlikle / hararetle yalvarmak",
+                "word": "earnestly",
+                "strength": "strong",
+                "example": "She <b>earnestly begged</b> the committee to reconsider the scholarship application.",
+                "example_tr": "Komiteden burs başvurusunu yeniden değerlendirmesini <b>hararetle rica etti</b>."
+            },
+            {
+                "turkish": "defalarca yalvarmak",
+                "word": "repeatedly",
+                "strength": "medium",
+                "example": "The neighbors <b>begged repeatedly</b> for the construction noise to stop after midnight.",
+                "example_tr": "Komşular gece yarısından sonra inşaat gürültüsünün durması için <b>defalarca yalvardılar</b>."
+            },
+            {
+                "turkish": "alçakgönüllülükle / boyun eğerek rica etmek",
+                "word": "humbly",
+                "strength": "medium",
+                "example": "He <b>humbly begged</b> their forgiveness for the misunderstanding caused by his letter.",
+                "example_tr": "Mektubunun yol açtığı yanlış anlaşılma için onlardan <b>alçakgönüllülükle af diledi</b>."
+            },
+            {
+                "turkish": "kelimenin tam anlamıyla yalvarmak",
+                "word": "literally",
+                "strength": "medium",
+                "example": "I had to <b>literally beg</b> him to take a week off before he burned out.",
+                "example_tr": "Tükenmeden önce bir hafta izin alması için ona <b>kelimenin tam anlamıyla yalvarmak</b> zorunda kaldım."
+            }
+        ],
+        "verbs_preceding": [
+            {
+                "turkish": "dilenmek zorunda kalmak / dilenecek hale düşmek",
+                "word": "be reduced to begging",
+                "example": "After the factory shut down without severance pay, several skilled workers <b>were reduced to begging</b>.",
+                "example_tr": "Fabrika kıdem tazminatı ödemeden kapanınca pek çok kalifiye işçi <b>dilenmek zorunda kaldı</b>."
+            },
+            {
+                "turkish": "yalvarmayı / dilenmeyi reddetmek",
+                "word": "refuse to beg",
+                "example": "Despite facing financial hardship, the proud artisan <b>refused to beg</b> for favors.",
+                "example_tr": "Maddi sıkıntı yaşamasına rağmen gururlu zanaatkâr lütuf için <b>yalvarmayı reddetti</b>."
+            },
+            {
+                "turkish": "alıcı / talip bulamamak, boşa gitmek",
+                "word": "go begging",
+                "example": "Several well-funded research grants <b>went begging</b> simply because no candidates applied in time.",
+                "example_tr": "Yüksek bütçeli birkaç araştırma bursu, zamanında aday başvurmadığı için <b>boşa gitti</b>."
+            },
+            {
+                "turkish": "sürekli yalvarmak",
+                "word": "keep begging",
+                "example": "The children <b>kept begging</b> their parents to adopt the stray puppy.",
+                "example_tr": "Çocuklar sokaktaki yavru köpeği sahiplenmeleri için anne babalarına <b>durmadan yalvardılar</b>."
+            }
+        ]
+    },
+    "lexical_nuance": {
+        "synonym_scale": {
+            "concept": "Asking and Entreating",
+            "turkishConcept": "İsteme, Rica Etme ve Yalvarma Şiddeti",
+            "description": "Nötr bir talepten (ask for) resmî ricaya (request), oradan duygusal ve çaresiz yakarışa (beg, plead, implore) uzanan anlam yoğunluğu ölçeği.",
+            "scale": [
+                {
+                    "value": 2,
+                    "word": "ask for",
+                    "turkish": "istemek",
+                    "note": "En nötr ve günlük kullanım; duygusal baskı içermez.",
+                    "usage": "Günlük konuşma ve yazışma",
+                    "description_tr": "Birinden herhangi bir şeyi sıradan, doğal bir şekilde istemek.",
+                    "example_en": "You can <b>ask for</b> a receipt at the front desk.",
+                    "example_tr": "Danışmadan fiş <b>isteyebilirsiniz</b>.",
+                    "strength": "Düşük"
+                },
+                {
+                    "value": 4,
+                    "word": "request",
+                    "turkish": "resmî olarak talep etmek / rica etmek",
+                    "note": "Kibar ve kurumsaldır; yalvarma anlamı taşımaz.",
+                    "usage": "İş İngilizcesi, resmî dilekçeler, akademik metinler",
+                    "description_tr": "Prosedüre uygun, kibar ve resmî bir biçimde talepte bulunmak.",
+                    "example_en": "Passengers are kindly <b>requested</b> to fasten their seatbelts.",
+                    "example_tr": "Yolculardan emniyet kemerlerini bağlamaları önemle <b>rica olunur</b>.",
+                    "strength": "Orta"
+                },
+                {
+                    "value": 7,
+                    "word": "beg",
+                    "turkish": "yalvarmak, dilenmek",
+                    "note": "Çaresizlik, aciliyet veya yoksulluk sebebiyle alçakgönüllüce isteme.",
+                    "usage": "Günlük konuşma, edebiyat ve resmî kalıplar",
+                    "description_tr": "Büyük bir ihtiyaç, korku ya da çaresizlik içinde birinden bir şey istemek veya sokakta sadaka dilenmek.",
+                    "example_en": "He <b>begged</b> for a second chance to prove his loyalty.",
+                    "example_tr": "Sadakatini kanıtlamak için ikinci bir şans diye <b>yalvardı</b>.",
+                    "strength": "Yüksek"
+                },
+                {
+                    "value": 8,
+                    "word": "plead",
+                    "turkish": "yakarmak, ısrarla rica etmek (hukukî/duygusal)",
+                    "note": "Hem mahkemede savunma yapmak ('plead guilty') hem de yürekten yakarmak ('plead with sb') anlamındadır.",
+                    "usage": "Hukuk, haber dili ve duygusal anlatımlar",
+                    "description_tr": "Önemli ve acil bir konuda birini ikna etmek için derin bir duyguyla yakarmak; kişiden önce <b>with</b> alır.",
+                    "example_en": "She <b>pleaded with</b> the board not to close the community library.",
+                    "example_tr": "Halk kütüphanesini kapatmamaları için kurula <b>yakardı</b>.",
+                    "strength": "Yüksek"
+                },
+                {
+                    "value": 10,
+                    "word": "implore",
+                    "turkish": "hararetle yakarmak, aman dilemek",
+                    "note": "Çok güçlü, edebi ve dramatik bir yakarış fiilidir.",
+                    "usage": "Resmî konuşmalar, edebiyat, dramatik metinler (C1-C2)",
+                    "description_tr": "Son derece ciddi veya hayati bir durumda birine tüm gücüyle yakarmak.",
+                    "example_en": "The diplomat <b>implored</b> both sides to agree to an immediate ceasefire.",
+                    "example_tr": "Diplomat, her iki tarafa da derhal ateşkes yapmaları için <b>hararetle yakardı</b>.",
+                    "strength": "En Üst"
+                }
+            ]
+        },
+        "antonyms": [
+            {
+                "value": 1,
+                "word": "demand",
+                "turkish": "emredercesine talep etmek, dayatmak",
+                "note": "Yalvarmak yerine güç veya hak iddia ederek kesin bir dille istemek.",
+                "description_tr": "Alttan alarak rica etmek (beg) yerine otorite veya ısrarla zorunlu kılmak.",
+                "example_en": "Instead of begging for concessions, the union <b>demanded</b> fair wages.",
+                "example_tr": "Taviz için yalvarmak yerine sendika adil ücret <b>talep etti</b>."
+            },
+            {
+                "value": 2,
+                "word": "command",
+                "turkish": "emretmek, buyurmak",
+                "note": "Üst konumdan kesin bir direktif vermek.",
+                "description_tr": "Yalvarma konumunun tam zıddı olarak mutlak yetkiyle emir vermek.",
+                "example_en": "The captain <b>commanded</b> the crew to secure the deck before the storm hit.",
+                "example_tr": "Kaptan fırtına kopmadan önce mürettebata güverteyi emniyete almalarını <b>emretti</b>."
+            },
+            {
+                "value": 3,
+                "word": "offer",
+                "turkish": "teklif etmek, sunmak",
+                "note": "Yardım istemek yerine kendi rızasıyla yardım veya imkân sunmak.",
+                "description_tr": "Bir şey dilenmenin veya istemenin karşısında, gönüllü olarak verme eylemi.",
+                "example_en": "Before she could even ask for help, a kind neighbor <b>offered</b> to drive her to the hospital.",
+                "example_tr": "O henüz yardım bile isteyemeden iyi kalpli bir komşu onu hastaneye bırakmayı <b>teklif etti</b>."
+            }
+        ]
+    },
+    "pragmatics": {
+        "idioms_and_phrases": [
+            {
+                "phrase": "beg the question",
+                "meaning_tr": "1) (Mantık/Akademik) Kanıtlanması gereken sonucu zaten doğruymuş gibi varsaymak (kısır döngü safsatası); 2) (Günlük/Medya) Kaçınılmaz olarak şu soruyu gündeme getirmek.",
+                "register": "formal",
+                "example": "Spending millions on advertising while cutting product quality <b>begs the question</b> of whether the firm values long-term trust.",
+                "example_tr": "Ürün kalitesinden kısarken reklama milyonlar harcamak, şirketin uzun vadeli güvene değer verip vermediği <b>sorusunu gündeme getiriyor</b>."
+            },
+            {
+                "phrase": "I beg your pardon",
+                "meaning_tr": "1) Affedersiniz, anlayamadım (tekrar rica ederken); 2) Pardon, kusura bakmayın (kibar özür); 3) (Sert/vurgulu tonla) Ne dediniz?! / Nasıl yani?! (şaşkınlık veya kırgınlık tepkisi).",
+                "register": "formal",
+                "example": "<b>I beg your pardon</b>—did you just suggest that my team fabricated the results?",
+                "example_tr": "<b>Affedersiniz (ne dediniz?)</b>—az önce ekibimin sonuçları uydurduğunu mu ima ettiniz?"
+            },
+            {
+                "phrase": "I beg to differ",
+                "meaning_tr": "Farklı düşünüyorum / Size katılamayacağım (son derece kibar, resmî ve diplomatik itiraz kalıbı).",
+                "register": "formal",
+                "example": "You claim that printed books are obsolete, but <b>I beg to differ</b>.",
+                "example_tr": "Basılı kitapların modasının geçtiğini iddia ediyorsunuz ama <b>farklı düşünüyorum</b>."
+            },
+            {
+                "phrase": "Beggars can't be choosers",
+                "meaning_tr": "Beleş atın dişine bakılmaz / Dilencinin seçme şansı olmaz (kısıtlı imkâna veya yardıma muhtaç olan kişi, sunulandan fazlasını şart koşamaz).",
+                "register": "idiomatic",
+                "example": "The free apartment is tiny and noisy, but <b>beggars can't be choosers</b>.",
+                "example_tr": "Ücretsiz daire küçücük ve gürültülü ama <b>dilencinin seçme şansı olmaz (beleş atın dişine bakılmaz)</b>."
+            },
+            {
+                "phrase": "beg off",
+                "meaning_tr": "Mazeret bildirerek bir davetten, toplantıdan veya sorumluluktan affını istemek.",
+                "register": "neutral",
+                "example": "Exhausted from the long flight, he decided to <b>beg off</b> the welcome reception.",
+                "example_tr": "Uzun uçuştan bitkin düşen adam, karşılama davetinden <b>affını istemeye</b> karar verdi."
+            },
+            {
+                "phrase": "beg, borrow, or steal",
+                "meaning_tr": "Ne yapıp edip bulmak; bir şeyi elde etmek için (mecazen) her yola başvurmak.",
+                "register": "informal",
+                "example": "I will <b>beg, borrow, or steal</b> a ticket to see that orchestra perform live.",
+                "example_tr": "O orkestrayı canlı izlemek için <b>ne yapıp edip</b> bir bilet bulacağım."
+            }
+        ],
+        "sociolinguistics": {
+            "topic": "Politeness Formulas and Intonation Traps",
+            "note_en": "In English pragmatics, verbs of humility like 'beg' evolved into face-saving politeness markers ('I beg your pardon', 'I beg to differ'). However, prosody changes everything: a gentle rising tone on 'I beg your pardon?' politely asks someone to repeat themselves, whereas sharp stress on 'I BEG your pardon?!' signals offended disbelief and coldly challenges the speaker.",
+            "note_tr": "İngilizce edimbiliminde (pragmatics) alçakgönüllülük bildiren <b>beg</b> fiili, karşı tarafın itibarını koruyan kibar kalıplara dönüşmüştür (<b>I beg your pardon</b>, <b>I beg to differ</b>). Ancak vurgu ve tonlama anlamı tamamen tersine çevirebilir: Yumuşak, yükselen bir tonla söylenen <b>I beg your pardon?</b> 'Efendim, duyamadım' anlamına gelirken, <b>I BEG your pardon?!</b> şeklindeki keskin vurgu ciddi bir kırgınlık, tepki ve meydan okuma ('Ne cüretle böyle dersiniz?!') ifade eder."
+        }
+    },
+    "cultural_context": {
+        "register": {
+            "level": "neutral",
+            "description": "Temel 'yalvarmak' ve 'dilenmek' anlamlarında nötr (günlük ve standart) bir fiildir. Ancak <b>I beg to differ</b>, <b>I beg your pardon</b> ve <b>beg the question</b> gibi yerleşik kalıplarda belirgin biçimde resmî, diplomatik ve akademik bir üsluba yükselir."
+        },
+        "inclusive_language": {
+            "title": "Duyarlı ve Kapsayıcı Dil: 'Beggar' Yerine Kullanılan İfadeler",
+            "content": "Çağdaş gazetecilikte, sosyal politika raporlarında ve akademik metinlerde <b>beggar</b> (dilenci) kelimesi kişiyi yalnızca yoksulluğuyla etiketlediği için zaman zaman kırıcı veya damgalayıcı bulunabilmektedir. Bunun yerine kişi-öncelikli (person-first) ifadeler olan <b>people experiencing homelessness</b>, <b>individuals begging for money</b> veya ABD İngilizcesinde <b>panhandler</b> terimleri tercih edilmektedir."
+        },
+        "grammar_nuance": {
+            "title": "Çift Ünsüz Kuralı (begged / begging) ve Edat Tuzağı",
+            "content": "<b>beg</b> tek heceli ve <b>ünsüz + kısa ünlü + ünsüz</b> (CVC) kalıbında olduğu için ek alırken sondaki <b>g</b> çift yazılır: <b>begged</b>, <b>begging</b>, <b>beggar</b>. İkinci kritik nokta ise edat kullanımıdır: Türkçedeki 'birine yalvarmak' yapısının etkisiyle <s>beg to someone</s> demek yaygındır ama yanlıştır; İngilizcede kişi doğrudan nesne olur (<b>beg someone to do sth</b>) ve istenen şeyden önce <b>for</b> gelir (<b>beg for money</b>)."
+        },
+        "business_english": {
+            "title": "Kurumsal Toplantılarda Diplomatik İtiraz ve Stratejik Sorgulama",
+            "content": "İş İngilizcesinde doğrudan 'You are wrong' demek agresif ve amatör karşılanır. Bunun yerine <b>I beg to differ</b> ifadesi, karşıt görüşü üst düzey nezaketle ve özgüvenle ortaya koyar. Aynı şekilde bir strateji sunumunda zayıf bir varsayımı yakaladığınızda <b>That begs the question of...</b> diyerek ekibi eleştirel düşünmeye yönlendirebilirsiniz. Bir toplantıya katılamayacağınızda mazeret bildirirken <b>beg off</b> kullanmak da son derece doğal ve profesyoneldir.",
+            "keywords": [
+                "I beg to differ",
+                "beg the question",
+                "beg off",
+                "diplomatic disagreement",
+                "critical inquiry"
+            ]
+        },
+        "trivia": {
+            "title": "Aristoteles'in Mantığından Günümüze: 'Beg the Question'",
+            "content": "Akademik İngilizcenin en ünlü deyimlerinden <b>beg the question</b>, 16. yüzyılda Aristoteles'in mantık metinlerindeki Latince <b>petitio principii</b> ('kanıtlanması gereken başlangıç ilkesini önceden varsayma' safsatası) teriminin İngilizceye çevrilmesiyle doğmuştur. Yüzyıllar içinde günlük dilde 'şu soruyu akla getirmek' anlamı da yaygınlaşmış; bu iki anlam arasındaki fark bugün bile dilbilimciler ve editörler arasında hararetle tartışılmaktadır."
+        }
+    },
+    "exam_strategies": {
+        "frequency": {
+            "yds": 72,
+            "yokdil": 68,
+            "ydt": 84,
+            "description": "YDT'de hem fiil/edat uyumu (beg for / beg sb to do) hem de deyim ve phrasal verb sorularında sıkça görülür. YDS ve YÖKDİL'de ise özellikle okuma parçalarında <b>beg the question</b>, <b>beggar belief</b> ve <b>be reduced to begging</b> gibi C1-C2 yapıları yazarın tutumunu ve çıkarım sorularını belirlemede kilit rol oynar."
+        },
+        "vocabulary": [
+            {
+                "title": "'Beg the Question' Deyimini Okuma ve Cloze Testte Yakalama",
+                "content": "YDS ve YÖKDİL boşluk doldurma sorularında <b>_____ the question of whether...</b> yapısını gördüğünüzde şıklarda <b>begs</b> (veya <b>raises</b>) arayın. <b>beg the question</b>, pasajın bir çelişkiyi veya cevapsız bırakılmış kritik bir sorunu sorguladığını gösterir.",
+                "example": "The sudden drop in enrollment <b>begs</b> the question of whether tuition fees have become unsustainable.",
+                "example_tr": "Kayıtlardaki ani düşüş, öğrenim ücretlerinin sürdürülemez hale gelip gelmediği sorusunu <b>gündeme getiriyor</b>."
+            },
+            {
+                "title": "Phrasal Verb Tuzağı: 'beg off'",
+                "content": "YDT ve YDS kelime sorularında <b>beg off</b> (mazeret bildirip affını istemek), <b>put off</b> (ertelemek) ve <b>call off</b> (iptal etmek) ile birlikte çeldirici olarak sorulabilir. Öznenin etkinliği iptal etmeyip <b>kendi katılımından</b> çekildiği bağlamlarda <b>beg off</b> doğru cevaptır.",
+                "example": "Feeling dizzy after the presentation, she had to <b>beg off</b> from the evening reception.",
+                "example_tr": "Sunumun ardından başı dönünce akşamki resepsiyondan <b>affını istemek</b> zorunda kaldı."
+            }
+        ],
+        "grammar": [
+            {
+                "title": "Gerund Tuzağı: 'be reduced to + V-ing' (be reduced to begging)",
+                "content": "YDS ve YDT'nin en klasik dilbilgisi tuzaklarından biri, <b>to</b> kelimesinin her zaman mastar (to + V1) olmadığı yapılardır. <b>be reduced to</b> kalıbındaki <b>to</b> bir edattır (preposition); bu yüzden ardından mutlaka <b>V-ing</b> (<b>begging</b>) gelir.",
+                "example": "Following the prolonged drought, thousands of farmers were <b>reduced to begging</b> for emergency aid.",
+                "example_tr": "Uzun süren kuraklığın ardından binlerce çiftçi acil yardım için <b>dilenmek zorunda kaldı</b>."
+            },
+            {
+                "title": "Fiil Tümleci: beg + kişi + to V1 vs. plead + with + kişi + to V1",
+                "content": "Edat sorularında <b>beg</b> fiilinin kişiden önce edat almadığını (<b>beg someone to do sth</b>), ancak istenen nesneden önce <b>for</b> aldığını (<b>beg for mercy</b>) unutmayın. Buna karşılık eş anlamlısı <b>plead</b> kişiden önce mutlaka <b>with</b> ister.",
+                "example": "The witnesses <b>begged</b> the authorities <b>to intervene</b> immediately.",
+                "example_tr": "Görgü tanıkları yetkililere derhal <b>müdahale etmeleri için yalvardılar</b>."
+            }
+        ],
+        "reading": [
+            {
+                "title": "Yazarın Tutumu ve Kibar Karşı Çıkış (I beg to differ)",
+                "content": "Paragraf sorularında 'According to the author...' veya 'What is the author's attitude toward...' sorularında <b>I beg to differ</b> ya da <b>one might beg to differ</b> ifadesi geçiyorsa yazar önceki iddiaya nazik ama kesin biçimde <b>karşı çıkıyor (disagrees / refutes)</b> demektir.",
+                "example": "While many pundits hail automation as an unmixed blessing, labor historians <b>beg to differ</b>.",
+                "example_tr": "Pek çok yorumcu otomasyonu katıksız bir nimet olarak selamlarken, emek tarihçileri <b>farklı düşünmektedir</b>."
+            },
+            {
+                "title": "Eleştirel Akıl Yürütme: Kısır Döngü (Circular Reasoning)",
+                "content": "IELTS ve YDS akademik metinlerinde bir argümanın <b>begs the question</b> şeklinde eleştirilmesi, o argümanın kanıt sunmak yerine kendi sonucunu öncül olarak kabul ettiğini (<b>circular reasoning / flawed logic</b>) gösterir.",
+                "example": "To argue that the theory is valid because its assumptions are sound simply <b>begs the question</b>.",
+                "example_tr": "Kuramın varsayımları sağlam olduğu için geçerli olduğunu savunmak, yalnızca <b>kanıtlanması gerekeni baştan varsaymaktır</b>."
+            }
+        ]
+    },
+    "morphology_tree": {
+        "root": "beg",
+        "family_members": [
+            {
+                "pos": "verb",
+                "word": "beg",
+                "level": "B1",
+                "suffix": "— (kök)",
+                "note": "Yalvarmak, dilenmek; geçmiş zaman ve -ing biçimlerinde sondaki 'g' çift yazılır (begged, begging).",
+                "example": "She <b>begged</b> him not to leave during the storm.",
+                "example_tr": "Fırtına sırasında gitmemesi için ona <b>yalvardı</b>."
+            },
+            {
+                "pos": "noun",
+                "word": "beggar",
+                "level": "B1",
+                "suffix": "-ar (fail/kişi eki, çift 'g')",
+                "note": "Dilenci; sokakta para veya yiyecek dilenen kimse. Atasözünde de geçer: Beggars can't be choosers.",
+                "example": "A generous passerby handed a warm coat to the <b>beggar</b> sitting near the station.",
+                "example_tr": "Cömert bir yoldan geçen, istasyonun yakınında oturan <b>dilenciye</b> sıcak bir palto uzattı."
+            },
+            {
+                "pos": "noun",
+                "word": "begging",
+                "level": "B1",
+                "suffix": "-ing (isim-fiil / gerund)",
+                "note": "Dilenme, dilencilik veya yalvarma eylemi.",
+                "example": "No amount of <b>begging</b> could persuade the coach to bend the safety rules.",
+                "example_tr": "Ne kadar <b>yalvarılsa da</b> antrenör güvenlik kurallarını esnetmeye ikna olmadı."
+            },
+            {
+                "pos": "adjective",
+                "word": "beggarly",
+                "level": "C2",
+                "suffix": "-ly (sıfat yapım eki)",
+                "note": "Gülünç derecede az, yetersiz, sefil (özellikle ücret, meblağ veya koşulları nitelemek için).",
+                "example": "The workers protested against the <b>beggarly</b> wage offered for twelve-hour shifts.",
+                "example_tr": "İşçiler on iki saatlik vardiyalar için teklif edilen bu <b>sefil / gülünç derecede düşük</b> ücreti protesto ettiler."
+            },
+            {
+                "pos": "verb",
+                "word": "beggar",
+                "level": "C2",
+                "suffix": "sıfır türetim (isimden fiile)",
+                "note": "1) Aklı veya tarifi aşmak (<b>beggar belief</b> = akıl almamak, <b>beggar description</b> = tarife sığmamak); 2) Yoksullaştırmak.",
+                "example": "The sheer scale of the financial mismanagement <b>beggars</b> belief.",
+                "example_tr": "Mali kötü yönetimin bu denli büyük ölçeği <b>akıl alır gibi değil</b>."
+            }
+        ]
+    },
+    "pedagogy_engine": {
+        "common_errors": [
+            {
+                "error_id": "err_1",
+                "incorrect": "I begged to my teacher to postpone the deadline.",
+                "correction": "I begged my teacher to postpone the deadline.",
+                "explanation": "Türkçedeki 'öğretmenime yalvardım' (-e yönelme hali) etkisiyle kişiden önce <b>to</b> koymak çok sık yapılan bir hatadır. <b>beg</b> geçişli bir fiildir; kişi doğrudan gelir: <b>beg someone to do something</b>."
+            },
+            {
+                "error_id": "err_2",
+                "incorrect": "The poor lady beged some money for her children's education.",
+                "correction": "The poor lady begged for some money for her children's education.",
+                "explanation": "Burada iki kritik hata vardır: Birincisi, <b>beg</b> tek heceli CVC yapısında olduğu için geçmiş zamanda çift <b>g</b> ile <b>begged</b> yazılır. İkincisi, bir şey dilenmek anlamında doğal yapı <b>beg for something</b> biçimindedir."
+            },
+            {
+                "error_id": "err_3",
+                "incorrect": "After losing his business, he was reduced to beg in the streets.",
+                "correction": "After losing his business, he was reduced to begging in the streets.",
+                "explanation": "<b>be reduced to</b> kalıbındaki <b>to</b> bir mastar eki değil edattır (preposition). Bu nedenle arkasından yalın fiil değil isim-fiil (gerund) olan <b>begging</b> gelmelidir."
+            }
+        ],
+        "exam_prep": {
+            "ielts_tag": "IELTS Writing Task 2 & Speaking Part 3 (Critical Reasoning & Diplomatic Tone)",
+            "tip": "IELTS Speaking Part 3'te sınav görevlisinin sunduğu bir görüşe kibar ve akıcı biçimde katılmadığınızı belirtmek için <b>I beg to differ</b> kalıbını kullanmak, Writing Task 2'de ise karşıt bir argümanın zayıf noktasını gösterirken <b>This begs the question of whether...</b> yapısına başvurmak Lexical Resource puanınızı Band 7.5–8.5 bandına taşır.",
+            "keywords": [
+                "beg the question",
+                "I beg to differ",
+                "beggar belief",
+                "be reduced to begging",
+                "beg for mercy"
+            ]
+        },
+        "gamification": {
+            "challenge_type": "multiple_choice",
+            "question": "Arguing that the new software is completely reliable simply because it never fails clearly _____ the question rather than providing objective evidence.",
+            "answer": "begs",
+            "distractors": [
+                "pleads",
+                "demands",
+                "inquires"
+            ]
+        }
+    },
+    "word_journey": {
+        "timeline": [
+            {
+                "era": "12.–13. Yüzyıl (Erken Orta İngilizce)",
+                "word": "beggen",
+                "meaning": "Sadaka istemek, dilenmek. Dilbilimciler kökeni konusunda iki güçlü hipotez sunar: Eski İngilizce 'bedecian' (dilenmek; 'biddan' = istemek/dua etmek kökünden) veya sadaka ile geçinen Orta Çağ tarikatlarını adlandıran Eski Fransızca 'begard / beguin'."
+            },
+            {
+                "era": "13. Yüzyıl (Orta İngilizce)",
+                "word": "beggere (beggar)",
+                "meaning": "'Dilenci' anlamındaki isim biçimi yazılı metinlerde erken dönemde yerleşti ve fiille birlikte İngilizce söz varlığının temel bir parçası oldu."
+            },
+            {
+                "era": "16. Yüzyıl (Erken Modern İngilizce)",
+                "word": "beg your pardon / beg the question",
+                "meaning": "Kelime yalnızca yoksulluk bağlamından çıkıp kibar sosyal kalıplara ('I beg your pardon') ve Aristoteles'in 'petitio principii' mantık kavramının çevirisi olan 'beg the question' deyimine genişledi."
+            },
+            {
+                "era": "Günümüz İngilizcesi",
+                "word": "beg",
+                "meaning": "Duygusal yalvarma, dilenme, diplomatik itiraz ('I beg to differ') ve akademik eleştiri ('beg the question') eksenlerinde çok katmanlı bir fiil olarak kullanılır."
+            }
+        ],
+        "turkish_cognate_hint": {
+            "word": "Bek-lemek ve Boş Bag (Çanta) Çağrışımı",
+            "connection_type": "Mnemonic",
+            "story": "Bu bağlantı kökensel (etimolojik) değil, hafızayı hızlandıran bir ses çağrışımıdır: Kapının önünde <b>bek</b>leyip elindeki boş <b>bag</b> (çanta) dolsun diye yardım için <b>beg</b> (yalvaran/dilenen) bir yolcuyu hayal edin. Böylece hem <b>bag</b> (çanta — 'a' harfiyle) ile <b>beg</b> (yalvarmak/dilenmek — 'e' harfiyle) arasındaki yazım farkını asla karıştırmaz, hem de kelimenin anlamını tek sahnede hatırlarsınız.",
+            "example": "Elindeki boş <b>bag</b> (çanta) ile kapıda <b>bek</b>leyip yardım için <b>beg</b> (yalvarmak/dilenmek) eden yolcu sahnesini zihninde canlandır."
+        }
+    },
+    "stories": {
+        "A1": {
+            "en": "Every morning, Ali walks past the warm bakery on his way to school. Outside the door, a tiny gray cat <strong>begs</strong> for milk, and an old <strong>beggar</strong> sits quietly on a wooden bench. Ali smiles and buys two fresh rolls and a small cup of milk. He gives the milk to the cat and hands the warm bread to the <strong>beggar</strong>. Neither of them has to <strong>beg</strong> on that cold morning, and Ali walks to school with a happy heart.",
+            "tr": "Ali her sabah okula giderken sıcacık fırının önünden geçer. Kapının dışında minik gri bir kedi süt için <strong>yalvarır</strong> ve yaşlı bir <strong>dilenci</strong> tahta bir bankta sessizce oturur. Ali gülümser; iki taze ekmek ve küçük bir bardak süt alır. Sütü kediye verir, sıcak ekmeği de <strong>dilenciye</strong> uzatır. O soğuk sabahta ikisi de <strong>dilenmek</strong> zorunda kalmaz ve Ali mutlu bir kalple okuluna yürür."
+        },
+        "A2": {
+            "en": "Last winter, after her husband fell ill, the poor lady <strong>begged</strong> for some money for her children's education outside the busy market. She hated <strong>begging</strong>, because she had always worked hard and never imagined becoming a <strong>beggar</strong>. One rainy afternoon, a local bookshop owner noticed her tears and listened to her story. Instead of giving her a few coins, he offered her a steady part-time job organizing notebooks. She thanked him warmly and promised she would never need to <strong>beg</strong> again.",
+            "tr": "Geçen kış kocası hastalanınca yoksul kadın, kalabalık pazarın önünde çocuklarının eğitimi için biraz para <strong>dilendi</strong>. <strong>Dilenmekten</strong> nefret ediyordu çünkü her zaman çok çalışmış ve bir gün <strong>dilenci</strong> olacağını hiç hayal etmemişti. Yağmurlu bir öğleden sonra mahalledeki kitapçı onun gözyaşlarını fark etti ve hikâyesini dinledi. Ona birkaç bozuk para vermek yerine defterleri düzenleyeceği düzenli, yarı zamanlı bir iş teklif etti. Kadın ona içtenlikle teşekkür etti ve bir daha asla <strong>dilenmek</strong> zorunda kalmayacağına söz verdi."
+        },
+        "B1": {
+            "en": "When Elif received a two-year engineering contract in Munich, her younger brother Kerem immediately <strong>begged</strong> her not to leave. For days, he kept <strong>begging</strong> their parents to convince her to stay in Izmir, insisting that the house would feel empty without her. On the night of her farewell dinner, Kerem was so upset that he almost <strong>begged</strong> off from attending, claiming he had a headache. Elif knocked gently on his bedroom door and sat beside him. 'I am <strong>begging</strong> you to be proud of me instead of sad,' she whispered. Kerem wiped his eyes, hugged his sister tightly, and joined the family at the table.",
+            "tr": "Elif Münih'te iki yıllık bir mühendislik sözleşmesi aldığında, küçük kardeşi Kerem gitmemesi için ona hemen <strong>yalvardı</strong>. Günlerce, onsuz evin bomboş hissettireceğini söyleyerek onu İzmir'de kalmaya ikna etmeleri için anne babasına <strong>yalvarıp</strong> durdu. Veda yemeğinin olduğu akşam Kerem o kadar üzgündü ki başının ağrıdığını öne sürüp katılmaktan neredeyse <strong>affını isteyecekti</strong>. Elif usulca odasının kapısını çaldı ve yanına oturdu. 'Üzülmek yerine benimle gurur duyman için sana <strong>yalvarıyorum</strong>,' diye fısıldadı. Kerem gözlerini sildi, ablasına sıkıca sarıldı ve masadaki ailesine katıldı."
+        },
+        "B2": {
+            "en": "Six months after launching their small architecture studio in an old attic, Deniz and Selin were running dangerously low on savings. When an eccentric hotel owner offered them a tight-budget lobby renovation, Deniz complained about the cramped schedule, and Selin laughed softly: '<strong>Beggars</strong> can't be choosers, Deniz.' Yet during the contract meeting, the client dismissed their eco-friendly plans as childish and demanded a cheap copy of a rival hotel. Selin straightened her posture and replied calmly, 'I <strong>beg</strong> your pardon, sir, but we do not imitate other architects.' Rather than <strong>begging</strong> for approval at the cost of their integrity, they stood firm—and surprisingly, the client respected their backbone and approved their original design.",
+            "tr": "Eski bir çatı katında küçük mimarlık ofislerini açtıktan altı ay sonra Deniz ile Selin'in birikimleri tehlikeli biçimde tükeniyordu. İlginç bir otel sahibi onlara dar bütçeli bir lobi yenileme işi teklif ettiğinde Deniz sıkışık takvimden şikâyet etti; Selin ise hafifçe güldü: '<strong>Dilencinin</strong> seçme şansı olmaz (beleş atın dişine bakılmaz), Deniz.' Ancak sözleşme toplantısında müşteri, çevre dostu tasarımlarını çocukça diyerek küçümsedi ve rakip bir otelin ucuz bir kopyasını istedi. Selin dikleşti ve sakince yanıt verdi: '<strong>Affedersiniz</strong> beyefendi, fakat biz başka mimarları taklit etmeyiz.' Mesleki onurlarından ödün verip onay için <strong>yalvarmak</strong> yerine dik durdular; şaşırtıcı biçimde müşteri bu duruşlarına saygı duydu ve özgün tasarımlarını onayladı."
+        },
+        "C1": {
+            "en": "During an international urban policy symposium in Ankara, a visiting consultant argued that imposing strict fines on street <strong>begging</strong> would swiftly revitalize the historic district. When the floor opened for questions, Dr. Aydın raised her microphone with composed precision. 'I <strong>beg</strong> to differ, professor,' she began. 'Treating every <strong>beggar</strong> as a public nuisance merely sweeps structural poverty out of view; more importantly, your proposal <strong>begs</strong> the question of why affordable housing and vocational support remain inaccessible to vulnerable citizens.' Silence settled over the auditorium as attendees absorbed her rebuttal. By refusing to accept a flawed premise, she shifted the conference away from punitive slogans and toward evidence-based social reform.",
+            "tr": "Ankara'da düzenlenen uluslararası bir kentsel politika sempozyumunda konuk bir danışman, sokakta <strong>dilenmeye</strong> ağır para cezaları getirmenin tarihi bölgeyi hızla canlandıracağını savundu. Soru-cevap bölümünde söz açıldığında Dr. Aydın, ölçülü bir dinginlikle mikrofonunu kaldırdı. '<strong>Farklı düşünüyorum</strong> profesör,' diye söze başladı. 'Her <strong>dilenciyi</strong> kamu düzenini bozan bir sorun gibi görmek, yapısal yoksulluğu yalnızca göz önünden süpürmek demektir; daha da önemlisi öneriniz, kırılgan yurttaşlar için erişilebilir konut ve mesleki desteğin neden hâlâ sağlanamadığı <strong>sorusunu gündeme getiriyor</strong>.' Katılımcılar bu karşı çıkışı sindirirken salona derin bir sessizlik çöktü. Dr. Aydın, kusurlu bir öncülü kabullenmeyi reddederek konferansı cezalandırıcı sloganlardan uzaklaştırıp kanıta dayalı toplumsal reform tartışmasına yönlendirdi."
+        },
+        "C2": {
+            "en": "In a quiet corner of the municipal archives, historian Leyla unfolded a brittle nineteenth-century ledger recording relief efforts during the great famine of 1874. Page after page revealed how once-prosperous weavers, paid a <strong>beggarly</strong> wage as mechanized mills overtook the trade, had been reduced to <strong>begging</strong> outside winter soup kitchens. The contrast between the gilded banquet accounts in the governor's correspondence and the plight of every forgotten <strong>beggar</strong> shivering along the quay simply <strong>beggars</strong> belief. Tucked between two faded receipts, Leyla found a clerk's handwritten margin note, <strong>begging</strong> future readers never to mistake misfortune for indolence. Closing the fragile volume, she reflected that archival history does not merely preserve dates; it quietly <strong>begs</strong> each generation to witness human dignity before passing judgment.",
+            "tr": "Belediye arşivinin sessiz bir köşesinde tarihçi Leyla, 1874 büyük kıtlığı sırasındaki yardım kayıtlarını tutan kırılgan bir on dokuzuncu yüzyıl defterini açtı. Sayfalar ilerledikçe, bir zamanlar refah içindeki dokumacıların mekanik tezgâhlar piyasayı ele geçirince <strong>sefil</strong> bir ücrete mahkûm edilip kışlık aşevlerinin önünde <strong>dilenmek</strong> zorunda bırakıldıkları ortaya çıkıyordu. Valilik yazışmalarındaki yaldızlı ziyafet harcamalarıyla rıhtım boyunca titreyen her unutulmuş <strong>dilencinin</strong> çaresizliği arasındaki uçurum <strong>akıl alır gibi değildi</strong>. Solmuş iki makbuzun arasına sıkışmış kenar notunda bir kâtip, talihsizliği asla tembellikle karıştırmamaları için gelecekteki okurlara <strong>yalvarıyordu</strong>. Kırılgan cildi kapatırken Leyla, arşiv tarihinin yalnızca tarihleri saklamadığını; her kuşağa hüküm vermeden önce insan onuruna tanıklık etmesi için sessizce <strong>yakardığını</strong> düşündü."
+        }
+    }
+}

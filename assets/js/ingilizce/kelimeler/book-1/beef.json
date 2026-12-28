@@ -1,0 +1,531 @@
+{
+    "id": "beef",
+    "meta": {
+        "cefr_level": "A2",
+        "frequency_band": "High Frequency",
+        "part_of_speech": [
+            "noun",
+            "verb"
+        ]
+    },
+    "phonetics": {
+        "ipa": "/biːf/",
+        "syllabification": [
+            "beef"
+        ]
+    },
+    "definitions": [
+        {
+            "sense_id": "def_1",
+            "core_meaning_en": "the meat of a cow, bull, or ox, eaten as food",
+            "core_meaning_tr": "sığır eti, dana eti",
+            "context_tags": [
+                "food",
+                "culinary",
+                "uncountable"
+            ],
+            "grammar_pattern": "uncountable noun (some beef / a kilo of beef / roast beef)",
+            "example": {
+                "sentence": "Beef is one of the most preferred meat types in Turkey.",
+                "translation": "Dana eti, Türkiye'de en çok tercih edilen et türlerinden biridir."
+            }
+        },
+        {
+            "sense_id": "def_2",
+            "core_meaning_en": "a complaint, grudge, or ongoing argument with someone (informal/slang)",
+            "core_meaning_tr": "husumet, dert, şikâyet, anlaşmazlık (argo)",
+            "context_tags": [
+                "slang",
+                "informal",
+                "countable"
+            ],
+            "grammar_pattern": "have a beef with someone (over/about something)",
+            "example": {
+                "sentence": "I have no beef with you; I just think the schedule needs to be revised.",
+                "translation": "Seninle hiçbir husumetim yok; sadece programın gözden geçirilmesi gerektiğini düşünüyorum."
+            }
+        },
+        {
+            "sense_id": "def_3",
+            "core_meaning_en": "to complain loudly or repeatedly about something (informal verb)",
+            "core_meaning_tr": "söylenmek, durmadan şikâyet etmek (günlük dil)",
+            "context_tags": [
+                "informal",
+                "verb",
+                "spoken"
+            ],
+            "grammar_pattern": "beef (about something)",
+            "example": {
+                "sentence": "Some commuters are always beefing about the morning train delays.",
+                "translation": "Bazı yolcular sabah trenlerindeki gecikmelerden her zaman şikâyet edip duruyor."
+            }
+        },
+        {
+            "sense_id": "def_4",
+            "core_meaning_en": "used in the phrasal verb 'beef up' to mean making something stronger, larger, or more effective",
+            "core_meaning_tr": "'beef up' öbek fiilinde: güçlendirmek, takviye etmek, artırmak",
+            "context_tags": [
+                "phrasal verb",
+                "business",
+                "journalism"
+            ],
+            "grammar_pattern": "beef up + noun / beef + pronoun + up",
+            "example": {
+                "sentence": "The stadium decided to beef up security before the championship match.",
+                "translation": "Stadyum yönetimi, şampiyonluk maçı öncesinde güvenliği takviye etmeye karar verdi."
+            }
+        }
+    ],
+    "grammar_profile": {
+        "structures": [
+            {
+                "pattern": "some / a piece of / a kilo of + beef",
+                "usage_level": "Core",
+                "notes_tr": "Et anlamındaki 'beef' sayılamayan (uncountable) bir isimdir. Tekil olarak 'a beef' veya çoğul 'beefs' denmez; miktar belirtmek için 'some', 'a slice of', 'a kilo of' gibi ölçü kalıpları kullanılır.",
+                "example": "Could I have half a kilo of lean beef, please?",
+                "example_tr": "Yarım kilo yağsız dana eti alabilir miyim lütfen?"
+            },
+            {
+                "pattern": "beef + noun (Compound Noun)",
+                "usage_level": "Core",
+                "notes_tr": "'Beef' başka isimlerin önüne gelerek sıfat gibi niteleme yapar: beef stew (dana güveç), beef broth (kemik/et suyu), beef steak (biftek). Kıyma için İngiliz İngilizcesinde 'minced beef', Amerikan İngilizcesinde 'ground beef' kullanılır.",
+                "example": "She simmered a rich beef stew with carrots and thyme all afternoon.",
+                "example_tr": "Bütün öğleden sonra havuç ve kekikle yoğun aromalı bir dana güveç pişirdi."
+            },
+            {
+                "pattern": "beef up + noun / beef + pronoun + up",
+                "usage_level": "Advanced",
+                "notes_tr": "Ayrılabilir (separable) öbek fiildir. Güvenlik, bütçe, kadro veya argüman gibi unsurları 'güçlendirmek / takviye etmek' anlamında iş dünyasında ve haber dilinde çok sık geçer. Zamir (it/them) araya girer.",
+                "example": "Your essay has a strong thesis, so let's beef it up with more recent statistics.",
+                "example_tr": "Makalenin tezi güçlü; haydi onu daha güncel istatistiklerle destekleyip güçlendirelim."
+            },
+            {
+                "pattern": "have a beef with + someone",
+                "usage_level": "Niche",
+                "notes_tr": "Argo/günlük dilde 'husumet, dert, şikâyet' anlamına geldiğinde 'beef' sayılabilir (countable) hale gelir ve 'a beef' şeklinde kullanılır.",
+                "example": "Why does he have a beef with the new project manager?",
+                "example_tr": "Yeni proje yöneticisiyle ne derdi var?"
+            }
+        ],
+        "tense_logic": {
+            "why_use_it": "Yiyecek adı olarak sayılamayan bir isimdir ve özne olduğunda her zaman tekil fiil ('Beef is...', 'Beef contains...') alır. 'Beef up' öbek fiili ise düzenli fiil gibi çekimlenir ('beefed up', 'beefing up').",
+            "critical_comparison": {
+                "context": "Uncountable Meat ('beef') vs. Countable Animal ('cow') & Partitives",
+                "rule": "Et anlamındaki 'beef' sayılamaz; önüne 'a/an' almaz ve çoğul '-s' takısı getirilmez. Canlı hayvan kastediliyorsa sayılabilen 'cow / bull / cattle' kullanılır. Porsiyon veya ağırlık için 'a slice of / a kilo of / some' eklenmelidir.",
+                "example_wrong": "I bought two beefs at the butcher's and saw five beefs on the farm.",
+                "example_wrong_tr": "Kasaptan iki dana eti aldım ve çiftlikte beş sığır eti gördüm. (Hem sayılamazlık hem anlam hatası)",
+                "example_right": "I bought two kilos of beef at the butcher's and saw five cows on the farm.",
+                "example_right_tr": "Kasaptan iki kilo dana eti aldım ve çiftlikte beş inek gördüm. (Doğru kullanım)"
+            }
+        }
+    },
+    "sentence_progression": {
+        "description": "Kelimenin seviyelere göre kullanım karmaşıklığı",
+        "levels": [
+            {
+                "cefr": "A1",
+                "en": "I like beef and rice for dinner.",
+                "tr": "Akşam yemeğinde dana eti ve pilav severim.",
+                "grammar_focus": "Present Simple + Uncountable Noun"
+            },
+            {
+                "cefr": "A2",
+                "en": "Beef is one of the most preferred meat types in Turkey.",
+                "tr": "Dana eti, Türkiye'de en çok tercih edilen et türlerinden biridir.",
+                "grammar_focus": "Superlative Structure + Singular Verb Agreement"
+            },
+            {
+                "cefr": "B1",
+                "en": "The chef marinated the lean beef overnight before grilling it over charcoal.",
+                "tr": "Şef, yağsız dana etini kömür ateşinde ızgara yapmadan önce bir gece boyunca marine etti.",
+                "grammar_focus": "Past Simple + Preposition (before) + Gerund"
+            },
+            {
+                "cefr": "B2",
+                "en": "Following the data breach, the company decided to beef up its cybersecurity protocols.",
+                "tr": "Veri ihlalinin ardından şirket, siber güvenlik protokollerini güçlendirmeye karar verdi.",
+                "grammar_focus": "Participle Clause + Phrasal Verb (beef up)"
+            },
+            {
+                "cefr": "C1",
+                "en": "Mounting concerns over methane emissions have prompted economists to debate whether taxing beef production is politically viable.",
+                "tr": "Metan emisyonlarına dair artan endişeler, ekonomistleri sığır eti üretimini vergilendirmenin siyasi açıdan uygulanabilir olup olmadığını tartışmaya yöneltti.",
+                "grammar_focus": "Noun Clause (whether) + Academic Collocations"
+            }
+        ]
+    },
+    "collocations": {
+        "modifiers_adverbs": [
+            {
+                "turkish": "yağsız",
+                "word": "lean",
+                "strength": "strong",
+                "example": "Athletes often choose lean beef for its high protein and iron content.",
+                "example_tr": "Sporcular yüksek protein ve demir içeriği nedeniyle sıkça yağsız dana etini tercih eder."
+            },
+            {
+                "turkish": "fırınlanmış (rozbif)",
+                "word": "roast",
+                "strength": "strong",
+                "example": "Sunday roast beef with potatoes is a beloved British tradition.",
+                "example_tr": "Patates eşliğinde pazar rozbifi, sevilen bir İngiliz geleneğidir."
+            },
+            {
+                "turkish": "kıyma haline getirilmiş",
+                "word": "ground / minced",
+                "strength": "strong",
+                "example": "Mix 500 grams of ground beef with grated onion and spices to make meatballs.",
+                "example_tr": "Köfte yapmak için 500 gram dana kıymayı rendelenmiş soğan ve baharatlarla karıştırın."
+            },
+            {
+                "turkish": "otla beslenmiş (doğal)",
+                "word": "grass-fed",
+                "strength": "strong",
+                "example": "Grass-fed beef generally commands a higher price in organic supermarkets.",
+                "example_tr": "Otla beslenmiş dana eti organik süpermarketlerde genellikle daha yüksek fiyattan satılır."
+            },
+            {
+                "turkish": "yumuşak / lokum gibi",
+                "word": "tender",
+                "strength": "medium",
+                "example": "Slow-cooking transforms tough cuts into remarkably tender beef.",
+                "example_tr": "Ağır ateşte pişirme, sert et parçalarını son derece yumuşak dana etine dönüştürür."
+            }
+        ],
+        "verbs_preceding": [
+            {
+                "turkish": "marine etmek",
+                "word": "marinate",
+                "example": "Marinate the beef in olive oil, garlic, and rosemary for at least two hours.",
+                "example_tr": "Dana etini zeytinyağı, sarımsak ve biberiye ile en az iki saat marine edin."
+            },
+            {
+                "turkish": "dilimlemek",
+                "word": "slice",
+                "example": "Slice the roast beef thinly against the grain before serving.",
+                "example_tr": "Servis etmeden önce rozbifi liflerin ters yönünde ince ince dilimleyin."
+            },
+            {
+                "turkish": "tüketmek",
+                "word": "consume",
+                "example": "Many climate reports urge wealthy nations to consume less beef.",
+                "example_tr": "Birçok iklim raporu varlıklı ülkeleri daha az sığır eti tüketmeye çağırıyor."
+            },
+            {
+                "turkish": "ızgara yapmak / fırınlamak",
+                "word": "grill / roast",
+                "example": "They grilled the beef until it reached a medium-rare finish.",
+                "example_tr": "Dana etini orta-az pişmiş kıvama gelene kadar ızgarada pişirdiler."
+            },
+            {
+                "turkish": "(husumeti) çözmek / bitirmek",
+                "word": "settle (a beef)",
+                "example": "The two rival artists finally met backstage to settle their beef.",
+                "example_tr": "İki rakip sanatçı, aralarındaki husumeti çözmek için sonunda sahne arkasında buluştu."
+            }
+        ]
+    },
+    "lexical_nuance": {
+        "synonym_scale": {
+            "concept": "Bovine & Red Meat Specificity Spectrum",
+            "turkishConcept": "Et ve Sığır Eti Özgüllük Yelpazesi",
+            "description": "Genel 'et' kavramından mutfak dilindeki 'dana/sığır eti'ne ve akademik/resmi 'sığırgiller eti' terimine uzanan kesinlik dereceleri.",
+            "scale": [
+                {
+                    "value": 2,
+                    "word": "meat",
+                    "turkish": "et (genel)",
+                    "note": "En geniş üst kavram",
+                    "usage": "General: 'Do you eat meat?'",
+                    "description_tr": "Sığır, kuzu, tavuk gibi tüm yenilebilir hayvan etlerini kapsayan en genel kelimedir.",
+                    "example_en": "She stopped eating meat and switched to a vegetarian diet.",
+                    "example_tr": "Et yemeyi bıraktı ve vejetaryen beslenmeye geçti.",
+                    "strength": "Düşük"
+                },
+                {
+                    "value": 4,
+                    "word": "red meat",
+                    "turkish": "kırmızı et",
+                    "note": "Beslenme ve sağlık kategorisi",
+                    "usage": "Health & Nutrition: 'limit red meat'",
+                    "description_tr": "Sığır, kuzu ve domuz gibi memelilerin etlerini kapsayan, özellikle tıp ve diyet metinlerinde geçen genel kategoridir.",
+                    "example_en": "Cardiologists often recommend moderating red meat consumption.",
+                    "example_tr": "Kardiyologlar sıkça kırmızı et tüketimini ölçülü tutmayı önerir.",
+                    "strength": "Orta"
+                },
+                {
+                    "value": 6,
+                    "word": "beef",
+                    "turkish": "sığır eti / dana eti",
+                    "note": "Standart günlük ve mutfak terimi",
+                    "usage": "Everyday & Culinary: 'grilled beef'",
+                    "description_tr": "Yetişkin sığır veya danadan elde edilen etin gündelik hayattaki ve restoran menülerindeki temel adıdır.",
+                    "example_en": "Beef is one of the most preferred meat types in Turkey.",
+                    "example_tr": "Dana eti, Türkiye'de en çok tercih edilen et türlerinden biridir.",
+                    "strength": "Yüksek"
+                },
+                {
+                    "value": 8,
+                    "word": "veal",
+                    "turkish": "süt danası eti",
+                    "note": "Genç buzağı eti (gastronomi)",
+                    "usage": "Fine Dining: 'veal cutlet'",
+                    "description_tr": "Sadece çok genç buzağılardan elde edilen, daha açık renkli ve hassas dokulu eti ifade eder. Türkçede ikisi de bazen 'dana' diye anılsa da İngilizcede 'beef' ve 'veal' net biçimde ayrılır.",
+                    "example_en": "Traditional Milanese ossobuco is prepared with tender veal shanks.",
+                    "example_tr": "Geleneksel Milano usulü ossobuco, yumuşak süt danası inciği ile hazırlanır.",
+                    "strength": "Yüksek"
+                },
+                {
+                    "value": 10,
+                    "word": "bovine meat",
+                    "turkish": "sığırgiller eti (bilimsel/resmi)",
+                    "note": "Akademik, hukuki ve ticari terim",
+                    "usage": "Trade & Science: 'bovine meat exports'",
+                    "description_tr": "Gıda mevzuatı, uluslararası ticaret raporları ve bilimsel makalelerde sığır etini ifade eden en teknik ve resmi terimdir.",
+                    "example_en": "Strict safety inspections govern international bovine meat trade.",
+                    "example_tr": "Uluslararası sığır eti ticareti sıkı güvenlik denetimlerine tabidir.",
+                    "strength": "En Üst"
+                }
+            ]
+        },
+        "antonyms": []
+    },
+    "pragmatics": {
+        "idioms_and_phrases": [
+            {
+                "phrase": "beef up",
+                "meaning_tr": "güçlendirmek, takviye etmek, kapsamını genişletmek",
+                "register": "informal",
+                "example": "Airports beefed up passenger screening ahead of the international summit.",
+                "example_tr": "Havalimanları, uluslararası zirve öncesinde yolcu taramalarını sıkılaştırıp güçlendirdi."
+            },
+            {
+                "phrase": "have a beef with someone",
+                "meaning_tr": "birisiyle derdi, husumeti veya çözülmemiş bir anlaşmazlığı olmak",
+                "register": "informal",
+                "example": "I don't know why he's so cold to me—I didn't think we had a beef.",
+                "example_tr": "Bana neden bu kadar soğuk davrandığını bilmiyorum; aramızda bir husumet olduğunu sanmıyordum."
+            },
+            {
+                "phrase": "Where's the beef?",
+                "meaning_tr": "Somut şey nerede? / Laf çok ama içi boş!",
+                "register": "idiomatic",
+                "example": "The campaign slogan sounded catchy, yet voters kept asking, 'Where's the beef?'",
+                "example_tr": "Kampanya sloganı akılda kalıcıydı ama seçmenler sürekli 'Somut icraat nerede?' diye sordu."
+            },
+            {
+                "phrase": "squash the beef",
+                "meaning_tr": "husumeti bitirmek, aradaki buzları eritip barışmak",
+                "register": "informal",
+                "example": "After years of public tension, the two former co-founders agreed to squash the beef.",
+                "example_tr": "Yıllar süren kamuya açık gerilimin ardından iki eski kurucu ortak husumeti bitirmekte anlaştı."
+            }
+        ],
+        "sociolinguistics": {
+            "topic": "Cultural Food Taboos & Modern Slang Evolution",
+            "note_en": "Beef carries deep cultural and religious meaning worldwide: cows are sacred in Hinduism, making beef consumption taboo for much of India's population, whereas it is a staple in Turkish, Argentine, and Western cuisines. In contemporary American English—especially hip-hop and social media culture—'beef' has also become a mainstream noun for public feuds and rivalries.",
+            "note_tr": "Sığır eti dünya çapında derin kültürel ve dini anlamlar taşır: Hinduizm'de inek kutsal sayıldığı için Hindistan'da büyük bir kesim sığır eti tüketmezken; Türk, Arjantin ve Batı mutfaklarında temel bir gıdadır. Öte yandan çağdaş Amerikan İngilizcesinde—özellikle hip-hop ve sosyal medya kültüründe—'beef', kamuya açık çekişmeleri ve husumetleri anlatan son derece yaygın bir kelimeye dönüşmüştür."
+        }
+    },
+    "cultural_context": {
+        "register": {
+            "level": "neutral",
+            "description": "Et anlamında tamamen nötr ve her bağlamda uygundur. 'Beef up' yarı-resmi iş ve haber dilinde sıkça kullanılır; 'husumet/şikâyet' anlamı ise günlük/argo (informal) düzeydedir."
+        },
+        "inclusive_language": null,
+        "grammar_nuance": {
+            "title": "Sayılamayan Et (Beef) vs. Sayılabilen Argo (A Beef)",
+            "content": "Et anlamındaki <b>beef</b> sayılamayan (uncountable) bir isimdir; <b>a beef</b> veya <b>two beefs</b> demek yanlıştır, bunun yerine <b>some beef</b>, <b>a slice of beef</b> veya <b>a kilo of beef</b> kullanılır. Ancak argo anlamında ('husumet/şikâyet') sayılabilir hale gelir: <b>We have a beef</b> veya <b>old beefs</b> yapıları tamamen doğrudur. Ayrıca İngiliz İngilizcesinde kıyma <b>minced beef</b>, Amerikan İngilizcesinde ise <b>ground beef</b> olarak adlandırılır."
+        },
+        "business_english": {
+            "title": "Kurumsal İletişimde 'Beef Up' ve 'Where's the Beef?'",
+            "content": "Ekonomi basını ve iş dünyasında <b>beef up</b>, bir departmanı, bütçeyi, güvenlik duvarını veya ürün yelpazesini güçlendirmek anlamında çok sık tercih edilir ('strengthen' veya 'reinforce' fiillerinin daha dinamik karşılığıdır). Ayrıca 1984'te ABD'deki ünlü Wendy's hamburger reklamından doğan <b>'Where's the beef?'</b> ifadesi, iş toplantılarında içi boş sunumları eleştirirken 'Somut değer/veri nerede?' anlamında esprili biçimde kullanılır.",
+            "keywords": [
+                "beef up security",
+                "beef up the budget",
+                "beef up the workforce",
+                "Where's the beef?"
+            ]
+        },
+        "trivia": {
+            "title": "1066 Norman Fethi: Tarlada 'Cow', Sofrada 'Beef'!",
+            "content": "İngilizcede canlı hayvanla tabaktaki etinin neden bambaşka isimler taşıdığını hiç düşündünüz mü? Cevap 1066 Norman Fethi'nde saklı! İngiltere'yi fetheden Fransızca konuşan Norman soyluları şatolarda ziyafet çekerken, Anglo-Sakson köylüler hayvanlara tarlada bakıyordu. Bu yüzden canlı hayvanlar Eski İngilizce (Cermence) adlarını korudu: <b>cow</b> (inek), <b>pig</b> (domuz), <b>sheep</b> (koyun), <b>calf</b> (buzağı). Soyluların sofrasına gelen etler ise Eski Fransızcadan geçti: <b>beef</b> (<i>boef</i>), <b>pork</b> (<i>porc</i>), <b>mutton</b> (<i>moton</i>), <b>veal</b> (<i>veel</i>)!"
+        }
+    },
+    "exam_strategies": {
+        "frequency": {
+            "yds": 40,
+            "yokdil": 55,
+            "ydt": 65,
+            "description": "YDT'de günlük yaşam ve beslenme parçalarında, YÖKDİL Fen/Sağlık/Sosyal alanlarında ise tarım, iklim krizi ve beslenme metinlerinde yer alır. Özellikle <b>beef up</b> öbek fiili YDS ve YÖKDİL'de 'strengthen / bolster / reinforce' eş anlamlısı olarak sıkça test edilir."
+        },
+        "vocabulary": [
+            {
+                "title": "Phrasal Verb Tuzağı: 'Beef Up' = Strengthen / Bolster",
+                "content": "Sınavda <b>beef up</b> ifadesini gördüğünüzde bunu yiyecekle ilişkilendirmeyin; bağlamda <b>strengthen</b> (güçlendirmek), <b>reinforce</b> (takviye etmek) veya <b>bolster</b> (desteklemek) anlamında doğru seçenek olarak gelir.",
+                "example": "Governments are urged to <b>beef up</b> their emergency response systems.",
+                "example_tr": "Hükümetlere acil durum müdahale sistemlerini <b>güçlendirmeleri</b> çağrısı yapılıyor."
+            }
+        ],
+        "grammar": [
+            {
+                "title": "Sayılamayan İsimler ve Özne-Fiil Uyumu",
+                "content": "Et türleri (<b>beef, lamb, poultry</b>) sayılamayan isimlerdir. Özne olduklarında tekil fiil (<b>is, has, provides</b>) alırlar ve 'many / a few' yerine <b>much / a little / a large amount of</b> ile kullanılırlar.",
+                "example": "Excessive <b>beef</b> in one's diet <b>is</b> often associated with higher saturated fat intake.",
+                "example_tr": "Beslenmede aşırı <b>sığır eti</b>, genellikle daha yüksek doymuş yağ alımıyla ilişkilendirilir."
+            }
+        ],
+        "reading": [
+            {
+                "title": "İklim Değişikliği ve Beslenme Paragrafları",
+                "content": "YÖKDİL ve IELTS Reading pasajlarında <b>beef production</b> (sığır eti üretimi), <b>livestock</b> (hayvancılık), <b>methane emissions</b> (metan salınımı) ve <b>plant-based alternatives</b> (bitki bazlı alternatifler) kavramları sıkça birlikte geçer.",
+                "example": "Reducing global <b>beef</b> demand is widely cited as one of the fastest ways to cut agricultural emissions.",
+                "example_tr": "Küresel <b>sığır eti</b> talebini azaltmak, tarımsal emisyonları düşürmenin en hızlı yollarından biri olarak sıkça gösterilir."
+            }
+        ]
+    },
+    "morphology_tree": {
+        "root": "boef (Old French) < bōs / bov- (Latin: ox, cow)",
+        "family_members": [
+            {
+                "pos": "noun",
+                "word": "beef",
+                "level": "A2",
+                "suffix": "-",
+                "note": "sığır/dana eti; (argo) husumet, şikâyet",
+                "example": "We cooked tender <b>beef</b> with roasted garlic and herbs.",
+                "example_tr": "Fırınlanmış sarımsak ve otlarla yumuşak <b>dana eti</b> pişirdik."
+            },
+            {
+                "pos": "adjective",
+                "word": "beefy",
+                "level": "B2",
+                "suffix": "-y",
+                "note": "iri yarı, kaslı; (mecazi) güçlü, dolgun, yoğun et aromalı",
+                "example": "Two <b>beefy</b> bodyguards escorted the singer out of the venue.",
+                "example_tr": "İki <b>iri yarı</b> koruma, şarkıcıya mekândan çıkarken eşlik etti."
+            },
+            {
+                "pos": "noun",
+                "word": "beefburger",
+                "level": "A2",
+                "suffix": "+burger",
+                "note": "dana etli hamburger (özellikle İngiliz İngilizcesinde yaygın)",
+                "example": "He ordered a grilled <b>beefburger</b> with cheddar cheese and fries.",
+                "example_tr": "Çedar peynirli ızgara bir <b>dana burger</b> ve patates kızartması sipariş etti."
+            },
+            {
+                "pos": "verb",
+                "word": "beef up",
+                "level": "B2",
+                "suffix": "+ up (phrasal verb)",
+                "note": "güçlendirmek, takviye etmek, artırmak",
+                "example": "The hospital had to <b>beef up</b> its nursing staff during the winter flu peak.",
+                "example_tr": "Hastane, kış gribinin zirve yaptığı dönemde hemşire kadrosunu <b>takviye etmek</b> zorunda kaldı."
+            }
+        ]
+    },
+    "pedagogy_engine": {
+        "common_errors": [
+            {
+                "error_id": "err_1",
+                "incorrect": "I want to buy a beef for dinner.",
+                "correction": "I want to buy some beef / a kilo of beef for dinner.",
+                "explanation": "Et anlamındaki 'beef' sayılamaz (uncountable); önüne 'a/an' alamaz. Miktar belirtmek için 'some', 'a piece of' veya 'a kilo of' kullanmalısınız."
+            },
+            {
+                "error_id": "err_2",
+                "incorrect": "We saw twenty beefs grazing near the river.",
+                "correction": "We saw twenty cows / cattle grazing near the river.",
+                "explanation": "'Beef' sadece yemeklik sığır etidir. Çayırda otlayan canlı hayvanlar için 'cows' veya topluluk ismi olan 'cattle' kullanılır."
+            },
+            {
+                "error_id": "err_3",
+                "incorrect": "The bank will beef its online security next month.",
+                "correction": "The bank will beef up its online security next month.",
+                "explanation": "'Güçlendirmek/takviye etmek' anlamında tek başına 'beef' fiili değil, mutlaka 'up' edatıyla birlikte 'beef up' öbek fiili kullanılır."
+            }
+        ],
+        "exam_prep": {
+            "ielts_tag": "Environment / Nutrition / Security",
+            "tip": "IELTS Writing Task 2'de beslenme veya iklim değişikliği konularında 'eat less beef' yerine 'curb beef consumption' veya 'shift away from intensive beef production' ifadelerini kullanmak Lexical Resource puanınızı yükseltir. Speaking'de ise 'beef up' öbek fiilini doğal biçimde kullanmak Band 7+ akıcılık göstergesidir.",
+            "keywords": [
+                "beef consumption",
+                "livestock emissions",
+                "lean protein",
+                "beef up security"
+            ]
+        },
+        "gamification": {
+            "challenge_type": "multiple_choice",
+            "question": "After the unexpected cyberattack, the airline announced plans to ______ its digital security system immediately.",
+            "answer": "beef up",
+            "distractors": [
+                "beef out",
+                "beef off",
+                "beef down"
+            ]
+        }
+    },
+    "word_journey": {
+        "timeline": [
+            {
+                "era": "Proto-Indo-European",
+                "word": "*gwou-",
+                "meaning": "ox, bull, cow (the ancient ancestor of both English 'cow' and Latin 'bōs')"
+            },
+            {
+                "era": "Classical Latin",
+                "word": "bōs (genitive: bovis)",
+                "meaning": "ox, cow, cattle (the root of academic 'bovine')"
+            },
+            {
+                "era": "Old French (11th–13th c.)",
+                "word": "boef / buef",
+                "meaning": "ox, beef — carried to England by Norman nobility after 1066"
+            },
+            {
+                "era": "Middle English (c. 1300)",
+                "word": "beef / beof",
+                "meaning": "flesh of an ox or cow served on aristocratic tables"
+            },
+            {
+                "era": "Modern English (19th–21st c.)",
+                "word": "beef / beef up",
+                "meaning": "cattle meat; US slang for complaint or feud (1880s); phrasal verb 'beef up' meaning strengthen (1940s)"
+            }
+        ],
+        "turkish_cognate_hint": {
+            "word": "Biftek & Rozbif (Fransızca Köprü!)",
+            "connection_type": "Etymological",
+            "story": "Türkçede her gün kullandığımız 'biftek' ve 'rozbif' kelimeleri, İngilizce 'beefsteak' ve 'roast beef' ifadelerinin Fransızca üzerinden dilimize yerleşmiş halidir. Yani 'bif-tek' dediğinizde başındaki 'bif' hecesi doğrudan İngilizce 'beef' (dana/sığır eti) kelimesinin kendisidir! Aynı Eski Fransızca 'boef' kökünden gelen bu tanıdık ses, kelimeyi kalıcı olarak hafızanıza kazır.",
+            "example": "beef + steak → biftek | roast + beef → rozbif"
+        }
+    },
+    "stories": {
+        "A1": {
+            "tr": "Bugün ailemle küçük bir restorana gidiyoruz. Menüde çok güzel yemekler var. Babam pilavla birlikte <strong>dana eti</strong> seviyor. Ben büyük bir <strong>dana burger</strong> ve patates istiyorum. Annem sıcak bir <strong>dana eti</strong> çorbası sipariş ediyor. Yemek çok lezzetli ve hepimiz mutluyuz.",
+            "en": "Today I am going to a small restaurant with my family. There are many nice dishes on the menu. My father loves <strong>beef</strong> with rice. I want a big <strong>beefburger</strong> and fries. My mother orders a warm <strong>beef</strong> soup. The food is very delicious, and we are all happy."
+        },
+        "A2": {
+            "tr": "Cumartesi sabahı annemle mahalledeki kasaba gittik. Akşam yemeği için bir kilo taze <strong>dana eti</strong> aldık. <strong>Dana eti</strong>, Türkiye'de en çok tercih edilen et türlerinden biridir. Eve dönünce annem eti sebzelerle pişirdi, ben de kardeşim için iki tane ev yapımı <strong>dana burger</strong> hazırladım. Akşam sofra harika kokuyordu.",
+            "en": "On Saturday morning, my mother and I went to the local butcher's. We bought a kilo of fresh <strong>beef</strong> for dinner. <strong>Beef</strong> is one of the most preferred meat types in Turkey. When we got home, my mother cooked the <strong>beef</strong> with vegetables, and I made two homemade <strong>beefburgers</strong> for my brother. In the evening, the table smelled wonderful."
+        },
+        "B1": {
+            "tr": "Köşedeki lokantanın sahibi Murat Usta, kocaman gülümsemesi olan <strong>iri yarı</strong> bir adamdı. Son zamanlarda müşteri sayısı azaldığı için menüsünü <strong>güçlendirmeye</strong> karar verdi. İlk olarak en iyi kasaptan yağsız <strong>dana eti</strong> aldı ve saatlerce ağır ateşte pişen özel bir güveç hazırladı. Ayrıca gençler için çıtır ekmekli yeni bir <strong>dana burger</strong> ekledi. Bir ay içinde lokantası yeniden dolup taşmaya başladı.",
+            "en": "Murat, the owner of the corner restaurant, was a <strong>beefy</strong> man with a huge smile. Because the number of customers had dropped recently, he decided to <strong>beef up</strong> his menu. First, he bought lean <strong>beef</strong> from the best butcher and prepared a special stew slow-cooked for hours. He also added a new <strong>beefburger</strong> on crispy bread for younger guests. Within a month, his restaurant was packed again."
+        },
+        "B2": {
+            "tr": "Şehirdeki uluslararası gastronomi festivali öncesinde, iki ünlü şef arasındaki sosyal medya <strong>husumeti</strong> gündeme oturdu. İkisi de ülkenin en iyi ağır ateşte pişmiş <strong>dana etini</strong> ve gurme <strong>dana burgerini</strong> kendisinin yaptığını iddia ediyordu. Tartışma büyüyünce organizatörler festival alanındaki güvenliği <strong>takviye etmek</strong> zorunda kaldı ve ana sahnenin önüne birkaç <strong>iri yarı</strong> görevli yerleştirdi. Ancak yarışma günü iki şef birbirinin tabağını tadınca yüzleri güldü ve aralarındaki <strong>husumeti</strong> bir alkış eşliğinde bitirdiler.",
+            "en": "Ahead of the city's international food festival, a social media <strong>beef</strong> between two famous chefs dominated the headlines. Both claimed to make the country's finest slow-cooked <strong>beef</strong> and gourmet <strong>beefburger</strong>. As the argument escalated, organizers had to <strong>beef up</strong> security around the venue and station several <strong>beefy</strong> guards near the main stage. On competition day, however, once the two chefs tasted each other's dishes, they smiled and finally settled their <strong>beef</strong> to loud applause."
+        },
+        "C1": {
+            "tr": "Londra'daki tarihî bir pub'da oturan dilbilimci Clara, önündeki <strong>iri</strong> porsiyon fırınlanmış <strong>sığır etine</strong> bakarken öğrencilerine anlatacağı dersi kurguluyordu. 1066 Norman Fethi'nin İngilizceye nasıl iki katmanlı bir miras bıraktığını düşündü: tarladaki hayvan Cermence 'cow' olarak kalırken, soyluların sofrasındaki et Fransızcadan gelen <strong>beef</strong> olmuştu. Bugün ise iklim krizi tartışmaları restoranları sürdürülebilirlik politikalarını <strong>güçlendirmeye</strong> zorluyor. Clara menüye tekrar baktı; klasik <strong>dana burgerin</strong> hemen yanında yerel çiftliklerden gelen otla beslenmiş <strong>dana eti</strong> ve bitki bazlı seçenekler yan yana duruyordu.",
+            "en": "Sitting in a historic London pub, linguist Clara looked at her <strong>beefy</strong> portion of roast <strong>beef</strong> while planning the lecture for her students. She reflected on how the 1066 Norman Conquest left English with a two-layered legacy: the animal in the field remained the Germanic 'cow', whereas the meat on aristocratic tables became <strong>beef</strong> from Old French. Today, however, debates over climate change are compelling restaurants to <strong>beef up</strong> their sustainability policies. Clara glanced back at the menu; right beside the classic <strong>beefburger</strong>, grass-fed <strong>beef</strong> from local farms sat alongside plant-based alternatives."
+        },
+        "C2": {
+            "tr": "Küresel gıda kongresinin açılış günü, hayvancılık sektörü temsilcileri ile iklim aktivistleri arasındaki yıllanmış <strong>husumeti</strong> yeniden alevlendirdi. Büyük bir tarım konsorsiyumu, kamuoyu desteğini yeniden kazanmak amacıyla halkla ilişkiler bütçesini <strong>takviye ederek</strong> onarıcı tarımla üretilen <strong>sığır etini</strong> savunan <strong>dolgun</strong> bir araştırma raporu yayımladı. Ne var ki bağımsız iktisatçılar, raporun parlak söylemlerinin ardındaki verileri sorgularken toplantı salonundaki eski bir Amerikan deyişi kulaklarda yankılandı: 'Somut kanıt nerede?' Tartışma, geleneksel bir <strong>dana burgerin</strong> bile artık yalnızca mutfak kültürünün değil, küresel çevre diplomasisinin ve kurumsal hesap verebilirliğin bir simgesi haline geldiğini açıkça ortaya koydu.",
+            "en": "The opening day of the global food summit reignited the longstanding <strong>beef</strong> between livestock industry representatives and climate activists. Seeking to rebuild public trust, a major agricultural consortium moved to <strong>beef up</strong> its public relations budget and released a <strong>beefy</strong> research report defending regeneratively farmed <strong>beef</strong>. Yet as independent economists scrutinized the data beneath the polished rhetoric, an old American catchphrase echoed through the hall: 'Where's the <strong>beef</strong>?' The debate made it unmistakably clear that even an ordinary <strong>beefburger</strong> has evolved beyond culinary tradition into a symbol of global environmental diplomacy and corporate accountability."
+        }
+    }
+}

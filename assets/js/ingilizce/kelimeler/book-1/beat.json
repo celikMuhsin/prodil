@@ -1,0 +1,680 @@
+{
+    "id": "beat",
+    "meta": {
+        "cefr_level": "A2",
+        "frequency_band": "High Frequency",
+        "part_of_speech": [
+            "verb",
+            "noun"
+        ]
+    },
+    "phonetics": {
+        "ipa": "/biːt/",
+        "syllabification": [
+            "beat"
+        ]
+    },
+    "definitions": [
+        {
+            "sense_id": "def_1",
+            "core_meaning_en": "To defeat someone in a game, competition, fight, or election; to do better than a previous record or standard.",
+            "core_meaning_tr": "Yenmek, mağlup etmek, alt etmek; bir rekoru veya hedefi aşmak.",
+            "context_tags": [
+                "Sports & Games",
+                "Competition",
+                "Daily Life"
+            ],
+            "grammar_pattern": "beat + someone/a team (at + activity) | beat + a record/deadline",
+            "example": {
+                "sentence": "Our school team <b>beat</b> the defending champions by two goals in the final.",
+                "translation": "Okul takımımız finalde son şampiyonu iki gol farkla <b>yendi</b>."
+            }
+        },
+        {
+            "sense_id": "def_2",
+            "core_meaning_en": "To hit a person, animal, or object repeatedly and violently.",
+            "core_meaning_tr": "Dövmek, şiddetle ve art arda vurmak, pataklamak.",
+            "context_tags": [
+                "Physical Action",
+                "Conflict",
+                "News & Reporting"
+            ],
+            "grammar_pattern": "beat + someone/something (with + instrument)",
+            "example": {
+                "sentence": "Her father <b>beat</b> them both because of their misbehaviour at school.",
+                "translation": "Babası, okuldaki yaramazlıkları yüzünden ikisini de <b>dövdü</b>."
+            }
+        },
+        {
+            "sense_id": "def_3",
+            "core_meaning_en": "To make a regular, rhythmic sound or movement, such as a heart pumping blood, wings flapping, or rain striking a surface.",
+            "core_meaning_tr": "(Kalp) çarpmak, atmak; (kanat) çırpmak; (yağmur, dalga) düzenli aralıklarla vurmak.",
+            "context_tags": [
+                "Biology & Health",
+                "Nature",
+                "Literature"
+            ],
+            "grammar_pattern": "subject + beat (+ adverb / against + noun)",
+            "example": {
+                "sentence": "My heart was <b>beating</b> so fast before I stepped onto the stage.",
+                "translation": "Sahneye çıkmadan önce kalbim o kadar hızlı <b>çarpıyordu</b> ki."
+            }
+        },
+        {
+            "sense_id": "def_4",
+            "core_meaning_en": "To mix food ingredients such as eggs, cream, or butter vigorously with a fork, whisk, or mixer until smooth.",
+            "core_meaning_tr": "(Yumurta, krema vb.) çırpmak, hızlıca karıştırmak.",
+            "context_tags": [
+                "Cooking",
+                "Daily Life"
+            ],
+            "grammar_pattern": "beat + ingredient (+ together / until + adjective)",
+            "example": {
+                "sentence": "<b>Beat</b> three eggs with sugar until the mixture becomes light and fluffy.",
+                "translation": "Karışım hafif ve köpüklü olana kadar üç yumurtayı şekerle <b>çırpın</b>."
+            }
+        },
+        {
+            "sense_id": "def_5",
+            "core_meaning_en": "A regular rhythmic pulse in music, poetry, or the pumping of the heart.",
+            "core_meaning_tr": "(Müzikte) ritim, vuruş, tempo; kalp atışı.",
+            "context_tags": [
+                "Music",
+                "Medicine",
+                "Arts"
+            ],
+            "grammar_pattern": "a/the beat (of + noun) | to/on/off the beat",
+            "example": {
+                "sentence": "The crowd began clapping in time with the steady <b>beat</b> of the drums.",
+                "translation": "Kalabalık, davulların düzenli <b>ritmine</b> uyarak alkış tutmaya başladı."
+            }
+        },
+        {
+            "sense_id": "def_6",
+            "core_meaning_en": "To be better or more enjoyable than anything else (used mostly in negative or question forms).",
+            "core_meaning_tr": "Üstüne olmak, daha iyisi olmak (genellikle olumsuz yapılarda 'üstüne yoktur' anlamında).",
+            "context_tags": [
+                "Spoken English",
+                "Idiomatic"
+            ],
+            "grammar_pattern": "nothing beats + noun/-ing | can't beat + noun",
+            "example": {
+                "sentence": "Nothing <b>beats</b> a freshly brewed cup of Turkish tea on a chilly morning.",
+                "translation": "Serin bir sabahta taze demlenmiş bir bardak Türk çayının <b>üstüne yoktur</b>."
+            }
+        }
+    ],
+    "grammar_profile": {
+        "structures": [
+            {
+                "pattern": "Irregular Verb Forms: beat (V1) – beat (V2) – beaten (V3)",
+                "usage_level": "Core",
+                "notes_tr": "<b>beat</b> düzensiz bir fiildir; 1. hali (beat) ile 2. hali (beat) yazılış ve okunuş olarak birebir aynıdır, ancak 3. hali <b>beaten</b> olur. Asla <i>beated</i> şeklinde çekimlenmez.",
+                "example": "She <b>beat</b> her own personal record yesterday, and she has never been <b>beaten</b> on this track.",
+                "example_tr": "Dün kendi kişisel rekorunu <b>kırdı</b> (geçti) ve bu pistte hiç <b>yenilmedi</b>."
+            },
+            {
+                "pattern": "beat + someone / a team + (at + game/sport)",
+                "usage_level": "Core",
+                "notes_tr": "Bir kişiyi veya takımı bir oyunda yenmekten söz ederken oyunun önüne <b>at</b> edatı gelir. Nesne mutlaka yenilen <b>kişi/rakip</b> olmalıdır.",
+                "example": "My grandfather can still <b>beat</b> anyone in the family <b>at</b> backgammon.",
+                "example_tr": "Dedem hâlâ ailedeki herkesi tavlada <b>yenebilir</b>."
+            },
+            {
+                "pattern": "be beaten (by + agent) [Passive Voice]",
+                "usage_level": "Core",
+                "notes_tr": "Edilgen çatıda mutlaka 3. hal olan <b>beaten</b> kullanılır. Türkçedeki 'yenilmek' veya 'dövülmek' anlamını verir.",
+                "example": "The top-seeded player was unexpectedly <b>beaten</b> by a 19-year-old qualifier.",
+                "example_tr": "Bir numaralı seribaşı oyuncu, elemelerden gelen 19 yaşındaki bir tenisçiye beklenmedik şekilde <b>yenildi</b>."
+            },
+            {
+                "pattern": "beat + the traffic / a deadline / the odds / expectations",
+                "usage_level": "Advanced",
+                "notes_tr": "Soyut veya zamana bağlı engellerin önüne geçmek anlamında sıkça kullanılır: trafiğe takılmadan çıkmak, son teslim tarihinden önce bitirmek, beklentileri aşmak.",
+                "example": "We left at 6 a.m. to <b>beat</b> the morning rush-hour traffic.",
+                "example_tr": "Sabahın yoğun trafiğine yakalanmamak için (trafiği <b>atlatmak</b> adına) saat 6'da yola çıktık."
+            },
+            {
+                "pattern": "a/the beat (of + noun) [Countable Noun]",
+                "usage_level": "Core",
+                "notes_tr": "İsim olarak sayılabilir (a beat / beats). Müzik temposu, kalp atışı veya bir polisin/muhabirin sorumlu olduğu devriye/haber bölgesi anlamlarında kullanılır.",
+                "example": "The doctor listened carefully to every <b>beat</b> of the patient's heart.",
+                "example_tr": "Doktor, hastanın kalbinin her bir <b>atışını</b> dikkatle dinledi."
+            }
+        ],
+        "tense_logic": {
+            "why_use_it": "<b>beat</b> fiilinin hem 1. hali hem de 2. hali <b>beat</b> olduğu için, 3. tekil şahıs özneyle (he/she/it) gelen <b>beats</b> geniş zamanı, eksiz <b>beat</b> ise geçmiş zamanı işaret eder (örn. 'He beats me every week' = Her hafta yener; 'He beat me yesterday' = Dün yendi). Perfect ve Passive yapılarda ise mutlaka <b>beaten</b> seçilmelidir.",
+            "critical_comparison": {
+                "context": "Beat vs. Win (Rakibi Yenmek mi, Maçı/Ödülü Kazanmak mı?)",
+                "rule": "İngilizcede <b>beat</b> fiilinin nesnesi her zaman <b>rakip (kişi, takım, ordu, rekor)</b> olur. <b>Win</b> fiilinin nesnesi ise <b>yarışma, maç, oyun, ödül, madalya veya seçim</b> olur. Bir takımı 'win' edemezsiniz; takımı <b>beat</b> edersiniz, maçı <b>win</b> edersiniz.",
+                "example_wrong": "Turkey <b>won</b> Italy in the quarter-finals and <b>beat</b> the championship.",
+                "example_wrong_tr": "Türkiye çeyrek finalde İtalya'yı kazandı(?) ve şampiyonluğu yendi(?).",
+                "example_right": "Turkey <b>beat</b> Italy in the quarter-finals and <b>won</b> the championship.",
+                "example_right_tr": "Türkiye çeyrek finalde İtalya'yı <b>yendi</b> ve şampiyonluğu <b>kazandı</b>."
+            }
+        }
+    },
+    "sentence_progression": {
+        "description": "Kelimenin seviyelere göre kullanım karmaşıklığı",
+        "levels": [
+            {
+                "cefr": "A1",
+                "en": "I love the <b>beat</b> of this happy song.",
+                "tr": "Bu neşeli şarkının <b>ritmine</b> bayılıyorum.",
+                "grammar_focus": "Countable Noun (the beat of...)"
+            },
+            {
+                "cefr": "A2",
+                "en": "Ali <b>beat</b> me at chess three times last weekend.",
+                "tr": "Ali geçen hafta sonu beni satrançta üç kez <b>yendi</b>.",
+                "grammar_focus": "Past Simple irregular (beat -> beat) + at + game"
+            },
+            {
+                "cefr": "B1",
+                "en": "Although they were <b>beaten</b> in the first match, the players kept an optimistic attitude.",
+                "tr": "İlk maçta <b>yenilmelerine</b> rağmen oyuncular iyimser tutumlarını korudu.",
+                "grammar_focus": "Past Simple Passive (were beaten) + concession clause"
+            },
+            {
+                "cefr": "B2",
+                "en": "The startup <b>beat</b> analysts' quarterly expectations by expanding rapidly into European markets.",
+                "tr": "Girişim, Avrupa pazarlarına hızla açılarak analistlerin çeyreklik beklentilerini <b>aştı</b>.",
+                "grammar_focus": "Business collocation (beat expectations) + by + V-ing"
+            },
+            {
+                "cefr": "C1",
+                "en": "Had the medical team not intervened swiftly, the infection might have proven impossible to <b>beat</b>.",
+                "tr": "Tıbbi ekip hızla müdahale etmemiş olsaydı, enfeksiyonu <b>yenmek</b> imkânsız hâle gelebilirdi.",
+                "grammar_focus": "Inverted 3rd Conditional + figurative infinitive (beat an infection)"
+            }
+        ]
+    },
+    "collocations": {
+        "modifiers_adverbs": [
+            {
+                "turkish": "rahatça / kolayca yenmek",
+                "word": "easily",
+                "strength": "strong",
+                "example": "The reigning champion <b>easily beat</b> his challenger in straight sets.",
+                "example_tr": "Mevcut şampiyon, rakibini set vermeden <b>kolayca yendi</b>."
+            },
+            {
+                "turkish": "kıl payı yenmek / geçmek",
+                "word": "narrowly",
+                "strength": "strong",
+                "example": "She <b>narrowly beat</b> the world record by just two hundredths of a second.",
+                "example_tr": "Dünya rekorunu saniyenin yalnızca yüzde ikisi farkla <b>kıl payı kırdı</b>."
+            },
+            {
+                "turkish": "farklı / kesin bir şekilde yenmek",
+                "word": "soundly",
+                "strength": "strong",
+                "example": "Despite home advantage, the hosts were <b>soundly beaten</b> 4–0.",
+                "example_tr": "Ev sahibi avantajına rağmen, ev sahipleri 4-0'lık skorla <b>ağır bir şekilde yenildi</b>."
+            },
+            {
+                "turkish": "hızla / küt küt çarpmak (kalp)",
+                "word": "rapidly",
+                "strength": "strong",
+                "example": "After climbing five flights of stairs, his heart was <b>beating rapidly</b>.",
+                "example_tr": "Beş kat merdiven çıktıktan sonra kalbi <b>hızla çarpıyordu</b>."
+            },
+            {
+                "turkish": "ağır / acımasızca dövmek",
+                "word": "severely",
+                "strength": "strong",
+                "example": "The witness reported that the victim had been <b>severely beaten</b> by the attackers.",
+                "example_tr": "Tanık, mağdurun saldırganlar tarafından <b>ağır şekilde dövüldüğünü</b> bildirdi."
+            },
+            {
+                "turkish": "ritmik ve düzenli şekilde atmak",
+                "word": "steadily",
+                "strength": "medium",
+                "example": "Once she calmed down, her pulse began to <b>beat steadily</b> again.",
+                "example_tr": "Sakinleştiğinde nabzı yeniden <b>düzenli atmaya</b> başladı."
+            }
+        ],
+        "verbs_preceding": [
+            {
+                "turkish": "ritmi tutmak / tempoyu korumak",
+                "word": "keep (the)",
+                "example": "A good drummer helps the entire band <b>keep the beat</b> throughout the concert.",
+                "example_tr": "İyi bir baterist, konser boyunca tüm grubun <b>ritmi tutmasına</b> yardımcı olur."
+            },
+            {
+                "turkish": "hiç duraksamamak / teklememek",
+                "word": "not miss a",
+                "example": "Even when the microphone failed, the speaker did <b>not miss a beat</b> and projected her voice.",
+                "example_tr": "Mikrofon bozulduğunda bile konuşmacı <b>hiç duraksamadan</b> sesini yükselterek devam etti."
+            },
+            {
+                "turkish": "kalbi heyecandan teklemek / yerinden oynayacak gibi olmak",
+                "word": "skip a",
+                "example": "My heart <b>skipped a beat</b> when I saw my name on the scholarship list.",
+                "example_tr": "Burs listesinde adımı görünce kalbim heyecandan <b>bir an duracak gibi oldu</b>."
+            },
+            {
+                "turkish": "ritmi yakalamak / takip etmek",
+                "word": "follow the",
+                "example": "Beginners should listen closely to the bass line to <b>follow the beat</b>.",
+                "example_tr": "Yeni başlayanlar, <b>ritmi takip etmek</b> için bas hattını dikkatle dinlemelidir."
+            },
+            {
+                "turkish": "yenmeyi başarmak",
+                "word": "manage to",
+                "example": "Against all expectations, the underdog team <b>managed to beat</b> the league leaders.",
+                "example_tr": "Tüm beklentilerin aksine zayıf görülen takım, lig liderini <b>yenmeyi başardı</b>."
+            }
+        ]
+    },
+    "lexical_nuance": {
+        "synonym_scale": {
+            "concept": "Striking and Defeating an Opponent",
+            "turkishConcept": "Vurma ve Yenme Şiddet Ölçeği",
+            "description": "<b>beat</b>, hem fiziksel darbe hem de rekabette üstünlük kurma ekseninde günlük dilin en temel fiilidir. Aşağıdaki ölçek, hafif bir temastan (tap) kesin ve ezici bir üstünlüğe (crush) uzanan anlam basamaklarını karşılaştırır.",
+            "scale": [
+                {
+                    "value": 2,
+                    "word": "tap",
+                    "turkish": "hafifçe vurmak / tıklatmak",
+                    "note": "Zarar vermeyen, dikkat çekmek veya ritim tutmak için yapılan nazik dokunuş.",
+                    "usage": "Günlük konuşma, müzik ve fiziksel jestler.",
+                    "description_tr": "Şiddet içermez; parmakla masaya ritim tutmak veya birinin omzuna nazikçe dokunmak için kullanılır.",
+                    "example_en": "He <b>tapped</b> his foot to the jazz rhythm.",
+                    "example_tr": "Caz ritmine uyarak ayağını yere <b>hafifçe vurdu</b>.",
+                    "strength": "Düşük"
+                },
+                {
+                    "value": 4,
+                    "word": "hit",
+                    "turkish": "vurmak, çarpmak",
+                    "note": "Genellikle tek bir darbeyi veya teması ifade eder; <b>beat</b> ise art arda vurmayı çağrıştırır.",
+                    "usage": "Genel kullanım, spor (topa vurmak), kazalar.",
+                    "description_tr": "Tek seferlik çarpma veya darbe için <b>hit</b>, tekrarlı darbe veya dövme eylemi için <b>beat</b> tercih edilir.",
+                    "example_en": "The tennis player <b>hit</b> the ball right onto the baseline.",
+                    "example_tr": "Tenisçi topu tam arka çizgiye <b>vurdu</b>.",
+                    "strength": "Orta"
+                },
+                {
+                    "value": 6,
+                    "word": "beat",
+                    "turkish": "yenmek; art arda vurmak, dövmek",
+                    "note": "Hem spor/oyunlarda rakibi geçmenin en doğal fiili hem de tekrarlı şiddetli vuruşların karşılığıdır.",
+                    "usage": "Günlük dil, spor, iş dünyası, müzik ve yemek tarifleri.",
+                    "description_tr": "<b>defeat</b>'e göre daha doğal ve günlük, <b>hit</b>'e göre daha sürekli ve yoğun bir etki taşır.",
+                    "example_en": "Our university <b>beat</b> twelve rival teams to reach the finals.",
+                    "example_tr": "Üniversitemiz finale çıkmak için on iki rakip takımı <b>yendi</b>.",
+                    "strength": "Orta"
+                },
+                {
+                    "value": 7,
+                    "word": "defeat",
+                    "turkish": "mağlup etmek, yenilgiye uğratmak",
+                    "note": "<b>beat</b> ile anlamca çok yakındır ancak daha resmi, ciddi, akademik veya askeri bağlamlarda öne çıkar.",
+                    "usage": "Haber dili, tarih, siyaset, resmi spor raporları.",
+                    "description_tr": "Gündelik satranç maçı için <b>beat</b> daha doğalken, bir seçimi, savaşı veya yasa tasarısını alt etmek için <b>defeat</b> tercih edilir.",
+                    "example_en": "The coalition <b>defeated</b> the opposing force after a three-day battle.",
+                    "example_tr": "Koalisyon, üç günlük çatışmanın ardından karşı gücü <b>mağlup etti</b>.",
+                    "strength": "Yüksek"
+                },
+                {
+                    "value": 8,
+                    "word": "overcome",
+                    "turkish": "üstesinden gelmek, alt etmek",
+                    "note": "Bir kişiden ziyade korku, kriz, hastalık veya engel gibi zorlukları aşmayı vurgular.",
+                    "usage": "Akademik metinler, YDS/YÖKDİL, kişisel gelişim.",
+                    "description_tr": "Rakibi yenmek yerine zorlu bir engeli çaba ve dayanıklılıkla aşmak söz konusu olduğunda kullanılır.",
+                    "example_en": "With perseverance, she <b>overcame</b> her fear of public speaking.",
+                    "example_tr": "Azimle topluluk önünde konuşma korkusunun <b>üstesinden geldi</b>.",
+                    "strength": "Yüksek"
+                },
+                {
+                    "value": 10,
+                    "word": "crush",
+                    "turkish": "ezip geçmek, bozguna uğratmak",
+                    "note": "Rakibe hiç şans tanımayan ezici, kesin ve yıkıcı bir üstünlüğü ifade eder.",
+                    "usage": "Spor manşetleri, savaş anlatımları, güçlü vurgu.",
+                    "description_tr": "Sadece yenmek değil, rakibin direncini tamamen kırmak ve ağır bir hezimete uğratmak anlamı taşır.",
+                    "example_en": "The visitors <b>crushed</b> the home side with an unforgettable 7–0 victory.",
+                    "example_tr": "Konuk ekip, unutulmaz bir 7-0'lık galibiyetle ev sahibini <b>ezip geçti</b>.",
+                    "strength": "En Üst"
+                }
+            ]
+        },
+        "antonyms": [
+            {
+                "value": 1,
+                "word": "lose to",
+                "turkish": "...e yenilmek / kaybetmek",
+                "note": "<b>beat someone</b> yapısının tam zıt karşılığıdır.",
+                "description_tr": "Bir maçta veya yarışmada rakibe karşı mağlup duruma düşmek. Edat olarak mutlaka <b>to</b> alır.",
+                "example_en": "We <b>lost to</b> the same opponent twice this season.",
+                "example_tr": "Bu sezon aynı rakibe iki kez <b>yenildik</b>."
+            },
+            {
+                "value": 2,
+                "word": "surrender",
+                "turkish": "teslim olmak, pes etmek",
+                "note": "Mücadeleyi bırakıp rakibin üstünlüğünü kabul etmek.",
+                "description_tr": "Savaşta, krizde veya rekabette direnmekten vazgeçerek kontrolü karşı tarafa devretmek.",
+                "example_en": "Outnumbered and exhausted, the garrison chose to <b>surrender</b>.",
+                "example_tr": "Sayıca az ve bitkin düşen garnizon <b>teslim olmayı</b> seçti."
+            },
+            {
+                "value": 3,
+                "word": "yield",
+                "turkish": "boyun eğmek, geri adım atmak",
+                "note": "Baskı, argüman veya güç karşısında direnci bırakmak (daha resmi).",
+                "description_tr": "YDS ve YÖKDİL metinlerinde <b>yield to pressure</b> (baskıya boyun eğmek) kalıbıyla sık görülür.",
+                "example_en": "The committee refused to <b>yield</b> to external political pressure.",
+                "example_tr": "Komite dış siyasi baskılara <b>boyun eğmeyi</b> reddetti."
+            },
+            {
+                "value": 4,
+                "word": "succumb",
+                "turkish": "yenik düşmek",
+                "note": "Özellikle hastalık, yorgunluk veya ayartma karşısında dayanamamak (C1-C2).",
+                "description_tr": "<b>beat a disease</b> (hastalığı yenmek) ifadesinin doğrudan akademik zıt anlamlısı <b>succumb to a disease</b>'dir.",
+                "example_en": "Without prompt treatment, weak patients may <b>succumb</b> to the infection.",
+                "example_tr": "Hızlı tedavi olmadan zayıf hastalar enfeksiyona <b>yenik düşebilir</b>."
+            }
+        ]
+    },
+    "pragmatics": {
+        "idioms_and_phrases": [
+            {
+                "phrase": "beat around the bush",
+                "meaning_tr": "lafı dolandırmak, sadede gelmemek",
+                "register": "idiomatic",
+                "example": "Stop <b>beating around the bush</b> and tell me honestly why the project was delayed.",
+                "example_tr": "<b>Lafı dolandırmayı</b> bırak ve projenin neden geciktiğini dürüstçe söyle."
+            },
+            {
+                "phrase": "off the beaten track",
+                "meaning_tr": "alışılmışın dışında, ücra, turistlerin pek bilmediği (yer/yol)",
+                "register": "idiomatic",
+                "example": "We prefer staying in quiet mountain villages <b>off the beaten track</b>.",
+                "example_tr": "<b>Alışılmışın dışında</b>, sakin dağ köylerinde kalmayı tercih ediyoruz."
+            },
+            {
+                "phrase": "dead beat",
+                "meaning_tr": "bitkin, pestili çıkmış, aşırı yorgun (ayrıca 'I'm beat' şeklinde)",
+                "register": "informal",
+                "example": "After twelve hours of moving boxes, I'm <b>dead beat</b> and ready for bed.",
+                "example_tr": "On iki saat koli taşıdıktan sonra <b>pestilim çıktı</b>, uyumaya hazırım."
+            },
+            {
+                "phrase": "beat the clock",
+                "meaning_tr": "zamanla yarışıp kazanmak, süreden önce yetiştirmek",
+                "register": "idiomatic",
+                "example": "The engineers worked nonstop to <b>beat the clock</b> before the launch deadline.",
+                "example_tr": "Mühendisler, lansman tarihinden önce işi yetiştirmek için <b>zamanla yarıştı</b>."
+            },
+            {
+                "phrase": "if you can't beat them, join them",
+                "meaning_tr": "bükemediğin bileği öpeceksin / yenemiyorsan onlara katıl",
+                "register": "idiomatic",
+                "example": "Everyone in the office switched to the new app, so I figured, <b>if you can't beat them, join them</b>.",
+                "example_tr": "Ofisteki herkes yeni uygulamaya geçti; ben de <b>yenemiyorsan onlara katıl</b> diye düşündüm."
+            },
+            {
+                "phrase": "beat the odds",
+                "meaning_tr": "imkânsızı başarmak, tüm olumsuzluklara rağmen galip gelmek",
+                "register": "neutral",
+                "example": "Despite a grim prognosis, she <b>beat the odds</b> and ran a marathon two years later.",
+                "example_tr": "Kötümser teşhise rağmen <b>tüm olasılıkları alt etti</b> ve iki yıl sonra maraton koştu."
+            }
+        ],
+        "sociolinguistics": {
+            "topic": "Bağlama Göre Şiddet, Rekabet ve Günlük Samimiyet Tonu",
+            "note_en": "Because 'beat' spans physical violence ('beat someone up'), friendly competition ('beat someone at chess'), music ('a catchy beat'), and casual fatigue ('I'm completely beat'), speakers rely heavily on prepositions and context to signal tone. Using 'beat' about a person without a game or competition context immediately implies physical assault.",
+            "note_tr": "<b>beat</b> kelimesi fiziksel şiddetten (<b>beat someone up</b>: fena dövmek) dostça rekabete (<b>beat someone at chess</b>), müzik ritminden gündelik yorgunluk ifadesine (<b>I'm beat</b>: bittim/tükendim) kadar geniş bir yelpazeye sahiptir. Bir insan nesne olarak kullanıldığında yanında bir oyun, yarışma veya spor bağlamı yoksa cümle doğrudan fiziksel darp/şiddet anlamına kayar; bu yüzden bağlamı net kurmak hayati önem taşır."
+        }
+    },
+    "cultural_context": {
+        "register": {
+            "level": "neutral",
+            "description": "Temel anlamlarıyla (yenmek, çarpmak, ritim) her bağlamda nötr ve doğaldır. Ancak 'I'm beat' (çok yorgunum) ve 'dead beat' gibi kullanımlar samimi konuşma diline (informal), 'beat expectations' veya 'beat the market' ifadeleri ise profesyonel iş diline aittir."
+        },
+        "inclusive_language": {
+            "title": "Fiziksel Ceza ve Şiddet Bağlamında Dil Hassasiyeti",
+            "content": "Tarihsel veya haber metinlerinde <b>beat a child / beat someone</b> ifadeleri fiziksel şiddeti ve bedensel cezayı betimlemek için karşımıza çıkar. Modern eğitim, hukuk ve medya dilinde bu eylem insan hakları ihlali olarak ele alınır; resmi raporlarda şiddet bağlamı aktarılırken nesnel ve travmaya duyarlı ifadeler (örn. <i>physically abuse</i>, <i>assault</i>) tercih edilir."
+        },
+        "grammar_nuance": {
+            "title": "Üçlü Çekim (Beat – Beat – Beaten) ve 'Beat vs. Win' Ayrımı",
+            "content": "Türkçe düşünen öğrencilerin en sık yaptığı iki hata burada birleşir: Birincisi, <b>beat</b> fiiline düzenliymiş gibi <i>-ed</i> ekleyerek <i>beated</i> yazmak (doğrusu V2: <b>beat</b>, V3: <b>beaten</b>). İkincisi ise 'Fenerbahçe Galatasaray'ı kazandı' der gibi <b>win</b> fiilini rakiple kullanmak. Altın kural şudur: <b>beat + rakip</b> (kişi/takım/rekor), <b>win + ödül/maç/yarışma</b>."
+        },
+        "business_english": {
+            "title": "Finans ve İş Dünyasında 'Beat' Kullanımı",
+            "content": "Finans basınında ve kurumsal raporlarda <b>beat</b>, neredeyse her zaman 'hedefi, tahmini veya rakipleri geride bırakmak' anlamında olumlu bir başarı göstergesi olarak kullanılır. Bir şirketin kârı analist tahminlerini geçtiğinde buna <b>earnings beat</b> denir.",
+            "keywords": [
+                "beat expectations",
+                "beat the competition",
+                "beat the forecast",
+                "beat a deadline",
+                "beat the market"
+            ]
+        },
+        "trivia": {
+            "title": "Beat Kuşağı (The Beat Generation) ve 'The Beatles' Kelime Oyunu",
+            "content": "1950'lerde Jack Kerouac ve Allen Ginsberg öncülüğünde ABD'de doğan <b>Beat Generation</b> (Beat Kuşağı) edebiyat akımının adı, kelimenin çoklu anlamlarına yaslanır: hem toplumun baskısından 'bitkin düşmüş' (<i>beaten down</i>), hem caz müziğinin 'ritmini' (<i>beat</i>) yaşayan, hem de Kerouac'ın deyişiyle ruhsal bir 'kutsanmışlık' (<i>beatific</i>) arayan gençler. 1960'ta John Lennon ise böcek anlamındaki <i>beetles</i> kelimesini müzikteki <b>beat</b> ile birleştirerek efsanevi grup <b>The Beatles</b>'ın adını ortaya çıkarmıştır."
+        }
+    },
+    "exam_strategies": {
+        "frequency": {
+            "yds": 72,
+            "yokdil": 68,
+            "ydt": 88,
+            "description": "YDT'de hem düzensiz fiil (V1-V2-V3) ve <b>beat vs. win</b> çeldiricisi hem de <b>beat around the bush / off the beaten track</b> gibi deyim soruları için çok yüksek öneme sahiptir. YDS ve YÖKDİL okuma parçalarında ise <b>beat a disease / beat the odds / beat expectations / unbeatable</b> biçimleriyle sıkça geçer."
+        },
+        "vocabulary": [
+            {
+                "title": "Beat vs. Win Çeldiricisi",
+                "content": "Boşluktan hemen sonra bir <b>kişi, takım, rakip, rekor veya hastalık</b> geliyorsa cevap <b>beat / defeat</b> olur; bir <b>ödül, madalya, maç, burs veya seçim</b> geliyorsa <b>win</b> seçilmelidir.",
+                "example": "Only by adopting cleaner technology could the company <b>beat</b> its global competitors.",
+                "example_tr": "Şirket küresel rakiplerini ancak daha temiz teknolojiyi benimseyerek <b>alt edebildi</b>."
+            },
+            {
+                "title": "Phrasal Verb Tuzakları: Beat Up, Beat Down, Beat Off",
+                "content": "<b>beat up</b> = fena dövmek; <b>beat down</b> = (güneş/yağmur) şiddetle yakmak/yağmak veya fiyatı pazarlıkla düşürmek; <b>beat off</b> = saldırıyı/rakipleri püskürtmek.",
+                "example": "The tropical sun was <b>beating down</b> mercilessly on the hikers.",
+                "example_tr": "Tropik güneş, yürüyüşçülerin tepesine acımasızca <b>vuruyordu</b>."
+            }
+        ],
+        "grammar": [
+            {
+                "title": "3. Tekil Şahısta Zaman İpucu (Beats vs. Beat)",
+                "content": "<b>He / She / It</b> veya tekil bir özne ile birlikte eksiz <b>beat</b> görüyorsanız cümle kesinlikle <b>Simple Past Tense</b>'tir (çünkü Simple Present olsaydı <i>beats</i> olurdu). Passive veya Perfect cümlede ise mutlaka <b>beaten</b> arayın.",
+                "example": "The champion <b>beat</b> every rival in 2024, yet he has rarely been <b>beaten</b> at home.",
+                "example_tr": "Şampiyon 2024'te her rakibi <b>yendi</b>; üstelik kendi sahasında nadiren <b>yenilmiştir</b>."
+            }
+        ],
+        "reading": [
+            {
+                "title": "Paragraflarda Mecazi Anlamı Yakalama (Health & Science)",
+                "content": "YÖKDİL Sağlık ve Fen metinlerinde <b>beat</b> sıklıkla 'bağışıklık sisteminin bir enfeksiyonu yenmesi' (<b>beat an infection / beat cancer</b>) veya kalp fizyolojisi (<b>heart beats per minute / heartbeat</b>) bağlamında karşınıza çıkar.",
+                "example": "New immunotherapy drugs help the body's own cells <b>beat</b> aggressive tumours.",
+                "example_tr": "Yeni immünoterapi ilaçları, vücudun kendi hücrelerinin agresif tümörleri <b>yenmesine</b> yardımcı olur."
+            }
+        ]
+    },
+    "morphology_tree": {
+        "root": "beat",
+        "family_members": [
+            {
+                "pos": "verb",
+                "word": "beat",
+                "level": "A2",
+                "suffix": "—",
+                "note": "Kök fiil (V1: beat, V2: beat, V3: beaten): yenmek, dövmek, çarpmak, çırpmak.",
+                "example": "We need to practice harder if we want to <b>beat</b> last year's winners.",
+                "example_tr": "Geçen yılın kazananlarını <b>yenmek</b> istiyorsak daha sıkı çalışmalıyız."
+            },
+            {
+                "pos": "noun",
+                "word": "beat",
+                "level": "A2",
+                "suffix": "—",
+                "note": "İsim hali: müzik ritmi, vuruş, tempo, nabız/kalp atışı.",
+                "example": "The song opens with a lively percussion <b>beat</b> that makes everyone dance.",
+                "example_tr": "Şarkı, herkesi dans ettiren canlı bir perküsyon <b>ritmiyle</b> başlıyor."
+            },
+            {
+                "pos": "adjective",
+                "word": "beaten",
+                "level": "B1",
+                "suffix": "-en",
+                "note": "Sıfat/ortaç hali: yenilmiş; dövülmüş; (yol için) sık kullanılmış, çiğnenmiş; (yumurta için) çırpılmış.",
+                "example": "Pour the <b>beaten</b> eggs slowly into the warm pan.",
+                "example_tr": "<b>Çırpılmış</b> yumurtaları ılık tavaya yavaşça dökün."
+            },
+            {
+                "pos": "adjective",
+                "word": "unbeatable",
+                "level": "B2",
+                "suffix": "un- + -able",
+                "note": "Yenilmez, rakipsiz, üstüne olmayan (hem spor hem fiyat/kalite için çok yaygın).",
+                "example": "Their combination of low prices and reliable service is truly <b>unbeatable</b>.",
+                "example_tr": "Düşük fiyat ve güvenilir hizmet kombinasyonları gerçekten <b>rakipsiz</b>."
+            },
+            {
+                "pos": "noun",
+                "word": "heartbeat",
+                "level": "B1",
+                "suffix": "heart + beat (compound)",
+                "note": "Kalp atışı; mecazen 'bir anda / göz açıp kapayıncaya kadar' (in a heartbeat).",
+                "example": "If they offered me that job in Istanbul, I would accept it in a <b>heartbeat</b>.",
+                "example_tr": "Bana İstanbul'daki o işi teklif etseler, <b>bir saniye bile düşünmeden</b> kabul ederim."
+            },
+            {
+                "pos": "adjective",
+                "word": "upbeat",
+                "level": "C1",
+                "suffix": "up + beat (compound)",
+                "note": "Neşeli, iyimser, morali yüksek, enerjik (müzikte de hızlı ve canlı tempo).",
+                "example": "Despite the tough economic forecast, the founder remained remarkably <b>upbeat</b>.",
+                "example_tr": "Zorlu ekonomik tahminlere rağmen kurucu şaşırtıcı derecede <b>iyimser</b> kaldı."
+            },
+            {
+                "pos": "noun",
+                "word": "beating",
+                "level": "B2",
+                "suffix": "-ing",
+                "note": "Dayak, şiddetli darp; ağır yenilgi; kalp çarpıntısı/atış sesi.",
+                "example": "The coastal houses took a severe <b>beating</b> during the winter storm.",
+                "example_tr": "Kıyıdaki evler kış fırtınası sırasında ağır bir <b>darbe aldı</b>."
+            }
+        ]
+    },
+    "pedagogy_engine": {
+        "common_errors": [
+            {
+                "error_id": "err_1",
+                "incorrect": "Our team won France 2–1 in the friendly match.",
+                "correction": "Our team <b>beat</b> France 2–1 in the friendly match.",
+                "explanation": "<b>win</b> bir rakiple (France, opponent, player) kullanılamaz; rakibi yenmek için <b>beat</b>, maçı veya kupayı kazanmak için <b>win</b> kullanılır (<i>won the match</i>)."
+            },
+            {
+                "error_id": "err_2",
+                "incorrect": "She has never been beated in a national tournament.",
+                "correction": "She has never been <b>beaten</b> in a national tournament.",
+                "explanation": "<b>beat</b> düzensiz bir fiildir (beat – beat – beaten). İngilizcede <i>beated</i> diye bir kelime yoktur."
+            },
+            {
+                "error_id": "err_3",
+                "incorrect": "Last night my brother beats me at Monopoly again.",
+                "correction": "Last night my brother <b>beat</b> me at Monopoly again.",
+                "explanation": "Geçmiş zaman ifadesi (<i>Last night</i>) olduğu için V2 hali olan <b>beat</b> kullanılmalıdır; <i>beats</i> yalnızca geniş zamanda (Simple Present) kullanılır."
+            },
+            {
+                "error_id": "err_4",
+                "incorrect": "He always beats me in chess.",
+                "correction": "He always <b>beats</b> me <b>at</b> chess.",
+                "explanation": "Birini bir oyunda veya sporda yenmekten söz ederken doğal edat <i>in</i> değil, <b>at</b> (<i>beat someone at chess / tennis</i>) olur."
+            }
+        ],
+        "exam_prep": {
+            "ielts_tag": "Speaking Part 2 (Sports, Music & Travel) / Writing Task 2 (Resilience & Competition)",
+            "tip": "IELTS Speaking'de seyahat anlatırken <b>off the beaten track</b> (turistik kalabalıktan uzak, keşfedilmemiş), motivasyon veya kişilik anlatırken <b>upbeat</b> (iyimser/enerjik), bir fırsata duyduğunuz heyecanı belirtirken <b>in a heartbeat</b> (hiç düşünmeden) ve yemek/deneyim överken <b>nothing beats...</b> kalıbını kullanmak Lexical Resource puanınızı doğrudan Band 7.5+ seviyesine taşır.",
+            "keywords": [
+                "off the beaten track",
+                "upbeat attitude",
+                "in a heartbeat",
+                "nothing beats",
+                "beat the odds",
+                "unbeatable"
+            ]
+        },
+        "gamification": {
+            "challenge_type": "multiple_choice",
+            "question": "Although the visiting team had an impressive winning streak, they were unexpectedly ______ by the youngest squad in the league.",
+            "answer": "beaten",
+            "distractors": [
+                "won",
+                "beated",
+                "beating"
+            ]
+        }
+    },
+    "word_journey": {
+        "timeline": [
+            {
+                "era": "Hint-Avrupa Ana Dili (PIE)",
+                "word": "*bhau-",
+                "meaning": "vurmak, çarpmak, darbe indirmek"
+            },
+            {
+                "era": "Ana Cermence (Proto-Germanic)",
+                "word": "*bautaną",
+                "meaning": "vurmak, itmek, dövmek"
+            },
+            {
+                "era": "Eski İngilizce (Old English, ~900)",
+                "word": "bēatan",
+                "meaning": "vurmak, dövmek, dalgaların kıyıya çarpması"
+            },
+            {
+                "era": "Orta İngilizce (14.–15. yy.)",
+                "word": "beten",
+                "meaning": "dövmek, ezmek, yumurta çırpmak; 1500'lere doğru 'yarışmada yenmek'"
+            },
+            {
+                "era": "Modern İngilizce (17. yy. – Günümüz)",
+                "word": "beat",
+                "meaning": "yenmek, dövmek, kalp atışı, müzik ritmi ve 'upbeat / unbeatable / dead beat' gibi zengin türev ve deyimler"
+            }
+        ],
+        "turkish_cognate_hint": {
+            "word": "BİTİRMEK & BİTİK (Ses Çağrışımı)",
+            "connection_type": "Mnemonic",
+            "story": "İngilizce <b>beat</b> (/biːt/) kelimesi ile Türkçe <b>bitirmek / bitik</b> arasında köken (etimoloji) bağı yoktur; ancak harika bir hafıza kancası kurabilirsiniz: Maçta rakibi <b>beat</b> edince işini <b>bitirirsiniz</b>! Yorulup <b>dead beat</b> olunca da kendinizi tamamen <b>bitik</b> hissedersiniz. Üstelik Türkçe müzik dilinde 'hip-hop <b>beat</b>'i' derken kelimenin ritim anlamını zaten günlük hayatta kullanıyoruz.",
+            "example": "Sert bir <b>beat</b> eşliğinde antrenman yapıp rakibi <b>beat</b> ettik, ama maç sonunda <b>dead beat</b> yani bitik haldeydik."
+        }
+    },
+    "stories": {
+        "A1": {
+            "tr": "Cumartesi sabahı parkta küçük bir koşu yarışı var. Zeynep çok <strong>neşeli ve enerjik</strong> çünkü koşmayı çok seviyor. Müzik başlıyor ve herkes neşeli bir <strong>ritimle</strong> ısınıyor. Zeynep derin bir nefes alıyor ve hızlı <strong>kalp atışını</strong> hissediyor. Yarış başlıyor! Zeynep hızlı koşuyor ve arkadaşını <strong>yeniyor</strong>. <strong>Yenilen</strong> arkadaşı gülümsüyor ve 'Bugün gerçekten <strong>yenilmezsin</strong>!' diyor.",
+            "en": "There is a small running race in the park on Saturday morning. Zeynep is very <strong>upbeat</strong> because she loves running. The music starts, and everyone warms up to a happy <strong>beat</strong>. Zeynep takes a deep breath and feels her fast <strong>heartbeat</strong>. The race begins! Zeynep runs fast and <strong>beats</strong> her friend. Her <strong>beaten</strong> friend smiles and says, 'You are truly <strong>unbeatable</strong> today!'"
+        },
+        "A2": {
+            "tr": "Dün akşam abimle mutfakta hem satranç oynadık hem de müzik dinledik. Radyoda çok <strong>neşeli</strong> bir şarkı çalıyordu ve abim masada parmaklarıyla <strong>ritim</strong> tutuyordu. İlk oyunda beni kolayca <strong>yendi</strong>; geçen ay da beni üç kez <strong>yenmişti</strong>, bu yüzden kendine <strong>yenilmez</strong> diyordu. İkinci oyunda heyecanla <strong>kalp atışımın</strong> hızlandığını duydum ama sakin kaldım. Son hamlede şahını sıkıştırdım ve onu ilk kez <strong>yendim</strong>. <strong>Yenilmiş</strong> bir halde gülerek 'Tamam, bu akşam çok iyiydin!' dedi.",
+            "en": "Last night, my older brother and I played chess and listened to music in the kitchen. An <strong>upbeat</strong> song was playing on the radio, and my brother was tapping the <strong>beat</strong> on the table with his fingers. In the first game, he <strong>beat</strong> me easily; he had also <strong>beaten</strong> me three times last month, so he called himself <strong>unbeatable</strong>. In the second game, I heard my <strong>heartbeat</strong> speed up with excitement, yet I stayed calm. On the final move, I trapped his king and <strong>beat</strong> him for the first time. Looking <strong>beaten</strong>, he laughed and said, 'Okay, you were great tonight!'"
+        },
+        "B1": {
+            "tr": "Genç şefler yarışmasının finalinde zaman daralıyordu ve her saniye önemliydi. Merve, bir yandan <strong>çırpılmış</strong> yumurtaları kâseye eklerken bir yandan da zamanı <strong>yenmeye</strong> çalışıyordu. Stüdyodaki gerilim arttıkça kendi <strong>kalp atışını</strong> kulaklarında hissedebiliyordu. Jüri üyeleri, geçen yılın <strong>yenilmez</strong> şampiyonunu geçmenin imkânsız olduğunu düşünüyordu. Ancak Merve, ilk turda <strong>yenilmesine</strong> rağmen <strong>iyimser</strong> tavrını hiç bozmadı. Mutfağın telaşlı <strong>ritmine</strong> ayak uydurarak tatlısını tam vaktinde sundu ve jürinin en yüksek puanıyla rakibini <strong>yendi</strong>.",
+            "en": "In the final of the young chefs' competition, time was running out and every second mattered. While adding the <strong>beaten</strong> eggs to the bowl, Merve was trying to <strong>beat</strong> the clock. As the tension in the studio grew, she could feel her own <strong>heartbeat</strong> in her ears. The judges thought it was impossible to <strong>beat</strong> last year's <strong>unbeatable</strong> champion. However, even though Merve had been <strong>beaten</strong> in the first round, she never lost her <strong>upbeat</strong> attitude. Keeping up with the frantic <strong>beat</strong> of the kitchen, she presented her dessert right on time and <strong>beat</strong> her rival with the highest score from the jury."
+        },
+        "B2": {
+            "tr": "Kasabanın küçük futbol takımı, on yıldır evinde tek bir maç bile kaybetmeyen <strong>yenilmez</strong> lidere karşı kupa finaline çıkıyordu. Devre arasında 2–0 gerideyken soyunma odasına <strong>yenilmiş</strong> ve bitkin bir havayla girdiler. Fakat antrenörleri şaşırtıcı derecede <strong>iyimser</strong> bir ses tonuyla konuştu: 'İstatistikler sahada koşmaz; bugün tüm olasılıkları <strong>alt edebiliriz</strong>.' Tünelden çıkarlarken tribünlerin davul <strong>ritmi</strong> oyuncuların hızlanan <strong>kalp atışlarıyla</strong> birleşti. İkinci yarıda harika bir geri dönüşle rakiplerini 3–2 <strong>yendiler</strong> ve kimsenin kolay kolay <strong>yenilmez</strong> olmadığını tüm lige kanıtladılar.",
+            "en": "The town's small football club was facing the <strong>unbeatable</strong> league leaders, who had not lost a single home match in ten years, in the cup final. Trailing 2–0 at halftime, they walked into the locker room looking <strong>beaten</strong> and exhausted. Yet their coach spoke in a remarkably <strong>upbeat</strong> tone: 'Statistics don't run on the pitch; today we can <strong>beat</strong> the odds.' As they walked out of the tunnel, the drum <strong>beat</strong> from the stands merged with the players' racing <strong>heartbeats</strong>. With a stunning second-half comeback, they <strong>beat</strong> their opponents 3–2 and proved to the entire league that nobody stays <strong>unbeatable</strong> forever."
+        },
+        "C1": {
+            "tr": "Gürültülü tatil beldelerinden uzaklaşıp <strong>alışılmışın dışındaki</strong> bir Anadolu yaylasına çıktığınızda, modern dünyanın aceleci <strong>ritmi</strong> yerini dinginliğe bırakır. İlk gün uzun tırmanıştan sonra hem fiziksel olarak yorgun hem de şehir stresinden <strong>örselenmiş</strong> hissettim; ama temiz dağ havası ruh halimi hemen <strong>canlı ve iyimser</strong> bir seviyeye taşıdı. Akşam köy meydanında yerel müzisyenlerin çaldığı davulun <strong>vuruşu</strong>, insanın kendi <strong>kalp atışını</strong> andıran kadim bir nabız gibiydi. Güneşin kayalıkların ardında batışını izlerken kendi kendime gülümsedim: Dünyanın en lüks oteli bile bu sade huzurun <strong>üstüne çıkamaz</strong>; böylesi bir deneyim gerçekten <strong>rakipsizdir</strong>.",
+            "en": "When you leave noisy resorts behind and venture off the <strong>beaten</strong> track onto an Anatolian highland, the hurried <strong>beat</strong> of the modern world gives way to stillness. After the long climb on the first day, I felt physically tired and <strong>beaten</strong> down by city stress, yet the crisp mountain air quickly lifted me into an <strong>upbeat</strong> frame of mind. In the evening, the steady <strong>beat</strong> of the local musicians' drum in the village square sounded like an ancient pulse mirroring one's own <strong>heartbeat</strong>. Watching the sun sink behind the ridges, I smiled to myself: not even the world's most luxurious hotel can <strong>beat</strong> this simple peace; such an experience is truly <strong>unbeatable</strong>."
+        },
+        "C2": {
+            "tr": "Sanat tarihinde kalıcı iz bırakan yenilikçiler, neredeyse her zaman <strong>alışılmışın dışındaki</strong> patikalarda yürümeyi göze alanlardır. Genç besteci Leyla, sert eleştirilerle defalarca <strong>hırpalanıp</strong> geri çevrilmiş olsa da ne yaratıcı cesaretini yitirdi ne de <strong>iyimser</strong> vizyonundan ödün verdi. Orkestrasıyla çalıştığı son senfonisinde, kalabalık metropollerin mekanik <strong>ritmini</strong> insanın kırılgan <strong>kalp atışıyla</strong> harmanlayarak ezberleri <strong>alt etmeyi</strong> hedefledi. Prömiyer gecesi salonu dolduran dinleyiciler, bu özgün enerjinin karşısında büyülenmişti; çünkü samimiyetle yoğrulmuş bir sanat eseri, yerleşik önyargıları <strong>yenme</strong> gücüne sahip <strong>rakipsiz</strong> bir dile dönüşür.",
+            "en": "In the history of art, the innovators who leave an enduring mark are almost always those willing to tread off the <strong>beaten</strong> track. Although the young composer Leyla had repeatedly been <strong>beaten</strong> back by harsh critics, she neither surrendered her creative courage nor compromised her <strong>upbeat</strong> vision. In the symphony she rehearsed with her orchestra, she sought to <strong>beat</strong> stale conventions by weaving the mechanical <strong>beat</strong> of sprawling metropolises into the fragile <strong>heartbeat</strong> of human vulnerability. On opening night, the audience was spellbound by this singular vitality, for art forged in sincerity becomes an <strong>unbeatable</strong> language capable of <strong>beating</strong> even the most entrenched prejudices."
+        }
+    }
+}

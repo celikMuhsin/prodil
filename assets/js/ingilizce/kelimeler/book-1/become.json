@@ -1,0 +1,646 @@
+{
+    "id": "become",
+    "meta": {
+        "cefr_level": "A1",
+        "frequency_band": "High Frequency",
+        "part_of_speech": [
+            "verb"
+        ]
+    },
+    "phonetics": {
+        "ipa": "/bɪˈkʌm/",
+        "syllabification": [
+            "be",
+            "come"
+        ]
+    },
+    "definitions": [
+        {
+            "sense_id": "def_1",
+            "core_meaning_en": "To begin to be in a particular state, condition, or emotional quality (used as a linking verb with adjectives).",
+            "core_meaning_tr": "olmak, hâline gelmek, belirli bir duruma geçmek",
+            "context_tags": [
+                "Change of State",
+                "Everyday",
+                "Core Linking Verb"
+            ],
+            "grammar_pattern": "Subject + become + Adjective",
+            "example": {
+                "sentence": "After my brother stopped smoking, he <b>became</b> fat and irritable.",
+                "translation": "Erkek kardeşim sigarayı bıraktıktan sonra şişman ve sinirli bir hâle <b>geldi</b>."
+            }
+        },
+        {
+            "sense_id": "def_2",
+            "core_meaning_en": "To take on a new role, profession, title, or social identity (used as a linking verb with nouns).",
+            "core_meaning_tr": "olmak, (bir meslek, rol veya statü) edinmek",
+            "context_tags": [
+                "Profession",
+                "Identity",
+                "Achievement"
+            ],
+            "grammar_pattern": "Subject + become + a/an/the + Noun",
+            "example": {
+                "sentence": "After years of tireless research, she finally <b>became</b> a leading astrophysicist.",
+                "translation": "Yıllar süren yorulmak bilmez araştırmaların ardından nihayet önde gelen bir astrofizikçi <b>oldu</b>."
+            }
+        },
+        {
+            "sense_id": "def_3",
+            "core_meaning_en": "To develop, evolve, or transform into something different over time.",
+            "core_meaning_tr": "dönüşmek, evrilmek, (zamanla başka bir şeye) varmak",
+            "context_tags": [
+                "Transformation",
+                "Development",
+                "Academic"
+            ],
+            "grammar_pattern": "Subject + become + Noun Phrase / Subject + become of + Object",
+            "example": {
+                "sentence": "What started as a modest neighborhood café soon <b>became</b> the cultural hub of the entire district.",
+                "translation": "Mütevazı bir mahalle kafesi olarak başlayan yer, kısa sürede tüm ilçenin kültür merkezine <b>dönüştü</b>."
+            }
+        },
+        {
+            "sense_id": "def_4",
+            "core_meaning_en": "(Formal or literary) To look attractive on someone, or to be suitable and appropriate for a person's position or character.",
+            "core_meaning_tr": "yakışmak, yaraşmak, uygun düşmek (resmî / edebî)",
+            "context_tags": [
+                "Formal",
+                "Literary",
+                "Etiquette",
+                "Appearance"
+            ],
+            "grammar_pattern": "Something + become + Somebody (transitive)",
+            "example": {
+                "sentence": "Such petty and impatient remarks do not <b>become</b> a diplomat of his stature.",
+                "translation": "Bu denli küçük ve sabırsız sözler, onun konumundaki bir diplomata hiç <b>yakışmıyor</b>."
+            }
+        }
+    ],
+    "grammar_profile": {
+        "structures": [
+            {
+                "pattern": "Subject + become + Adjective",
+                "usage_level": "Core",
+                "notes_tr": "<b>become</b> bir bağ fiilidir (linking verb); bu nedenle arkasından zarf (adverb) değil, her zaman <b>sıfat (adjective)</b> alır. Özne ile durum değişikliği arasında köprü kurar.",
+                "example": "As the negotiations dragged on, the investors <b>became</b> increasingly anxious.",
+                "example_tr": "Müzakereler uzadıkça yatırımcılar giderek daha endişeli <b>oldu</b>."
+            },
+            {
+                "pattern": "Subject + become + a/an/the + Noun",
+                "usage_level": "Core",
+                "notes_tr": "Meslek, rol veya yeni bir kimlik bildirirken kullanılır. Türkçede 'doktor oldu' derken belgisiz artikel kullanmayız ancak İngilizcede tekil sayılabilen isimlerin önünde mutlaka <b>a/an</b> gerekir.",
+                "example": "He studied for seven years to <b>become</b> a surgeon.",
+                "example_tr": "Cerrah <b>olmak</b> için yedi yıl boyunca eğitim gördü."
+            },
+            {
+                "pattern": "Subject + become + Past Participle (V3 as Adjective)",
+                "usage_level": "Advanced",
+                "notes_tr": "<b>become interested in</b>, <b>become addicted to</b>, <b>become accustomed to</b> gibi yapılarda fiilden sonra gelen V3 biçimi edilgen çatı değil, <b>sıfatlaşmış ortaçtır (participial adjective)</b>. Duruma geçiş vurgusu yapar.",
+                "example": "Over time, remote workers <b>became</b> accustomed to managing their own schedules.",
+                "example_tr": "Zamanla uzaktan çalışanlar kendi programlarını yönetmeye <b>alıştı</b>."
+            },
+            {
+                "pattern": "What has become of + somebody/something?",
+                "usage_level": "Advanced",
+                "notes_tr": "Uzun süredir haber alınmayan bir kişinin veya eski bir şeyin son durumunu, akıbetini sormak için kullanılan kalıplaşmış ve hafif duygusal bir yapıdır.",
+                "example": "I often wonder what has <b>become</b> of the old wooden bookshop near the harbor.",
+                "example_tr": "Liman yakınındaki o eski ahşap kitapçıya ne <b>olduğunu</b> sık sık merak ederim."
+            },
+            {
+                "pattern": "Something + become + Somebody (Transitive - Formal)",
+                "usage_level": "Niche",
+                "notes_tr": "Resmî veya edebî İngilizcede geçişli fiil olarak 'yakışmak, yaraşmak' anlamına gelir. Bu kullanımdan <b>becoming</b> (yakışan) ve <b>unbecoming</b> (yakışıksız) sıfatları türemiştir.",
+                "example": "Deep emerald green truly <b>becomes</b> you.",
+                "example_tr": "Koyu zümrüt yeşili sana gerçekten çok <b>yakışıyor</b>."
+            }
+        ],
+        "tense_logic": {
+            "why_use_it": "<b>become</b> düzensiz bir fiildir: <b>become – became – become</b> (V1 ve V3 aynıdır, yalnızca V2 <b>became</b> olur). Durağan durum bildiren <b>be</b> fiilinin aksine <b>become</b> dinamik bir süreç (değişim) ifade ettiği için <b>Continuous</b> zamanlarla çok sık kullanılır (ör. <b>is becoming more expensive</b> — giderek pahalılaşıyor). Kritik kural: <b>become</b> hiçbir zaman edilgen çatıda (passive voice) kullanılmaz; '*was become' ifadesi İngilizcede tamamen yanlıştır.",
+            "critical_comparison": {
+                "context": "Değişim Fiilleri (become vs. get vs. turn vs. grow) ve Bağ Fiili / Edilgenlik Kuralı",
+                "rule": "<b>become</b> hem sıfat hem isimle kullanılabilen nötr/resmî değişim fiilidir. <b>get</b> gündeliktir ve meslek isimleriyle kullanılmaz (*get a doctor yanlıştır). <b>turn</b> ani, gözle görülür değişimlerde (renk, yaş, madde: <b>turn pale, turn 40, turn into ice</b>), <b>grow</b> ise yavaş ve organik süreçlerde (<b>grow old, grow tired, grow dark</b>) tercih edilir. Ayrıca <b>become</b> asla zarf (*become angrily) ve edilgen yapı (*was become) almaz.",
+                "example_wrong": "He was become a famous novelist and soon became angrily at every critic.",
+                "example_wrong_tr": "Ünlü bir romancı oldu ve kısa sürede her eleştirmene öfkeli bir şekilde dönüştü. (Yanlış: 'become' edilgen yapılmaz ve sıfat yerine zarf almaz.)",
+                "example_right": "He <b>became</b> a famous novelist and soon <b>became</b> angry with every critic.",
+                "example_right_tr": "Ünlü bir romancı <b>oldu</b> ve kısa sürede her eleştirmene öfkelenir hâle <b>geldi</b>."
+            }
+        }
+    },
+    "sentence_progression": {
+        "description": "Kelimenin seviyelere göre kullanım karmaşıklığı",
+        "levels": [
+            {
+                "cefr": "A1",
+                "en": "I want to <b>become</b> a teacher when I finish university.",
+                "tr": "Üniversiteyi bitirdiğimde öğretmen <b>olmak</b> istiyorum.",
+                "grammar_focus": "want to + become + a/an + meslek ismi"
+            },
+            {
+                "cefr": "A2",
+                "en": "The weather suddenly <b>became</b> cold, so we went back inside.",
+                "tr": "Hava aniden soğuk bir hâl <b>aldı</b>, bu yüzden tekrar içeri girdik.",
+                "grammar_focus": "Simple Past (became) + sıfat (linking verb)"
+            },
+            {
+                "cefr": "B1",
+                "en": "Public transportation is <b>becoming</b> more efficient in many major cities.",
+                "tr": "Toplu taşıma, birçok büyük şehirde giderek daha verimli <b>hâle geliyor</b>.",
+                "grammar_focus": "Present Continuous (is becoming) + comparative trend"
+            },
+            {
+                "cefr": "B2",
+                "en": "Since the documentary aired, consumers have <b>become</b> much more aware of textile waste.",
+                "tr": "Belgesel yayımlandığından beri tüketiciler tekstil atıkları konusunda çok daha bilinçli <b>hâle geldi</b>.",
+                "grammar_focus": "Present Perfect (have become) + participial/prepositional adjective"
+            },
+            {
+                "cefr": "C1",
+                "en": "Once dismissed as an impractical experiment, renewable microgrids have <b>become</b> a cornerstone of energy resilience, leaving few to wonder what will <b>become</b> of obsolete coal plants.",
+                "tr": "Bir zamanlar uygulanamaz bir deney olarak göz ardı edilen yenilenebilir mikro şebekeler, enerji dayanıklılığının temel taşı <b>hâline geldi</b> ve miadını doldurmuş kömür santrallerinin akıbetinin ne <b>olacağını</b> pek az kişi merak eder oldu.",
+                "grammar_focus": "Participle clause + Present Perfect (have become) + 'become of' yapısı"
+            }
+        ]
+    },
+    "collocations": {
+        "modifiers_adverbs": [
+            {
+                "turkish": "giderek artan bir şekilde",
+                "word": "increasingly",
+                "strength": "strong",
+                "example": "Affordable housing has <b>become increasingly</b> scarce in metropolitan centers.",
+                "example_tr": "Büyükşehir merkezlerinde erişilebilir konutlar <b>giderek daha</b> kıt bir <b>hâle geldi</b>."
+            },
+            {
+                "turkish": "yavaş yavaş, kademeli olarak",
+                "word": "gradually",
+                "strength": "strong",
+                "example": "As the fog lifted, the distant mountain peaks <b>gradually became</b> visible.",
+                "example_tr": "Sis dağıldıkça uzaktaki dağ zirveleri <b>yavaş yavaş</b> görünür <b>oldu</b>."
+            },
+            {
+                "turkish": "sonunda, nihayetinde",
+                "word": "eventually",
+                "strength": "strong",
+                "example": "Their casual weekend project <b>eventually became</b> a thriving international business.",
+                "example_tr": "Gündelik hafta sonu projeleri <b>sonunda</b> gelişen bir uluslararası işletmeye <b>dönüştü</b>."
+            },
+            {
+                "turkish": "hızla, süratle",
+                "word": "rapidly",
+                "strength": "strong",
+                "example": "Short-form video platforms have <b>rapidly become</b> the primary news source for young adults.",
+                "example_tr": "Kısa video platformları genç yetişkinler için <b>hızla</b> birincil haber kaynağı <b>hâline geldi</b>."
+            },
+            {
+                "turkish": "aniden, birdenbire",
+                "word": "suddenly",
+                "strength": "medium",
+                "example": "The cheerful dinner conversation <b>suddenly became</b> tense when politics came up.",
+                "example_tr": "Neşeli akşam yemeği sohbeti siyaset açılınca <b>aniden</b> gergin bir <b>hâl aldı</b>."
+            },
+            {
+                "turkish": "tamamen, bütünüyle",
+                "word": "completely",
+                "strength": "medium",
+                "example": "Within a decade, fax machines had <b>become completely</b> obsolete in most offices.",
+                "example_tr": "On yıl içinde faks makineleri çoğu ofiste <b>tamamen</b> işlevsiz <b>hâle gelmişti</b>."
+            }
+        ],
+        "verbs_preceding": [
+            {
+                "turkish": "olmayı hedeflemek",
+                "word": "aim to",
+                "example": "The company <b>aims to become</b> carbon-neutral by 2035.",
+                "example_tr": "Şirket 2035 yılına kadar karbon-nötr <b>olmayı hedefliyor</b>."
+            },
+            {
+                "turkish": "olmayı arzulamak / gözünü dikmek",
+                "word": "aspire to",
+                "example": "Many young violinists <b>aspire to become</b> soloists in world-renowned orchestras.",
+                "example_tr": "Birçok genç kemancı dünyaca ünlü orkestralarda solist <b>olmayı arzular</b>."
+            },
+            {
+                "turkish": "olmak için çabalamak",
+                "word": "strive to",
+                "example": "Independent journalists <b>strive to become</b> trusted voices in an era of misinformation.",
+                "example_tr": "Bağımsız gazeteciler dezenformasyon çağında güvenilir sesler <b>olmak için çabalıyor</b>."
+            },
+            {
+                "turkish": "hâline gelme tehdidi oluşturmak",
+                "word": "threaten to",
+                "example": "Unchecked antibiotic resistance <b>threatens to become</b> a global health crisis.",
+                "example_tr": "Kontrolsüz antibiyotik direnci küresel bir sağlık krizi <b>hâline gelme tehdidi oluşturuyor</b>."
+            },
+            {
+                "turkish": "olmaya yazgılı olmak",
+                "word": "be destined to",
+                "example": "From her very first recital, critics felt she <b>was destined to become</b> a star.",
+                "example_tr": "İlk resitalinden itibaren eleştirmenler onun bir yıldız <b>olmaya yazgılı</b> olduğunu hissetti."
+            },
+            {
+                "turkish": "olmayı reddetmek",
+                "word": "refuse to",
+                "example": "Despite fierce pressure, the witness <b>refused to become</b> complicit in the cover-up.",
+                "example_tr": "Şiddetli baskıya rağmen tanık, bu örtbas etme girişimine suç ortağı <b>olmayı reddetti</b>."
+            }
+        ]
+    },
+    "lexical_nuance": {
+        "synonym_scale": {
+            "concept": "Change of State & Transformation",
+            "turkishConcept": "Durum Değişikliği ve Dönüşüm",
+            "description": "İngilizcede 'olmak / hâline gelmek / dönüşmek' fikrini veren fiiller; durağanlıktan köklü başkalaşıma, gündelik dilden akademik üsluba kadar belirgin bir şiddet ve ton ölçeği oluşturur.",
+            "scale": [
+                {
+                    "value": 2,
+                    "word": "be",
+                    "turkish": "olmak (mevcut durum)",
+                    "note": "Değişim değil, hâlihazırda var olan durağan durumu gösterir.",
+                    "usage": "Core / Stative",
+                    "description_tr": "Bir geçişi değil, mevcut hâli bildirir; değişimi ifade eden 'become' fiilinin durağan temelidir.",
+                    "example_en": "She is a skilled architect.",
+                    "example_tr": "O yetenekli bir mimardır.",
+                    "strength": "Düşük"
+                },
+                {
+                    "value": 4,
+                    "word": "get",
+                    "turkish": "olmak (gündelik)",
+                    "note": "Konuşma dilinde sıfatlarla en sık kullanılan samimi değişim fiili.",
+                    "usage": "Informal / Spoken",
+                    "description_tr": "Günlük konuşmada 'become' yerine sıfatlarla çok kullanılır (get tired, get angry); ancak meslek isimleriyle (*get a teacher) kullanılmaz.",
+                    "example_en": "It is getting dark earlier these days.",
+                    "example_tr": "Bu günlerde hava daha erken kararıyor.",
+                    "strength": "Orta"
+                },
+                {
+                    "value": 5,
+                    "word": "grow",
+                    "turkish": "giderek olmak, hâlini almak",
+                    "note": "Yavaş, doğal ve çoğu zaman duygusal ya da organik bir gelişimi vurgular.",
+                    "usage": "Literary / Neutral",
+                    "description_tr": "Aniden değil, zaman içinde kendiliğinden ve kademeli biçimde oluşan değişimleri (grow old, grow impatient, grow fond of) anlatır.",
+                    "example_en": "Over the winter, the two neighbors grew quite fond of each other.",
+                    "example_tr": "Kış boyunca iki komşu birbirine giderek oldukça ısındı.",
+                    "strength": "Orta"
+                },
+                {
+                    "value": 6,
+                    "word": "become",
+                    "turkish": "olmak, hâline gelmek",
+                    "note": "Hem sıfatlarla hem isimlerle çalışan standart, nötr ve resmî değişim fiili.",
+                    "usage": "Neutral / Formal",
+                    "description_tr": "Sıfat, meslek ismi ve soyut rollerle en geniş ve güvenilir kullanımı sunar; akademik metinlerin ve sınavların temel değişim fiilidir.",
+                    "example_en": "The small clinic eventually became a regional research hospital.",
+                    "example_tr": "Küçük klinik sonunda bölgesel bir araştırma hastanesi hâline geldi.",
+                    "strength": "Yüksek"
+                },
+                {
+                    "value": 7,
+                    "word": "turn into",
+                    "turkish": "dönüşmek, şekil değiştirmek",
+                    "note": "Gözle görülür, belirgin veya beklenmedik bir kimlik/biçim değişimini vurgular.",
+                    "usage": "Neutral / Vivid",
+                    "description_tr": "Genellikle bir şeyin başka bir şeye somut veya dramatik biçimde dönüşmesini (turn into ice, turn into a nightmare) canlı biçimde aktarır.",
+                    "example_en": "A minor billing dispute quickly turned into a heated legal battle.",
+                    "example_tr": "Küçük bir fatura anlaşmazlığı hızla hararetli bir hukuk savaşına dönüştü.",
+                    "strength": "Yüksek"
+                },
+                {
+                    "value": 9,
+                    "word": "evolve into",
+                    "turkish": "evrilmek, gelişerek dönüşmek",
+                    "note": "Uzun vadeli, çok aşamalı ve daha karmaşık bir yapıya doğru dönüşümü anlatır.",
+                    "usage": "Academic / Formal",
+                    "description_tr": "Özellikle bilim, tarih, kültür ve kurumsal gelişim bağlamlarında kademeli ve yapısal dönüşümü ifade eder.",
+                    "example_en": "Simple barter systems gradually evolved into sophisticated financial networks.",
+                    "example_tr": "Basit takas sistemleri zamanla karmaşık finansal ağlara evrildi.",
+                    "strength": "En Üst"
+                },
+                {
+                    "value": 10,
+                    "word": "transform into",
+                    "turkish": "tamamen dönüşmek, başkalaşmak",
+                    "note": "Köklü, dramatik ve kapsamlı bir yeniden biçimlenmeyi vurgular.",
+                    "usage": "Formal / Emphatic",
+                    "description_tr": "Eski hâlinden neredeyse tanınmayacak ölçüde farklı ve güçlü bir yeni biçime geçişi anlatır.",
+                    "example_en": "The abandoned industrial dockyard transformed into a vibrant waterfront park.",
+                    "example_tr": "Terk edilmiş sanayi tersanesi canlı bir sahil parkına tamamen dönüştü.",
+                    "strength": "En Üst"
+                }
+            ]
+        },
+        "antonyms": [
+            {
+                "value": 1,
+                "word": "remain",
+                "turkish": "kalmak, aynı durumda kalmayı sürdürmek",
+                "note": "Değişime rağmen mevcut durumun korunduğunu belirten resmî zıt anlamlı bağ fiili.",
+                "description_tr": "<b>become</b> değişimi anlatırken <b>remain</b> değişim beklentisine rağmen aynı kalmayı vurgular; YDS ve IELTS paragraflarında sıkça karşıtlık kurar.",
+                "example_en": "Despite the heated criticism, the committee remained calm and resolute.",
+                "example_tr": "Sert eleştirilere rağmen komite sakin ve kararlı kalmayı sürdürdü."
+            },
+            {
+                "value": 2,
+                "word": "stay",
+                "turkish": "kalmak, değişmemek",
+                "note": "Günlük dilde bir durumun devam ettiğini gösteren nötr zıt anlamlı bağ fiili.",
+                "description_tr": "Bir durumun veya niteliğin başka bir şeye dönüşmeden aynı çizgide sürmesini (stay awake, stay loyal, stay fresh) ifade eder.",
+                "example_en": "No matter how famous she gets, she always stays humble.",
+                "example_tr": "Ne kadar ünlü olursa olsun her zaman mütevazı kalır."
+            },
+            {
+                "value": 3,
+                "word": "persist",
+                "turkish": "sürmek, değişmeden devam etmek",
+                "note": "Özellikle sorun, inanç veya koşulların dönüşmeden varlığını sürdürmesi.",
+                "description_tr": "Akademik metinlerde bir olgunun ortadan kalkmayıp veya dönüşmeyip inatla sürmesini anlatır.",
+                "example_en": "Even after reforms were passed, regional inequalities persisted.",
+                "example_tr": "Reformlar kabul edildikten sonra bile bölgesel eşitsizlikler varlığını sürdürdü."
+            }
+        ]
+    },
+    "pragmatics": {
+        "idioms_and_phrases": [
+            {
+                "phrase": "what has become of ...?",
+                "meaning_tr": "...'ya ne oldu? / ...'nın akıbeti ne oldu?",
+                "register": "neutral",
+                "example": "Whatever <b>became of</b> that brilliant pianist who used to play at the conservatory?",
+                "example_tr": "Konservatuvarda çalan o parlak piyaniste acaba ne <b>oldu</b>?"
+            },
+            {
+                "phrase": "become aware of",
+                "meaning_tr": "farkına varmak, bilincine varmak",
+                "register": "neutral",
+                "example": "Only after the audit did the board <b>become aware of</b> the accounting discrepancy.",
+                "example_tr": "Yönetim kurulu muhasebe tutarsızlığının ancak denetimden sonra <b>farkına vardı</b>."
+            },
+            {
+                "phrase": "become second nature (to sb)",
+                "meaning_tr": "ikinci doğası hâline gelmek, refleks/alışkanlık hâline gelmek",
+                "register": "idiomatic",
+                "example": "After a few months of driving a manual car, shifting gears <b>becomes second nature</b>.",
+                "example_tr": "Birkaç ay manuel araba kullandıktan sonra vites değiştirmek <b>ikinci doğanız hâline gelir</b>."
+            },
+            {
+                "phrase": "become a household name",
+                "meaning_tr": "herkesçe bilinen bir isim / marka hâline gelmek",
+                "register": "idiomatic",
+                "example": "Following her Olympic victory, the young gymnast <b>became a household name</b> overnight.",
+                "example_tr": "Olimpiyat zaferinin ardından genç jimnastikçi bir gecede <b>herkesçe tanınan bir isim hâline geldi</b>."
+            },
+            {
+                "phrase": "become a thing of the past",
+                "meaning_tr": "tarihe karışmak, geçmişte kalmak",
+                "register": "idiomatic",
+                "example": "With digital boarding passes, waiting in long paper-ticket lines has largely <b>become a thing of the past</b>.",
+                "example_tr": "Dijital biniş kartlarıyla birlikte uzun kâğıt bilet kuyruklarında beklemek büyük ölçüde <b>tarihe karıştı</b>."
+            },
+            {
+                "phrase": "become accustomed to",
+                "meaning_tr": "alışmak, aşina hâle gelmek",
+                "register": "formal",
+                "example": "New residents soon <b>become accustomed to</b> the brisk coastal winds.",
+                "example_tr": "Yeni sakinler sert kıyı rüzgârlarına kısa sürede <b>alışırlar</b>."
+            }
+        ],
+        "sociolinguistics": {
+            "topic": "Üslup ve Kayıt Dengesi: Konuşmada 'Get', Yazıda 'Become'",
+            "note_en": "In academic writing, journalism, and formal presentations, English speakers strongly prefer 'become' over 'get' (e.g., 'become evident', 'become a priority', 'become widespread'), because 'get' can sound overly casual. Conversely, in everyday spoken English, using 'become' for trivial physical states ('I became hungry', 'My coffee became cold') can sound stiff or overly bookish compared to 'I got hungry' or 'My coffee got cold'.",
+            "note_tr": "Akademik yazılarda, gazetecilikte ve resmî sunumlarda ana dili İngilizce olanlar <b>get</b> yerine sistematik olarak <b>become</b> fiilini tercih eder (ör. <b>become evident</b>, <b>become widespread</b>). Buna karşılık günlük samimi sohbette sıradan fiziksel durumlar için 'I became hungry' veya 'My tea became cold' demek kulağa fazla kitabi ve mesafeli gelebilir; bu bağlamlarda 'I got hungry' ya da 'My tea got cold' çok daha doğaldır."
+        }
+    },
+    "cultural_context": {
+        "register": {
+            "level": "neutral",
+            "description": "Standart, nötr ve resmî İngilizcenin temel direklerinden biridir. Hem günlük doğru anlatımda hem akademik ve profesyonel metinlerde güvenle kullanılır; ancak 'yakışmak' anlamındaki geçişli kullanımı belirgin biçimde resmî ve edebî bir tona sahiptir."
+        },
+        "inclusive_language": null,
+        "grammar_nuance": {
+            "title": "Bağ Fiili (Linking Verb) Kuralı ve Edilgenlik (Passive) Yasağı",
+            "content": "İngilizcede <b>become</b> bir eylem (action) fiili değil, özneyi yeni durumuna bağlayan bir <b>bağ fiilidir (linking verb)</b>. Bu yüzden ardından fiili niteleyen bir zarf (<b>-ly</b>) değil, özneyi niteleyen bir <b>sıfat</b> gelir: <b>become quiet</b> (sessizleşmek), <b>become angry</b> (sinirlenmek) doğrudur; '*become quietly' veya '*become angrily' yanlıştır. İkinci kritik nokta ise <b>become</b> fiilinin nesne almayan bir durum geçişi bildirdiği için <b>asla edilgen (passive) yapılmamasıdır</b>: Türkçedeki 'seçildi / hâline getirildi' mantığıyla '*He was become president' yazmak ciddi bir hatadır; doğrusu <b>He became president</b> (veya edilgen anlam gerekiyorsa <b>He was made president</b>) şeklindedir."
+        },
+        "business_english": {
+            "title": "Strateji, Büyüme ve Kurumsal Dönüşüm Dilinde 'Become'",
+            "content": "İş dünyasında vizyon, rekabet avantajı, uyum süreçleri ve pazar dönüşümlerini anlatırken <b>become</b> vazgeçilmez bir strateji fiilidir. Şirket raporlarında, yatırımcı sunumlarında ve kurumsal hedeflerde 'get' yerine neredeyse her zaman <b>become</b> kullanılır.",
+            "keywords": [
+                "become a market leader",
+                "become profitable",
+                "become obsolete",
+                "become scalable",
+                "become compliant with"
+            ]
+        },
+        "trivia": {
+            "title": "Almanca 'bekommen' Yalancı Eşdeğeri ve 'Yakışmak' Anlamının Sırrı",
+            "content": "İngilizce <b>become</b> ile Almanca <b>bekommen</b> aynı Batı Cermen kökünden (<b>*bi-kuman</b> — yanına gelmek, ulaşmak) gelir; ancak iki dilde tamamen farklı yönlere evrilmiştir. Almancada <b>bekommen</b> 'almak, elde etmek' demektir. Bu yüzden İngilizce öğrenen Almanların lokantada şaka konusu olan meşhur hatası '*Can I become a beefsteak?' (Bir biftek olabilir miyim?) cümlesidir! İngilizcede ise 'uygun biçimde bir araya gelmek' anlamı zamanla hem 'bir hâle gelmek' hem de 'yakışmak' (<b>becoming</b> = yakışan, zarif) anlamlarını doğurmuştur."
+        }
+    },
+    "exam_strategies": {
+        "frequency": {
+            "yds": 85,
+            "yokdil": 85,
+            "ydt": 90,
+            "description": "YDS, YÖKDİL ve YDT sınavlarında hem tek başına kelime ve bağ fiili sorularında hem de okuma parçalarındaki tarihsel/bilimsel dönüşüm cümlelerinde en sık karşılaşılan çekirdek fiillerdendir."
+        },
+        "vocabulary": [
+            {
+                "title": "Değişim Fiilleri Ayrımı: become vs. remain vs. turn into",
+                "content": "Kelime sorularında boşluktan sonra bir <b>sıfat</b> (evident, prevalent, obsolete, scarce) veya <b>isim grubu</b> (a major threat, a key factor) geliyorsa, cümledeki zaman ve süreç ipuçlarına (<b>increasingly, gradually, over the decades</b>) bakarak değişim bildiren <b>become</b> ile durağanlık bildiren <b>remain</b> arasında doğru ayrımı yapın.",
+                "example": "As urban populations expand, freshwater resources are <b>becoming</b> increasingly scarce.",
+                "example_tr": "Kentsel nüfus arttıkça tatlı su kaynakları giderek daha kıt <b>hâle geliyor</b>."
+            },
+            {
+                "title": "Yüksek Frekanslı Akademik Eşdizimler",
+                "content": "YÖKDİL ve YDS parçalarında <b>become</b> fiili özellikle şu sıfatlarla kalıplaşmış biçimde çıkar: <b>become apparent/evident</b> (açıkça ortaya çıkmak), <b>become prevalent/widespread</b> (yaygınlaşmak), <b>become extinct</b> (soyu tükenmek), <b>become obsolete</b> (geçerliliğini yitirmek).",
+                "example": "It soon <b>became</b> evident that the initial forecast had underestimated the storm's intensity.",
+                "example_tr": "İlk tahminin fırtınanın şiddetini hafife aldığı kısa sürede açıkça <b>ortaya çıktı</b>."
+            }
+        ],
+        "grammar": [
+            {
+                "title": "Edilgen Çatı (Passive) ve V3 (became vs. become) Çeldiricisi",
+                "content": "Dilbilgisi ve cloze test sorularında <b>has/have/had</b> yardımcı fiillerinden sonra çeldirici olarak sıkça <b>became</b> (V2) veya edilgen <b>has been become</b> verilir. Unutmayın: <b>become</b> asla edilgen olmaz ve V3 hâli yine <b>become</b> şeklindedir. Ayrıca <b>become accustomed to + V-ing</b> yapısında <b>to</b> edattır ve ardından isim veya gerund gelir.",
+                "example": "Over the past decade, remote collaboration has <b>become</b> an integral part of global industry.",
+                "example_tr": "Son on yılda uzaktan iş birliği küresel sanayinin ayrılmaz bir parçası <b>hâline geldi</b>."
+            },
+            {
+                "title": "Bağ Fiili + Sıfat Kuralı ve 'is becoming + comparative'",
+                "content": "Boşluktan sonra zarf mı sıfat mı geleceğini ölçen sorularda <b>become</b> fiilinin hemen ardından özneyi niteleyen <b>sıfat</b> (veya zarf + sıfat ikilisi: <b>become increasingly difficult</b>) aranmalıdır. Süregelen bir eğilim anlatılıyorsa <b>is/are becoming</b> yapısı Present Simple'a göre öncelik kazanır.",
+                "example": "Without urgent conservation policies, coral reefs are <b>becoming</b> more vulnerable each year.",
+                "example_tr": "Acil koruma politikaları olmadan mercan resifleri her yıl daha savunmasız <b>hâle geliyor</b>."
+            }
+        ],
+        "reading": [
+            {
+                "title": "Süreç ve Dönüm Noktası İşaretçisi Olarak 'became / has become'",
+                "content": "Okuma parçalarında bir icadın, teorinin veya toplumsal olgunun geçmişteki başlangıcı ile bugünkü önemi arasındaki kırılma noktası çoğunlukla <b>eventually became</b>, <b>gradually became</b> veya <b>has since become</b> ifadeleriyle verilir. Bu cümleler genellikle ana fikir ve çıkarım sorularının cevabını taşır.",
+                "example": "Initially created for military communication, the network eventually <b>became</b> the foundation of the modern internet.",
+                "example_tr": "Başlangıçta askerî iletişim için oluşturulan ağ, sonunda modern internetin temeli <b>hâline geldi</b>."
+            },
+            {
+                "title": "Paraphrase (Yeniden İfade) Eşleştirmeleri",
+                "content": "Sınav seçeneklerinde metindeki <b>became extinct / became obsolete / became aware of</b> ifadeleri sıklıkla <b>died out / fell out of use / realized</b> şeklinde yeniden ifade edilir. Anlam eşleştirmesi yaparken fiili tek başına değil, arkasındaki sıfat veya isimle bütün hâlinde okuyun.",
+                "example": "When researchers <b>became aware of</b> the anomaly (≈ realized the anomaly), they paused the clinical trial.",
+                "example_tr": "Araştırmacılar bu anormalliğin <b>farkına vardığında</b> (≈ anormalliği fark ettiğinde) klinik deneyi durdurdular."
+            }
+        ]
+    },
+    "morphology_tree": {
+        "root": "be- + come (Old English: becuman)",
+        "family_members": [
+            {
+                "pos": "verb",
+                "word": "become",
+                "level": "A1",
+                "suffix": "",
+                "note": "olmak, hâline gelmek, dönüşmek; (resmî) yakışmak — düzensiz çekim: become / became / become",
+                "example": "With patience and practice, complex melodies <b>become</b> effortless to play.",
+                "example_tr": "Sabır ve pratikle karmaşık melodileri çalmak zahmetsiz <b>hâle gelir</b>."
+            },
+            {
+                "pos": "adjective",
+                "word": "becoming",
+                "level": "C1",
+                "suffix": "-ing",
+                "note": "yakışan, zarif, uygun, münasip (kıyafet, tavır veya davranış için resmî/edebî sıfat)",
+                "example": "She wore a simple yet highly <b>becoming</b> navy coat to the ceremony.",
+                "example_tr": "Törene sade ama son derece <b>yakışan</b> lacivert bir palto giymişti."
+            },
+            {
+                "pos": "adverb",
+                "word": "becomingly",
+                "level": "C2",
+                "suffix": "-ing + -ly",
+                "note": "uygun bir şekilde, yakışır biçimde, zarafetle (resmî/edebî zarf)",
+                "example": "Even in victory, the champion spoke <b>becomingly</b> and praised his opponent's skill.",
+                "example_tr": "Şampiyon zafer anında bile <b>uygun bir şekilde</b> konuştu ve rakibinin becerisini övdü."
+            },
+            {
+                "pos": "adjective",
+                "word": "unbecoming",
+                "level": "C1",
+                "suffix": "un- + -ing",
+                "note": "yakışıksız, uygunsuz, birine yakışmayan (genellikle 'unbecoming to/of somebody')",
+                "example": "Spreading rumors behind a colleague's back is <b>unbecoming</b> of a senior manager.",
+                "example_tr": "Bir meslektaşın arkasından dedikodu yaymak kıdemli bir yöneticiye <b>yakışıksız</b> bir davranıştır."
+            },
+            {
+                "pos": "adverb",
+                "word": "unbecomingly",
+                "level": "C2",
+                "suffix": "un- + -ing + -ly",
+                "note": "yakışıksız bir şekilde, uygunsuzca",
+                "example": "He laughed <b>unbecomingly</b> during the solemn memorial address.",
+                "example_tr": "Ciddi anma konuşması sırasında <b>yakışıksız bir şekilde</b> güldü."
+            }
+        ]
+    },
+    "pedagogy_engine": {
+        "common_errors": [
+            {
+                "error_id": "err_1",
+                "incorrect": "He was become a doctor after six years of medical school.",
+                "correction": "He <b>became</b> a doctor after six years of medical school.",
+                "explanation": "Türkçedeki geçişli/edilgen çağrışımlar yüzünden <b>become</b> sıkça 'was become' şeklinde yanlış kullanılır. <b>become</b> asla edilgen çatıda (passive voice) kullanılmaz."
+            },
+            {
+                "error_id": "err_2",
+                "incorrect": "When the flight was delayed again, the passengers became angrily.",
+                "correction": "When the flight was delayed again, the passengers <b>became angry</b>.",
+                "explanation": "<b>become</b> bir bağ fiilidir (linking verb) ve eylemi değil öznenin yeni durumunu tanımlar; bu yüzden zarf (angrily) değil mutlaka <b>sıfat (angry)</b> alır."
+            },
+            {
+                "error_id": "err_3",
+                "incorrect": "My younger sister hopes to become architect.",
+                "correction": "My younger sister hopes to <b>become an architect</b>.",
+                "explanation": "İngilizcede tekil ve sayılabilen bir meslek veya rol isminden önce (<b>a doctor, an engineer, a pilot</b>) belgisiz artikel <b>a/an</b> kullanmak zorunludur."
+            },
+            {
+                "error_id": "err_4",
+                "incorrect": "Online privacy has became a major concern worldwide.",
+                "correction": "Online privacy has <b>become</b> a major concern worldwide.",
+                "explanation": "Düzensiz fiil çekimi <b>become – became – become</b> şeklindedir. Present Perfect (<b>has/have + V3</b>) yapısında V2 olan 'became' değil, V3 olan <b>become</b> kullanılır."
+            }
+        ],
+        "exam_prep": {
+            "ielts_tag": "IELTS Writing Task 1 & 2 / Speaking Band 7+",
+            "tip": "IELTS Academic Writing metinlerinde <b>get</b> yerine <b>become</b> kullanmak üslubunuzu anında akademik seviyeye taşır. Özellikle <b>is becoming increasingly prevalent</b>, <b>has become a pressing concern</b> ve <b>become second nature</b> gibi doğal eşdizimler Lexical Resource puanınızı belirgin biçimde yükseltir.",
+            "keywords": [
+                "become increasingly prevalent",
+                "become a pressing concern",
+                "become obsolete",
+                "become second nature",
+                "what has become of"
+            ]
+        },
+        "gamification": {
+            "challenge_type": "multiple_choice",
+            "question": "Since the shift to digital commerce, many small neighborhood bookstores have ______ increasingly vulnerable to rising rents.",
+            "answer": "become",
+            "distractors": [
+                "became",
+                "been become",
+                "becomingly"
+            ]
+        }
+    },
+    "word_journey": {
+        "timeline": [
+            {
+                "era": "Proto-Cermen (MÖ ~500)",
+                "word": "*bikwemaną",
+                "meaning": "'yanına gelmek, ulaşmak, erişmek' (*bi- 'yanında, etrafında' + *kwemaną 'gelmek')"
+            },
+            {
+                "era": "Eski İngilizce (MS ~900)",
+                "word": "becuman",
+                "meaning": "'varmak, meydana gelmek, başına gelmek; birine uygun düşmek'"
+            },
+            {
+                "era": "Orta İngilizce (12.–14. yy)",
+                "word": "bicomen / becomen",
+                "meaning": "'bir hâle gelmek, olmak' (bağ fiili olarak dönüşüm anlamı 12. yüzyılda yerleşti; 'yakışmak' anlamı paralel olarak korundu)"
+            },
+            {
+                "era": "Modern İngilizce (16. yy – Günümüz)",
+                "word": "become",
+                "meaning": "'olmak, hâline gelmek, dönüşmek; (resmî) yakışmak' — İngilizcenin en temel durum değişikliği fiili"
+            }
+        ],
+        "turkish_cognate_hint": {
+            "word": "Be- + Come = 'Hâline Gelmek'",
+            "connection_type": "Conceptual",
+            "story": "İngilizcedeki <b>become</b> kelimesi, <b>be-</b> (tamamen, etrafında) ön eki ile <b>come</b> (gelmek) fiilinin birleşimidir. Tıpkı Türkçede bir değişimi anlatırken '<b>gelmek</b>' fiilini kullanmamız gibi ('ünlü hâle <b>gelmek</b>', 'görünür hâle <b>gelmek</b>'), İngilizce de zihinsel olarak bir duruma 'varmak / gelmek' metaforunu kullanır.",
+            "example": "He <b>became</b> famous = Ünlü hâle <b>geldi</b> (come = gelmek -> be+come = hâline gelmek)."
+        }
+    },
+    "stories": {
+        "A1": {
+            "en": "Mert loves bread and warm soup. Every Sunday, he helps his grandmother in the kitchen. At first, his hands <strong>became</strong> very messy with flour, and he laughed a lot. Month by month, he is <strong>becoming</strong> a good little cook. One day, he wants to <strong>become</strong> a real chef and open a small, friendly bakery in his town.",
+            "tr": "Mert ekmeği ve sıcak çorbayı çok sever. Her pazar mutfakta babaannesine yardım eder. Başta elleri undan çok kirli bir hâle <strong>geldi</strong> ve buna çok güldü. Aydan aya iyi bir küçük aşçı <strong>oluyor</strong>. Bir gün gerçek bir şef <strong>olmak</strong> ve kasabasında küçük, samimi bir fırın açmak istiyor."
+        },
+        "A2": {
+            "en": "Last year, Selin moved to a quiet town by the sea. During her first month, she felt lonely and <strong>became</strong> quite tired of the rainy weather. However, she joined a local cycling club and began to meet kind people. Soon, the small town <strong>became</strong> her favorite place, and morning rides by the water are now <strong>becoming</strong> the best part of her week. She never thought she could <strong>become</strong> so happy in a brand-new city.",
+            "tr": "Geçen yıl Selin deniz kenarındaki sakin bir kasabaya taşındı. İlk ayında kendini yalnız hissetti ve yağmurlu havadan oldukça yorgun bir hâle <strong>geldi</strong>. Ancak yerel bir bisiklet kulübüne katıldı ve nazik insanlarla tanışmaya başladı. Kısa sürede küçük kasaba onun en sevdiği yer <strong>oldu</strong> ve su kenarındaki sabah sürüşleri artık haftasının en güzel parçası <strong>hâline geliyor</strong>. Yepyeni bir şehirde bu kadar mutlu <strong>olabileceğini</strong> hiç düşünmemişti."
+        },
+        "B1": {
+            "en": "When Kerem first picked up the cello, his fingers hurt and he quickly <strong>became</strong> frustrated with every wrong note. His teacher reminded him that no musician <strong>becomes</strong> skilled overnight. He practiced for thirty minutes every evening, even after long days at school. Slowly, reading sheet music <strong>became</strong> second nature to him, and he is now <strong>becoming</strong> confident enough to perform on stage. Watching his quiet hobby <strong>become</strong> a real passion surprised everyone in his family.",
+            "tr": "Kerem çelloyu ilk eline aldığında parmakları ağrıdı ve her yanlış notada hızla hayal kırıklığına uğrar <strong>oldu</strong>. Öğretmeni ona hiçbir müzisyenin bir gecede usta <strong>olmadığını</strong> hatırlattı. Uzun okul günlerinden sonra bile her akşam otuz dakika çalıştı. Yavaş yavaş nota okumak onun için ikinci bir doğa <strong>hâline geldi</strong> ve şimdi sahneye çıkacak kadar özgüvenli <strong>oluyor</strong>. Sessiz hobisinin gerçek bir tutkuya <strong>dönüşmesini</strong> izlemek ailesindeki herkesi şaşırttı."
+        },
+        "B2": {
+            "en": "For decades, the old clockmaker's shop on the corner stood unchanged while the rest of the street grew loud and modern. Many neighbors wondered what would <strong>become</strong> of the building after the elderly craftsman retired. When his granddaughter took over, she refused to let the space <strong>become</strong> another lifeless chain store. Instead, she restored the wooden shelves with care, giving the workshop a <strong>becoming</strong> warmth that honored its history. Within a year, the tiny repair shop <strong>became</strong> a beloved gathering place where visitors slowed down and appreciated patient work.",
+            "tr": "On yıllar boyunca sokağın geri kalanı gürültülü ve modern bir hâl alırken köşedeki eski saatçi dükkânı hiç değişmeden ayakta kaldı. Yaşlı usta emekli olduktan sonra binanın akıbetinin ne <strong>olacağını</strong> birçok komşu merak ediyordu. Torunu dükkânı devraldığında, bu mekânın ruhsuz bir zincir mağazaya <strong>dönüşmesine</strong> izin vermeyi reddetti. Bunun yerine ahşap rafları özenle onararak atölyeye tarihine <strong>yakışan</strong> bir sıcaklık kazandırdı. Bir yıl içinde o küçücük tamir dükkânı, ziyaretçilerin yavaşlayıp sabırlı emeği takdir ettiği sevilen bir buluşma noktası <strong>hâline geldi</strong>."
+        },
+        "C1": {
+            "en": "When Dr. Altan was appointed to lead the ethics committee, public scrutiny <strong>became</strong> intense almost overnight. A single careless remark could easily seem <strong>unbecoming</strong> of someone entrusted with such impartiality. Yet throughout the heated hearings, she conducted herself <strong>becomingly</strong>, listening without interruption and answering sharp questions with calm precision. Her quiet dignity was far more <strong>becoming</strong> than any grand speech could have been. By the end of her term, she had not only helped the institution <strong>become</strong> more transparent, she had also shown younger colleagues how integrity is quietly built.",
+            "tr": "Dr. Altan etik kurulunun başkanlığına atandığında kamuoyunun merceği neredeyse bir gecede yoğun bir <strong>hâl aldı</strong>. Tek bir dikkatsiz söz, böylesi bir tarafsızlığın emanet edildiği birine kolayca <strong>yakışıksız</strong> kaçabilirdi. Ne var ki hararetli oturumlar boyunca <strong>uygun bir şekilde</strong> hareket etti; kimsenin sözünü kesmeden dinledi ve keskin soruları sakin bir netlikle yanıtladı. Onun dingin vakarı, herhangi bir görkemli nutuktan çok daha <strong>yakışan</strong> bir duruştu. Görev süresinin sonunda yalnızca kurumun daha şeffaf <strong>hâle gelmesine</strong> yardımcı olmakla kalmadı, genç meslektaşlarına dürüstlüğün sessizce nasıl inşa edildiğini de gösterdi."
+        },
+        "C2": {
+            "en": "Time is a subtle sculptor, forever testing what we choose to <strong>become</strong> when applause fades and only conscience remains. In his youth, the painter had fiercely longed to <strong>become</strong> a celebrated name in the capital's salons, mistaking noise for permanence. Only after his fashionable patrons drifted away did he recognize how <strong>unbecoming</strong> his earlier vanity had been. Retreating to a sunlit studio above the olive groves, he began to work with a <strong>becoming</strong> humility, speaking <strong>becomingly</strong> of rivals he had once envied. Paradoxically, it was precisely when he stopped chasing acclaim that his canvases <strong>became</strong> unforgettable—and that quiet transformation, far more than any prize, revealed what had truly <strong>become</strong> of the man.",
+            "tr": "Zaman incelikli bir heykeltıraştır; alkışlar dinip geriye yalnızca vicdan kaldığında neye <strong>dönüşmeyi</strong> seçtiğimizi durmaksızın sınar. Gençliğinde ressam, başkentin salonlarında gürültüyü kalıcılık sanarak tanınmış bir isim <strong>olmayı</strong> tutkuyla arzulamıştı. Ancak modaya düşkün hamileri birer birer uzaklaştıktan sonra eski kibrinin ne denli <strong>yakışıksız</strong> olduğunu görebildi. Zeytinliklerin üzerindeki güneşli bir atölyeye çekilerek kendisine <strong>yakışan</strong> bir tevazuyla çalışmaya başladı ve bir zamanlar kıskandığı rakiplerinden <strong>uygun bir şekilde</strong> söz eder oldu. Tuhaf biçimde, tam da övgü peşinde koşmayı bıraktığı anda tuvallerinin her biri unutulmaz <strong>hâle geldi</strong>; ve herhangi bir ödülden çok daha derin olan bu sessiz dönüşüm, o adamın gerçekte neye <strong>dönüştüğünü</strong> ortaya koydu."
+        }
+    }
+}

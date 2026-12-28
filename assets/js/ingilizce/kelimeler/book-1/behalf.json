@@ -1,0 +1,585 @@
+{
+    "id": "behalf",
+    "meta": {
+        "cefr_level": "B2",
+        "frequency_band": "High Frequency",
+        "part_of_speech": [
+            "noun"
+        ]
+    },
+    "phonetics": {
+        "ipa": "/bɪˈhɑːf/",
+        "syllabification": [
+            "be",
+            "half"
+        ]
+    },
+    "definitions": [
+        {
+            "sense_id": "def_1",
+            "core_meaning_en": "as the official representative of someone; speaking or acting for a person, group, or organization",
+            "core_meaning_tr": "biri adına, birini temsilen, namına",
+            "context_tags": [
+                "formal",
+                "representation",
+                "business",
+                "legal"
+            ],
+            "grammar_pattern": "on behalf of + noun / on + possessive + behalf",
+            "example": {
+                "sentence": "Due to his illness, Ali cannot be with us today. That's why I am glad to receive this award on his behalf.",
+                "translation": "Ali, hastalığı nedeniyle bugün aramızda olamıyor. Bu yüzden bu ödülü onun adına almaktan memnuniyet duyuyorum."
+            }
+        },
+        {
+            "sense_id": "def_2",
+            "core_meaning_en": "for the benefit, interest, or advantage of someone; in support of someone's side or cause",
+            "core_meaning_tr": "birinin yararına, menfaatine, tarafında, iyiliği için",
+            "context_tags": [
+                "formal",
+                "advocacy",
+                "support",
+                "US_nuance"
+            ],
+            "grammar_pattern": "on/in behalf of + noun / on/in + possessive + behalf",
+            "example": {
+                "sentence": "The charity campaigns tirelessly on behalf of children who lack access to clean drinking water.",
+                "translation": "Yardım kuruluşu, temiz içme suyuna erişimi olmayan çocukların yararına (onlar adına) yorulmadan kampanya yürütüyor."
+            }
+        },
+        {
+            "sense_id": "def_3",
+            "core_meaning_en": "in place of someone who is unable to act personally; taking care of a duty or transaction for someone",
+            "core_meaning_tr": "birinin yerine, birinin hesabına",
+            "context_tags": [
+                "general",
+                "delegation",
+                "services"
+            ],
+            "grammar_pattern": "on behalf of + someone / on + possessive + behalf",
+            "example": {
+                "sentence": "A relative may collect your passport on your behalf if you provide a signed letter of authorization.",
+                "translation": "İmzalı bir yetki belgesi vermeniz hâlinde bir akrabanız pasaportunuzu sizin yerinize (sizin adınıza) teslim alabilir."
+            }
+        }
+    ],
+    "grammar_profile": {
+        "structures": [
+            {
+                "pattern": "on behalf of + noun / pronoun",
+                "usage_level": "Core",
+                "notes_tr": "İngiliz ve uluslararası İngilizcede en yaygın standart yapıdır. Bir kişi, kurum veya topluluğu temsilen ya da onun adına hareket edildiğini bildirir. Asla 'for behalf of' veya 'by behalf of' kullanılmaz.",
+                "example": "I would like to thank all our sponsors <b>on behalf of</b> the organizing committee.",
+                "example_tr": "Düzenleme komitesi <b>adına</b> tüm sponsorlarımıza teşekkür etmek isterim."
+            },
+            {
+                "pattern": "on + possessive (my/your/his/her/our/their/Ali's) + behalf",
+                "usage_level": "Core",
+                "notes_tr": "İyelik sıfatı veya iyelik eki ('s) ile kurulan eşdeğer yapıdır. Bu kalıpta 'behalf' sözcüğünden sonra tekrar 'of' edatı getirilmez.",
+                "example": "My lawyer will sign the settlement papers <b>on my behalf</b> tomorrow morning.",
+                "example_tr": "Avukatım yarın sabah uzlaşma belgelerini <b>benim adıma</b> imzalayacak."
+            },
+            {
+                "pattern": "in behalf of + noun / in + possessive + behalf",
+                "usage_level": "Advanced",
+                "notes_tr": "Özellikle geleneksel Amerikan İngilizcesinde görülen bir nüanstır: 'on behalf of' birini temsilen (as the agent of), 'in behalf of' ise birinin iyiliği/yararına (for the benefit of) anlamına gelir. Modern İngilizcede 'on behalf of' her iki anlamı da karşılar.",
+                "example": "The foundation raised funds <b>in behalf of</b> families affected by the earthquake.",
+                "example_tr": "Vakıf, depremden etkilenen ailelerin <b>yararına</b> bağış topladı."
+            },
+            {
+                "pattern": "speak / act / sign / apologize / intervene + on behalf of + noun",
+                "usage_level": "Core",
+                "notes_tr": "'Behalf' fosilleşmiş (kalıplaşmış) bir isimdir; tek başına özne ya da nesne olarak kullanılmaz. Her zaman 'on/in' edatı ve temsil veya sözcülük bildiren fiillerle birlikte yer alır.",
+                "example": "The spokesperson apologized <b>on behalf of</b> the airline for the unexpected delay.",
+                "example_tr": "Sözcü, beklenmedik gecikme için hava yolu şirketi <b>adına</b> özür diledi."
+            }
+        ],
+        "tense_logic": {
+            "why_use_it": "'Behalf' kelimesi zaman (tense) bağımlı bir fiil değil, yalnızca 'on behalf of' veya 'on [possessive] behalf' edat öbekleri içinde yaşayan sabit bir isimdir. Türk öğrenciler için en kritik nokta, Türkçedeki 'adına / yerine' çevirisi yüzünden yanlış edat ('for/by') veya yanlış kalıp ('instead of') seçme tuzağına düşmemektir.",
+            "critical_comparison": {
+                "context": "on behalf of vs. instead of (Temsilen / Adına mı, Yerine / İkame mi?)",
+                "rule": "'on behalf of' bir kişiyi ya da kurumu RESMEN TEMSİL EDEREK, onun yetkisiyle veya yararına hareket etmeyi anlatır. 'instead of' ise yalnızca bir kişinin, nesnenin veya eylemin YERİNE başka bir seçeneğin geçmesini (ikame/tercih) ifade eder; temsil yetkisi taşımaz. Ayrıca edat olarak asla 'for behalf of' veya 'by behalf of' denmez.",
+                "example_wrong": "I signed the agreement for behalf of the director, and I ordered tea on behalf of coffee.",
+                "example_wrong_tr": "Müdür adına sözleşmeyi imzaladım ('for behalf of' hatalı edat!) ve kahve yerine çay sipariş ettim ('on behalf of' burada mantıksız, çünkü kahveyi temsil etmiyorsunuz!).",
+                "example_right": "I signed the agreement on behalf of the director, and I ordered tea instead of coffee.",
+                "example_right_tr": "Müdür adına (onu temsilen) sözleşmeyi imzaladım ve kahve yerine çay sipariş ettim."
+            }
+        }
+    },
+    "sentence_progression": {
+        "description": "Kelimenin seviyelere göre kullanım karmaşıklığı",
+        "levels": [
+            {
+                "cefr": "A1",
+                "en": "I am here on behalf of my brother.",
+                "tr": "Kardeşimin adına (yerine) buradayım.",
+                "grammar_focus": "Basic Prepositional Phrase (on behalf of)"
+            },
+            {
+                "cefr": "A2",
+                "en": "Thank you for your kind help, on behalf of my whole family.",
+                "tr": "Tüm ailem adına nazik yardımınız için teşekkür ederim.",
+                "grammar_focus": "Polite Expressions & Group Representation"
+            },
+            {
+                "cefr": "B1",
+                "en": "Due to his illness, Ali cannot be with us today, so I am glad to receive this award on his behalf.",
+                "tr": "Ali hastalığı nedeniyle bugün aramızda olamıyor, bu yüzden bu ödülü onun adına almaktan memnuniyet duyuyorum.",
+                "grammar_focus": "Possessive Form (on + possessive + behalf)"
+            },
+            {
+                "cefr": "B2",
+                "en": "The defense attorney argued passionately on behalf of her client, pointing out critical flaws in the prosecution's case.",
+                "tr": "Savunma avukatı, iddia makamının dosyasındaki kritik eksikliklere dikkat çekerek müvekkili adına hararetli bir savunma yaptı.",
+                "grammar_focus": "Legal / Formal Context with Participle Clause"
+            },
+            {
+                "cefr": "C1",
+                "en": "Speaking on behalf of the international coalition, the envoy urged member states to honor their climate pledges without further delay.",
+                "tr": "Uluslararası koalisyon adına konuşan elçi, üye devletleri iklim taahhütlerini daha fazla gecikmeksizin yerine getirmeye çağırdı.",
+                "grammar_focus": "Fronted Participle Phrase & Diplomatic Register"
+            }
+        ]
+    },
+    "collocations": {
+        "modifiers_adverbs": [
+            {
+                "turkish": "resmî olarak",
+                "word": "officially",
+                "strength": "strong",
+                "example": "She attended the trade summit <b>officially</b> on behalf of the Ministry of Commerce.",
+                "example_tr": "Ticaret zirvesine <b>resmî olarak</b> Ticaret Bakanlığı adına katıldı."
+            },
+            {
+                "turkish": "yalnızca, sırf",
+                "word": "solely",
+                "strength": "strong",
+                "example": "The committee insisted it was acting <b>solely</b> on behalf of the local residents.",
+                "example_tr": "Komite, <b>yalnızca</b> bölge sakinleri adına hareket ettiğinde ısrar etti."
+            },
+            {
+                "turkish": "hukuken, yasal olarak",
+                "word": "legally",
+                "strength": "strong",
+                "example": "A court-appointed guardian can make financial decisions <b>legally</b> on a minor's behalf.",
+                "example_tr": "Mahkemece atanan bir vasi, reşit olmayan bir kişi adına <b>yasal olarak</b> mali kararlar alabilir."
+            },
+            {
+                "turkish": "doğrudan",
+                "word": "directly",
+                "strength": "medium",
+                "example": "The envoy was authorized to negotiate <b>directly</b> on behalf of the prime minister.",
+                "example_tr": "Elçiye <b>doğrudan</b> başbakan adına müzakere yürütme yetkisi verildi."
+            },
+            {
+                "turkish": "özellikle, bilhassa",
+                "word": "specifically",
+                "strength": "medium",
+                "example": "This scholarship fund was created <b>specifically</b> on behalf of first-generation university students.",
+                "example_tr": "Bu burs fonu <b>özellikle</b> ailesinde ilk kez üniversite okuyan öğrenciler yararına oluşturuldu."
+            }
+        ],
+        "verbs_preceding": [
+            {
+                "turkish": "konuşmak",
+                "word": "speak",
+                "example": "I cannot <b>speak</b> on behalf of the entire board without consulting them first.",
+                "example_tr": "Önce onlara danışmadan tüm yönetim kurulu adına <b>konuşamam</b>."
+            },
+            {
+                "turkish": "hareket etmek, vekâlet etmek",
+                "word": "act",
+                "example": "The law firm has been hired to <b>act</b> on behalf of the injured workers.",
+                "example_tr": "Hukuk bürosu, yaralanan işçiler adına <b>hareket etmek</b> üzere tutuldu."
+            },
+            {
+                "turkish": "imzalamak",
+                "word": "sign",
+                "example": "Only senior executives are permitted to <b>sign</b> contracts on the company's behalf.",
+                "example_tr": "Yalnızca üst düzey yöneticilerin şirket adına sözleşme <b>imzalamasına</b> izin verilir."
+            },
+            {
+                "turkish": "özür dilemek",
+                "word": "apologize",
+                "example": "I want to <b>apologize</b> on behalf of our hotel staff for the mix-up with your reservation.",
+                "example_tr": "Rezervasyonunuzdaki karışıklık için otel personelimiz adına <b>özür dilemek</b> istiyorum."
+            },
+            {
+                "turkish": "teslim almak, kabul etmek",
+                "word": "receive",
+                "example": "She walked onto the stage to <b>receive</b> the lifetime achievement award on her father's behalf.",
+                "example_tr": "Yaşam boyu başarı ödülünü babası adına <b>teslim almak</b> için sahneye çıktı."
+            },
+            {
+                "turkish": "müzakere etmek",
+                "word": "negotiate",
+                "example": "Union leaders will <b>negotiate</b> on behalf of more than twelve thousand teachers.",
+                "example_tr": "Sendika liderleri on iki binden fazla öğretmen adına <b>müzakere edecek</b>."
+            },
+            {
+                "turkish": "müdahale etmek, araya girmek",
+                "word": "intervene",
+                "example": "International observers chose to <b>intervene</b> on behalf of the detained activists.",
+                "example_tr": "Uluslararası gözlemciler tutuklu aktivistler adına <b>araya girmeyi</b> seçti."
+            }
+        ]
+    },
+    "lexical_nuance": {
+        "synonym_scale": {
+            "concept": "Representation, Support & Acting for Someone",
+            "turkishConcept": "Taraf Tutma, Menfaat Gözetme ve Resmî Temsil",
+            "description": "Bir kişinin veya topluluğun yanında durmayı, çıkarını korumayı ya da onu temsilen hareket etmeyi anlatan ifadeler; günlük taraf tutmadan (side) resmî temsil ve hukuki vekâlete (on behalf of / representation) doğru derecelenir.",
+            "scale": [
+                {
+                    "value": 3,
+                    "word": "side",
+                    "turkish": "taraf, yan",
+                    "note": "Günlük ve genel kullanım; bir tartışmada veya konuda birinin yanında durmak.",
+                    "usage": "neutral / everyday",
+                    "description_tr": "Resmî yetki gerektirmez; duygusal veya fikirsel olarak birinin tarafında olmayı ifade eder (behalf kelimesinin köken anlamıyla doğrudan bağlantılıdır).",
+                    "example_en": "She always takes her younger brother's <b>side</b> during family debates.",
+                    "example_tr": "Aile tartışmalarında her zaman küçük kardeşinin <b>tarafını</b> tutar.",
+                    "strength": "Düşük"
+                },
+                {
+                    "value": 5,
+                    "word": "in place of",
+                    "turkish": "yerine, ikame olarak",
+                    "note": "Bir kişi veya şeyin yerini almak; ancak resmî sözcülük şartı taşımaz.",
+                    "usage": "neutral",
+                    "description_tr": "Birinin yokluğunda görevi devralmayı veya bir şeyin yerine başkasını koymayı anlatır; 'on behalf of' kadar kurumsal temsil vurgusu taşımaz.",
+                    "example_en": "Can you attend Friday's workshop <b>in place of</b> Kerem while he is abroad?",
+                    "example_tr": "Kerem yurt dışındayken cuma günkü atölyeye onun <b>yerine</b> katılabilir misin?",
+                    "strength": "Orta"
+                },
+                {
+                    "value": 6,
+                    "word": "interest",
+                    "turkish": "çıkar, menfaat, yarar",
+                    "note": "Birinin yararına veya iyiliğine yönelik hareket etme vurgusu (in the interest of).",
+                    "usage": "formal / academic",
+                    "description_tr": "Özellikle 'in behalf of' nüansına yakın durur; temsil etmekten çok bir tarafın faydasını gözetmeye odaklanır.",
+                    "example_en": "The board must make every decision in the best <b>interest</b> of the students.",
+                    "example_tr": "Kurul her kararı öğrencilerin yüksek <b>yararına</b> (menfaatine) uygun olarak almalıdır.",
+                    "strength": "Orta"
+                },
+                {
+                    "value": 8,
+                    "word": "behalf (on behalf of)",
+                    "turkish": "adına, namına, temsilen, yararına",
+                    "note": "Hem resmî temsili hem de birinin yararına/yerine hareket etmeyi birleştiren standart kalıp.",
+                    "usage": "formal / institutional",
+                    "description_tr": "Bir kişi, aile, kurum veya devletin sözcüsü, vekili ya da destekçisi olarak konuşma ve eylemde bulunmayı net biçimde ifade eder.",
+                    "example_en": "The ambassador delivered a formal apology <b>on behalf of</b> her government.",
+                    "example_tr": "Büyükelçi, hükümeti <b>adına</b> resmî bir özür sundu.",
+                    "strength": "Yüksek"
+                },
+                {
+                    "value": 9,
+                    "word": "representation",
+                    "turkish": "temsil, vekâlet, temsilcilik",
+                    "note": "Hukuki, siyasi ve diplomatik bağlamda en güçlü kurumsal temsil kavramı.",
+                    "usage": "formal / legal / political",
+                    "description_tr": "Mahkemede, parlamentoda veya uluslararası kurumlarda bir kesimi hukuken ve kurumsal olarak temsil etme hakkını ve sürecini anlatır.",
+                    "example_en": "Every defendant has the constitutional right to fair legal <b>representation</b>.",
+                    "example_tr": "Her sanığın adil hukuki <b>temsil</b> (avukatla temsil edilme) konusunda anayasal hakkı vardır.",
+                    "strength": "En Üst"
+                }
+            ]
+        },
+        "antonyms": [
+            {
+                "value": 2,
+                "word": "against",
+                "turkish": "karşı, aleyhine",
+                "note": "Birinin tarafında/adına olmanın doğrudan zıddı; aleyhinde hareket etmek.",
+                "description_tr": "Bir kişi veya grubun çıkarını savunmak yerine ona karşı tavır almayı, aleyhine tanıklık etmeyi veya mücadele etmeyi anlatır.",
+                "example_en": "Several key witnesses testified <b>against</b> the former executive during the trial.",
+                "example_tr": "Birçok kilit tanık, duruşma sırasında eski yöneticinin <b>aleyhine</b> ifade verdi."
+            },
+            {
+                "value": 2,
+                "word": "opposition",
+                "turkish": "karşıtlık, muhalefet, aleyhtarlık",
+                "note": "Birinin tarafını veya davasını desteklemenin kurumsal/fikirsel karşıtı.",
+                "description_tr": "Bir teklife, politikaya veya tarafa aktif olarak karşı durma ve direnç gösterme durumunu belirtir.",
+                "example_en": "The mining project faced fierce <b>opposition</b> from local environmental groups.",
+                "example_tr": "Maden projesi, yerel çevre gruplarından sert bir <b>muhalefetle</b> (karşıtlıkla) karşılaştı."
+            },
+            {
+                "value": 1,
+                "word": "at the expense of",
+                "turkish": "pahasına, zararına, aleyhine",
+                "note": "Birinin yararına ('on/in behalf of') olmanın tam zıt edat öbeği.",
+                "description_tr": "Bir hedefi gerçekleştirirken başka bir kişinin veya grubun zarara uğratılmasını ifade eder.",
+                "example_en": "Short-term profits should never be pursued <b>at the expense of</b> employee safety.",
+                "example_tr": "Kısa vadeli kârlar asla çalışan güvenliği <b>pahasına</b> (zararına) kovalanmamalıdır."
+            }
+        ]
+    },
+    "pragmatics": {
+        "idioms_and_phrases": [
+            {
+                "phrase": "on behalf of someone",
+                "meaning_tr": "birinin adına, birini temsilen, namına",
+                "register": "formal",
+                "example": "<b>On behalf of</b> the entire faculty, congratulations on your graduation!",
+                "example_tr": "Tüm fakülte <b>adına</b> mezuniyetinizi tebrik ederiz!"
+            },
+            {
+                "phrase": "on someone's behalf",
+                "meaning_tr": "birinin adına, yerine, hesabına",
+                "register": "neutral",
+                "example": "Don't worry about the paperwork; I will submit the forms <b>on your behalf</b>.",
+                "example_tr": "Evrak işlerini dert etme; formları <b>senin adına</b> ben teslim edeceğim."
+            },
+            {
+                "phrase": "in behalf of someone",
+                "meaning_tr": "birinin yararına, iyiliği ve menfaati için (özellikle ABD İngilizcesi)",
+                "register": "formal",
+                "example": "Volunteers organized a concert <b>in behalf of</b> the local animal shelter.",
+                "example_tr": "Gönüllüler, yerel hayvan barınağı <b>yararına</b> bir konser düzenledi."
+            },
+            {
+                "phrase": "act on behalf of",
+                "meaning_tr": "birini temsilen hareket etmek, vekâlet etmek",
+                "register": "formal",
+                "example": "A real estate agent is legally bound to <b>act on behalf of</b> their client's interests.",
+                "example_tr": "Bir emlak danışmanı, yasal olarak müşterisinin çıkarları doğrultusunda <b>onun adına hareket etmekle</b> yükümlüdür."
+            },
+            {
+                "phrase": "speak on someone's behalf",
+                "meaning_tr": "birinin sözcülüğünü yapmak, biri adına konuşmak",
+                "register": "neutral",
+                "example": "Please don't <b>speak on my behalf</b>—I prefer to express my own views.",
+                "example_tr": "Lütfen <b>benim adıma konuşma</b>; kendi görüşlerimi kendim ifade etmeyi tercih ederim."
+            }
+        ],
+        "sociolinguistics": {
+            "topic": "Kurumsal Nezaket ve Sorumluluk Paylaşımı",
+            "note_en": "In English-speaking professional, academic, and diplomatic settings, 'on behalf of' functions as a crucial marker of authorization and collective voice. Saying 'I apologize on behalf of our team' or 'Welcome on behalf of the university' elevates the speaker from an individual to an institutional representative, signaling both professionalism and accountability.",
+            "note_tr": "İngilizce konuşulan iş, akademi ve diplomasi kültüründe 'on behalf of', yetki ve ortak sesi belirleyen kilit bir nezaket aracıdır. 'I apologize on behalf of our company' veya 'Welcome on behalf of the committee' demek, konuşmacıyı bireysel kimliğinden çıkarıp kurumun resmî sözcüsü konumuna taşır; hem profesyonellik hem de kurumsal sorumluluk mesajı verir."
+        }
+    },
+    "cultural_context": {
+        "register": {
+            "level": "formal",
+            "description": "Ağırlıklı olarak resmî, kurumsal, hukuki, diplomatik ve akademik bağlamlarda kullanılır. Günlük yaşamda ise nezaket gerektiren teşekkür, karşılama, ödül alma ve özür ifadelerinde ('on behalf of my family') son derece doğaldır."
+        },
+        "inclusive_language": null,
+        "grammar_nuance": {
+            "title": "'on behalf of' mu, 'in behalf of' mu? (İngiliz vs. Amerikan Nüansı)",
+            "content": "Geleneksel Amerikan İngilizcesi stil kılavuzları iki kalıp arasında ince bir ayrım yapar: <b>on behalf of</b> 'birini temsilen, onun vekili olarak' (as the agent of), <b>in behalf of</b> ise 'birinin yararına, iyiliği için' (for the benefit of) anlamında kullanılır. Buna karşılık İngiliz İngilizcesinde ve günümüz uluslararası sınav İngilizcesinde <b>on behalf of</b> her iki anlamı da kapsayan baskın standarttır. YDS, YÖKDİL, YDT ve IELTS'te ilk tercihiniz daima <b>on behalf of</b> olmalıdır."
+        },
+        "business_english": {
+            "title": "Kurumsal Yazışmalar, İmza Yetkisi ve Vekâlet",
+            "content": "İş İngilizcesinde yönetici asistanları, hukuk departmanları ve müşteri temsilcileri <b>on behalf of</b> kalıbını her gün kullanır. Bir yönetici adına e-posta yazarken açılış cümlesi olarak <b>I am writing on behalf of Ms. Aydın</b>, sözleşmelerin imza bloğunda ise <b>Signed for and on behalf of [Company Name]</b> ifadeleri uluslararası standarttır.",
+            "keywords": [
+                "for and on behalf of",
+                "authorized representative",
+                "power of attorney",
+                "corporate spokesperson"
+            ]
+        },
+        "trivia": {
+            "title": "'Behalf' Kelimesinin İçinde Gizlenen 'Half' (Yarı / Taraf) Sırrı!",
+            "content": "Dikkatli bakıldığında <b>behalf</b> kelimesinin içinde tanıdık <b>half</b> (yarım) sözcüğü göze çarpar ve bu bir tesadüf değildir! Eski İngilizcede <b>healf</b> sözcüğü yalnızca 'yarı' değil, aynı zamanda 'taraf, yan' (side) anlamına geliyordu. <b>be healfe</b> ('yanında, tarafında') ifadesi yüzyıllar içinde tek bir kelimeye kaynaşarak <b>behalf</b> oldu. Yani birinin 'on his behalf' dediğinizde, kelimenin özünde 'onun tarafında / yanında durarak' demiş olursunuz."
+        }
+    },
+    "exam_strategies": {
+        "frequency": {
+            "yds": 85,
+            "yokdil": 80,
+            "ydt": 88,
+            "description": "YDS, YÖKDİL ve YDT'de özellikle Edat (Preposition), Cloze Test, Bağlaç/Edat Öbeği ve Cümle Tamamlama sorularının en sevilen kalıplarından biridir. Sınav hazırlayıcıları 'on behalf of' öbeğini hem tek başına edat sorusu ('___ behalf of') hem de çok sözcüklü edat karşılaştırması ('on behalf of' vs. 'instead of / in spite of / by means of') olarak sıkça test eder."
+        },
+        "vocabulary": [
+            {
+                "title": "Altın Edat Kuralı: ASLA 'for behalf of' veya 'by behalf of'!",
+                "content": "Türkçedeki 'onun adına / onun için' çağrışımı nedeniyle öğrencilerin en çok düştüğü tuzak 'for behalf of' veya 'by behalf of' şıklarını işaretlemektir. Boşluğun hemen ardından 'behalf of' veya '[iyelik] behalf' geliyorsa doğru edat neredeyse kesin olarak <b>on</b> olur.",
+                "example": "The vice president accepted the peace prize <b>on behalf of</b> the entire nation.",
+                "example_tr": "Başkan yardımcısı barış ödülünü tüm ulus <b>adına</b> kabul etti."
+            },
+            {
+                "title": "Paraphrase (Eş Anlamlı Cümle) Anahtarı",
+                "content": "YDS ve YDT yakın anlamlı cümle (Restatement) sorularında metindeki 'representing someone', 'acting as the spokesperson for' veya 'in the name of' ifadeleri, doğru cevap şıkkında çoğu zaman <b>on behalf of</b> ile karşılanır.",
+                "example": "As the official representative of the workers, she signed the deal -> She signed the deal <b>on behalf of</b> the workers.",
+                "example_tr": "İşçilerin resmî temsilcisi olarak anlaşmayı imzaladı -> Anlaşmayı işçiler <b>adına</b> imzaladı."
+            }
+        ],
+        "grammar": [
+            {
+                "title": "İki Kalıp Arasındaki 'of' Tuzağı",
+                "content": "Cloze testlerde 'behalf' kelimesinden önce iyelik sıfatı (my, his, her, their) veya iyelik eki ('s) varsa, 'behalf'tan sonra <b>of</b> gelmez! Yani <b>on his behalf</b> doğrudur; 'on his behalf of' dilbilgisi hatasıdır. 'of' yalnızca 'on behalf of + isim' yapısında kullanılır.",
+                "example": "I am writing <b>on Dr. Kaya's behalf</b> to reschedule next week's consultation.",
+                "example_tr": "Gelecek haftaki görüşmeyi yeniden planlamak için <b>Dr. Kaya adına</b> yazıyorum."
+            },
+            {
+                "title": "Çok Sözcüklü Edat (Complex Preposition) Eleme Stratejisi",
+                "content": "Sınav şıklarında <b>on behalf of</b> sıklıkla <b>instead of</b> (yerine), <b>in spite of</b> (-e rağmen), <b>by means of</b> (aracılığıyla) ve <b>in terms of</b> (açısından) ile bir arada verilir. Cümlede 'konuşma, temsil, vekâlet, özür, ödül alma, dava açma veya bağış toplama' bağlamı varsa doğru yanıt <b>on behalf of</b> olur.",
+                "example": "<b>On behalf of</b> the research team, Dr. Demir presented the findings at the symposium.",
+                "example_tr": "Araştırma ekibi <b>adına</b> Dr. Demir bulguları sempozyumda sundu."
+            }
+        ],
+        "reading": [
+            {
+                "title": "Okuma Parçalarında Gönderim (Reference) Takibi",
+                "content": "YÖKDİL Sosyal ve YDS okuma parçalarında diplomatik, hukuki veya sivil toplum metinleri işlenirken 'on their behalf' veya 'on its behalf' ifadesindeki iyelik sıfatının hangi kuruma veya topluluğa gönderme yaptığını hızlıca belirlemek ana fikir ve detay sorularında büyük zaman kazandırır.",
+                "example": "Because the indigenous communities could not attend the tribunal, an international NGO filed the appeal <b>on their behalf</b>.",
+                "example_tr": "Yerli topluluklar mahkemeye katılamadığı için uluslararası bir STK <b>onlar adına</b> itiraz başvurusunda bulundu."
+            },
+            {
+                "title": "'on behalf of' ile 'instead of' Çeviri Nüansı",
+                "content": "Çeviri sorularında 'yerine' sözcüğüne dikkat edin. Eğer eylem bir kişinin yetkisiyle ve onu temsilen yapılıyorsa İngilizce karşılığı <b>on behalf of</b> (adına/namına), yalnızca bir alternatifin seçilmesi söz konusuysa <b>instead of</b> (yerine) olacaktır.",
+                "example": "Rather than canceling the ceremony, the dean accepted the medal <b>on behalf of</b> the retired professor.",
+                "example_tr": "Töreni iptal etmek yerine dekan, madalyayı emekli profesör <b>adına</b> kabul etti."
+            }
+        ]
+    },
+    "morphology_tree": {
+        "root": "be healfe (Old English: by the side of) < *halbaz (Proto-Germanic: side, half)",
+        "family_members": [
+            {
+                "pos": "noun",
+                "word": "behalf",
+                "level": "B2",
+                "suffix": "-",
+                "note": "taraf, ad, nam, menfaat (yalnızca 'on/in ... behalf' edat öbeklerinde kullanılır)",
+                "example": "She gladly accepted the honorary degree on her mentor's <b>behalf</b>.",
+                "example_tr": "Onursal diplomayı akıl hocasının <b>adına</b> memnuniyetle kabul etti."
+            },
+            {
+                "pos": "noun",
+                "word": "half",
+                "level": "A1",
+                "suffix": "-",
+                "note": "yarı, yarım (etimolojik köken kardeşi: Eski İngilizcede 'taraf, yan' anlamındaki 'healf' sözcüğünden 'behalf' türemiştir)",
+                "example": "More than <b>half</b> of the delegates supported the proposal.",
+                "example_tr": "Delegelerin <b>yarısından</b> fazlası öneriyi destekledi."
+            },
+            {
+                "pos": "prep. phrase",
+                "word": "on behalf of",
+                "level": "B2",
+                "suffix": "-",
+                "note": "adına, temsilen, namına, yararına (en yaygın uluslararası standart kalıp)",
+                "example": "I am calling <b>on behalf of</b> the human resources department regarding your interview.",
+                "example_tr": "Mülakatınızla ilgili olarak insan kaynakları departmanı <b>adına</b> arıyorum."
+            },
+            {
+                "pos": "prep. phrase",
+                "word": "on someone's behalf",
+                "level": "B2",
+                "suffix": "-",
+                "note": "birinin adına, onun yerine/hesabına (iyelik sıfatı veya 's ile kurulan 'of'suz yapı)",
+                "example": "Thank you for collecting the documents <b>on my behalf</b> while I was away.",
+                "example_tr": "Ben yokken belgeleri <b>benim adıma</b> teslim aldığın için teşekkür ederim."
+            }
+        ]
+    },
+    "pedagogy_engine": {
+        "common_errors": [
+            {
+                "error_id": "err_1",
+                "incorrect": "I am calling for behalf of Mr. Demir.",
+                "correction": "I am calling on behalf of Mr. Demir.",
+                "explanation": "Türkçedeki 'onun için / adına' mantığıyla 'for' veya 'by' edatı kullanmak en sık yapılan hatadır. Doğru edat kalıbı 'on behalf of' (ABD İngilizcesinde yarar anlamında 'in behalf of') şeklindedir."
+            },
+            {
+                "error_id": "err_2",
+                "incorrect": "She received the award on his behalf of.",
+                "correction": "She received the award on his behalf.",
+                "explanation": "'behalf' kelimesinden önce iyelik sıfatı (my, his, her, their) veya iyelik eki ('s) geldiğinde sonuna tekrar 'of' eklenmez. Ya 'on behalf of Ali' ya da 'on Ali's behalf' kullanılır."
+            },
+            {
+                "error_id": "err_3",
+                "incorrect": "The lawyer made a strong behalf in court.",
+                "correction": "The lawyer made a strong argument on her client's behalf in court.",
+                "explanation": "'behalf' modern İngilizcede tek başına sıradan bir isim gibi ('a behalf', 'strong behalf') kullanılmaz; her zaman 'on/in ... behalf' edat öbeği içinde yer alır."
+            },
+            {
+                "error_id": "err_4",
+                "incorrect": "We decided to walk on behalf of taking the bus.",
+                "correction": "We decided to walk instead of taking the bus.",
+                "explanation": "'on behalf of' bir kişiyi veya kurumu temsilen/adına hareket etmeyi anlatır. Bir eylemin ya da seçeneğin yerine başkasını tercih etmek için 'instead of' kullanılmalıdır."
+            }
+        ],
+        "exam_prep": {
+            "ielts_tag": "Formal Register & Lexical Resource",
+            "tip": "IELTS General Training Writing Task 1'de resmî bir mektup yazarken bir şirket, komite veya komşular adına konuşuyorsanız mektuba 'I am writing on behalf of...' ile başlamak anında yüksek resmî ton (register) puanı kazandırır. IELTS Academic Task 2'de ise devletlerin veya STK'ların dezavantajlı grupları temsil etmesini anlatırken 'act on behalf of vulnerable communities' ifadesi çok etkili bir akademik eşdizimdir.",
+            "keywords": [
+                "on behalf of",
+                "on someone's behalf",
+                "formal register",
+                "representation",
+                "instead of vs on behalf of"
+            ]
+        },
+        "gamification": {
+            "challenge_type": "multiple_choice",
+            "question": "Due to his sudden illness, Professor Yılmaz could not attend the ceremony, so his assistant accepted the award ___ his behalf.",
+            "answer": "on",
+            "distractors": [
+                "for",
+                "by",
+                "with"
+            ]
+        }
+    },
+    "word_journey": {
+        "timeline": [
+            {
+                "era": "Proto-Germanic (~500 BC)",
+                "word": "*halbaz",
+                "meaning": "side, half, divided part (taraf, yan, yarım)"
+            },
+            {
+                "era": "Old English (c. 900)",
+                "word": "be healfe",
+                "meaning": "by the side of, on the side of (yanında, tarafında)"
+            },
+            {
+                "era": "Middle English (c. 1300)",
+                "word": "bihalve / behalfe",
+                "meaning": "on the part of, in the interest of ('on his halve' ve 'bi his halve' yapılarının kaynaşmasıyla birinin tarafında/yararına)"
+            },
+            {
+                "era": "Modern English (1500s–Present)",
+                "word": "behalf",
+                "meaning": "representation, interest, or benefit of someone — exclusively in 'on/in behalf of' (adına, namına, temsilen, yararına)"
+            }
+        ],
+        "turkish_cognate_hint": {
+            "word": "Be + Half = Birinin Tarafında (Yanında) Durmak",
+            "connection_type": "Mnemonic",
+            "story": "İngilizce 'behalf' kelimesi Türkçeyle etimolojik olarak akraba değildir; ancak kendi içindeki iki tanıdık parça harika bir hafıza köprüsü kurar: 'be' (by = yanında) + 'half' (eski anlamıyla taraf/yan, bugünkü anlamıyla yarı). Bir bütünü ortadan böldüğünüzde iki 'half' (taraf) oluşur. Bir törende ya da toplantıda birinin 'tarafında/yanında' durup onun adına konuştuğunuzda, tam olarak onun 'behalf'ında (tarafında / adına) hareket etmiş olursunuz!",
+            "example": "BE (by = yanında) + HALF (side = taraf) → ON HIS BEHALF = Onun tarafında, onun adına!"
+        }
+    },
+    "stories": {
+        "A1": {
+            "tr": "Ali bugün hasta. Okula gelemiyor. Okulda küçük bir ödül töreni var. En iyi arkadaşı Mert sahneye çıkıyor. Mert ödülü <strong>onun adına</strong> alıyor. Öğretmene dönüyor ve gülümsüyor: 'Ali'nin ailesi <strong>adına</strong> çok teşekkür ederim' diyor. Sınıfın <strong>yarısı</strong> alkışlıyor, sonra herkes alkışlıyor. Mert çok mutlu çünkü arkadaşının <strong>yerine</strong> bu güzel görevi yapıyor.",
+            "en": "Ali is sick today. He cannot come to school. There is a small award ceremony at school. His best friend Mert walks onto the stage. Mert receives the award <strong>on his behalf</strong>. He looks at the teacher and smiles: 'Thank you very much <strong>on behalf of</strong> Ali's family,' he says. First <strong>half</strong> of the class claps, and then everyone claps. Mert is very happy to do this kind job <strong>on his friend's behalf</strong>."
+        },
+        "A2": {
+            "tr": "Dışarıda şiddetli yağmur yağıyor. Zeynep'in anneannesi soğuk yüzünden postaneye gidemiyor ama önemli bir paketi var. Zeynep şemsiyesini alıyor ve <strong>anneannesinin adına</strong> postaneye gidiyor. Görevliye, 'Bu paketi anneannem <strong>adına</strong> teslim almaya geldim' diyor. Görevli, anneannesinin imzaladığı küçük izin kâğıdını kontrol ediyor. Yaklaşık <strong>yarım</strong> saat sonra Zeynep paketi alıp eve dönüyor. Anneannesi ona sıcak çay veriyor ve <strong>kendi adına</strong> bu zahmete girdiği için torununa sarılıyor.",
+            "en": "It is raining heavily outside. Zeynep's grandmother cannot go to the post office in the cold, but she has an important parcel. Zeynep grabs her umbrella and goes to the post office <strong>on her grandmother's behalf</strong>. She tells the clerk, 'I am here to collect this parcel <strong>on behalf of</strong> my grandmother.' The clerk checks the short signed note from her grandmother. About <strong>half</strong> an hour later, Zeynep returns home with the box. Her grandmother makes hot tea and hugs her for making the trip <strong>on her behalf</strong>."
+        },
+        "B1": {
+            "tr": "Bölgesel bilim yarışmasının final günü geldiğinde Ali aniden yüksek ateşle yatağa düştü. Aylardır üzerinde çalıştıkları güneş enerjili proje birincilik ödülünü kazandı ama Ali salonda değildi. Ekip arkadaşı Selin, gururla sahneye çıkıp plaketi <strong>onun adına</strong> teslim aldı. Mikrofonu eline aldığında, 'Tüm okulumuz ve ekip arkadaşım <strong>adına</strong> jüriye teşekkür ediyorum' dedi. Ardından gülümseyerek ekledi: 'Aslında bu başarının <strong>yarısından</strong> fazlası Ali'nin fikriydi; ben yalnızca <strong>onun adına</strong> bu güzel haberi kutluyorum.'",
+            "en": "When the final day of the regional science fair arrived, Ali suddenly came down with a high fever. The solar-energy project they had worked on for months won first place, but Ali was not in the hall. His teammate Selin proudly stepped onto the stage to accept the plaque <strong>on his behalf</strong>. Taking the microphone, she said, '<strong>On behalf of</strong> our entire school and my teammate, I want to thank the jury.' Then she added with a smile, 'Honestly, more than <strong>half</strong> of this success comes from Ali's idea; I am just here celebrating <strong>on his behalf</strong>.'"
+        },
+        "B2": {
+            "tr": "Kıyı kasabasının yakınındaki nehre atık bırakılması gündeme gelince yerel çiftçiler hızla bir araya geldi. Yaşlı köylülerin çoğu başkentteki duruşmaya katılamayacağı için genç bir çevre avukatı olan Deniz, tüm kasaba <strong>adına</strong> konuşmayı kabul etti. Hazırlanan yasal itiraz dilekçesini <strong>onların adına</strong> imzalayıp mahkemeye sundu. Savunmasında, verimli tarım arazilerinin <strong>yarısının</strong> bile kuruma riskiyle karşı karşıya bırakılamayacağını vurguladı. Mahkeme projenin durdurulmasına karar verdiğinde köylüler, Deniz'in <strong>kendi adlarına</strong> gösterdiği kararlı mücadeleyi yıllarca unutmadı.",
+            "en": "When plans emerged to discharge waste into a river near a coastal town, local farmers quickly organized a meeting. Because many elderly villagers could not travel to the hearing in the capital, Deniz, a young environmental lawyer, agreed to speak <strong>on behalf of</strong> the entire town. She signed the legal petition <strong>on their behalf</strong> and submitted it to the court. In her argument, she stressed that not even <strong>half</strong> of the valley's fertile farmland could be put at risk. When the court suspended the project, the villagers never forgot the determined fight Deniz had waged <strong>on their behalf</strong>."
+        },
+        "C1": {
+            "tr": "Cenevre'de düzenlenen uluslararası iklim zirvesinde karbon azaltım hedefleri üzerindeki görüşmeler tıkanma noktasına gelmişti. On iki gelişmekte olan ülkenin oluşturduğu koalisyon <strong>adına</strong> söz alan Büyükelçi Eren, ekonomik yükün adil dağıtılması gerektiğini net bir dille ifade etti. Haftalar boyunca <strong>ülkesi adına</strong> sürdürdüğü yoğun diplomasi trafiğinin ardından, temiz enerji dönüşüm maliyetlerinin <strong>yarısını</strong> karşılayan yeni bir uluslararası fon anlaşmasının imzalanmasını sağladı. Zirve kapanırken delegeler, ortak gelecek <strong>adına</strong> sergilenen bu ilkeli temsilin müzakerelerin seyrini değiştirdiğinde hemfikirdi.",
+            "en": "At the international climate summit in Geneva, negotiations over carbon-reduction targets had nearly reached a deadlock. Speaking <strong>on behalf of</strong> a coalition of twelve developing nations, Ambassador Eren clearly stated that the economic burden had to be shared fairly. Following weeks of intensive diplomacy conducted <strong>on his country's behalf</strong>, he helped secure a new international funding deal covering <strong>half</strong> of the clean-energy transition costs. As the summit closed, delegates agreed that such principled representation <strong>on behalf of</strong> a shared future had shifted the entire course of the talks."
+        },
+        "C2": {
+            "tr": "Tartışmalı deniz araştırma sahaları üzerinde emsalsiz bir uluslararası hukuk krizi patlak verdiğinde, kıdemli hukukçu Prof. Dr. Defne Kaya, kıyı devletleri konsorsiyumu <strong>adına</strong> uluslararası tahkim mahkemesinde savunma yapmakla görevlendirildi. Yalnızca bir vekil sıfatıyla değil, tam diplomatik yetkiyle <strong>onların namına</strong> hareket ederek karşı tarafın iddialarını ortak deniz egemenliğine dair asırlık antlaşmalarla çürüttü. Mahkeme kararını açıkladığında, <strong>yarım</strong> asırlık hukuki belirsizliği ortadan kaldırmış ve gerçek savunuculuğun kısa vadeli çıkarların ötesinde gelecek kuşaklar <strong>adına</strong> yürütülen bir sorumluluk olduğunu tüm salona hatırlatmıştı.",
+            "en": "When an unprecedented legal crisis erupted over contested maritime research zones, veteran jurist Professor Defne Kaya was appointed to appear before the international tribunal <strong>on behalf of</strong> the coastal states' consortium. Acting not merely as a substitute but with a full diplomatic mandate <strong>on their behalf</strong>, she dismantled opposing claims by citing centuries-old treaties on shared maritime sovereignty. By the time the tribunal delivered its ruling, she had resolved <strong>half</strong> a century of legal ambiguity and reminded the chamber that genuine advocacy <strong>on behalf of</strong> future generations transcends short-term political expediency."
+        }
+    }
+}
