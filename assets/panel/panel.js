@@ -94,6 +94,7 @@
         programId: null,
         slayt: 0,
         fiyatAcik: false,
+        wpModu: false,
         hesap: varsayilanHesap()
     };
 
@@ -130,7 +131,8 @@
         mail: '<rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>',
         menu: '<line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>',
         kapat: '<line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>',
-        tv: '<rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/>'
+        tv: '<rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/>',
+        whatsapp: '<path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>'
     };
     const ikon = (ad) => `<svg class="ikon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${IKONLAR[ad] || ''}</svg>`;
 
@@ -223,10 +225,12 @@
         sessionStorage.removeItem(TASLAK_ANAHTARI);
         durum.veri = null;
         durum.fiyatAcik = false;
+        durum.wpModu = false;
         durum.hesap = varsayilanHesap();
+        window.KurumsalWpAraci?.sifirla();
         webModalKapat();
         sunumModundanCik();
-        document.body.classList.remove('cekmece-acik', 'not-acik', 'menu-acik');
+        document.body.classList.remove('cekmece-acik', 'not-acik', 'menu-acik', 'wp-modu');
         $('#uygulama').innerHTML = '';
         $('#uygulama').hidden = true;
         $('#giris').hidden = false;
@@ -1457,6 +1461,14 @@
                 <div class="yan-kaydir">
                     <div class="yan-baslik">Sunum Akışı</div>
                     <ol class="slayt-listesi" id="slayt-listesi"></ol>
+                    <div class="yan-arac-bolum">
+                        <div class="yan-baslik" style="margin:0 6px 8px">Kurumsal Araçlar</div>
+                        <button type="button" class="yan-arac-btn" id="yan-wp-btn" data-eylem="wpPanel" aria-current="false">
+                            ${ikon('whatsapp')}
+                            <span>WhatsApp &amp; Arama Takibi</span>
+                            <span class="yan-arac-rozet" id="yan-wp-rozet" hidden>0</span>
+                        </button>
+                    </div>
                 </div>
                 <details class="kisayollar">
                     <summary><span>Klavye Kısayolları</span><span class="kisayol-ok">▾</span></summary>
@@ -1467,6 +1479,7 @@
                         <div class="kisayol-satir"><span class="kisayol-tus"><kbd>P</kbd></span><span>Ödeme kilidini aç / kapat</span></div>
                         <div class="kisayol-satir"><span class="kisayol-tus"><kbd>İ</kbd></span><span>Veli soru &amp; cevap rehberi</span></div>
                         <div class="kisayol-satir"><span class="kisayol-tus"><kbd>N</kbd></span><span>Görüşme notu</span></div>
+                        <div class="kisayol-satir"><span class="kisayol-tus"><kbd>W</kbd></span><span>WhatsApp &amp; Arama Takibi</span></div>
                         <div class="kisayol-satir"><span class="kisayol-tus"><kbd>Esc</kbd></span><span>Sunumdan / pencereden çık</span></div>
                     </div>
                 </details>
@@ -1474,6 +1487,7 @@
             <header class="ust">
                 <button type="button" class="ust-btn menu-btn" data-eylem="menu" aria-label="Menü">${ikon('menu')}</button>
                 <div class="ust-baslik"><strong id="ust-baslik"></strong><span id="ust-alt"></span></div>
+                <button type="button" class="ust-btn" id="wp-btn" data-eylem="wpPanel" title="WhatsApp &amp; Arama Takip Paneli (W)">${ikon('whatsapp')}<span class="yazi">WhatsApp</span></button>
                 <button type="button" class="ust-btn gizli-simge" id="fiyat-btn" data-eylem="fiyat" title="Fiyat kilidi (P)" aria-label="Fiyat kilidi"></button>
                 <button type="button" class="ust-btn gizli-simge" data-eylem="itiraz" title="Görüşmeci hazırlık kartları (İ)" aria-label="Görüşmeci notları">İ</button>
                 <button type="button" class="ust-btn gizli-simge" data-eylem="not" title="Görüşme notu al / gönder (N)" aria-label="Görüşme notu">${ikon('kalem')}</button>
@@ -1483,6 +1497,7 @@
             </header>
             <main class="sahne-alan">
                 <div class="sahne" id="sahne" aria-live="polite"></div>
+                <div class="wp-alan" id="wp-alan" hidden></div>
             </main>
             <nav class="mobil-nav" aria-label="Mobil slayt gezinme">
                 <button type="button" data-eylem="geri">${ikon('sol')} Önceki</button>
@@ -1734,6 +1749,7 @@
             </div>`;
 
         durum.programId = programlar()[0]?.id;
+        window.KurumsalWpAraci?.kur($('#wp-alan'));
         gorusmeciYukle();
         taslakYukle();
         ciz();
@@ -2419,12 +2435,65 @@
        Gezinme & Modlar
        ----------------------------------------------------------------- */
     function slaytaGit(i) {
+        if (durum.wpModu) {
+            durum.wpModu = false;
+            document.body.classList.remove('wp-modu');
+            const wpAlan = $('#wp-alan');
+            if (wpAlan) wpAlan.hidden = true;
+            window.KurumsalWpAraci?.tumModallariKapat();
+            wpButonDurumuGuncelle();
+        }
         const toplam = slaytlar().length;
         durum.slayt = Math.max(0, Math.min(toplam - 1, i));
         ciz();
     }
 
+    function wpButonDurumuGuncelle() {
+        const acik = durum.wpModu;
+        const yanBtn = $('#yan-wp-btn');
+        if (yanBtn) yanBtn.setAttribute('aria-current', acik ? 'true' : 'false');
+        const ustBtn = $('#wp-btn');
+        if (ustBtn) {
+            ustBtn.classList.toggle('wp-aktif', acik);
+            const yazi = ustBtn.querySelector('.yazi');
+            if (yazi) yazi.textContent = acik ? 'Sunuma Dön' : 'WhatsApp';
+        }
+    }
+
+    function wpPanelAc() {
+        if (!durum.veri) return;
+        sunumModundanCik();
+        durum.wpModu = true;
+        document.body.classList.add('wp-modu');
+        document.body.classList.remove('menu-acik');
+        const wpAlan = $('#wp-alan');
+        if (wpAlan) {
+            if (!window.KurumsalWpAraci?.hazirMi()) window.KurumsalWpAraci?.kur(wpAlan);
+            wpAlan.hidden = false;
+        }
+        document.querySelectorAll('#slayt-listesi button[aria-current="true"]').forEach((b) => b.setAttribute('aria-current', 'false'));
+        $('#ust-baslik').textContent = 'WhatsApp & Arama Takip Paneli';
+        $('#ust-alt').textContent = 'Sakarya Pratik Hafıza & PRODİL — Çift Mesaj, Arama Takibi, SMS & Yedekleme';
+        wpButonDurumuGuncelle();
+    }
+
+    function wpPanelKapat() {
+        if (!durum.wpModu) return;
+        durum.wpModu = false;
+        document.body.classList.remove('wp-modu');
+        const wpAlan = $('#wp-alan');
+        if (wpAlan) wpAlan.hidden = true;
+        window.KurumsalWpAraci?.tumModallariKapat();
+        wpButonDurumuGuncelle();
+        ciz();
+    }
+
+    function wpPanelDegistir() {
+        durum.wpModu ? wpPanelKapat() : wpPanelAc();
+    }
+
     function sunumModunaGir() {
+        if (durum.wpModu) wpPanelKapat();
         document.body.classList.add('sunum-modu');
         document.body.classList.remove('cekmece-acik', 'not-acik', 'menu-acik');
         document.documentElement.requestFullscreen?.().catch(() => {});
@@ -2571,6 +2640,13 @@
                 }
                 durum.marka = yeniMarka;
                 durum.programId = yeniProg;
+                if (durum.wpModu) {
+                    durum.wpModu = false;
+                    document.body.classList.remove('wp-modu');
+                    const wpAlan = $('#wp-alan');
+                    if (wpAlan) wpAlan.hidden = true;
+                    wpButonDurumuGuncelle();
+                }
                 document.querySelectorAll('.kurum-menu.acik').forEach((m) => m.classList.remove('acik'));
                 document.body.classList.remove('menu-acik');
                 ciz();
@@ -2677,6 +2753,7 @@
                         }
                     },
                     katilimciAc: () => $('#katilimci-secici')?.classList.toggle('acik'),
+                    wpPanel: wpPanelDegistir,
                     tvAc: tvPencereAc,
                     sunum: sunumModuDegistir,
                     kilitle,
@@ -2754,6 +2831,7 @@
                 return;
             }
             if (e.key === 'Escape') {
+                if (window.KurumsalWpAraci?.tumModallariKapat()) return;
                 if (document.body.classList.contains('web-modal-acik')) { webModalKapat(); return; }
                 sunumModundanCik();
                 cekmeceKapat();
@@ -2764,6 +2842,11 @@
             if (document.body.classList.contains('cekmece-acik') || document.body.classList.contains('not-acik')) return;
             if (e.target.matches('input, select, textarea')) return;
             const t = e.key.toLocaleLowerCase('tr-TR');
+            if (t === 'w') { wpPanelDegistir(); return; }
+            if (durum.wpModu) {
+                if (t === 'l') kilitle();
+                return;
+            }
             if (['arrowright', 'pagedown', ' '].includes(t)) { e.preventDefault(); slaytaGit(durum.slayt + 1); }
             else if (['arrowleft', 'pageup'].includes(t)) { e.preventDefault(); slaytaGit(durum.slayt - 1); }
             else if (t === 'home') slaytaGit(0);
