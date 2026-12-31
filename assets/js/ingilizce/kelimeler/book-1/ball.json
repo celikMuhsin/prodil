@@ -17,189 +17,283 @@
     "definitions": [
         {
             "sense_id": "def_1",
-            "core_meaning_en": "a round object used in games and sports",
-            "core_meaning_tr": "top (oyun veya spor için yuvarlak nesne)",
+            "core_meaning_en": "a spherical or oval object that is kicked, thrown, hit, or bounced in games and sports",
+            "core_meaning_tr": "top (oyunlarda ve sporlarda vurulan, atılan veya sektirilen yuvarlak nesne)",
             "context_tags": [
                 "sports",
-                "games"
+                "games",
+                "everyday"
             ],
             "grammar_pattern": "countable noun",
             "example": {
-                "sentence": "The children are playing with a ball in the park.",
-                "translation": "Çocuklar parkta topla oynuyorlar."
+                "sentence": "The children spent the whole afternoon kicking a bright orange ball across the grass.",
+                "translation": "Çocuklar bütün öğleden sonrayı çimlerin üzerinde parlak turuncu bir topa vurarak geçirdi."
             }
         },
         {
             "sense_id": "def_2",
-            "core_meaning_en": "a large formal party with dancing",
-            "core_meaning_tr": "balo (resmi danslı parti)",
+            "core_meaning_en": "a large, formal social gathering where guests wear evening dress and dance (distinct French/Latin origin)",
+            "core_meaning_tr": "balo (resmî kıyafetle katılınan, büyük ve danslı davet)",
             "context_tags": [
                 "social",
-                "formal"
+                "formal",
+                "culture"
             ],
-            "grammar_pattern": "countable noun",
+            "grammar_pattern": "countable noun (at/to the ball)",
             "example": {
-                "sentence": "Cinderella lost her shoe at the ball.",
-                "translation": "Külkedisi ayakkabısını baloda kaybetti."
+                "sentence": "Every winter, the historic palace hosts a grand charity ball with a live orchestra.",
+                "translation": "Tarihî saray her kış canlı orkestra eşliğinde görkemli bir yardım balosuna ev sahipliği yapar."
+            }
+        },
+        {
+            "sense_id": "def_3",
+            "core_meaning_en": "any rounded mass, lump, or anatomical rounded part of the body",
+            "core_meaning_tr": "yumak, topak, küre biçimindeki kütle veya vücudun yuvarlak bölümü (ör. ayak tabanının ön kısmı, göz küresi)",
+            "context_tags": [
+                "physical",
+                "anatomy",
+                "cooking"
+            ],
+            "grammar_pattern": "a ball of + uncountable noun / the ball of the foot",
+            "example": {
+                "sentence": "Roll the dough into a smooth ball before letting it rest in a warm bowl.",
+                "translation": "Hamuru ılık bir kâsede dinlendirmeden önce pürüzsüz bir topak hâline getirin."
+            }
+        },
+        {
+            "sense_id": "def_4",
+            "core_meaning_en": "to squeeze, press, or form something into a tight, compact round shape",
+            "core_meaning_tr": "top hâline getirmek, yumruk gibi sıkmak, buruşturup topak yapmak",
+            "context_tags": [
+                "action",
+                "body language",
+                "descriptive"
+            ],
+            "grammar_pattern": "transitive verb (ball one's fists / ball up + noun)",
+            "example": {
+                "sentence": "Frustrated by the unfair decision, he balled his hands into tight fists.",
+                "translation": "Adaletsiz karara öfkelenerek ellerini sımsıkı yumruk yaptı."
+            }
+        },
+        {
+            "sense_id": "def_5",
+            "core_meaning_en": "(informal, in 'have a ball') a thoroughly exciting and enjoyable time",
+            "core_meaning_tr": "(günlük dil, 'have a ball' kalıbında) harika vakit, doyasıya eğlence",
+            "context_tags": [
+                "informal",
+                "idiomatic",
+                "social"
+            ],
+            "grammar_pattern": "fixed expression: have a ball (doing sth)",
+            "example": {
+                "sentence": "Our visitors had a ball exploring the street markets and tasting local desserts.",
+                "translation": "Misafirlerimiz sokak pazarlarını gezip yerel tatlıları tadarken harika vakit geçirdi."
             }
         }
     ],
     "grammar_profile": {
         "structures": [
             {
-                "pattern": "Noun + Noun (Compound Nouns)",
+                "pattern": "Action Verb + a/the + ball (kick / throw / catch / bounce)",
                 "usage_level": "Core",
-                "notes_tr": "'Ball' kelimesi diğer isimlerle birleşerek yeni spor adları veya nesneler oluşturur.",
-                "example": "Football, Basketball, Snowball, Eyeball",
-                "example_tr": "Futbol, Basketbol, Kar topu, Göz küresi"
+                "notes_tr": "Sayılabilir (countable) bir isim olduğu için tekil hâlde önünde mutlaka <b>a, the, my, this</b> gibi bir belirteç alır. Türkçedeki 'topa vurmak' ifadesindeki '-a' eki yüzünden fiilden sonra <b>to</b> koymamaya dikkat edin: <b>kick the ball</b> (doğru), <s>kick to the ball</s> (yanlış).",
+                "example": "She caught the ball with one hand and threw it back to the goalkeeper.",
+                "example_tr": "Topu tek eliyle yakaladı ve kaleciye geri attı."
             },
             {
-                "pattern": "curl up into a ball",
+                "pattern": "a ball of + Uncountable Noun (Partitive Structure)",
+                "usage_level": "Core",
+                "notes_tr": "Sayılamayan maddeleri veya soyut duyguları yuvarlak bir kütle gibi ifade etmek için kullanılır: <b>a ball of wool</b> (bir yumak yün), <b>a ball of dough</b> (bir topak hamur), <b>a ball of fire</b> (ateş topu), <b>a ball of nerves</b> (sinir küpü).",
+                "example": "The kitten spent twenty minutes tangling itself in a ball of yarn.",
+                "example_tr": "Yavru kedi yirmi dakika boyunca bir yumak ipliğe dolanıp durdu."
+            },
+            {
+                "pattern": "Compound Nouns: [Noun] + ball & ball + [Noun]",
                 "usage_level": "Advanced",
-                "notes_tr": "Vücut pozisyonunu anlatmak için kullanılan betimleyici bir yapıdır (top gibi kıvrılmak).",
-                "example": "The hedgehog curled up into a ball.",
-                "example_tr": "Kirpi top gibi kıvrıldı (yumak oldu)."
+                "notes_tr": "<b>Ball</b> ile kurulan bileşik isimlerde ana vurgu neredeyse her zaman ilk hecededir: <b>FOOT</b>ball, <b>SNOW</b>ball, <b>BALL</b>room, <b>BALL</b>park. Spor ve yaygın bileşik adlar bitişik (<b>basketball, eyeball</b>), bazı malzemeler ise ayrı (<b>tennis ball, beach ball</b>) yazılır.",
+                "example": "The guests gathered in the grand ballroom before the midnight waltz began.",
+                "example_tr": "Gece yarısı valsi başlamadan önce konuklar büyük balo salonunda toplandı."
+            },
+            {
+                "pattern": "ball (up) + Object / curl (up) into a ball",
+                "usage_level": "Niche",
+                "notes_tr": "Fiil olarak <b>ball your fists</b> (ellerini yumruk yapmak) veya <b>ball up a sheet of paper</b> (kâğıdı buruşturup top yapmak) kalıplarında kullanılır. Canlıların korunma veya uyuma duruşu içinse <b>curl up into a ball</b> (top gibi kıvrılmak) tercih edilir.",
+                "example": "She balled up the rejected draft and tossed it straight into the recycling bin.",
+                "example_tr": "Reddedilen taslağı buruşturup top yaptı ve doğrudan geri dönüşüm kutusuna attı."
             }
         ],
         "tense_logic": {
-            "why_use_it": "Genellikle fiziksel eylemlerle (atmak, tutmak, vurmak) birlikte kullanıldığı için bu fiillerin zaman çekimlerine dikkat edilmelidir.",
+            "why_use_it": "<b>Ball</b> kelimesinin iki ayrı kökenli eş seslisi (top ve balo) ile deyimsel kullanımları, birlikte kullanıldığı fiile göre anlam değiştirir. Özellikle <b>have a ball</b> deyimi 'bir balo vermek' değil, 'çok eğlenmek' demektir; resmî balo düzenlemek için <b>host / hold / throw a ball</b> fiilleri kullanılır.",
             "critical_comparison": {
-                "context": "Ball (Balo) vs Party",
-                "rule": "Her 'Ball' bir partidir ama her 'Party' bir 'Ball' değildir. 'Ball' çok resmi, özel kıyafetli ve danslıdır.",
-                "example_wrong": "We had a ball at the pub.",
-                "example_wrong_tr": "Barda bir balomuz vardı. (Yanlış - Barda parti olur, balo olmaz)",
-                "example_right": "We had a party at the pub.",
-                "example_right_tr": "Barda bir parti verdik."
+                "context": "host / attend a ball (Resmî Balo) vs. have a ball (Çok Eğlenmek)",
+                "rule": "<b>Have a ball</b> kalıplaşmış bir deyimdir ve bağlam ne olursa olsun 'çok eğlenmek' anlamına gelir. Resmî danslı bir davet düzenlemekten bahsediyorsanız <b>host</b>, <b>hold</b> veya <b>throw a ball</b>; davetli olarak gitmekten bahsediyorsanız <b>go to / attend a ball</b> kullanmalısınız.",
+                "example_wrong": "The embassy will have a formal ball next Saturday.",
+                "example_wrong_tr": "Büyükelçilik gelecek cumartesi resmî bir baloda çok eğlenecek gibi garip bir anlam doğar (balo düzenlemek için yanlış fiil).",
+                "example_right": "The embassy will host a formal ball next Saturday, and the guests are sure to have a ball.",
+                "example_right_tr": "Büyükelçilik gelecek cumartesi resmî bir balo düzenleyecek ve konukların çok eğleneceğine şüphe yok."
             }
         }
     },
     "sentence_progression": {
-        "description": "Basit fiziksel nesneden mecazi ve deyimsel kullanımlara geçiş.",
+        "description": "Basit fiziksel top anlamından resmî balo, deyimsel spor metaforları ve ileri düzey iş İngilizcesine kademeli geçiş.",
         "levels": [
             {
                 "cefr": "A1",
-                "en": "Kick the ball.",
-                "tr": "Topa vur.",
-                "grammar_focus": "Imperatives (Emir Kipi)"
+                "en": "Kick the ball to me, please.",
+                "tr": "Lütfen topu bana doğru vur.",
+                "grammar_focus": "Imperatives + Prepositional Direction"
             },
             {
                 "cefr": "A2",
-                "en": "He threw the ball to his dog.",
-                "tr": "Topu köpeğine attı.",
-                "grammar_focus": "Past Simple + Prepositions"
+                "en": "He threw the tennis ball across the yard, and his dog caught it immediately.",
+                "tr": "Tenis topunu bahçenin karşı tarafına attı ve köpeği onu hemen yakaladı.",
+                "grammar_focus": "Past Simple + Compound Sentences"
             },
             {
                 "cefr": "B1",
-                "en": "I have never been to a masquerade ball before.",
-                "tr": "Daha önce hiç maskeli baloya gitmedim.",
-                "grammar_focus": "Present Perfect Tense"
+                "en": "I have never attended a masquerade ball, so I am excited to rent a formal suit.",
+                "tr": "Daha önce hiç maskeli baloya katılmadım, bu yüzden resmî bir takım elbise kiralamak için heyecanlıyım.",
+                "grammar_focus": "Present Perfect + Homonym Sense (Balo)"
             },
             {
                 "cefr": "B2",
-                "en": "If you don't keep your eye on the ball, you will lose the game.",
-                "tr": "Gözünü toptan (hedeften) ayırırsan, oyunu kaybedersin.",
-                "grammar_focus": "Idiomatic Conditionals"
+                "en": "If we do not keep our eye on the ball during the final quarter, our competitors will overtake us.",
+                "tr": "Son çeyrekte gözümüzü hedeften ayırırsak rakiplerimiz bizi geçecektir.",
+                "grammar_focus": "First Conditional + Idiomatic Metaphor"
             },
             {
                 "cefr": "C1",
-                "en": "Having dropped the ball on the project, the manager had to apologize.",
-                "tr": "Projeyi yüzüne gözüne bulaştırdığı (hata yaptığı) için müdür özür dilemek zorunda kaldı.",
-                "grammar_focus": "Perfect Participle + Idiom"
+                "en": "Having dropped the ball on the initial launch, the executive team moved quickly to get the ball rolling on a recovery strategy.",
+                "tr": "İlk lansmanda sorumluluğunu aksatan yönetim ekibi, bir toparlanma stratejisini harekete geçirmek için hızla adım attı.",
+                "grammar_focus": "Perfect Participle Clause + Layered Corporate Idioms"
             }
         ]
     },
     "collocations": {
         "modifiers_adverbs": [
             {
-                "turkish": "zıplayan",
+                "turkish": "zıplayan, esnek",
                 "word": "bouncy",
                 "strength": "strong",
-                "example": "A bouncy ball.",
-                "example_tr": "Zıp zıp (zıplayan) top."
+                "example": "The toddler chased a tiny bouncy ball all the way down the hallway.",
+                "example_tr": "Küçük çocuk koridor boyunca minik bir zıpzıp topun peşinden koştu."
             },
             {
                 "turkish": "şişme",
                 "word": "inflatable",
+                "strength": "strong",
+                "example": "We packed an inflatable beach ball and two towels for our trip to the coast.",
+                "example_tr": "Sahil gezimiz için şişme bir plaj topu ve iki havlu hazırladık."
+            },
+            {
+                "turkish": "kristal (fal küresi)",
+                "word": "crystal",
+                "strength": "strong",
+                "example": "Economists do not have a crystal ball to predict exact inflation rates.",
+                "example_tr": "Ekonomistlerin kesin enflasyon oranlarını öngörecek bir kristal küresi yoktur."
+            },
+            {
+                "turkish": "maskeli (balo)",
+                "word": "masquerade",
+                "strength": "strong",
+                "example": "The Venetian masquerade ball attracts visitors in handcrafted costumes from across Europe.",
+                "example_tr": "Venedik maskeli balosu, Avrupa'nın dört bir yanından el yapımı kostümlü ziyaretçileri çeker."
+            },
+            {
+                "turkish": "yıkım (güllesi)",
+                "word": "wrecking",
                 "strength": "medium",
-                "example": "An inflatable beach ball.",
-                "example_tr": "Şişme plaj topu."
+                "example": "A heavy steel wrecking ball swung into the abandoned factory wall.",
+                "example_tr": "Ağır bir çelik yıkım güllesi terk edilmiş fabrikanın duvarına çarptı."
             }
         ],
         "verbs_preceding": [
             {
                 "turkish": "sektirmek",
                 "word": "bounce",
-                "example": "He bounced the ball against the wall.",
-                "example_tr": "Topu duvarda sektirdi."
+                "example": "The player bounced the basketball twice before taking the decisive free throw.",
+                "example_tr": "Oyuncu belirleyici serbest atışı kullanmadan önce basketbol topunu iki kez sektirdi."
             },
             {
                 "turkish": "yakalamak",
                 "word": "catch",
-                "example": "Try to catch the ball!",
-                "example_tr": "Topu yakalamaya çalış!"
+                "example": "She leaped into the air to catch the ball just before it crossed the boundary line.",
+                "example_tr": "Top sınır çizgisini geçmeden hemen önce onu yakalamak için havaya sıçradı."
+            },
+            {
+                "turkish": "yuvarlamak / (süreci) başlatmak",
+                "word": "roll",
+                "example": "Who would like to share the first idea and get the ball rolling?",
+                "example_tr": "İlk fikri paylaşıp süreci kim başlatmak ister?"
+            },
+            {
+                "turkish": "katılmak (baloya)",
+                "word": "attend",
+                "example": "Diplomats and artists attended the annual charity ball at the opera house.",
+                "example_tr": "Diplomatlar ve sanatçılar opera binasındaki yıllık yardım balosuna katıldı."
             }
         ]
     },
     "lexical_nuance": {
         "synonym_scale": {
-            "concept": "Round Objects",
-            "turkishConcept": "Yuvarlak Nesneler",
-            "description": "Küresel formların boyut ve kullanım farkları",
+            "concept": "Spherical Forms & Register",
+            "turkishConcept": "Küresel Nesneler ve Kullanım Düzeyi",
+            "description": "Minik sıkıştırılmış tanecikten günlük spor topuna, edebi ışık küresinden bilimsel ve coğrafi küreye uzanan anlam ölçeği.",
             "scale": [
                 {
-                    "value": 1,
-                    "word": "bead",
-                    "turkish": "boncuk",
-                    "note": "Çok küçük, delikli",
-                    "usage": "Necklace",
-                    "description_tr": "Genellikle takı yapımında kullanılan çok küçük küre.",
-                    "example_en": "Glass beads.",
-                    "example_tr": "Cam boncuklar.",
-                    "strength": "Tiny"
-                },
-                {
-                    "value": 3,
-                    "word": "marble",
-                    "turkish": "bilye",
-                    "note": "Küçük, cam/taş",
-                    "usage": "Games",
-                    "description_tr": "Çocukların oynadığı küçük cam küre.",
-                    "example_en": "Playing marbles.",
-                    "example_tr": "Bilye oynamak.",
-                    "strength": "Small"
+                    "value": 2,
+                    "word": "pellet",
+                    "turkish": "pelet / saçma / küçük topak",
+                    "note": "Çok küçük, sıkıştırılmış yuvarlak parça",
+                    "usage": "Fuel, Medicine, Wildlife",
+                    "description_tr": "Yakıt, yem, ilaç veya havalı tüfek saçması gibi çok küçük, sıkıştırılmış kürecik.",
+                    "example_en": "Modern stoves burn compressed wooden pellets cleanly.",
+                    "example_tr": "Modern sobalar sıkıştırılmış ahşap peletleri temiz biçimde yakar.",
+                    "strength": "Tiny / Compressed"
                 },
                 {
                     "value": 5,
                     "word": "ball",
-                    "turkish": "top",
-                    "note": "Standart oyun aracı",
-                    "usage": "Sports",
-                    "description_tr": "Spor ve oyunlarda kullanılan genel yuvarlak nesne.",
-                    "example_en": "Tennis ball.",
-                    "example_tr": "Tenis topu.",
-                    "strength": "Standard"
+                    "turkish": "top / yumak",
+                    "note": "Günlük, evrensel ve somut",
+                    "usage": "Sports, Everyday, Cooking",
+                    "description_tr": "Spor araçlarından hamur veya yün yumağına kadar en temel ve doğal yuvarlak nesne adı.",
+                    "example_en": "Pass the ball to the striker on the left wing.",
+                    "example_tr": "Topu sol kanattaki forvete pasla.",
+                    "strength": "Core / Everyday"
                 },
                 {
-                    "value": 8,
+                    "value": 7,
+                    "word": "orb",
+                    "turkish": "küre (edebi / parlak küre)",
+                    "note": "Şiirsel, fantastik veya göksel",
+                    "usage": "Literature, Astronomy, Fantasy",
+                    "description_tr": "Genellikle güneş, ay, kristal küre veya ışık saçan gizemli yuvarlak cisimler için kullanılan edebi sözcük.",
+                    "example_en": "The rising sun appeared as a glowing crimson orb above the sea.",
+                    "example_tr": "Doğan güneş denizin üzerinde parlayan kızıl bir küre gibi belirdi.",
+                    "strength": "Literary / Poetic"
+                },
+                {
+                    "value": 9,
                     "word": "sphere",
-                    "turkish": "küre",
-                    "note": "Geometrik/Bilimsel terim",
-                    "usage": "Math, Science",
-                    "description_tr": "Mükemmel yuvarlak 3 boyutlu şekil (Matematiksel).",
-                    "example_en": "The earth is a sphere.",
-                    "example_tr": "Dünya bir küredir.",
-                    "strength": "Scientific"
+                    "turkish": "küre (geometrik / etki alanı)",
+                    "note": "Bilimsel, matematiksel ve soyut",
+                    "usage": "Geometry, Physics, Academics",
+                    "description_tr": "Kusursuz üç boyutlu geometrik cisim; ayrıca <b>sphere of influence</b> (etki alanı) gibi soyut akademik ifadelerde kullanılır.",
+                    "example_en": "Calculate the volume of a sphere with a radius of five centimeters.",
+                    "example_tr": "Yarıçapı beş santimetre olan bir kürenin hacmini hesaplayın.",
+                    "strength": "Scientific / Academic"
                 },
                 {
                     "value": 10,
                     "word": "globe",
-                    "turkish": "yer küre / dünya modeli",
-                    "note": "Dünya haritası modeli",
-                    "usage": "Geography",
-                    "description_tr": "Dünya haritasını gösteren küre maketi.",
-                    "example_en": "Spin the globe.",
-                    "example_tr": "Küreyi döndür.",
-                    "strength": "Specific"
+                    "turkish": "yerküre / dünya küresi",
+                    "note": "Gezegen ölçeği ve harita modeli",
+                    "usage": "Geography, Global Affairs",
+                    "description_tr": "Dünyanın kendisini veya haritasını taşıyan dönen küre modelini ifade eder (<b>across the globe</b> = dünya genelinde).",
+                    "example_en": "Students spun the classroom globe to locate the equator.",
+                    "example_tr": "Öğrenciler ekvatoru bulmak için sınıftaki dünya küresini döndürdü.",
+                    "strength": "Planetary / Specific"
                 }
             ]
         },
@@ -208,236 +302,339 @@
                 "value": 0,
                 "word": "cube",
                 "turkish": "küp",
-                "note": "Şekil zıtlığı",
-                "description_tr": "Köşeli, yuvarlak olmayan 3 boyutlu şekil.",
-                "example_en": "Current design is a cube, not a ball.",
-                "example_tr": "Mevcut tasarım bir küp, top değil."
+                "note": "Keskin köşeli zıt geometri",
+                "description_tr": "Yuvarlak ve kavisli yüzey yerine altı eşit kare yüze ve keskin köşelere sahip üç boyutlu şekil.",
+                "example_en": "Unlike a rolling ball, a wooden cube stays firmly in place.",
+                "example_tr": "Yuvarlanan bir topun aksine ahşap bir küp olduğu yerde sabit durur."
+            },
+            {
+                "value": 1,
+                "word": "block",
+                "turkish": "blok / köşeli kütle",
+                "note": "Düz yüzeyli katı parça",
+                "description_tr": "Yuvarlak bir kütle yerine düz kenarlı ve köşeli katı nesne.",
+                "example_en": "The sculptor carved a smooth stone ball out of a rough marble block.",
+                "example_tr": "Heykeltıraş kaba bir mermer bloktan pürüzsüz bir taş küre yonttu."
             }
         ]
     },
     "pragmatics": {
         "idioms_and_phrases": [
             {
-                "phrase": "have a ball",
-                "meaning_tr": "çok eğlenmek, gününü gün etmek",
-                "register": "informal",
-                "example": "We had a ball at the concert last night.",
-                "example_tr": "Dün gece konserde çok eğlendik."
-            },
-            {
                 "phrase": "the ball is in your court",
-                "meaning_tr": "sıra sende, top sende (karar verme sırası)",
-                "register": "idiomatic",
-                "example": "I made my offer. Now the ball is in your court.",
-                "example_tr": "Teklifimi yaptım. Artık top sende."
+                "meaning_tr": "top artık sende, bir sonraki adımı atma veya karar verme sırası sende",
+                "register": "business / idiomatic",
+                "example": "We have sent you our revised salary offer, so now the ball is in your court.",
+                "example_tr": "Güncellenmiş maaş teklifimizi gönderdik; artık top sizde."
             },
             {
                 "phrase": "drop the ball",
-                "meaning_tr": "hata yapmak, çuvallamak, işi batırmak",
-                "register": "business/informal",
-                "example": "He really dropped the ball on this deal.",
-                "example_tr": "Bu anlaşmada gerçekten çuvalladı."
+                "meaning_tr": "sorumluluğu aksatmak, kritik bir anda hata yapmak, işi eline yüzüne bulaştırmak",
+                "register": "business / informal",
+                "example": "The logistics partner really dropped the ball by delivering the samples a week late.",
+                "example_tr": "Lojistik ortağı numuneleri bir hafta geç teslim ederek işi gerçekten eline yüzüne bulaştırdı."
+            },
+            {
+                "phrase": "get the ball rolling",
+                "meaning_tr": "işi başlatmak, ilk adımı atıp süreci harekete geçirmek",
+                "register": "neutral / business",
+                "example": "Let's review last month's figures first to get the ball rolling on our budget meeting.",
+                "example_tr": "Bütçe toplantımızı başlatmak için önce geçen ayın rakamlarını gözden geçirelim."
+            },
+            {
+                "phrase": "on the ball",
+                "meaning_tr": "uyanık, işine hâkim, detayları kaçırmayan ve hızlı tepki veren",
+                "register": "neutral / workplace",
+                "example": "Our new coordinator is really on the ball; she spotted the scheduling clash before anyone else.",
+                "example_tr": "Yeni koordinatörümüz işine gerçekten çok hâkim; program çakışmasını herkesten önce fark etti."
+            },
+            {
+                "phrase": "ballpark figure",
+                "meaning_tr": "yaklaşık / kabaca tahmini rakam (maliyet, sayı veya bütçe için)",
+                "register": "business / semi-formal",
+                "example": "I do not need an exact invoice yet—just give me a ballpark figure for the renovation.",
+                "example_tr": "Henüz kesin bir faturaya ihtiyacım yok; tadilat için bana sadece kabaca bir tahmini rakam ver."
+            },
+            {
+                "phrase": "have a ball",
+                "meaning_tr": "harika vakit geçirmek, çok eğlenmek",
+                "register": "informal",
+                "example": "Even though it rained briefly, the students had a ball at the outdoor graduation picnic.",
+                "example_tr": "Kısa süre yağmur yağmasına rağmen öğrenciler açık hava mezuniyet pikniğinde çok eğlendi."
             }
         ],
         "sociolinguistics": {
-            "topic": "Sports Metaphors",
-            "note_en": "English is heavily influenced by sports metaphors (especially baseball and football). Many business idioms come from 'ball' games.",
-            "note_tr": "İngilizce, özellikle iş hayatında spor metaforlarını çok kullanır. 'Ball game', 'Strike', 'Home run' gibi terimler günlük dile yerleşmiştir."
+            "topic": "Sports Metaphors in Anglo-American Discourse",
+            "note_en": "English—especially American corporate, legal, and political speech—relies heavily on baseball, tennis, and football metaphors. Expressions like 'drop the ball', 'play ball' (cooperate), 'a whole new ballgame' (a completely different situation), and 'ballpark figure' are used so routinely in meetings that native speakers often forget their athletic origin.",
+            "note_tr": "İngilizce—özellikle Amerikan iş dünyası, hukuk ve siyaset dili—beyzbol, tenis ve futbol metaforlarıyla yoğrulmuştur. <b>Drop the ball</b>, <b>play ball</b> (iş birliği yapmak), <b>a whole new ballgame</b> (bambaşka bir durum) ve <b>ballpark figure</b> gibi ifadeler toplantılarda o kadar doğal kullanılır ki ana dili İngilizce olanlar bile bunların spor kökenli olduğunu çoğu zaman fark etmez."
         }
     },
     "cultural_context": {
         "register": {
-            "level": "neutral",
-            "description": "Hem en basit çocuk oyunlarında (top oynama) hem de en resmi davetlerde (balo) kullanılır."
+            "level": "neutral (spans casual play to ultra-formal galas)",
+            "description": "Tek bir kelime, çocuk parkındaki en basit oyun nesnesinden (<b>beach ball</b>) Viyana Opera Balosu gibi son derece resmî ve elit davetlere (<b>charity ball</b>) kadar uçtan uca tüm dil düzeylerini kapsar."
         },
         "inclusive_language": {
-            "title": "N/A",
-            "content": "Cinsiyet belirtmez."
+            "title": "Argo Kullanımda Üslup ve Kapsayıcılık Uyarısı",
+            "content": "Kelimenin tekil hâli tamamen nötr ve kapsayıcıdır; ancak çoğul <b>balls</b> sözcüğü günlük argoda kaba anatomik bir anlam ve cinsiyetçi tını taşıyan 'cesaret' (<i>have the balls to...</i>) anlamında kullanılır. Akademik, resmî ve kapsayıcı iş ortamlarında bunun yerine <b>courage</b>, <b>nerve</b> veya <b>boldness</b> tercih edilmelidir."
         },
         "grammar_nuance": {
-            "title": "Fiil Olarak Kullanımı",
-            "content": "'To ball up' (top haline getirmek, kağıdı buruşturmak) şeklinde fiilleşebilir."
+            "title": "Fiilleşme ve Akademik Bileşik Fiiller",
+            "content": "<b>Ball</b> yalnızca bir isim değildir: <b>ball your fists</b> (yumruklarını sıkmak) veya <b>ball up paper</b> (kâğıdı buruşturmak) şeklinde fiil olarak kullanılabilir. Ayrıca türevi olan <b>snowball</b>, akademik İngilizcede 'çığ gibi büyüyüp hızla artmak' (<i>The debt snowballed</i>) anlamında çok değerli bir fiildir."
         },
         "business_english": {
-            "title": "Business Idioms",
-            "content": "İş dünyasında sorumluluk ve inisiyatif anlatmak için kullanılır.",
+            "title": "Kurumsal İletişimin Olmazsa Olmaz 'Ball' Deyimleri",
+            "content": "Uluslararası iş toplantılarında ve e-postalarda sorumluluk paylaşımı, odaklanma, tahmin yürütme ve süreç başlatma neredeyse tamamen <b>ball</b> deyimleriyle anlatılır. Örneğin inisiyatifi karşı tarafa devrederken <b>the ball is in your court</b>, işin aksadığını belirtirken <b>drop the ball</b>, odaklanmayı hatırlatırken <b>keep your eye on the ball</b>, uyanık bir çalışanı överken <b>on the ball</b>, yaklaşık bütçe isterken <b>ballpark figure</b> ve bir projeyi başlatırken <b>get the ball rolling</b> kullanılır.",
             "keywords": [
+                "the ball is in your court",
+                "drop the ball",
+                "get the ball rolling",
+                "ballpark figure",
                 "keep your eye on the ball",
-                "ballpark figure (tahmini rakam)"
+                "on the ball",
+                "a whole new ballgame"
             ]
         },
         "trivia": {
-            "title": "Ball (Balo) Kelimesinin Kökeni",
-            "content": "İlginçtir ki 'top' olan 'ball' (Germanic) ile 'danslı parti' olan 'ball' (French/Latin 'ballare' - dans etmek) tamamen farklı köklerden gelir. Sadece yazılışları benzerdir (Homonym)."
+            "title": "Aynı Yazılış, İki Bambaşka Köken (Gerçek Eş Sesliler!)",
+            "content": "İngilizcedeki <b>ball</b> aslında tarihsel olarak <b>iki tamamen farklı kelimenin</b> birleşimidir! 1) 'Top/küre' anlamındaki <b>ball</b>, Eski Norsça <i>böllr</i> ve Proto-Germen <i>*balluz</i> kökünden gelir. 2) 'Balo/danslı parti' anlamındaki <b>ball</b> ise Eski Fransızca <i>bal</i> ve Geç Latince <i>ballare</i> ('dans etmek') kökünden türemiştir—bu kök aynı zamanda İngilizce <b>ballet</b>, <b>ballad</b> ve Türkçe <b>balo</b> kelimelerinin de atasıdır! Oxford ve Merriam-Webster sözlükleri bu yüzden <b>ball¹</b> ve <b>ball²</b> şeklinde iki ayrı madde açar."
         }
     },
     "exam_strategies": {
         "frequency": {
-            "yds": 25,
-            "yokdil": 20,
-            "ydt": 35,
-            "description": "Kelime olarak çok basittir ancak deyimleri (idioms) YDS/YÖKDİL'de ayırt edici soru olarak gelir."
+            "yds": 30,
+            "yokdil": 25,
+            "ydt": 45,
+            "description": "Temel 'top' anlamı A1 düzeyinde olsa da, YDT diyalog/durum/anlamca en yakın cümle sorularında deyimleri (<b>drop the ball, on the ball, ballpark</b>), YDS/YÖKDİL okuma parçalarında ise eş sesliliği (<b>balo</b>) ve <b>snowball</b> fiili sıkça belirleyici olur."
         },
         "vocabulary": [
             {
-                "title": "Deyim Tespiti",
-                "content": "Paragrafta 'drop the ball' geçiyorsa, fiziksel bir top düşürmeyi değil, bir hatayı veya başarısızlığı anlattığını anlamalısınız.",
-                "example": "Since the CEO dropped the ball...",
-                "example_tr": "CEO hata yaptığından beri..."
+                "title": "Spor Deyimlerini Gerçek Anlamla Karıştırmama",
+                "content": "YDT diyalog ve cümle tamamlama sorularında <b>drop the ball</b> (hata yapmak/aksatmak), <b>on the ball</b> (uyanık ve hâkim) veya <b>ballpark figure</b> (tahmini rakam) geçtiğinde cümlenin sporla hiçbir ilgisi olmadığını hemen fark edin.",
+                "example": "Because the vendor dropped the ball on quality checks, the shipment was recalled.",
+                "example_tr": "Tedarikçi kalite kontrollerini aksattığı için sevkiyat geri çağrıldı."
+            },
+            {
+                "title": "YDS/YÖKDİL Paragraflarında 'Snowball' Fiili",
+                "content": "Akademik metinlerde <b>snowball</b> bir isim (kartopu) değil, 'giderek büyümek, kontrolden çıkacak hızda artmak' (<i>escalate, multiply rapidly</i>) anlamında fiil olarak karşınıza çıkabilir.",
+                "example": "What started as a local credit shortage quickly snowballed into a global recession.",
+                "example_tr": "Yerel bir kredi darlığı olarak başlayan süreç hızla küresel bir durgunluğa dönüştü (çığ gibi büyüdü)."
+            },
+            {
+                "title": "'Crystal Ball' ve Öngörü Bağlamı",
+                "content": "Ekonomi, iklim veya teknoloji okuma parçalarında <b>crystal ball</b> ifadesi genellikle 'geleceği kesin olarak bilmenin imkânsızlığı' temasını (<b>unpredictability / forecasting</b>) vurgular.",
+                "example": "No policymaker possesses a crystal ball capable of forecasting every market shock.",
+                "example_tr": "Hiçbir politika yapıcı her piyasa şokunu öngörebilecek bir kristal küreye sahip değildir."
             }
         ],
         "grammar": [
             {
-                "title": "Compound Nouns (Birleşik İsimler)",
-                "content": "İngilizcede spor dalları genellikle 'ball' ile biter. Kelime türetme sorularında bu yapı ipucudur.",
-                "example": "Foot + ball, Basket + ball, Base + ball",
-                "example_tr": "Futbol, Basketbol, Beyzbol"
+                "title": "Geçişli Fiil + Ball (Gereksiz 'to' Hatası)",
+                "content": "<b>Kick, hit, catch, throw, bounce</b> fiilleri doğrudan nesne alır; Türkçe 'topa vurmak' etkisiyle <s>kick to the ball</s> yazmak gramer ve çeviri sorularında tuzaktır. <b>To</b> yalnızca topun kime atıldığını belirtirken kullanılır: <b>kick the ball to Ali</b>.",
+                "example": "The defender kicked the ball cleanly out of the penalty area.",
+                "example_tr": "Savunma oyuncusu topu ceza sahasının dışına temiz bir şekilde vurdu."
+            },
+            {
+                "title": "Ölçü ve Şekil Yapısı: 'a ball of + Uncountable Noun'",
+                "content": "Cloze test ve kelime bilgisi sorularında <b>wool, dough, clay, string, fire</b> gibi sayılamayan isimlerle kullanılan şekil/miktar belirleyicisi olarak <b>a ball of</b> yapısı test edilebilir.",
+                "example": "Astronomers described the newly observed star as a dense ball of glowing gas.",
+                "example_tr": "Gökbilimciler yeni gözlemlenen yıldızı yoğun, parlayan bir gaz küresi (topu) olarak tanımladı."
             }
         ],
         "reading": [
             {
-                "title": "Eş Seslilik (Homonymy)",
-                "content": "Okuduğunuz metinde 'She wore a beautiful dress to the ball' cümlesini görürseniz, buradaki 'ball' top değil balodur. Bağlam (kıyafet, müzik, dans) bunu belirler.",
-                "example": "Cinderella went to the ball.",
-                "example_tr": "Külkedisi baloya gitti."
+                "title": "Eş Seslilik (Homonymy) ve Bağlam İpuçları",
+                "content": "Tarih veya edebiyat temalı bir okuma parçasında <b>ball</b> kelimesinin yanında <b>gown, orchestra, invitation, palace, waltz</b> gibi sözcükler varsa anlam kesinlikle <b>balo</b>dur; <b>court, pitch, bounce, net</b> varsa anlam <b>top</b>tur.",
+                "example": "In nineteenth-century Europe, aristocratic families spent fortunes preparing for the winter ball.",
+                "example_tr": "On dokuzuncu yüzyıl Avrupa'sında aristokrat aileler kış balosuna hazırlanmak için servet harcardı."
+            },
+            {
+                "title": "YDT Diyalog Sorularında İnisiyatif İfadeleri",
+                "content": "Bir konuşmacı teklifini sunduktan sonra karşı tarafa <b>The ball is in your court</b> diyorsa, doğru cevapta karşı tarafın karar vermesi, onaylaması veya bir sonraki adımı atması beklenir.",
+                "example": "A: I have revised the contract terms as you requested. The ball is in your court now. B: Great, I will sign and return it by Friday.",
+                "example_tr": "A: Sözleşme şartlarını istediğin gibi güncelledim. Artık top sende. B: Harika, cuma gününe kadar imzalayıp geri göndereceğim."
             }
         ]
     },
     "morphology_tree": {
-        "root": "bal (Old Norse/Germanic) & ballare (Latin - for dance meaning)",
+        "root": "*balluz (Proto-Germanic: round object) & ballare (Late Latin: to dance — distinct homonymous root)",
         "family_members": [
             {
                 "pos": "noun",
                 "word": "ball",
                 "level": "A1",
-                "suffix": "N/A",
-                "note": "top",
-                "example": "Give me the ball.",
-                "example_tr": "Topu bana ver."
-            },
-            {
-                "pos": "noun",
-                "word": "balloon",
-                "level": "A1",
-                "suffix": "-oon",
-                "note": "balon",
-                "example": "Red balloons.",
-                "example_tr": "Kırmızı balonlar."
+                "suffix": "base (kök)",
+                "note": "top, küre; (2. köken) balo",
+                "example": "Pass the <b>ball</b> to your teammate before the defender arrives.",
+                "example_tr": "Savunma oyuncusu gelmeden <b>topu</b> takım arkadaşına pasla."
             },
             {
                 "pos": "noun",
                 "word": "ballroom",
+                "level": "B1",
+                "suffix": "compound (-room)",
+                "note": "balo salonu (Latince 'ballare' kökenli 2. anlamdan)",
+                "example": "Chandeliers illuminated the grand <b>ballroom</b> as the orchestra tuned up.",
+                "example_tr": "Orkestra akort yaparken avizeler görkemli <b>balo salonunu</b> aydınlatıyordu."
+            },
+            {
+                "pos": "noun",
+                "word": "ballgame",
                 "level": "B2",
-                "suffix": "-room",
-                "note": "balo salonu",
-                "example": "They danced in the ballroom.",
-                "example_tr": "Balo salonunda dans ettiler."
+                "suffix": "compound (-game)",
+                "note": "top oyunu (öz. beyzbol); mecazi: bambaşka bir durum",
+                "example": "Managing a remote team across five time zones is a whole new <b>ballgame</b>.",
+                "example_tr": "Beş farklı zaman diliminde uzaktan çalışan bir ekibi yönetmek bambaşka bir <b>oyun (durum)</b>."
             },
             {
-                "pos": "noun",
+                "pos": "noun / verb",
                 "word": "snowball",
-                "level": "A2",
-                "suffix": "compound",
-                "note": "kar topu",
-                "example": "Snowball fight.",
-                "example_tr": "Kar topu savaşı."
+                "level": "B1",
+                "suffix": "compound (snow-)",
+                "note": "kartopu; (fiil) çığ gibi büyümek, hızla artmak",
+                "example": "A minor software glitch can quickly <b>snowball</b> into a major outage.",
+                "example_tr": "Küçük bir yazılım aksaklığı hızla büyük bir kesintiye <b>dönüşüp çığ gibi büyüyebilir</b>."
             },
             {
-                "pos": "noun",
+                "pos": "noun / verb",
                 "word": "eyeball",
                 "level": "B2",
-                "suffix": "compound",
-                "note": "göz küresi",
-                "example": "He rolled his eyeballs.",
-                "example_tr": "Gözlerini devirdi."
+                "suffix": "compound (eye-)",
+                "note": "göz küresi; (fiil, günlük) göz kararı ölçmek / dik dik bakmak",
+                "example": "The carpenter didn't measure the shelf; he just <b>eyeballed</b> the distance.",
+                "example_tr": "Marangoz rafı ölçmedi; mesafeyi sadece <b>göz kararı tahmin etti</b>."
+            },
+            {
+                "pos": "noun / adjective",
+                "word": "ballpark",
+                "level": "B2",
+                "suffix": "compound (-park)",
+                "note": "beyzbol stadyumu; (sıfat/mecazi) tahmini aralık veya rakam",
+                "example": "Could you share a <b>ballpark</b> estimate before we draft the full proposal?",
+                "example_tr": "Tam teklifi hazırlamadan önce <b>kabaca tahmini</b> bir rakam paylaşabilir misiniz?"
+            },
+            {
+                "pos": "noun / verb",
+                "word": "balloon",
+                "level": "A2",
+                "suffix": "-oon (İtalyanca pallone: büyük top)",
+                "note": "balon; (fiil, B2+) hızla şişmek, katlanarak artmak",
+                "example": "Construction costs <b>ballooned</b> by forty percent after material prices surged.",
+                "example_tr": "Malzeme fiyatları fırladıktan sonra inşaat maliyetleri yüzde kırk oranında <b>şişti (arttı)</b>."
             },
             {
                 "pos": "noun",
-                "word": "baller",
-                "level": "C1",
-                "suffix": "-er",
-                "note": "basketbolcu (argo: zengin/havalı)",
-                "example": "He is a baller.",
-                "example_tr": "O sıkı bir topçu (veya zengin)."
+                "word": "ballet",
+                "level": "B1",
+                "suffix": "-et (etymological cousin of sense 2: ball < Lat. ballare)",
+                "note": "bale (2. anlam olan 'balo' ile aynı dans kökünden akraba)",
+                "example": "Both <b>ballet</b> and the English word <b>ball</b> (formal dance) descend from Latin <i>ballare</i>.",
+                "example_tr": "Hem <b>bale</b> hem de İngilizcedeki resmî dans anlamlı <b>ball</b> (balo), Latince <i>ballare</i> kökünden gelir."
             }
         ]
     },
     "pedagogy_engine": {
         "common_errors": [
             {
-                "error_id": "err_wrong_verb",
-                "incorrect": "He played ball in the garden. (Eğer top oynadı anlamındaysa 'played with a ball' veya 'played football' daha doğrudur)",
-                "correction": "He played with a ball.",
-                "explanation": "'Play ball' deyimsel olarak 'işbirliği yapmak' anlamına da gelebilir. Fiziksel oyun için 'play with a ball' veya oyunun adı kullanılır."
+                "error_id": "err_play_ball_literal",
+                "incorrect": "The children are playing ball in the park.",
+                "correction": "The children are playing with a ball in the park.",
+                "explanation": "Türkçedeki 'top oynamak' kalıbını doğrudan çevirmek yanıltıcıdır. İngilizcede <b>play ball</b> ya Amerikan İngilizcesinde beyzbol/basketbol oynamak ya da deyimsel olarak 'iş birliği yapmak / kurallara uymak' anlamına gelir. Genel olarak topla oynamak için <b>play with a ball</b> veya sporun tam adı (<b>play football</b>) kullanılır."
+            },
+            {
+                "error_id": "err_kick_to_the_ball",
+                "incorrect": "He kicked to the ball and scored a goal.",
+                "correction": "He kicked the ball and scored a goal.",
+                "explanation": "Türkçede 'top<b>a</b> vurmak' yönelme eki aldığı için öğrenciler <b>kick</b> veya <b>hit</b> fiilinden sonra fazladan <b>to</b> koyar. Oysa bu fiiller doğrudan nesne (transitive) alır: <b>kick the ball</b>."
+            },
+            {
+                "error_id": "err_have_a_ball_event",
+                "incorrect": "Our university will have a graduation ball at the hotel.",
+                "correction": "Our university will host (or hold) a graduation ball at the hotel.",
+                "explanation": "<b>Have a ball</b> kalıplaşmış bir deyimdir ve 'çok eğlenmek' demektir. Bir balo düzenlemekten söz ederken <b>host a ball</b>, <b>hold a ball</b> veya <b>throw a ball</b> fiilleri kullanılmalıdır."
             }
         ],
         "exam_prep": {
-            "ielts_tag": "Lexical Resource",
-            "tip": "'Ballpark figure' (tahmini rakam) deyimini Speaking Part 3'te (iş/ekonomi soruları) kullanarak kelime bilginizi gösterebilirsiniz.",
+            "ielts_tag": "Lexical Resource & Register Control",
+            "tip": "IELTS Speaking Part 2 ve 3'te <b>get the ball rolling</b>, <b>on the ball</b> veya <b>ballpark figure</b> gibi doğal deyimleri yerinde kullanmak Band 7+ için güçlü bir kelime çeşitliliği göstergesidir. Ancak IELTS Academic Writing Task 2'de <b>have a ball</b> gibi aşırı günlük deyimlerden kaçının; bunun yerine resmî metinlerde <b>snowball</b> (çığ gibi büyümek) fiilini veya <b>escalate</b> gibi akademik eş anlamlıları tercih edin.",
             "keywords": [
                 "estimate",
-                "approximately"
+                "initiative",
+                "escalate",
+                "accountability",
+                "formal gala"
             ]
         },
         "gamification": {
             "challenge_type": "gap_fill",
-            "question": "The offer wasn't perfect, but at least it's in the right ___park.",
+            "question": "We have sent the client our final proposal, so now the ___ is in their court.",
             "answer": "ball",
             "distractors": [
-                "car",
-                "theme",
-                "city"
+                "game",
+                "match",
+                "round"
             ]
         }
     },
     "word_journey": {
         "timeline": [
             {
-                "era": "Old Norse",
-                "word": "bollr",
-                "meaning": "round object"
+                "era": "Proto-Germanic (~500 BCE)",
+                "word": "*balluz",
+                "meaning": "yuvarlak, şişkin nesne (1. köken: top/küre)"
             },
             {
-                "era": "Middle English",
-                "word": "bal",
-                "meaning": "sphere"
+                "era": "Old Norse (~900 CE)",
+                "word": "böllr",
+                "meaning": "top, küre, yuvarlak cisim (İngilizceye Viking etkisiyle yerleşti)"
             },
             {
-                "era": "Modern English",
+                "era": "Late Latin & Old French (12th–16th c.)",
+                "word": "ballare → bal",
+                "meaning": "dans etmek → danslı davet (2. köken: balo, bale ve baladın atası!)"
+            },
+            {
+                "era": "Early Modern English (17th c.)",
+                "word": "ball¹ & ball²",
+                "meaning": "İki ayrı köken aynı yazılış ve telaffuzda birleşerek eş sesli (homonym) hâline geldi"
+            },
+            {
+                "era": "Modern English (19th c.–Present)",
                 "word": "ball",
-                "meaning": "round object for play"
+                "meaning": "Spor topu, resmî balo ve iş dünyasına yön veren onlarca spor metaforu (ballpark, drop the ball, on the ball)"
             }
         ],
         "turkish_cognate_hint": {
-            "connection_type": "Mnemonic & Direct Loan",
-            "story": "Türkçedeki **BasketBOL**, **FutBOL**, **VoleyBOL**, **HentBOL** kelimelerinin sonundaki 'BOL' aslında İngilizcedeki 'BALL'dur. Yani 'Basket Topu', 'Ayak Topu' demektir. **BOL = BALL (TOP)** bağlantısını buradan kurabilirsiniz.",
-            "example": "Fut (Ayak) + Bol (Top) = Football"
+            "word": "FutBOL / BasketBOL + Balo = Ball",
+            "connection_type": "Çift Kökenli Köprü (Spor Ödünçlemeleri & Eş Seslilik)",
+            "story": "Türkçede her gün kullandığımız <b>FutBOL</b>, <b>BasketBOL</b>, <b>VoleyBOL</b> ve <b>HentBOL</b> kelimelerinin sonundaki <b>-BOL</b>, aslında doğrudan İngilizce <b>ball</b> (top) kelimesidir! Üstelik ikinci ve tamamen ayrı kökenli anlam olan <b>balo</b> (resmî danslı davet) da Fransızca <i>bal</i> ve Latince <i>ballare</i> ('dans etmek') kökünden hem Türkçeye <b>balo</b> ve <b>bale</b> olarak, hem de İngilizceye <b>ball</b> ve <b>ballet</b> olarak geçmiştir. Yani tek bir kelimeyi Türkçedeki iki tanıdık köprüyle—<b>-BOL</b> ve <b>BALO</b>—kalıcı biçimde zihninize kazıyabilirsiniz.",
+            "example": "Fut (ayak) + bol (top) = football | Balo / bale = ball / ballet"
         }
     },
     "stories": {
         "A1": {
-            "tr": "Ali parkta. Onun bir <strong>top</strong>u var. Kırmızı bir <strong>balon</strong> da görüyor. Ali <strong>top</strong>u atıyor. Köpek <strong>top</strong>u yakalıyor. <strong>Top</strong> oynamak çok eğlenceli.",
-            "en": "Ali is in the park. He has a <strong>ball</strong>. He sees a red <strong>balloon</strong> too. Ali throws the <strong>ball</strong>. The dog catches the <strong>ball</strong>. Playing with a <strong>ball</strong> is very fun."
+            "tr": "Ali güneşli bir günde parkta oynuyor. Yanında parlak kırmızı bir <strong>top</strong> var. Gökyüzünde renkli bir <strong>balon</strong> süzülüyor. Ali <strong>topu</strong> çimlerin üzerine atıyor, küçük köpeği ise hemen koşup <strong>topu</strong> yakalıyor. Parkta <strong>topla</strong> oynamak ikisi için de çok eğlenceli.",
+            "en": "Ali is playing in the park on a sunny day. He has a bright red <strong>ball</strong> with him. A colorful <strong>balloon</strong> is floating in the sky. Ali throws the <strong>ball</strong> across the grass, and his little dog runs and catches the <strong>ball</strong> right away. Playing with a <strong>ball</strong> in the park is great fun for both of them."
         },
         "A2": {
-            "tr": "Kış geldi ve her yer karla kaplandı. Çocuklar bahçede. Bir <strong>kartopu</strong> savaşı yapıyorlar. Ahmet büyük bir <strong>kartopu</strong> yaptı. Arkadaşına attı. Sonra eve gittiler ve sıcak çikolata içtiler. harika bir gün geçirdiler (had a <strong>ball</strong>).",
-            "en": "Winter came, and everywhere was covered with snow. The children are in the garden. They are having a <strong>snowball</strong> fight. Ahmet made a big <strong>snowball</strong>. He threw it at his friend. Then they went home and drank hot chocolate. They had a <strong>ball</strong>."
+            "tr": "Gece yağan kar sabaha kadar bütün bahçeyi bembeyaz yaptı. Çocuklar eldivenlerini giyip dışarı koştular ve hemen büyük bir <strong>kartopu</strong> savaşı başlattılar. Ahmet iki eliyle kocaman bir <strong>kartopu</strong> yuvarlayıp kardan adamın gövdesini yaptı. Üşüyünce eve girip sıcak çikolata içtiler; gerçekten <strong>harika vakit geçirdiler</strong>.",
+            "en": "The snow that fell overnight turned the whole yard pure white by morning. The children put on their gloves, ran outside, and immediately started a big <strong>snowball</strong> fight. Ahmet rolled a huge <strong>snowball</strong> with both hands to build the snowman's body. When they got cold, they went inside for hot chocolate; they truly had a <strong>ball</strong>."
         },
         "B1": {
-            "tr": "Okul yıl sonunda büyük bir <strong>balo</strong> (dans partisi) düzenliyor. <strong>Balo salonu</strong> çok büyük ve güzel olacak. Herkes en güzel kıyafetlerini giyecek. Ben dans etmeyi bilmiyorum ama müziği severim. Belki orada dans etmeyi öğrenirim.",
-            "en": "The school is organizing a big <strong>ball</strong> at the end of the year. The <strong>ballroom</strong> will be very big and beautiful. Everyone will wear their best clothes. I don't know how to dance, but I like music. Maybe I will learn to dance there."
+            "tr": "Okulumuz bu yıl yardım amaçlı büyük bir kış <strong>balosu</strong> düzenliyor. Tarihî otelin <strong>balo salonu</strong> yüzlerce küçük ışık ve beyaz çiçeklerle süslenecek. Herkes en şık kıyafetlerini hazırladı. Ben pek iyi dans edemiyorum, bu yüzden <strong>bale</strong> eğitimi alan kuzenimden birkaç temel adım öğretmesini istedim. Müzik başladığında kendimi daha rahat hissedeceğimden eminim.",
+            "en": "Our school is hosting a grand winter charity <strong>ball</strong> this year. The historic hotel's <strong>ballroom</strong> will be decorated with hundreds of tiny lights and white flowers. Everyone has prepared their most elegant outfits. I am not a great dancer, so I asked my cousin, who studies <strong>ballet</strong>, to teach me a few basic steps. I am sure I will feel much more confident once the music starts."
         },
         "B2": {
-            "tr": "Tenis sadece bir <strong>top</strong>a vurmak değildir. Strateji ve hız gerektirir. Oyuncu <strong>top</strong>u (gözünü) dikkatle izlemelidir (keep eye on the <strong>ball</strong>). Küçük bir hata maçı kaybettirebilir. Profesyonel tenisçiler (tenis <strong>baller</strong>s) her gün saatlerce antrenman yapar. Onların konsantrasyonu inanılmazdır.",
-            "en": "Tennis is not just about hitting a <strong>ball</strong>. It requires strategy and speed. The player must keep their eye on the <strong>ball</strong> carefully. A small mistake can lose the match. Professional tennis <strong>ballers</strong> (players) practice for hours every day. Their concentration is incredible."
+            "tr": "Şampiyonluk finalinde sadece güçlü vuruşlar yapmak yetmez; oyuncunun son saniyeye kadar <strong>gözünü toptan ve hedeften ayırmaması</strong> gerekir. Antrenörümüz molada bize çok <strong>uyanık ve oyuna hâkim</strong> olmamızı, çünkü tek bir dikkatsizliğin hızla <strong>çığ gibi büyüyüp</strong> maçı elimizden alabileceğini hatırlattı. Rakibin taktik değiştirmesiyle ikinci yarı bambaşka bir <strong>oyuna</strong> dönüştü, ama soğukkanlılığımızı koruyarak kazandık.",
+            "en": "In a championship final, powerful shots alone are not enough; a player must keep their eye on the <strong>ball</strong> until the very last second. During the timeout, our coach reminded us to stay sharp and on the <strong>ball</strong>, because a single careless error could quickly <strong>snowball</strong> and cost us the match. When our rivals shifted tactics, the second half became a whole new <strong>ballgame</strong>, yet we kept our composure and won."
         },
         "C1": {
-            "tr": "Proje yöneticisi ekibini topladı. 'Arkadaşlar, bu projede hata yaptık (dropped the <strong>ball</strong>)' dedi. 'Şartları yanlış tahmin ettik (<strong>ballpark</strong> figure was wrong).' Şimdi durumu düzeltmek için çok çalışmalıyız. Müşteri bir açıklama bekliyor. Top artık bizim sahamızda (<strong>ball</strong> is in our court). Sorumluluğu almalı ve çözümü bulmalıyız.",
-            "en": "The project manager gathered his team. 'Friends, we dropped the <strong>ball</strong> on this project,' he said. 'Our <strong>ballpark</strong> figure regarding the conditions was wrong.' Now we must work hard to fix the situation. The client expects an explanation. The <strong>ball</strong> is in our court now. We must take responsibility and find the solution."
+            "tr": "Lansman haftası yaklaşırken proje direktörü acil bir toplantı düzenledi. Dış ajansın takvim konusunda <strong>sorumluluğunu aksattığını</strong> ve ilk başta sunduğu <strong>kabaca tahmini bütçenin</strong> gerçek maliyetlerin çok altında kaldığını açıkça dile getirdi. Masrafların daha fazla <strong>şişmesini</strong> engellemek için yeni bir kurtarma planını hemen <strong>harekete geçirmek</strong> gerekiyordu. Müşteriye şeffaf bir takvim sunuldu; artık son onay için <strong>top karşı taraftaydı</strong>.",
+            "en": "As launch week approached, the project director called an urgent meeting. She stated candidly that the external agency had dropped the <strong>ball</strong> on the schedule and that its initial <strong>ballpark</strong> budget fell far short of the actual costs. To prevent expenses from <strong>ballooning</strong> any further, the team needed to get the <strong>ball</strong> rolling on a recovery plan immediately. A transparent timeline was delivered to the client; now the <strong>ball</strong> was firmly in their court for final approval."
         },
         "C2": {
-            "tr": "Göz küresinin (<strong>eyeball</strong>) anatomisi, evrimin bir harikasıdır. Işığı yakalayan ve beyne ileten bu mükemmel küre (<strong>sphere</strong>), dünyayı algılamamızı sağlar. Doktorlar, göz küresinin şeklindeki en ufak bir bozulmanın görme yetisini nasıl etkilediğini açıklıyor. Tıp öğrencileri, bu karmaşık organı anlamak için maket küreler üzerinde çalışıyorlar. Göz, vücudun en küçük ama en işlevsel '<strong>top</strong>'udur.",
-            "en": "The anatomy of the <strong>eyeball</strong> is a marvel of evolution. This perfect <strong>sphere</strong>, catching light and transmitting it to the brain, allows us to perceive the world. Doctors explain how the slightest distortion in the shape of the <strong>eyeball</strong> affects vision. Medical students study on model spheres to understand this complex organ. The eye is the body's smallest but most functional '<strong>ball</strong>'."
+            "tr": "İnsan <strong>göz küresinin</strong> kusursuz optik dengesinden gökyüzünde parlayan dev bir plazma <strong>küresine</strong> kadar yuvarlak form, doğanın en verimli mimarisidir. Dilbilim açısından bakıldığında ise İngilizcedeki <strong>ball</strong> sözcüğü başlı başına bir tarih sahnesidir: Viking çağının basit oyun <strong>topu</strong> ile Rönesans saraylarının ışıltılı <strong>balo salonlarını</strong> doğuran Latince dans kökü, yüzyıllar içinde tek bir seste buluşmuştur. Bugün bir yönetici toplantıda <strong>tahmini bir rakam</strong> isterken ya da sorumluluğu devrederken, farkında olmadan hem antik sahaların hem de klasik <strong>bale</strong> geleneğinin yankısını taşır.",
+            "en": "From the exquisite optical balance of the human <strong>eyeball</strong> to a blazing <strong>ball</strong> of plasma suspended in deep space, the spherical form remains nature's most efficient architecture. Linguistically, however, the English word <strong>ball</strong> is a historical crossroads in its own right: the humble Germanic play <strong>ball</strong> and the Latin dance root that gave rise to gleaming Renaissance <strong>ballrooms</strong> converged over centuries into a single homonymous form. Today, when an executive asks for a <strong>ballpark</strong> figure or shifts accountability in a boardroom, the language quietly echoes both ancient arenas and the grace of classical <strong>ballet</strong>."
         }
     }
 }

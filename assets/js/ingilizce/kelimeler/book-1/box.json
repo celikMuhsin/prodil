@@ -1,0 +1,661 @@
+{
+    "id": "box",
+    "meta": {
+        "cefr_level": "A1",
+        "frequency_band": "High Frequency",
+        "part_of_speech": [
+            "noun",
+            "verb"
+        ]
+    },
+    "phonetics": {
+        "ipa": "/bɒks/",
+        "syllabification": [
+            "box"
+        ]
+    },
+    "definitions": [
+        {
+            "sense_id": "def_1",
+            "core_meaning_en": "A rigid container, typically square or rectangular and made of cardboard, wood, metal, or plastic, used for storing, transporting, or gifting objects.",
+            "core_meaning_tr": "Eşya saklamak, taşımak veya hediye sunmak için kullanılan; genellikle karton, ahşap, metal ya da plastikten yapılan kutu veya sandık.",
+            "context_tags": [
+                "daily_life",
+                "packaging",
+                "logistics"
+            ],
+            "grammar_pattern": "a [material/purpose] + box | a box of + [plural/uncountable noun] (countable)",
+            "example": {
+                "sentence": "She packed all her winter books into a sturdy cardboard <b>box</b> and sealed it with tape.",
+                "translation": "Tüm kışlık kitaplarını sağlam bir karton <b>kutuya</b> yerleştirdi ve bantla kapattı."
+            }
+        },
+        {
+            "sense_id": "def_2",
+            "core_meaning_en": "A small printed or digital square on a form, questionnaire, or web page where you enter text or place a mark to select an option.",
+            "core_meaning_tr": "Form, anket veya internet sayfalarında işaret koyulan ya da bilgi yazılan kutucuk.",
+            "context_tags": [
+                "administration",
+                "technology",
+                "forms"
+            ],
+            "grammar_pattern": "tick/check the box | type into a search/text box",
+            "example": {
+                "sentence": "Please tick the <b>box</b> at the bottom of the page to confirm that you have read the terms.",
+                "translation": "Koşulları okuduğunuzu onaylamak için lütfen sayfanın altındaki <b>kutucuğu</b> işaretleyin."
+            }
+        },
+        {
+            "sense_id": "def_3",
+            "core_meaning_en": "A small, private enclosed seating area for a group of spectators in a theater, concert hall, or stadium, or a small booth for a specific official function.",
+            "core_meaning_tr": "Tiyatro, konser salonu veya stadyumda özel izleyici grubuna ayrılan loca; ayrıca belirli bir görev için ayrılmış küçük bölme veya gişe.",
+            "context_tags": [
+                "entertainment",
+                "theater",
+                "sports"
+            ],
+            "grammar_pattern": "a VIP/private/royal box | the jury/witness box | box office",
+            "example": {
+                "sentence": "For their twentieth anniversary, they watched the opera from a private <b>box</b> overlooking the stage.",
+                "translation": "Yirminci evlilik yıl dönümlerinde operayı sahneye tepeden bakan özel bir <b>locadan</b> izlediler."
+            }
+        },
+        {
+            "sense_id": "def_4",
+            "core_meaning_en": "To put items, goods, or products into boxes for storage, shipping, or retail sale.",
+            "core_meaning_tr": "Eşyaları, ürünleri veya malları saklamak, taşımak ya da satmak amacıyla kutulamak.",
+            "context_tags": [
+                "moving",
+                "commerce",
+                "action"
+            ],
+            "grammar_pattern": "box + [object] (up) (transitive verb)",
+            "example": {
+                "sentence": "Before the movers arrived, we spent the entire evening <b>boxing</b> up our fragile kitchenware.",
+                "translation": "Nakliyeciler gelmeden önce bütün akşamı kırılacak mutfak eşyalarımızı <b>kutulayarak</b> geçirdik."
+            }
+        },
+        {
+            "sense_id": "def_5",
+            "core_meaning_en": "To fight an opponent with gloved fists in the sport of boxing, or (in older and idiomatic use) to strike someone lightly or sharply with the hand.",
+            "core_meaning_tr": "Boks sporu yapmak, ringde yumruklaşarak dövüşmek; (deyimsel kullanımda) tokatlamak veya yumruklamak.",
+            "context_tags": [
+                "sports",
+                "martial_arts",
+                "idiomatic"
+            ],
+            "grammar_pattern": "box (intransitive) | box + [opponent] | box someone's ears",
+            "example": {
+                "sentence": "He began to <b>box</b> at a neighborhood gym when he was fourteen and eventually won a national medal.",
+                "translation": "On dört yaşındayken mahalledeki bir salonda <b>boks yapmaya</b> başladı ve sonunda ulusal bir madalya kazandı."
+            }
+        },
+        {
+            "sense_id": "def_6",
+            "core_meaning_en": "Informally, a very small, plain, or cramped room, apartment, or house; in informal British English, 'the box' also refers to television.",
+            "core_meaning_tr": "Mecazi ve gündelik dilde çok dar, kutu gibi sıkışık oda veya ev; İngiliz İngilizcesinde argo/gündelik olarak televizyon ('the box').",
+            "context_tags": [
+                "informal",
+                "housing",
+                "british_english"
+            ],
+            "grammar_pattern": "just a box (figurative) | on the box (BrE informal = on TV)",
+            "example": {
+                "sentence": "Our new house is just a <b>box</b>, yet its sunny balcony makes it feel warm and welcoming.",
+                "translation": "Yeni evimiz küçücük bir <b>kutu</b> gibi ama güneş alan balkonu burayı sıcak ve samimi kılıyor."
+            }
+        }
+    ],
+    "grammar_profile": {
+        "structures": [
+            {
+                "pattern": "a box → boxes (Regular '-es' Plural & 3rd Person Verb Rule)",
+                "usage_level": "Core",
+                "notes_tr": "<b>Box</b> sözcüğü <b>-x</b> harfiyle bittiği için çoğul yapılırken ve geniş zamanda <i>he/she/it</i> öznesiyle fiil olarak çekimlenirken asla yalnızca <i>-s</i> almaz; mutlaka <b>-es</b> eklenir ve /ˈbɒk.sɪz/ biçiminde iki heceli okunur. Yazımda <i>boxs</i> biçimi kesinlikle yanlıştır.",
+                "example": "Two wooden <b>boxes</b> arrived at the warehouse, and every morning my cousin <b>boxes</b> at the local club.",
+                "example_tr": "Depoya iki ahşap <b>kutu</b> ulaştı ve kuzenim her sabah yerel kulüpte <b>boks yapıyor</b>."
+            },
+            {
+                "pattern": "a box of + [plural / uncountable noun] (Measure / Partitive Phrase)",
+                "usage_level": "Core",
+                "notes_tr": "Türkçedeki 'bir kutu çikolata / mendil / kibrit' tamlamasında arada edat yoktur; ancak İngilizcede <b>box</b> ile içindeki madde arasına mutlaka <b>of</b> konur: <b>a box of chocolates</b>, <b>a box of tissues</b>, <b>a box of cereal</b>. Özne-fiil uyumunda fiil, <i>of</i> sonrası çoğul isme değil, tekil <b>box</b> öznesine göre çekimlenir.",
+                "example": "A <b>box of</b> Belgian chocolates was waiting on her desk when she returned from lunch.",
+                "example_tr": "Öğle yemeğinden döndüğünde masasında <b>bir kutu</b> Belçika çikolatası bekliyordu."
+            },
+            {
+                "pattern": "in a box vs. on the box (Prepositional Contrast)",
+                "usage_level": "Core",
+                "notes_tr": "Nesnelerin fiziksel olarak kutunun içinde bulunması için <b>in / inside a box</b>, form üzerindeki bir kutucuğa işaret koymak için <b>in the box</b> kullanılır. Buna karşılık İngiliz İngilizcesinde <b>on the box</b> ifadesi bambaşka bir anlam taşır ve gündelik dilde 'televizyonda' demektir.",
+                "example": "We kept the old photographs <b>in a box</b> under the bed while a classic documentary was playing <b>on the box</b>.",
+                "example_tr": "Televizyonda klasik bir belgesel oynarken eski fotoğrafları yatağın altındaki <b>bir kutuda</b> sakladık."
+            },
+            {
+                "pattern": "box + [object] + up vs. box + [someone] + in (Phrasal Verbs)",
+                "usage_level": "Intermediate",
+                "notes_tr": "<b>Box up</b>, eşyaları tamamen kutulara yerleştirip toplamak anlamına gelir ve ayrılabilir (separable) bir öbek fiildir (<i>box the books up</i> / <i>box them up</i>). <b>Box someone in</b> ise hem fiziksel olarak (örneğin bir arabayı park halinde kıpırdayamaz biçimde sıkıştırmak) hem de mecazi olarak birinin seçeneklerini ve hareket alanını daraltmak demektir; edilgen <b>be boxed in</b> kalıbı çok yaygındır.",
+                "example": "The delivery truck <b>boxed our car in</b> completely, and at work the rigid contract left the designers feeling <b>boxed in</b>.",
+                "example_tr": "Kargo kamyonu <b>arabamızı tamamen sıkıştırdı</b>; iş yerinde ise katı sözleşme tasarımcıları <b>köşeye sıkışmış</b> hissettirdi."
+            },
+            {
+                "pattern": "tick the box (BrE) / check the box (AmE) & tick all the boxes",
+                "usage_level": "Intermediate",
+                "notes_tr": "Formlarda kutucuk işaretlemek için İngiliz İngilizcesi <b>tick the box</b>, Amerikan İngilizcesi <b>check the box</b> kalıbını tercih eder. Çoğul biçimdeki <b>tick/check all the boxes</b> deyimi ise bir adayın, ürünün veya projenin aranan tüm ölçütleri eksiksiz karşıladığını belirtir.",
+                "example": "Applicants must <b>check the box</b> for residency status, and ideally the chosen manager will <b>tick all the boxes</b> for leadership.",
+                "example_tr": "Başvuru sahipleri ikamet durumu <b>kutucuğunu işaretlemeli</b> ve ideal olarak seçilen yönetici liderlik konusunda <b>tüm kriterleri karşılamalıdır</b>."
+            }
+        ],
+        "tense_logic": {
+            "why_use_it": "Türkçe konuşan öğrenciler <b>box</b> sözcüğünde özellikle üç temel noktada hata yapar: (1) <b>-x</b> ile biten kelimenin çoğulunda <i>-es</i> eklemeyi unutup <i>boxs</i> yazmak; (2) 'bir kutu mendil' derken <b>of</b> edatını düşürmek; (3) 'boks yapmak' ifadesini Türkçeden birebir çevirerek <i>make box</i> demek yerine doğrudan <b>box</b> fiilini veya <b>do boxing</b> yapısını kullanmamak.",
+            "critical_comparison": {
+                "context": "Çoğul Yazım Kuralı: '-x' ile Biten İsimlerde 'boxes' (Asla 'boxs' Değil!)",
+                "rule": "İngilizcede <b>-s, -ss, -sh, -ch, -x</b> veya <b>-z</b> sesleriyle biten tüm tekil isimler (ve geniş zaman 3. tekil şahıs fiilleri) telaffuz kolaylığı gereği <b>-es</b> alır ve son hece /ɪz/ olarak okunur: <b>box → boxes</b> (/ˈbɒk.sɪz/), tıpkı <i>fox → foxes</i> ve <i>tax → taxes</i> gibi.",
+                "example_wrong": "We carried five heavy cardboard boxs up to the third floor.",
+                "example_wrong_tr": "Üçüncü kata beş ağır karton kutu taşıdık. (Hatalı: '-x' ile biten kelimeler '-s' değil, mutlaka '-es' alır → 'boxes')",
+                "example_right": "We carried five heavy cardboard boxes up to the third floor.",
+                "example_right_tr": "Üçüncü kata beş ağır karton kutu taşıdık."
+            }
+        }
+    },
+    "sentence_progression": {
+        "description": "Kelimenin A1'den C1'e seviyeler arası anlam, dilbilgisi ve deyimsel kullanım derinliği",
+        "levels": [
+            {
+                "cefr": "A1",
+                "en": "There is a small red gift box on the kitchen table.",
+                "tr": "Mutfak masasının üzerinde küçük, kırmızı bir hediye kutusu var.",
+                "grammar_focus": "There is + Indefinite Article + Compound Noun"
+            },
+            {
+                "cefr": "A2",
+                "en": "Please tick the box at the bottom of the form before you hand it in.",
+                "tr": "Formu teslim etmeden önce lütfen alt kısımdaki kutucuğu işaretleyin.",
+                "grammar_focus": "Imperative + Time Clause (before) + Form Collocation"
+            },
+            {
+                "cefr": "B1",
+                "en": "We spent the whole weekend boxing up our winter clothes and carrying the boxes to the attic.",
+                "tr": "Bütün hafta sonunu kışlık kıyafetlerimizi kutulayıp kutuları tavan arasına taşıyarak geçirdik.",
+                "grammar_focus": "spend time + V-ing + Phrasal Verb (box up) + Plural (-es)"
+            },
+            {
+                "cefr": "B2",
+                "en": "Although the candidate ticked all the boxes on paper, the committee wanted someone who could think outside the box.",
+                "tr": "Aday kâğıt üzerinde tüm kriterleri karşılasa da komite, kalıpların dışında düşünebilecek birini istiyordu.",
+                "grammar_focus": "Concessive Clause (Although) + High-Frequency Business Idioms"
+            },
+            {
+                "cefr": "C1",
+                "en": "Regulators warn that deploying opaque black-box algorithms in clinical diagnostics could open a Pandora's box of ethical and legal liabilities.",
+                "tr": "Düzenleyici kurumlar, klinik teşhislerde şeffaf olmayan kara kutu algoritmalarını devreye almanın etik ve hukuki sorumluluklar açısından bir Pandora'nın kutusu açabileceği uyarısında bulunuyor.",
+                "grammar_focus": "Reporting Verb + Gerund Subject + Academic & Mythological Metaphors"
+            }
+        ]
+    },
+    "collocations": {
+        "modifiers_adverbs": [
+            {
+                "turkish": "karton / mukavva (kutu)",
+                "word": "cardboard",
+                "strength": "strong",
+                "example": "Most online orders arrive in recyclable <b>cardboard boxes</b> sealed with paper tape.",
+                "example_tr": "Çoğu çevrimiçi sipariş, kâğıt bantla mühürlenmiş geri dönüştürülebilir <b>karton kutular</b> içinde geliyor."
+            },
+            {
+                "turkish": "kara (kutu — uçak veya yapay zekâ)",
+                "word": "black",
+                "strength": "strong",
+                "example": "Investigators recovered the aircraft's <b>black box</b> to reconstruct the final minutes of the flight.",
+                "example_tr": "Araştırmacılar, uçuşun son dakikalarını yeniden canlandırmak için uçağın <b>kara kutusunu</b> buldu."
+            },
+            {
+                "turkish": "hediye (kutusu)",
+                "word": "gift",
+                "strength": "strong",
+                "example": "The artisan placed the hand-painted ceramic mug inside a velvet-lined <b>gift box</b>.",
+                "example_tr": "Zanaatkâr, el boyaması seramik kupayı kadife kaplı bir <b>hediye kutusunun</b> içine yerleştirdi."
+            },
+            {
+                "turkish": "ahşap / tahta (kutu / sandık)",
+                "word": "wooden",
+                "strength": "strong",
+                "example": "My grandfather kept his pocket watch and old letters inside a carved <b>wooden box</b>.",
+                "example_tr": "Dedem cep saatini ve eski mektuplarını oymalı bir <b>ahşap kutunun</b> içinde saklardı."
+            },
+            {
+                "turkish": "özel / VIP (loca)",
+                "word": "VIP",
+                "strength": "medium",
+                "example": "Sponsors were invited to watch the championship final from a glass-fronted <b>VIP box</b>.",
+                "example_tr": "Sponsorlar, şampiyonluk finalini cam cepheli bir <b>VIP locadan</b> izlemeye davet edildi."
+            }
+        ],
+        "verbs_preceding": [
+            {
+                "turkish": "işaretlemek (kutucuğu)",
+                "word": "tick / check",
+                "example": "Make sure you <b>tick</b> the correct box before submitting your exam registration.",
+                "example_tr": "Sınav kaydınızı göndermeden önce doğru kutucuğu <b>işaretlediğinizden</b> emin olun."
+            },
+            {
+                "turkish": "doldurmak / yerleştirmek (kutuya)",
+                "word": "pack",
+                "example": "We stayed up past midnight to <b>pack</b> the last few boxes before moving day.",
+                "example_tr": "Taşınma gününden önce son birkaç kutuyu <b>doldurmak</b> için gece yarısından sonraya kadar ayakta kaldık."
+            },
+            {
+                "turkish": "mühürlemek / bantlayıp kapatmak",
+                "word": "seal",
+                "example": "Check the address label twice before you <b>seal</b> the box for international shipping.",
+                "example_tr": "Uluslararası gönderi için kutuyu <b>bantlayıp kapatmadan</b> önce adres etiketini iki kez kontrol et."
+            },
+            {
+                "turkish": "boşaltmak",
+                "word": "empty",
+                "example": "It took us three days to <b>empty</b> all the moving boxes and organize the bookshelves.",
+                "example_tr": "Tüm taşınma kutularını <b>boşaltıp</b> kitap raflarını düzenlememiz üç gün sürdü."
+            }
+        ]
+    },
+    "lexical_nuance": {
+        "synonym_scale": {
+            "concept": "Storage & Transport Containers (Light Packaging to Heavy Freight)",
+            "turkishConcept": "Saklama ve Taşıma Kapları (Hafif Ambalajdan Ağır Nakliye Sandığına)",
+            "description": "Hafif günlük karton ambalajdan çok yönlü kutuya, koruyucu kılıf ve kasadan kilitli ahşap sandığa ve ağır endüstriyel nakliye kasasına uzanan dayanıklılık ve hacim skalası.",
+            "scale": [
+                {
+                    "value": 2,
+                    "word": "carton",
+                    "turkish": "karton kutu / ambalaj",
+                    "note": "Süt, meyve suyu, yumurta veya küçük tüketim ürünleri için kullanılan ince, hafif karton kaptır.",
+                    "usage": "Market alışverişi, gıda ambalajı ve hafif perakende paketlemelerinde en doğal terimdir.",
+                    "description_tr": "Genellikle tek kullanımlık veya hafif koruma amaçlı, ince mukavva/karton malzemeden üretilmiş kutudur.",
+                    "example_en": "Could you pick up a <b>carton</b> of milk and a dozen eggs on your way home?",
+                    "example_tr": "Eve dönerken bir <b>karton kutu</b> süt ve bir düzine yumurta alabilir misin?",
+                    "strength": "En Hafif"
+                },
+                {
+                    "value": 4,
+                    "word": "box",
+                    "turkish": "kutu",
+                    "note": "Karton, plastik, metal veya ahşap fark etmeksizin her boyuttaki standart kapalı kabı kapsayan en genel sözcüktür.",
+                    "usage": "Günlük yaşam, kargo, hediye paketleme, form kutucuğu ve mecazi deyimlerde ana şemsiye kelimedir.",
+                    "description_tr": "Malzeme veya boyut kısıtlaması olmaksızın dikdörtgen/kare biçimli her türlü saklama ve taşıma kabını anlatır.",
+                    "example_en": "The courier left a large brown <b>box</b> right outside our front door.",
+                    "example_tr": "Kurye, ön kapımızın hemen dışına büyük kahverengi bir <b>kutu</b> bıraktı.",
+                    "strength": "Standart"
+                },
+                {
+                    "value": 6,
+                    "word": "case",
+                    "turkish": "kılıf / çanta / kasa",
+                    "note": "Belirli bir nesneyi darbelere karşı koruyacak veya düzenli taşıyacak biçimde tasarlanmış özel kaptır.",
+                    "usage": "Enstrüman, gözlük, evrak (briefcase), bavul (suitcase) veya şişe kasaları (a case of water) için kullanılır.",
+                    "description_tr": "Sıradan bir kutunun ötesinde, içindeki eşyanın formuna uygun koruyucu veya düzenli ticari taşıma kabıdır.",
+                    "example_en": "Always store your violin inside its padded hard <b>case</b> after rehearsing.",
+                    "example_tr": "Provadan sonra kemanını daima yumuşak astarlı sert <b>kılıfının</b> içinde sakla.",
+                    "strength": "Koruyucu"
+                },
+                {
+                    "value": 8,
+                    "word": "chest",
+                    "turkish": "sandık",
+                    "note": "Genellikle kalın ahşap veya metalden yapılan, menteşeli kapaklı ve çoğu zaman kilitli sağlam saklama sandığıdır.",
+                    "usage": "Değerli eşya (treasure chest), alet takımı (tool chest) veya çeyiz/battaniye saklama bağlamlarında kullanılır.",
+                    "description_tr": "Uzun ömürlü, ağır ve genellikle mobilya niteliği taşıyan kapaklı saklama sandığını ifade eder.",
+                    "example_en": "An antique cedar <b>chest</b> filled with handwoven rugs stood in the corner of the hallway.",
+                    "example_tr": "Koridorun köşesinde el dokuması kilimlerle dolu antika bir sedir <b>sandık</b> duruyordu.",
+                    "strength": "Ağır ve Kalıcı"
+                },
+                {
+                    "value": 10,
+                    "word": "crate",
+                    "turkish": "tahta kasa / nakliye sandığı",
+                    "note": "Ağır makineleri, tarım ürünlerini veya uluslararası yükleri taşımak için çıtalı ahşap ya da sert plastikten yapılan endüstriyel kasadır.",
+                    "usage": "Lojistik, denizcilik, ihracat, sanat eseri nakliyesi ve depo operasyonlarında kullanılır.",
+                    "description_tr": "Sıradan kutuların taşıyamayacağı kadar ağır veya hacimli yükler için tasarlanmış en dayanıklı nakliye kasasıdır.",
+                    "example_en": "The museum packed the marble statue inside a custom-built wooden <b>crate</b> for overseas transport.",
+                    "example_tr": "Müze, mermer heykeli deniz aşırı nakliye için özel yapım ahşap bir <b>sandığa (kasaya)</b> yerleştirdi.",
+                    "strength": "En Ağır / Endüstriyel"
+                }
+            ]
+        },
+        "antonyms": [
+            {
+                "value": 2,
+                "word": "unbox",
+                "turkish": "kutusundan çıkarmak / kutu açılımı yapmak",
+                "note": "Fiil anlamındaki 'box / box up' (kutulamak) eyleminin doğrudan tersidir; özellikle yeni satın alınan teknoloji ve tüketici ürünlerini kutusundan çıkarma eylemini anlatır.",
+                "description_tr": "Bir nesneyi kutuya yerleştirip kapatmak yerine koruyucu ambalajından ve kutusundan ilk kez çıkarma eylemidir.",
+                "example_en": "Millions of viewers watched the tech reviewer <b>unbox</b> the prototype laptop live on stream.",
+                "example_tr": "Milyonlarca izleyici, teknoloji yorumcusunun prototip dizüstü bilgisayarı canlı yayında <b>kutusundan çıkarmasını</b> izledi."
+            },
+            {
+                "value": 4,
+                "word": "unpack",
+                "turkish": "paketini / kutusunu açıp boşaltmak",
+                "note": "Taşınma veya seyahat sonrasında 'box up' edilmiş tüm kutu ve bavulları açıp eşyaları yerleştirmeyi ifade eder.",
+                "description_tr": "Kutulanmış eşyaları, valizleri veya kargoları açarak içindekileri çıkarma ve kullanıma hazırlama eylemidir.",
+                "example_en": "Although we moved into the apartment last Tuesday, we still haven't <b>unpacked</b> half the kitchen boxes.",
+                "example_tr": "Daireye geçen salı taşınmamıza rağmen mutfak kutularının yarısını hâlâ <b>açıp yerleştirmedik</b>."
+            }
+        ]
+    },
+    "pragmatics": {
+        "idioms_and_phrases": [
+            {
+                "phrase": "think outside the box",
+                "meaning_tr": "kalıpların dışında / yaratıcı ve alışılmadık biçimde düşünmek",
+                "register": "neutral / business",
+                "example": "To cut energy waste without raising costs, our engineering team had to <b>think outside the box</b>.",
+                "example_tr": "Maliyetleri artırmadan enerji israfını azaltmak için mühendislik ekibimizin <b>kalıpların dışında düşünmesi</b> gerekti."
+            },
+            {
+                "phrase": "tick / check all the boxes",
+                "meaning_tr": "aranan tüm kriterleri ve beklentileri eksiksiz karşılamak",
+                "register": "neutral / business",
+                "example": "With its quiet neighborhood, fast metro access, and reasonable rent, the apartment <b>ticked all the boxes</b>.",
+                "example_tr": "Sakin mahallesi, hızlı metro ulaşımı ve makul kirasıyla daire <b>tüm kriterleri eksiksiz karşıladı</b>."
+            },
+            {
+                "phrase": "box office",
+                "meaning_tr": "sinema veya tiyatro gişesi; bir filmin elde ettiği gişe hasılatı ve ticari başarısı",
+                "register": "neutral / media",
+                "example": "Despite mixed reviews from critics, the animated adventure dominated the global <b>box office</b> for four weeks.",
+                "example_tr": "Eleştirmenlerden karışık yorumlar almasına rağmen animasyon macera filmi dört hafta boyunca küresel <b>gişeye</b> hükmetti."
+            },
+            {
+                "phrase": "open Pandora's box",
+                "meaning_tr": "Pandora'nın kutusunu açmak (geri dönülmez, kontrol edilmesi güç ve zincirleme sorunlara yol açan bir süreci başlatmak)",
+                "register": "formal / literary",
+                "example": "Bioethicists argue that editing human embryos without strict oversight could <b>open Pandora's box</b>.",
+                "example_tr": "Biyoetik uzmanları, sıkı denetim olmadan insan embriyolarını düzenlemenin <b>Pandora'nın kutusunu açabileceğini</b> savunuyor."
+            },
+            {
+                "phrase": "box someone in / be boxed in",
+                "meaning_tr": "birini köşeye sıkıştırmak, hareket alanını ve seçeneklerini daraltmak (araç için: etrafını kapatıp çıkışını engellemek)",
+                "register": "informal / neutral",
+                "example": "Rising debt and a rigid supplier agreement left the small manufacturer feeling completely <b>boxed in</b>.",
+                "example_tr": "Artan borçlar ve katı tedarikçi sözleşmesi, küçük üreticiyi tamamen <b>köşeye sıkışmış</b> bir duruma soktu."
+            },
+            {
+                "phrase": "black box",
+                "meaning_tr": "kara kutu (uçaklarda uçuş verilerini kaydeden cihaz; bilim ve yapay zekâda girdisi-çıktısı görülen ancak iç işleyişi şeffaf olmayan sistem)",
+                "register": "technical / academic",
+                "example": "Many doctors hesitate to rely on <b>black-box</b> AI models when the software cannot explain how it reached a diagnosis.",
+                "example_tr": "Pek çok doktor, yazılımın bir teşhise nasıl ulaştığını açıklayamadığı <b>kara kutu</b> yapay zekâ modellerine güvenmekte tereddüt ediyor."
+            }
+        ],
+        "sociolinguistics": {
+            "topic": "İngiliz ve Amerikan İngilizcesi Farkları ile Dijital Kültürde 'Box'",
+            "note_en": "Everyday usage of 'box' cleanly reveals regional varieties of English. British speakers say 'tick the box', 'postbox', 'phone box', and colloquially call television 'the box' ('What's on the box tonight?'), while American speakers prefer 'check the box', 'mailbox', and 'phone booth'. In contemporary global culture, the word has reinvented itself across two booming domains: social media's consumer ritual of 'unboxing' videos and technology ethics debates surrounding opaque 'black-box' artificial intelligence.",
+            "note_tr": "<b>Box</b> sözcüğünün günlük kullanımı İngiliz ve Amerikan İngilizcesi arasındaki farkları çok net yansıtır. Britanyalılar <b>tick the box</b>, <b>postbox</b>, <b>phone box</b> der ve gündelik dilde televizyona <b>the box</b> (<i>What's on the box tonight?</i>) diye seslenir; Amerikalılar ise <b>check the box</b>, <b>mailbox</b> ve <b>phone booth</b> biçimlerini tercih eder. Çağdaş küresel kültürde ise kelime iki büyük alanda yeniden doğmuştur: sosyal medyada milyonlarca izlenen <b>unboxing</b> (kutu açılımı) videoları ve teknoloji etiği tartışmalarının merkezindeki <b>black-box AI</b> (kara kutu yapay zekâ) kavramı."
+        }
+    },
+    "cultural_context": {
+        "register": {
+            "level": "neutral",
+            "description": "<b>Box</b> günlük ev konuşmasından hukuk ve teknoloji metinlerine kadar her düzeyde yer alan temel ve nötr bir sözcüktür. <b>Cardboard box</b>, <b>box office</b> ve <b>tick the box</b> tamamen nötrdür; <b>open Pandora's box</b> ve <b>black-box model</b> akademik-resmi ton taşırken, İngiliz İngilizcesindeki <b>the box</b> (televizyon) ve <b>box someone's ears</b> ifadeleri gündelik/konuşma diline özgüdür."
+        },
+        "inclusive_language": {
+            "title": "İnsanları Kalıplara Sokmamak: 'Put People in a Box' ve 'Tick-Box Exercise'",
+            "content": "Çağdaş sosyal bilimlerde ve kurumsal iletişimde <b>put someone in a box</b> (birini dar bir kalıba/etikete sıkıştırmak) kalıbı, önyargı ve stereotipleri eleştirmek için sıkça kullanılır. Benzer biçimde, gerçek bir kapsayıcılık yerine yalnızca kâğıt üzerinde prosedür tamamlamak amacıyla yapılan yüzeysel çalışmalar <b>a tick-box exercise</b> (göstermelik kutucuk işaretleme uygulaması) olarak eleştirilir."
+        },
+        "grammar_nuance": {
+            "title": "İki Farklı Eylem, Tek Fiil: 'Box' (Kutulamak & Boks Yapmak) ve 'A Box of'",
+            "content": "<b>Box</b> fiili bağlama göre tamamen ayrı iki anlam taşır: <i>'We boxed the books'</i> (kitapları kutuladık) ve <i>'She boxed in the Olympics'</i> (Olimpiyatlarda boks yaptı). Ayrıca miktar bildiren <b>a box of + çoğul/sayılamayan isim</b> yapısında özne <b>box</b> olduğu için fiil tekil çekimlenir: <i>'A box of old tools <b>was</b> left in the garage'</i> (<i>were</i> değil!)."
+        },
+        "business_english": {
+            "title": "İş Dünyası, Teknoloji ve Yönetimde 'Box' Terimleri",
+            "content": "Kurumsal dilde <b>think outside the box</b> (yenilikçi düşünmek) ve <b>tick/check all the boxes</b> (tüm iş/müşteri kriterlerini karşılamak) en sık kullanılan ifadelerdir. Yazılım ve ürün yönetiminde <b>out of the box</b> (kutudan çıktığı anda ek kurulum gerektirmeden çalışır durumda), <b>sandbox</b> (güvenli test ortamı) ve <b>black-box testing</b> (iç koda bakmadan yalnızca girdi-çıktı üzerinden yapılan yazılım testi) temel mesleki terimlerdir; gereksiz bürokratik formaliteler ise eleştirel biçimde <b>tick-box compliance</b> diye anılır.",
+            "keywords": [
+                "think outside the box",
+                "tick all the boxes",
+                "out of the box",
+                "tick-box exercise",
+                "black-box testing",
+                "sandbox"
+            ]
+        },
+        "trivia": {
+            "title": "Boxing Day'in Boksla İlgisi Yoktur, Uçağın Kara Kutusu İse Aslında Turuncudur!",
+            "content": "İngiltere ve Milletler Topluluğu ülkelerinde 26 Aralık'ta kutlanan <b>Boxing Day</b> resmi tatilinin boks sporuyla hiçbir ilgisi yoktur! Adını, 19. yüzyılda varlıklı ailelerin ve işverenlerin Noel'in ertesi günü hizmetçilere, çıraklara ve postacılara içinde bahşiş ve hediyeler bulunan <b>Christmas box</b> (Noel kutusu) vermesinden alır. İkinci şaşırtıcı gerçek ise uçaklardaki <b>black box</b> (kara kutu) hakkındadır: Kaza enkazında veya okyanus tabanında hızla fark edilebilmesi için bu uçuş kayıt cihazları aslında siyah değil, parlak <b>turuncu</b> renge boyanır!"
+        }
+    },
+    "exam_strategies": {
+        "frequency": {
+            "yds": 55,
+            "yokdil": 50,
+            "ydt": 75,
+            "description": "YDT'de günlük yaşam, çok anlamlılık, <b>box → boxes</b> çoğul kuralı, <b>a box of</b> tamlaması ve <b>think outside the box / box office</b> gibi deyim sorularında sıkça karşınıza çıkar. YDS ve YÖKDİL'de ise yapay zekâ ve bilim metinlerinde <b>black-box algorithms</b>, etik ve siyaset parçalarında <b>Pandora's box</b> ve kültür metinlerinde <b>box-office success</b> biçimleriyle test edilir."
+        },
+        "vocabulary": [
+            {
+                "title": "Çok Anlamlılık (Polysemy) Analizi: Kutu mu, Gişe mi, Loca mı, Boks mu?",
+                "content": "Sınavda <b>box</b> kelimesini gördüğünüzde otomatik olarak yalnızca 'kutu' diye çevirmeyin. Cümlede <i>film, cinema, revenue, gross</i> varsa <b>box office</b> (gişe/hasılat); <i>form, survey, option</i> varsa <b>tick/check the box</b> (kutucuk işaretlemek); <i>theater, stadium, opera</i> varsa <b>loca</b>; <i>ring, gloves, round, match</i> varsa <b>boks yapmak</b> anlamı devreye girer.",
+                "example": "Despite its modest budget, the documentary achieved remarkable <b>box-office</b> success across Europe.",
+                "example_tr": "Mütevazı bütçesine rağmen belgesel, Avrupa genelinde dikkate değer bir <b>gişe</b> başarısı yakaladı."
+            },
+            {
+                "title": "YDS & IELTS Anahtar Deyimleri: 'Pandora's Box' ve 'Think Outside the Box'",
+                "content": "Anlam bütünlüğü ve cümle tamamlama sorularında <b>open Pandora's box</b> daima olumsuz, öngörülemez ve zincirleme sonuçlara işaret eder (<i>unintended consequences, irreversible risks</i>). Buna karşılık <b>think outside the box</b> olumlu bir yenilik ve yaratıcı problem çözme sinyali verir (<i>innovative, unconventional, creative</i>).",
+                "example": "Unregulated genetic modification could <b>open a Pandora's box</b> of ecological problems that scientists cannot easily reverse.",
+                "example_tr": "Denetimsiz genetik değişiklikler, bilim insanlarının kolayca geri döndüremeyeceği ekolojik sorunlar açısından bir <b>Pandora'nın kutusu açabilir</b>."
+            },
+            {
+                "title": "YÖKDİL Fen & Teknoloji Terimi: 'Black-Box' vs. 'Transparent'",
+                "content": "Yapay zekâ, makine öğrenimi ve mühendislik parçalarında <b>black-box</b> sıfatı neredeyse her zaman <i>opaque</i> (opak/kapalı) ile eşanlamlı, <i>transparent / explainable / interpretable</i> (şeffaf/açıklanabilir) kavramlarıyla ise zıt anlamlı olarak kurgulanır.",
+                "example": "Unlike transparent statistical models, deep neural networks often function as a <b>black box</b> whose internal reasoning remains difficult to audit.",
+                "example_tr": "Şeffaf istatistiksel modellerin aksine derin sinir ağları, iç muhakemesini denetlemenin zor olduğu bir <b>kara kutu</b> gibi işler."
+            }
+        ],
+        "grammar": [
+            {
+                "title": "Özne-Fiil Uyumu Tuzağı: 'A Box of + Plural Noun + Singular Verb'",
+                "content": "Dilbilgisi ve cloze test sorularında <b>a box of letters / tools / chocolates</b> özne konumundayken hemen fiilin önündeki çoğul isim sizi aldatabilir. Asıl özne <b>of</b> edatından önceki tekil <b>box</b> olduğu için fiil tekil (<i>is / was / has</i>) çekimlenir; çoğul <b>boxes of...</b> olduğunda ise fiil çoğul (<i>are / were / have</i>) olur.",
+                "example": "A dusty <b>box</b> of nineteenth-century maps <b>was</b> discovered behind the library staircase.",
+                "example_tr": "Kütüphane merdiveninin arkasında on dokuzuncu yüzyıldan kalma tozlu <b>bir kutu</b> harita <b>bulundu</b>."
+            },
+            {
+                "title": "Phrasal Verb & Pasif Yapı: 'Box Up' vs. 'Box In'",
+                "content": "Edat sorularında <b>box</b> fiilinin yanına gelen parçacık anlamı tamamen değiştirir: <b>box up</b> (eşyaları kutulayıp paketlemek) ile <b>box in</b> (etrafını sarıp sıkıştırmak, hareket özgürlüğünü kısıtlamak) karıştırılmamalıdır. Özellikle <i>feel / be boxed in by...</i> kalıbı mecazi kısıtlanma anlatır.",
+                "example": "Strict budgetary constraints left the municipal planners <b>boxed in</b>, forcing them to cancel two cultural projects.",
+                "example_tr": "Katı bütçe kısıtları belediye plancılarını <b>köşeye sıkıştırarak</b> iki kültür projesini iptal etmek zorunda bıraktı."
+            }
+        ],
+        "reading": [
+            {
+                "title": "Yazar Tutumu ve Eleştiri Sinyali: 'Tick-Box Exercise'",
+                "content": "YDS ve IELTS okuma metinlerinde bir politika, güvenlik denetimi veya eğitim reformu için <b>merely a tick-box exercise</b> (yalnızca göstermelik bir kutucuk işaretleme işlemi) ifadesi geçiyorsa yazarın tutumu kesinlikle eleştirel ve şüphecidir; uygulamanın yüzeysel kaldığını ve gerçek etki yaratmadığını ima eder.",
+                "example": "Critics contend that without independent enforcement, corporate sustainability reports risk becoming little more than a <b>tick-box exercise</b>.",
+                "example_tr": "Eleştirmenler, bağımsız yaptırım olmaksızın kurumsal sürdürülebilirlik raporlarının <b>göstermelik bir prosedürden</b> öteye geçmeme riski taşıdığını ileri sürüyor."
+            },
+            {
+                "title": "Paragrafta Metafor Köprüsü Kurmak",
+                "content": "Akademik metinler çoğu zaman somut bir <b>box</b> imgesinden soyut bir kavrama geçiş yapar: küçük bir kutuda yaşamak (sıkışıklık), birini kutuya koymak (kalıba sokmak), kutunun dışına çıkmak (yaratıcılık). Bu mecaz geçişlerini fark etmek çıkarım (inference) ve başlık bulma sorularında büyük hız kazandırır.",
+                "example": "By refusing to let outdated categories <b>box</b> her research <b>in</b>, the archaeologist merged linguistics with satellite imaging.",
+                "example_tr": "Eskimiş kategorilerin araştırmasını <b>kısıtlamasına</b> izin vermeyen arkeolog, dilbilimi uydu görüntülemeyle birleştirdi."
+            }
+        ]
+    },
+    "morphology_tree": {
+        "root": "box (Eski İngilizce box < Lat. buxis / Yun. pyxis 'şimşir kutusu'; eşsesli ikinci kök: Orta İngilizce box 'yumruk/darbe')",
+        "family_members": [
+            {
+                "pos": "noun",
+                "word": "box",
+                "level": "A1",
+                "suffix": "root",
+                "note": "Temel isim: kutu, sandık, form kutucuğu, tiyatro/stadyum locası; çoğulu mutlaka 'boxes'.",
+                "example": "She stored all her watercolor brushes in a lightweight metal <b>box</b>.",
+                "example_tr": "Tüm sulu boya fırçalarını hafif bir metal <b>kutuda</b> sakladı."
+            },
+            {
+                "pos": "verb",
+                "word": "box",
+                "level": "B1",
+                "suffix": "zero-derivation (conversion)",
+                "note": "İki ayrı fiil anlamı taşır: (1) eşyaları kutulamak ('box up'); (2) boks yapmak / yumruklaşmak.",
+                "example": "Factory staff <b>boxed</b> five hundred ceramic plates before noon, while the athletes <b>boxed</b> three intense rounds.",
+                "example_tr": "Fabrika çalışanları öğleden önce beş yüz seramik tabağı <b>kutularken</b> sporcular üç zorlu raunt <b>boks yaptı</b>."
+            },
+            {
+                "pos": "noun",
+                "word": "boxer",
+                "level": "A2",
+                "suffix": "-er (agent noun)",
+                "note": "Boks yapan sporcu (boksör); ayrıca kısa tüylü bir köpek ırkı ve 'boxer shorts' (boksır şort) anlamında da kullanılır.",
+                "example": "The young amateur <b>boxer</b> trained for two hours every dawn before attending university lectures.",
+                "example_tr": "Genç amatör <b>boksör</b>, üniversite derslerine girmeden önce her şafak iki saat antrenman yapıyordu."
+            },
+            {
+                "pos": "noun",
+                "word": "boxing",
+                "level": "A2",
+                "suffix": "-ing (sport / action noun)",
+                "note": "Boks sporu; ayrıca endüstriyel bağlamda ürünlerin kutulanması işlemi.",
+                "example": "Olympic <b>boxing</b> requires lightning-fast footwork, strategic discipline, and strict adherence to safety rules.",
+                "example_tr": "Olimpik <b>boks</b>, yıldırım hızında ayak hareketleri, stratejik disiplin ve güvenlik kurallarına sıkı bağlılık gerektirir."
+            },
+            {
+                "pos": "verb",
+                "word": "unbox",
+                "level": "B2",
+                "suffix": "un- (reversative prefix)",
+                "note": "Yeni satın alınan bir ürünü kutusundan çıkarmak; dijital çağda 'unboxing' (kutu açılımı) adıyla dev bir içerik türüne dönüşmüştür.",
+                "example": "Before reviewing the new camera, the photographer filmed herself <b>unboxing</b> every lens and accessory.",
+                "example_tr": "Fotoğrafçı, yeni kamerayı incelemeden önce her lensi ve aksesuarı <b>kutusundan çıkarırken</b> kendini videoya çekti."
+            },
+            {
+                "pos": "adjective",
+                "word": "boxed",
+                "level": "B1",
+                "suffix": "-ed (participial adjective)",
+                "note": "Kutulanmış, özel kutu içinde satılan ('boxed set', 'boxed lunch'); 'boxed in' biçiminde ise köşeye sıkışmış anlamı verir.",
+                "example": "Every conference participant received a <b>boxed</b> lunch and a <b>boxed</b> edition of the keynote essays.",
+                "example_tr": "Her konferans katılımcısı bir <b>kutulu</b> öğle yemeği ve açılış makalelerinin <b>özel kutulu</b> baskısını aldı."
+            },
+            {
+                "pos": "noun",
+                "word": "gearbox",
+                "level": "B2",
+                "suffix": "gear + box (compound noun)",
+                "note": "Taşıtlarda ve makinelerde vites kutusu / şanzıman; aynı bileşik kalıp 'boxcar' (kapalı yük vagonu) ve 'toolbox' (alet çantası) sözcüklerinde de görülür.",
+                "example": "A subtle metallic rattle warned the mechanic that the old tractor's <b>gearbox</b> needed immediate repair.",
+                "example_tr": "Hafif bir metalik tıkırtı, tamirciyi eski traktörün <b>vites kutusunun (şanzımanının)</b> acil onarım gerektirdiği konusunda uyardı."
+            },
+            {
+                "pos": "noun",
+                "word": "inbox",
+                "level": "A2",
+                "suffix": "in- + box (compound noun)",
+                "note": "E-posta ve mesajlaşma uygulamalarında gelen kutusu; fiziksel karşılığı 'mailbox' (AmE) veya 'postbox / letterbox' (BrE) olarak kullanılır.",
+                "example": "When she returned from a week-long holiday, more than three hundred unread messages had piled up in her <b>inbox</b>.",
+                "example_tr": "Bir haftalık tatilden döndüğünde <b>gelen kutusunda</b> üç yüzden fazla okunmamış mesaj birikmişti."
+            }
+        ]
+    },
+    "pedagogy_engine": {
+        "common_errors": [
+            {
+                "error_id": "err_plural_boxs",
+                "incorrect": "We ordered three boxs of herbal tea for the office kitchen.",
+                "correction": "We ordered three boxes of herbal tea for the office kitchen.",
+                "explanation": "<b>Box</b> sözcüğü <b>-x</b> ile bittiği için çoğul eki olarak <i>-s</i> değil mutlaka <b>-es</b> alır: <b>boxes</b> (/ˈbɒk.sɪz/)."
+            },
+            {
+                "error_id": "err_missing_of",
+                "incorrect": "He brought a box Turkish delight from his trip to Safranbolu.",
+                "correction": "He brought a box of Turkish delight from his trip to Safranbolu.",
+                "explanation": "Türkçede 'bir kutu lokum' denirken arada edat kullanılmaz; ancak İngilizcede kap bildiren sözcükle içindeki nesne arasına mutlaka <b>of</b> konur (<b>a box of Turkish delight</b>, <b>a box of tissues</b>)."
+            },
+            {
+                "error_id": "err_make_box_sport",
+                "incorrect": "My younger brother makes box every Tuesday and Thursday.",
+                "correction": "My younger brother does boxing (or: boxes) every Tuesday and Thursday.",
+                "explanation": "Türkçedeki 'boks yapmak' ifadesi İngilizceye asla <i>make box</i> olarak çevrilmez. Spor dallarında <b>do boxing</b> kalıbı veya doğrudan fiil olarak <b>box</b> (<i>He boxes every Tuesday</i>) kullanılır."
+            }
+        ],
+        "exam_prep": {
+            "ielts_tag": "IELTS Writing Task 2 (Innovation & AI Ethics) & Speaking Part 2/3",
+            "tip": "IELTS Speaking'de bir evi, hediyeyi veya adayı tarif ederken <b>tick all the boxes</b> ve <b>think outside the box</b> deyimlerini doğal bağlamda kullanmak puanınızı artırır; ancak Writing Task 2'de bunları klişe gibi peş peşe yığmak yerine <b>black-box algorithms</b> veya <b>open Pandora's box</b> gibi daha akademik ifadeleri dengeli biçimde seçmek çok daha etkili olur.",
+            "keywords": [
+                "think outside the box",
+                "tick all the boxes",
+                "Pandora's box",
+                "black-box AI",
+                "tick-box exercise"
+            ]
+        },
+        "gamification": {
+            "challenge_type": "multiple_choice",
+            "question": "Deploying fully autonomous weapons without international treaties could open a ______ of uncontrollable global risks.",
+            "answer": "Pandora's box",
+            "distractors": [
+                "box office",
+                "gearbox",
+                "cardboard box"
+            ]
+        }
+    },
+    "word_journey": {
+        "timeline": [
+            {
+                "era": "Ancient Greek (M.Ö. 5. yy)",
+                "word": "pyxos / pyxis (πυξίς)",
+                "meaning": "Sert ve ince dokulu şimşir ağacı (pyxos) ve bu ağaçtan oyularak yapılan kapaklı değerli kutu (pyxis)."
+            },
+            {
+                "era": "Classical & Late Latin (M.Ö. 1. yy – M.S. 5. yy)",
+                "word": "buxus / buxis",
+                "meaning": "Yunancadan Latinceye geçen sözcük; hem şimşir ağacını hem de ilaç, merhem veya mücevher saklanan küçük kapaklı kutuyu adlandırdı."
+            },
+            {
+                "era": "Old English (M.S. 700–1100)",
+                "word": "box",
+                "meaning": "Latince 'buxis' biçiminden Eski İngilizceye yerleşerek önce şimşir ağacını (boxwood), ardından malzemesinden bağımsız her türlü kutuyu ifade etmeye başladı."
+            },
+            {
+                "era": "Middle & Early Modern English (1300'ler – 1700'ler)",
+                "word": "box (eşsesli ikinci kök)",
+                "meaning": "Kutu kelimesinden tamamen bağımsız doğan 'şamar, darbe, yumruk' anlamındaki eşsesli sözcük, 16. yüzyıldan itibaren yumruk dövüşü sporuna (boxing) adını verdi."
+            },
+            {
+                "era": "Modern & Digital Era (19. yy – Günümüz)",
+                "word": "box office / black box / inbox / unbox",
+                "meaning": "Tiyatro locasından sinema gişesine (box office), uçak kara kutusundan yapay zekâya (black-box AI), e-posta gelen kutusundan (inbox) sosyal medya kutu açılımına (unbox) uzanan dev bir kavram ailesine dönüştü."
+            }
+        ],
+        "turkish_cognate_hint": {
+            "word": "Boks & Boksör (Eşsesli İkiz Kök!)",
+            "connection_type": "Direct Sport Loan & Homonym Memory Hook",
+            "story": "Türkçedeki <b>boks</b> ve <b>boksör</b> sözcükleri doğrudan İngilizcedeki <b>box / boxing / boxer</b> ailesinden dilimize girmiştir! İşin en şaşırtıcı yanı, İngilizcede 'kutu' demek olan <b>box</b> (Antik Yunanca şimşir kutusu <i>pyxis</i>) ile 'yumruklaşmak' demek olan <b>box</b> (Orta İngilizce 'darbe/tokat') tarihsel olarak iki ayrı kökten gelip aynı 3 harfte buluşmuştur. Akılda tutmak için zihninizde tek bir sahne canlandırın: Bir <b>boxer</b> (boksör), eldivenlerini bir <b>box</b> (kutu) içinden çıkarıp ringde <b>box</b> (boks) yapıyor!",
+            "example": "<b>box</b> (Yun. <i>pyxis</i> → kutu) + <b>box</b> (darbe/yumruk → Türkçe <b>boks / boksör</b>): İki ayrı tarih, tek 3 harfli kelime!"
+        }
+    },
+    "stories": {
+        "A1": {
+            "tr": "Cumartesi sabahı Elif ve ailesi yeni evlerine taşındı. Odalar oldukça küçüktü; babası gülümseyerek, 'Yeni evimiz tam bir <strong>kutu</strong> gibi ama penceresi parka bakıyor,' dedi. Salonun ortasında on tane büyük karton <strong>kutu</strong> duruyordu. Elif kendi kitaplarını taşıdığı mavi <strong>kutuyu</strong> açtı ve rafına yerleştirdi. Akşam yemeğinden sonra komşuları kapıyı çaldı ve elinde kırmızı kurdeleli küçük bir hediye <strong>kutusu</strong> vardı. <strong>Kutunun</strong> içinden taze kurabiyeler çıktı ve herkes çok mutlu oldu.",
+            "en": "On Saturday morning, Elif and her family moved into their new home. The rooms were quite small; her father smiled and said, 'Our new house is just a <strong>box</strong>, but the window looks out onto the park.' Ten large cardboard <strong>boxes</strong> stood in the middle of the living room. Elif opened the blue <strong>box</strong> carrying her books and arranged them on her shelf. After dinner, their neighbor knocked on the door holding a small gift <strong>box</strong> tied with a red ribbon. Fresh cookies were inside the <strong>box</strong>, and everyone felt happy."
+        },
+        "A2": {
+            "tr": "On altı yaşındaki Kerem okuldan sonra haftada üç gün <strong>boks</strong> kursuna gidiyordu. En büyük hayali, mahallesinden yetişen ünlü bir <strong>boksör</strong> gibi disiplinli ve hızlı olmaktı. Doğum günü sabahı yatağının yanında şık bir biçimde <strong>kutulanmış</strong> ağır bir paket buldu. Heyecanla paketi <strong>kutusundan çıkardı</strong> ve içinden koyu kırmızı deri eldivenler göründü. Antrenörü de ona küçük bir kartla beraber eski maçların bulunduğu bir <strong>kutu</strong> hediye etmişti. Kerem o akşam salona koştu ve yeni eldivenleriyle üç raunt <strong>boks yaptı</strong>.",
+            "en": "Sixteen-year-old Kerem attended a <strong>boxing</strong> class three days a week after school. His biggest dream was to become as disciplined and quick as a famous <strong>boxer</strong> from his own neighborhood. On the morning of his birthday, he found a neatly <strong>boxed</strong> heavy parcel beside his bed. He eagerly hurried to <strong>unbox</strong> it and discovered a pair of dark red leather gloves inside. His coach had also given him a small card along with a <strong>box</strong> of classic match recordings. That evening, Kerem ran to the gym and <strong>boxed</strong> three energetic rounds in his new gloves."
+        },
+        "B1": {
+            "tr": "Cuma öğleden sonra Selin e-posta <strong>gelen kutusunu</strong> kontrol ederken şehir tiyatrosunun düzenlediği çekilişten bir mesaj gördü. Geçen ay internet sitesindeki kısa anketi doldururken yalnızca izin <strong>kutucuğunu</strong> işaretlemiş ve bu detayı neredeyse unutmuştu. Mesajda, pazar gecesi sahnelenecek oyun için iki bilet kazandığı yazıyordu. Pazar akşamı tiyatronun <strong>gişesine</strong> gidip biletlerini teslim aldığında harika bir sürprizle karşılaştı: Koltukları sıradan bir sırada değil, sahneyi tam karşıdan gören küçük, ahşap bir balkonda, yani özel bir <strong>locadaydı</strong>. Oyun bittiğinde eve dönerken tüm hafta sonunun tek bir küçük <strong>kutucuk</strong> sayesinde unutulmaz bir anıya dönüştüğünü düşündü.",
+            "en": "On Friday afternoon, while checking her email <strong>inbox</strong>, Selin spotted a message from a raffle held by the city theater. The previous month, she had simply ticked a permission <strong>box</strong> at the end of a short online survey and nearly forgotten about it. The message announced that she had won two tickets to Sunday night's performance. When she picked up her tickets at the theater <strong>box office</strong> on Sunday evening, a wonderful surprise awaited her: their seats were not in an ordinary row, but inside a small private wooden <strong>box</strong> directly facing the stage. Walking home after the curtain fell, she smiled at how a single tiny <strong>box</strong> on a screen had turned her weekend into an unforgettable memory."
+        },
+        "B2": {
+            "tr": "Eski bir elektrikli teslimat aracını yenilemekle görevli genç mühendis Arda, haftalardır şirketin katı kuralları yüzünden kendini <strong>köşeye sıkışmış</strong> hissediyordu. Tasarım ekibi yalnızca kâğıt üzerindeki prosedürleri tamamlamaya odaklanırken, aracın ağır <strong>vites kutusu</strong> menzili ciddi biçimde düşürüyordu. Bir akşam atölyedeki usta tamirci ona, 'Aynı parçaları değiştirerek sonuca ulaşamazsın, biraz <strong>kalıpların dışında düşünmen</strong> gerek,' dedi. Bu sözden ilham alan Arda, hafta sonu eski çizimlerini <strong>kutulayıp</strong> rafa kaldırdı ve çok daha hafif, modüler bir sistem tasarladı. Pazartesi günü yeni prototip testten geçtiğinde hem maliyet hem de enerji verimliliği açısından yöneticilerin aradığı <strong>tüm kriterleri eksiksiz karşılamıştı</strong>.",
+            "en": "Tasked with modernizing an aging electric delivery van, young engineer Arda had spent weeks feeling <strong>boxed in</strong> by his company's rigid routines. While the design team focused narrowly on routine paperwork, the van's heavy <strong>gearbox</strong> was severely limiting its driving range. One evening, a veteran workshop mechanic told him, 'You won't solve this by swapping the same parts—you need to <strong>think outside the box</strong>.' Inspired by that advice, Arda spent the weekend <strong>boxing</strong> up his old blueprints and sketching a far lighter modular transmission. When the new prototype passed testing on Monday, it finally <strong>ticked all the boxes</strong> for both cost and energy efficiency."
+        },
+        "C1": {
+            "tr": "Bağımsız belgesel yönetmeni Leyla'nın tüketim alışkanlıklarını konu alan son filmi, kimsenin beklemediği bir <strong>gişe</strong> başarısı yakalayınca festival davetleri arka arkaya gelmeye başladı. Film, milyonlarca izleyicinin her gece yabancılar tarafından pahalı ürünlerin <strong>kutusundan çıkarılmasını</strong> izlerken nasıl bir tatmin aradığını inceliyordu. Leyla, röportaj yaptığı genç içerik üreticilerinin kamera karşısında neşeli görünmelerine rağmen, algoritmaların ve sponsorların beklentileri nedeniyle kendilerini giderek daha fazla <strong>köşeye sıkışmış</strong> hissettiklerini fark etmişti. Kendi küçük stüdyosunda gönderilen onlarca promosyon <strong>kutusunun</strong> arasında otururken bir katılımcının kurduğu cümleyi hiç unutmadı: 'Yeni bir <strong>kutuyu</strong> her açtığımızda özgürleştiğimizi sanıyoruz, oysa yalnızca bir sonraki trendin dar <strong>kalıbına</strong> giriyoruz.' Leyla'ya göre bu döngüyü kırmanın tek yolu, tüketim kültürünün sunduğu hazır seçeneklerin ötesinde <strong>kalıpların dışında düşünmekti</strong>.",
+            "en": "When independent documentary filmmaker Leyla's latest project on consumer habits achieved an unexpected <strong>box-office</strong> triumph, festival invitations began pouring in. Her film examined why millions of viewers stay awake each night watching strangers <strong>unbox</strong> luxury goods in search of fleeting satisfaction. Through dozens of interviews, Leyla discovered that despite appearing cheerful on camera, many young creators felt increasingly <strong>boxed in</strong> by relentless algorithms and demanding sponsors. Sitting in her modest studio surrounded by promotional <strong>boxes</strong> sent by brands, she kept recalling one participant's remark: 'Every time we open a shiny new <strong>box</strong>, we imagine we are gaining freedom, yet we are only stepping into the narrow <strong>box</strong> of the next trend.' To Leyla, breaking that cycle required audiences to <strong>think outside the box</strong> rather than measure happiness by what arrived on their doorstep."
+        },
+        "C2": {
+            "tr": "Havacılık kazalarını inceleyen kıdemli uzman Dr. Hakan Demir, enkazdan sağlam çıkarılan turuncu uçuş kayıt cihazının, yani ünlü <strong>kara kutunun</strong> verilerini analiz ederken mesleğinin temel ilkesini bir kez daha hatırladı: Havacılık güvenliği, her hatanın nedenini şeffaf biçimde ortaya koyabildiği için ilerlemişti. Ertesi gün katıldığı yapay zekâ sempozyumunda ise tam tersi bir tabloyla karşılaştı. Büyük veriyle eğitilen yeni nesil klinik sistemler, tıpkı iç işleyişi denetlenemeyen birer <strong>kara kutu</strong> gibi çalışıyor, ancak aldıkları kritik kararların mantığını açıklayamıyordu. Dr. Demir kürsüye çıktığında, hesap verebilirlik olmadan bu sistemleri hastanelere ve mahkemelere devretmenin geri dönülmez bir <strong>Pandora'nın kutusunu açmak</strong> anlamına geleceğini vurguladı. Ona göre yasa koyucular, yüzeysel bir <strong>kutucuk işaretleme</strong> denetimiyle yetinmek yerine bilimsel şeffaflığı gözeten yepyeni standartlar geliştirerek gerçekten <strong>kalıpların dışında düşünmek</strong> zorundaydı.",
+            "en": "While analyzing data recovered from an intact bright-orange flight recorder—aviation's famed <strong>black box</strong>—senior crash investigator Dr. Hakan Demir was reminded of his profession's founding principle: air safety had advanced precisely because every failure could be traced transparently. The following day, at an international symposium on artificial intelligence, he confronted the exact opposite reality. Next-generation clinical systems trained on vast datasets operated like opaque <strong>black-box</strong> models, delivering life-altering recommendations without being able to explain their internal reasoning. Stepping up to the podium, Dr. Demir warned that handing hospitals and courtrooms over to unaccountable software risked opening a <strong>Pandora's box</strong> of irreversible institutional harm. Rather than settling for superficial tick-<strong>box</strong> compliance, he argued, policymakers and engineers had to <strong>think outside the box</strong> and build enforceable standards of algorithmic transparency."
+        }
+    }
+}

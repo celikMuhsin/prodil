@@ -17,65 +17,127 @@
     "definitions": [
         {
             "sense_id": "def_1",
-            "core_meaning_en": "to reach a place, especially at the end of a journey",
-            "core_meaning_tr": "varmak, ulaşmak, gelmek",
+            "core_meaning_en": "To reach a physical place or destination, especially at the end of a journey.",
+            "core_meaning_tr": "Bir yolculuğun sonunda fiziksel bir yere veya hedefe varmak, ulaşmak, gelmek.",
             "context_tags": [
-                "travel",
-                "movement"
+                "Travel",
+                "Movement",
+                "Intransitive"
             ],
-            "grammar_pattern": "arrive at/in [place]",
+            "grammar_pattern": "arrive at [building/event] / arrive in [city/country]",
             "example": {
-                "sentence": "We arrived in London at 6 p.m.",
-                "translation": "Saat 18:00'de Londra'ya vardık."
+                "sentence": "We <b>arrived</b> at the wedding ceremony despite harsh weather conditions.",
+                "translation": "Zorlu hava koşullarına rağmen düğün törenine <b>vardık</b>."
             }
         },
         {
             "sense_id": "def_2",
-            "core_meaning_en": "to happen or start to exist",
-            "core_meaning_tr": "gelip çatmak (zaman/olay)",
+            "core_meaning_en": "To happen, come to pass, or begin to exist, especially regarding a time, season, event, or historical era.",
+            "core_meaning_tr": "Bir zamanın, mevsimin, olayın veya dönemin gelip çatması, başlaması, ortaya çıkması.",
             "context_tags": [
-                "time",
-                "abstract"
+                "Time",
+                "Abstract",
+                "Events"
             ],
+            "grammar_pattern": "[time/event/season] + arrive",
             "example": {
-                "sentence": "The moment of truth has arrived.",
-                "translation": "Gerçek anı (dananın kuyruğunun koptuğu an) gelip çattı."
+                "sentence": "After months of intense preparation, the moment of truth has finally <b>arrived</b>.",
+                "translation": "Aylarca süren yoğun hazırlığın ardından, gerçek anı nihayet <b>gelip çattı</b>."
+            }
+        },
+        {
+            "sense_id": "def_3",
+            "core_meaning_en": "To be delivered or brought to someone (such as a letter, parcel, or news), or—of a baby—to be born.",
+            "core_meaning_tr": "(Mektup, kargo, haber vb.) ulaşmak, teslim edilmek; (bebek için) dünyaya gelmek, doğmak.",
+            "context_tags": [
+                "Delivery",
+                "Family",
+                "Everyday"
+            ],
+            "grammar_pattern": "[parcel/message/baby] + arrive",
+            "example": {
+                "sentence": "Their baby daughter <b>arrived</b> two weeks early, healthy and weighing three kilograms.",
+                "translation": "Kız bebekleri iki hafta erken, sağlıklı ve üç kilogram ağırlığında <b>dünyaya geldi</b>."
+            }
+        },
+        {
+            "sense_id": "def_4",
+            "core_meaning_en": "To reach a decision, conclusion, agreement, or solution after careful thought, investigation, or discussion.",
+            "core_meaning_tr": "Derinlemesine düşünme, araştırma veya müzakere sonucunda bir karara, sonuca veya uzlaşıya varmak.",
+            "context_tags": [
+                "Academic",
+                "Formal",
+                "Decision-Making"
+            ],
+            "grammar_pattern": "arrive at + [a decision / conclusion / consensus / solution]",
+            "example": {
+                "sentence": "After examining all the forensic evidence, the investigators <b>arrived</b> at a clear conclusion.",
+                "translation": "Tüm adli delilleri inceledikten sonra araştırmacılar net bir sonuca <b>vardılar</b>."
+            }
+        },
+        {
+            "sense_id": "def_5",
+            "core_meaning_en": "(Usually in Perfect tenses: have arrived) To finally achieve widespread recognition, fame, wealth, or professional success.",
+            "core_meaning_tr": "(Genellikle Perfect zamanlarla) Meslekte, sanatta veya toplumda zirveye çıkmak, adını duyurmak, rüştünü ispatlamak.",
+            "context_tags": [
+                "Success",
+                "Idiomatic",
+                "Culture"
+            ],
+            "grammar_pattern": "have / has + (truly/finally) arrived",
+            "example": {
+                "sentence": "When her debut novel won the international literary prize, critics declared that she had truly <b>arrived</b>.",
+                "translation": "İlk romanı uluslararası edebiyat ödülünü kazandığında, eleştirmenler onun artık gerçekten <b>rüştünü ispatladığını</b> ilan etti."
             }
         }
     ],
     "grammar_profile": {
         "structures": [
             {
-                "pattern": "arrive AT (small place)",
+                "pattern": "arrive AT [specific point / building / station / event]",
                 "usage_level": "Core",
-                "notes_tr": "Havalimanı, istasyon, parti, otel gibi 'nokta' kabul edilen yerler için 'AT' kullanılır (arrive at the airport).",
-                "example": "We arrived at the hotel just in time for dinner.",
-                "example_tr": "Otele akşam yemeği için tam zamanında vardık."
+                "notes_tr": "Havalimanı, tren garı, otel, okul, ofis, konser veya düğün gibi haritada tek bir 'nokta' veya belirli bir etkinlik olarak algılanan yerler için <b>AT</b> edatı kullanılır. Asla 'to' kullanılmaz.",
+                "example": "Passengers should <b>arrive at</b> the airport at least two hours before international departures.",
+                "example_tr": "Yolcular uluslararası uçuşlardan en az iki saat önce havalimanına <b>varmalıdır</b>."
             },
             {
-                "pattern": "arrive IN (large place)",
+                "pattern": "arrive IN [city / country / region / continent]",
                 "usage_level": "Core",
-                "notes_tr": "Şehir, ülke veya kıta gibi 'alan' bildiren yerler için 'IN' kullanılır (arrive in Turkey, arrive in Paris).",
-                "example": "They arrived in Istanbul yesterday.",
-                "example_tr": "Dün İstanbul'a vardılar."
+                "notes_tr": "Şehir, ilçe, ülke, bölge veya kıta gibi geniş bir coğrafi 'alan' bildiren yerler için <b>IN</b> edatı kullanılır. Aynı cümlede hem küçük hem büyük yer varsa önce 'at', sonra 'in' gelir (<i>arrive at the hotel in Rome</i>).",
+                "example": "Our delegation <b>arrived in</b> Ankara early Monday morning to attend the bilateral summit.",
+                "example_tr": "Heyetimiz ikili zirveye katılmak üzere pazartesi sabahı erken saatlerde Ankara'ya <b>vardı</b>."
             },
             {
-                "pattern": "arrive home",
+                "pattern": "arrive + home / here / there / abroad (Zero Preposition)",
                 "usage_level": "Core",
-                "notes_tr": "'Home' kelimesi 'to/at/in' almaz. Direkt 'arrive home' denir.",
-                "example": "Call me when you arrive home.",
-                "example_tr": "Eve varınca beni ara."
+                "notes_tr": "<b>Home, here, there, abroad, downtown</b> gibi yer-yön zarfları (adverbs of place) ile kullanıldığında <b>arrive</b> hiçbir edat (at/in/to) almaz. Ayrıca <i>arrive early / late / safely</i> gibi durum zarfları da doğrudan fiilden sonra gelir.",
+                "example": "Please send me a quick message as soon as you <b>arrive home</b> tonight.",
+                "example_tr": "Bu gece eve <b>varır varmaz</b> lütfen bana kısa bir mesaj gönder."
+            },
+            {
+                "pattern": "arrive AT [decision / conclusion / agreement] & arrive ON [the scene / time]",
+                "usage_level": "Advanced",
+                "notes_tr": "Soyut bir sonuca ulaşmak için daima <b>arrive at</b> (<i>arrive at a consensus</i>) kullanılır. Polis, sağlık ekibi veya bir gazetecinin olay yerine intikal etmesi için <b>arrive on the scene</b>, bir plan dahilinde tam vaktinde gelmek için ise <b>arrive on time</b> kalıbı kullanılır.",
+                "example": "Paramedics <b>arrived on the scene</b> within four minutes and stabilized the injured cyclist.",
+                "example_tr": "Sağlık ekipleri dört dakika içinde olay yerine <b>intikal etti</b> ve yaralı bisikletçiyi stabilize etti."
+            },
+            {
+                "pattern": "[Intransitive Verb Rule] No Direct Object & NEVER Passive",
+                "usage_level": "Advanced",
+                "notes_tr": "<b>Arrive</b> kesinlikle geçişsiz (intransitive) bir fiildir; yani doğrudan nesne almaz ve <b>asla edilgen (passive) yapılamaz</b>. Türkçede 'kargo ulaştırıldı' veya 'varıldı' dense bile İngilizcede <i>*The parcel was arrived</i> demek ağır dilbilgisi hatasıdır; daima etken (<i>The parcel arrived</i>) kullanılır.",
+                "example": "The urgently needed medical supplies finally <b>arrived</b> after a three-day customs delay.",
+                "example_tr": "Acil ihtiyaç duyulan tıbbi malzemeler üç günlük gümrük gecikmesinin ardından nihayet <b>ulaştı</b>."
             }
         ],
         "tense_logic": {
-            "why_use_it": "Hareket ve varış bildirmek için.",
+            "why_use_it": "<b>Arrive</b>, bir yolculuğun ya da sürecin tamamlandığı 'anlık bitiş noktasını' (punctual / telic action) bildirir. Bu yüzden çoğunlukla <b>Past Simple</b> (<i>arrived</i>), <b>Present Perfect</b> (<i>has arrived</i>) veya kesinleşmiş tarifeler için <b>Present Simple</b> (<i>The flight arrives at 09:15</i>) ile kullanılır. <b>Continuous (-ing)</b> biçimi yalnızca çok yakın planlı varışlarda (<i>The train is arriving at Platform 3</i>) veya birbiri ardına gelen çoklu varışlarda (<i>Guests are already arriving</i>) tercih edilir.",
             "critical_comparison": {
-                "context": "Arrive vs Reach vs Get to",
-                "rule": "'Arrive' asla 'to' almaz (arrive to London YANLIŞTIR). 'Get' her zaman 'to' alır (get to London). 'Reach' hiç edat almaz (reach London).",
-                "example_wrong": "I arrived to the school.",
-                "example_wrong_tr": "Okula vardım. (Hatalı edat kullanımı - to)",
-                "example_right": "I arrived at the school.",
-                "example_right_tr": "Okula vardım. (Doğru edat kullanımı - at)"
+                "context": "Arrive (at/in) vs. Reach (edatsız) vs. Get to (to) ve Edilgen Yapı Tuzağı",
+                "rule": "Üç fiil de 'ulaşmak/varmak' demektir ancak dilbilgisi kuralları tamamen farklıdır: <b>arrive</b> asla 'to' almaz (<b>at/in</b> alır) ve geçişsiz olduğu için pasif yapılamaz; <b>reach</b> geçişlidir ve hiç edat almaz (<i>reach London</i>); <b>get</b> ise günlük dilde daima <b>to</b> alır (<i>get to London</i>).",
+                "example_wrong": "We <b>arrived to</b> the museum late, and our tickets <b>were arrived</b> by email.",
+                "example_wrong_tr": "Yanlış: 'arrive to' edat hatasıdır ve geçişsiz 'arrive' fiili pasif ('were arrived') yapılamaz.",
+                "example_right": "We <b>arrived at</b> the museum late, and our tickets <b>arrived</b> by email.",
+                "example_right_tr": "Doğru: Müzeye geç <b>vardık</b> ve biletlerimiz e-posta ile <b>ulaştı</b>."
             }
         }
     },
@@ -84,242 +146,378 @@
         "levels": [
             {
                 "cefr": "A1",
-                "en": "The train arrives at 5 o'clock.",
-                "tr": "Tren saat 5'te varır.",
-                "grammar_focus": "Present Simple (Schedule)"
+                "en": "The morning train <b>arrives</b> at the central station at half past seven every day.",
+                "tr": "Sabah treni her gün saat yedi buçukta merkez istasyona <b>varır</b>.",
+                "grammar_focus": "Present Simple (Timetables) + arrive at [station]"
             },
             {
                 "cefr": "A2",
-                "en": "She arrived home late last night.",
-                "tr": "Dün gece eve geç geldi.",
-                "grammar_focus": "Arrive + Home (No preposition)"
+                "en": "She <b>arrived</b> home very late last night, so she quietly ate a sandwich and went to bed.",
+                "tr": "Dün gece eve çok geç <b>vardı</b>, bu yüzden sessizce bir sandviç yiyip yattı.",
+                "grammar_focus": "Past Simple + Zero Preposition with 'home'"
             },
             {
                 "cefr": "B1",
-                "en": "We were waiting for the guests to arrive.",
-                "tr": "Misafirlerin gelmesini bekliyorduk.",
-                "grammar_focus": "Infinitive Usage"
+                "en": "We <b>arrived</b> at the wedding ceremony despite harsh weather conditions.",
+                "tr": "Zorlu hava koşullarına rağmen düğün törenine <b>vardık</b>.",
+                "grammar_focus": "Past Simple + arrive at [event] + Preposition of Concession (despite)"
             },
             {
                 "cefr": "B2",
-                "en": "The police arrived on the scene within minutes.",
-                "tr": "Polis dakikalar içinde olay yerine intikal etti.",
-                "grammar_focus": "Phrase (arrive on the scene)"
+                "en": "Rescue teams <b>arrived</b> on the scene within minutes while local residents were still clearing fallen branches from the road.",
+                "tr": "Bölge sakinleri hâlâ yoldaki devrilmiş dalları temizlerken, kurtarma ekipleri dakikalar içinde olay yerine <b>intikal etti</b>.",
+                "grammar_focus": "Past Simple vs. Past Continuous + Fixed Phrase (arrive on the scene)"
             },
             {
                 "cefr": "C1",
-                "en": "They finally arrived at a decision after hours of debate.",
-                "tr": "Saatler süren tartışmanın ardından nihayet bir karara vardılar.",
-                "grammar_focus": "Abstract Usage (Decision)"
+                "en": "Having reviewed decades of archaeological records, the research panel finally <b>arrived</b> at a unanimous conclusion regarding the trade route's origin.",
+                "tr": "Onlarca yıllık arkeolojik kayıtları inceledikten sonra, araştırma kurulu ticaret yolunun kökenine ilişkin nihayet oybirliğiyle bir sonuca <b>vardı</b>.",
+                "grammar_focus": "Perfect Participle Clause (Having reviewed...) + Academic Collocation (arrive at a conclusion)"
             }
         ]
     },
     "collocations": {
         "modifiers_adverbs": [
             {
-                "turkish": "sağ salim",
+                "turkish": "sağ salim, kazasız belasız",
                 "word": "safe and sound",
                 "strength": "idiomatic",
-                "example": "They arrived safe and sound.",
-                "example_tr": "Sağ salim vardılar."
+                "example": "Everyone breathed a sigh of relief when the hikers <b>arrived safe and sound</b> before dusk.",
+                "example_tr": "Doğa yürüyüşçüleri hava kararmadan <b>sağ salim varınca</b> herkes derin bir oh çekti."
             },
             {
-                "turkish": "tam zamanında",
-                "word": "right on time",
+                "turkish": "tam zamanında, dakik biçimde",
+                "word": "right on time / punctually",
                 "strength": "strong",
-                "example": "The package arrived right on time.",
-                "example_tr": "Paket tam zamanında ulaştı."
+                "example": "Despite heavy rush-hour traffic, the shuttle bus <b>arrived right on time</b> for the keynote address.",
+                "example_tr": "Yoğun iş çıkışı trafiğine rağmen servis otobüsü açılış konuşması için <b>tam zamanında vardı</b>."
             },
             {
-                "turkish": "habersiz",
-                "word": "unannounced",
-                "strength": "standard",
-                "example": "He arrived unannounced.",
-                "example_tr": "Habersiz (çat kapı) geldi."
+                "turkish": "habersiz, çat kapı",
+                "word": "unannounced / unexpectedly",
+                "strength": "strong",
+                "example": "Health inspectors occasionally <b>arrive unannounced</b> to ensure restaurants maintain strict hygiene standards.",
+                "example_tr": "Sağlık müfettişleri, restoranların katı hijyen standartlarını koruduğundan emin olmak için zaman zaman <b>habersiz gelirler</b>."
+            },
+            {
+                "turkish": "eli boş (hediyesiz/ikramsız)",
+                "word": "empty-handed",
+                "strength": "idiomatic",
+                "example": "In Turkish hospitality culture, guests rarely <b>arrive empty-handed</b> when invited to someone's home for dinner.",
+                "example_tr": "Türk misafirperverlik kültüründe, birinin evine akşam yemeğine davet edilen konuklar nadiren <b>eli boş gelir</b>."
+            },
+            {
+                "turkish": "planlanandan önce / vaktinden erken",
+                "word": "ahead of schedule",
+                "strength": "strong",
+                "example": "Thanks to favorable tailwinds, the transatlantic flight <b>arrived ahead of schedule</b> in Zurich.",
+                "example_tr": "Uygun kuyruk rüzgârları sayesinde transatlantik uçuş Zürih'e <b>planlanandan önce vardı</b>."
+            },
+            {
+                "turkish": "birazdan, an meselesi",
+                "word": "shortly / momentarily",
+                "strength": "medium",
+                "example": "Please take your seats; the keynote speaker will <b>arrive shortly</b>.",
+                "example_tr": "Lütfen yerlerinize geçin; açılış konuşmacısı <b>birazdan gelecek</b>."
             }
         ],
         "verbs_preceding": [
             {
-                "turkish": "beklemek",
-                "word": "wait for",
-                "example": "We are waiting for the bus to arrive.",
-                "example_tr": "Otobüsün gelmesini bekliyoruz."
+                "turkish": "gelmesini / varmasını beklemek",
+                "word": "wait for (... to arrive)",
+                "example": "Dozens of families stood near the terminal exit, eagerly <b>waiting for</b> the charter flight <b>to arrive</b>.",
+                "example_tr": "Onlarca aile terminal çıkışının yakınında durarak özel uçağın <b>varmasını</b> heyecanla <b>bekliyordu</b>."
+            },
+            {
+                "turkish": "varmasını öngörmek / beklemek",
+                "word": "expect (... to arrive)",
+                "example": "Meteorologists <b>expect</b> the cold front <b>to arrive</b> across northern regions by late Friday evening.",
+                "example_tr": "Meteorologlar soğuk hava dalgasının cuma akşamı geç saatlerde kuzey bölgelere <b>ulaşmasını bekliyor</b>."
+            },
+            {
+                "turkish": "varması planlanmak (tarife)",
+                "word": "be scheduled to",
+                "example": "The high-speed express <b>is scheduled to arrive</b> in Eskişehir at precisely 14:20.",
+                "example_tr": "Yüksek hızlı ekspres trenin tam olarak 14:20'de Eskişehir'e <b>varması planlanıyor</b>."
+            },
+            {
+                "turkish": "ulaşamamak, gelmemek",
+                "word": "fail to",
+                "example": "If your replacement bank card <b>fails to arrive</b> within seven business days, contact customer support immediately.",
+                "example_tr": "Yeni banka kartınız yedi iş günü içinde <b>ulaşmazsa</b> derhal müşteri hizmetleriyle iletişime geçin."
             }
         ]
     },
     "lexical_nuance": {
         "synonym_scale": {
-            "concept": "Arrival Words",
-            "turkishConcept": "Varış Kelimeleri",
+            "concept": "Approaching, Appearing & Reaching a Destination",
+            "turkishConcept": "Gelme, Ortaya Çıkma ve Hedefe Ulaşma Ölçeği",
+            "description": "Bu ölçek, konuşmacıya doğru yönelen en genel ve günlük hareket fiilinden (come) konuşma dilindeki ulaşma ifadesine (get to), plansız veya geç görünmeye (turn up), resmi ve kesin varış bildiren standart fiile (arrive) ve çaba/hedef vurgulu geçişli fiile (reach) kadar anlam ve kayıt (register) yükselişini gösterir.",
             "scale": [
                 {
-                    "value": 3,
+                    "value": 2,
                     "word": "come",
-                    "turkish": "gelmek (come)",
-                    "note": "Hareket odaklı",
-                    "usage": "Come here.",
-                    "description_tr": "Konuşmacıya doğru hareketi anlatır, varış anını vurgulamaz.",
-                    "example_en": "Please come to my party.",
-                    "example_tr": "Lütfen partime gel.",
+                    "turkish": "gelmek (genel hareket)",
+                    "note": "Konuşmacının veya dinleyicinin bulunduğu noktaya doğru hareketi anlatır; yolculuğun tamamlanma anını özel olarak vurgulamaz.",
+                    "usage": "Everyday / Neutral (A1)",
+                    "description_tr": "En temel yönelim fiilidir. 'Come to' şeklinde yönelme edatı alır ve varış anından çok hareketin yönüne odaklanır.",
+                    "example_en": "Are you going to <b>come</b> to our study group at the library this afternoon?",
+                    "example_tr": "Bu öğleden sonra kütüphanedeki çalışma grubumuza <b>gelecek</b> misin?",
                     "strength": "Temel"
                 },
                 {
-                    "value": 6,
+                    "value": 4,
                     "word": "get to",
-                    "turkish": "ulaşmak (get to)",
-                    "note": "Süreç ve zorluk içerebilir",
-                    "usage": "How do I get to the station?",
-                    "description_tr": "'Arrive'ın en yaygın günlük (informal) karşılığıdır.",
-                    "example_en": "I got to work late.",
-                    "example_tr": "İşe geç kaldım (ulaştım).",
+                    "turkish": "ulaşmak, varmak (günlük konuşma)",
+                    "note": "'Arrive'ın gündelik İngilizcedeki en yaygın karşılığıdır; çoğu zaman yolculuğun süresini veya zahmetini hissettirir.",
+                    "usage": "Informal / Conversational (A2)",
+                    "description_tr": "Konuşma dilinde çok doğaldır ancak resmi akademik yazılarda 'arrive' veya 'reach' tercih edilir. Daima 'to' edatıyla kurulur (home/here/there hariç).",
+                    "example_en": "Because the main bridge was closed for repairs, it took us nearly an hour to <b>get to</b> the office.",
+                    "example_tr": "Ana köprü onarım için kapalı olduğundan ofise <b>ulaşmamız</b> neredeyse bir saatimizi aldı.",
                     "strength": "Günlük"
+                },
+                {
+                    "value": 6,
+                    "word": "turn up",
+                    "turkish": "çıkagelmek, görünmek (çoğu zaman beklenmedik veya geç)",
+                    "note": "Bir kişinin bir yere sonunda, habersizce veya biraz gecikmeli biçimde gelmesini; ya da kayıp bir nesnenin ortaya çıkmasını ifade eden deyimsel fiildir.",
+                    "usage": "Informal / Phrasal Verb (B1)",
+                    "description_tr": "Resmi tarifeler için kullanılmaz; 'half the invited guests didn't turn up' (davet edilenlerin yarısı gelmedi) gibi sosyal ve gündelik bağlamlarda çok etkilidir.",
+                    "example_en": "We thought he had forgotten the meeting, but he suddenly <b>turned up</b> twenty minutes late with a stack of blueprints.",
+                    "example_tr": "Toplantıyı unuttuğunu sanmıştık ama yirmi dakika gecikmeli olarak bir yığın projeyle aniden <b>çıkageldi</b>.",
+                    "strength": "Deyimsel"
                 },
                 {
                     "value": 8,
                     "word": "arrive",
-                    "turkish": "varmak (arrive)",
-                    "note": "Nötr ve Resmi",
-                    "usage": "The flight has arrived.",
-                    "description_tr": "Varış anını net bir şekilde bildiren standart kelimedir edat (at/in) gerektirir.",
-                    "example_en": "We arrived in Rome.",
-                    "example_tr": "Roma'ya vardık.",
-                    "strength": "Standart"
+                    "turkish": "varmak, intikal etmek, gelip çatmak",
+                    "note": "Varış anını net, kesin ve nötr/resmi biçimde bildiren standart fiildir; geçişsizdir ve 'at/in' edatlarıyla kullanılır.",
+                    "usage": "Neutral / Formal & Academic (A1–C1)",
+                    "description_tr": "Ulaşım tarifelerinde, haber metinlerinde, iş yazışmalarında ve soyut sonuç ifadelerinde ('arrive at a decision') güvenle kullanılan ana kelimedir.",
+                    "example_en": "The international observers <b>arrived</b> in the capital two days ahead of the parliamentary election.",
+                    "example_tr": "Uluslararası gözlemciler parlamento seçiminden iki gün önce başkente <b>vardı</b>.",
+                    "strength": "Standart / Resmi"
                 },
                 {
-                    "value": 9,
+                    "value": 10,
                     "word": "reach",
-                    "turkish": "erişmek (reach)",
-                    "note": "Çaba sonucu varma, edatsız kullanılır",
-                    "usage": "We reached the summit.",
-                    "description_tr": "Genellikle bir hedefe, zirveye veya sonuca ulaşmayı anlatır, edat almaz.",
-                    "example_en": "They reached an agreement.",
-                    "example_tr": "Bir anlaşmaya vardılar (eriştiler).",
+                    "turkish": "erişmek, ulaşmak (çaba, mesafe veya sayısal hedef)",
+                    "note": "Zorlu bir yolculuğun, çabanın veya ölçülebilir bir seviyenin son noktasına erişmeyi vurgular; geçişlidir ve hiç edat almaz.",
+                    "usage": "Formal / Goal-Oriented (B1–C2)",
+                    "description_tr": "Dağ zirvesi ('reach the summit'), sıcaklık/nüfus rekoru ('reach 40°C') veya zorlu anlaşma ('reach an agreement') gibi somut/soyut hedeflerde 'arrive'dan daha güçlüdür.",
+                    "example_en": "After six hours of climbing through dense fog, the expedition finally <b>reached</b> the summit ridge.",
+                    "example_tr": "Yoğun sisin içinde altı saat tırmandıktan sonra keşif ekibi nihayet zirve sırtına <b>erişti</b>.",
                     "strength": "Sonuç Odaklı"
                 }
             ]
         },
         "antonyms": [
             {
-                "value": 1,
+                "value": 0,
                 "word": "depart",
-                "turkish": "ayrılmak (depart)",
-                "note": "Resmi ayrılış",
-                "description_tr": "Bir yerden (resmi olarak) yola çıkmak.",
-                "example_en": "The train departs at noon.",
-                "example_tr": "Tren öğlen kalkıyor."
+                "turkish": "hareket etmek, ayrılmak (resmi)",
+                "note": "Uçak, tren, gemi tarifelerinde ve resmi metinlerde 'arrive'ın birebir zıt anlamlısıdır ('Arrivals & Departures').",
+                "description_tr": "Havalimanı ve gar tabelalarında 'arrival' (varış) kelimesinin hemen yanında 'departure' (kalkış/ayrılış) olarak yer alır.",
+                "example_en": "The overnight ferry <b>departs</b> from Bandırma at 23:30 and <b>arrives</b> in Yenikapı early the next morning.",
+                "example_tr": "Gece feribotu 23:30'da Bandırma'dan <b>hareket eder</b> ve ertesi sabah erkenden Yenikapı'ya <b>varır</b>."
             },
             {
                 "value": 1,
                 "word": "leave",
-                "turkish": "terk etmek (leave)",
-                "note": "Genel ayrılış",
-                "description_tr": "Bir yerden gitmek, çıkmak.",
-                "example_en": "I left the house early.",
-                "example_tr": "Evden erken çıktım."
+                "turkish": "ayrılmak, çıkmak, terk etmek",
+                "note": "Hem günlük konuşmada hem yazılı dilde bir yerden çıkıp gitmeyi anlatan en yaygın karşıt fiildir.",
+                "description_tr": "'Leave for [place]' şeklinde kullanıldığında hedefe doğru yola çıkmayı anlatır; 'arrive at/in' ise o yolculuğun sonudur.",
+                "example_en": "They <b>left</b> the hotel at dawn so they could <b>arrive</b> at the archaeological site before the tour buses.",
+                "example_tr": "Tur otobüslerinden önce ören yerine <b>varabilmek</b> için şafak vakti otelden <b>ayrıldılar</b>."
+            },
+            {
+                "value": 2,
+                "word": "set off",
+                "turkish": "yola çıkmak, yolculuğa başlamak",
+                "note": "Özellikle uzun bir seyahatin veya seferin başlangıç anını vurgulayan deyimsel fiildir.",
+                "description_tr": "Yolculuk anlatılarında 'set off' (yola koyulmak) başlangıcı, 'arrive' ise bitişi çerçeveler.",
+                "example_en": "We <b>set off</b> from Izmir just after sunrise and <b>arrived</b> in Antalya in time for lunch.",
+                "example_tr": "Güneş doğduktan hemen sonra İzmir'den <b>yola çıktık</b> ve öğle yemeğine yetişecek şekilde Antalya'ya <b>vardık</b>."
             }
         ]
     },
     "pragmatics": {
         "idioms_and_phrases": [
             {
-                "phrase": "arrive at a conclusion",
-                "meaning_tr": "bir sonuca varmak",
+                "phrase": "arrive at a conclusion / decision",
+                "meaning_tr": "bir sonuca / karara varmak",
                 "register": "academic/formal",
-                "example": "How did you arrive at that conclusion?",
-                "example_tr": "O sonuca nasıl vardın?"
+                "example": "Only after cross-checking three independent datasets did the economists <b>arrive at a conclusion</b>.",
+                "example_tr": "Ekonomistler ancak üç bağımsız veri setini çapraz kontrol ettikten sonra <b>bir sonuca vardılar</b>."
             },
             {
                 "phrase": "new arrival",
-                "meaning_tr": "yeni gelen (özellikle yeni doğan bebek)",
-                "register": "social",
-                "example": "They are celebrating their new arrival.",
-                "example_tr": "Yeni bebeklerini (aileye yeni katılanı) kutluyorlar."
+                "meaning_tr": "yeni gelen kişi/ürün; özellikle aileye yeni katılan bebek",
+                "register": "social/neutral",
+                "example": "Friends and neighbors brought home-cooked meals to welcome the couple's <b>new arrival</b>.",
+                "example_tr": "Arkadaşları ve komşuları, çiftin <b>yeni doğan bebeğini</b> kutlamak için ev yemekleri getirdi."
+            },
+            {
+                "phrase": "arrive on the scene",
+                "meaning_tr": "olay yerine intikal etmek; (teknoloji/akım için) sahneye çıkmak, piyasaya girmek",
+                "register": "journalistic/formal",
+                "example": "When smartphones first <b>arrived on the scene</b> in the late 2000s, they reshaped global communication overnight.",
+                "example_tr": "Akıllı telefonlar 2000'lerin sonunda ilk kez <b>sahneye çıktığında</b>, küresel iletişimi bir gecede yeniden şekillendirdi."
+            },
+            {
+                "phrase": "arrive empty-handed",
+                "meaning_tr": "eli boş gelmek (bir davete küçük bir hediye veya ikramlık götürmeden katılmak)",
+                "register": "social/cultural",
+                "example": "She stopped by a bakery for a box of baklava because she never likes to <b>arrive empty-handed</b>.",
+                "example_tr": "Hiçbir zaman <b>eli boş gitmekten</b> hoşlanmadığı için bir kutu baklava almak üzere pastaneye uğradı."
+            },
+            {
+                "phrase": "have (truly) arrived",
+                "meaning_tr": "artık adını duyurmuş, zirveye çıkmış, meslekte rüştünü ispatlamış olmak",
+                "register": "idiomatic/cultural",
+                "example": "Seeing his architectural design featured on the cover of an international magazine convinced him that he had finally <b>arrived</b>.",
+                "example_tr": "Mimari tasarımının uluslararası bir derginin kapağında yer aldığını görmek, artık gerçekten <b>zirveye çıktığına</b> onu ikna etti."
             }
         ],
-        "sociolinguistics": null
+        "sociolinguistics": {
+            "topic": "Punctuality Norms, Euphemisms for Birth, and Social Status Metaphors",
+            "note_en": "How and when one 'arrives' carries strong cultural signals across English-speaking societies. In UK, US, and Northern European professional life, 'arriving on time' actually means arriving 5–10 minutes early for interviews or meetings, whereas arriving at a casual house party 'fashionably late' (15–30 minutes after the stated start) is often considered polite so the host isn't caught still preparing. Linguistically, 'arrive' also functions as a warm, gentle euphemism for childbirth ('the baby arrived safely at dawn') and as a prestige metaphor in arts and business ('she has truly arrived'), signaling that someone has achieved indisputable recognition.",
+            "note_tr": "İngilizce konuşulan kültürlerde bir yere ne zaman 'vardığınız' (<b>arrive</b>) güçlü sosyal mesajlar taşır. İngiltere, ABD ve Kuzey Avrupa iş dünyasında mülakatlara veya toplantılara 'zamanında varmak' fiilen 5–10 dakika erken orada olmak anlamına gelir; buna karşılık samimi bir ev partisine ilan edilen saatten 15–30 dakika sonra gelmek (<b>fashionably late</b>) ev sahibine hazırlık payı bıraktığı için çoğu zaman kibarlık sayılır. Dilsel açıdan <b>arrive</b> aynı zamanda doğum için sıcak ve zarif bir örtmece (<i>The baby arrived safely</i> — Bebek sağlıkla dünyaya geldi) ve sanat/iş dünyasında tartışmasız başarıya ulaşma metaforu (<i>She has truly arrived!</i> — Artık gerçek anlamda adını duyurdu!) olarak kullanılır."
+        }
     },
     "cultural_context": {
         "register": {
             "level": "neutral",
-            "description": "Her seviyede kullanılır."
+            "description": "Tamamen nötr ve çok yönlü bir fiildir. Günlük seyahat konuşmalarından (<i>arrive home</i>) havacılık anonslarına, gazetecilikten (<i>arrive on the scene</i>) üst düzey akademik makalelere (<i>arrive at a hypothesis</i>) kadar her bağlamda doğallıkla kullanılır."
         },
-        "inclusive_language": null,
+        "inclusive_language": {
+            "title": "Uluslararası Basında Göç ve İnsan Hakları Terminolojisi ('New Arrivals')",
+            "content": "Birleşmiş Milletler Mülteciler Yüksek Komiserliği (UNHCR) ve Associated Press (AP) gibi uluslararası basın yazım kılavuzları, bir ülkeye veya kente yeni yerleşen göçmen ve sığınmacılardan söz ederken nesneleştirici metaforlar ('wave / flood') yerine nötr ve insan odaklı <b>new arrivals</b> (yeni gelenler) ifadesini önerir. YDS ve IELTS Sosyal Bilimler okuma parçalarında <b>new arrivals</b> ifadesinin bağlama göre hem 'yeni sezon ürünleri' hem de 'yeni yerleşen topluluklar' anlamına gelebileceğini bilmek büyük okuma avantajı sağlar."
+        },
         "grammar_nuance": {
-            "title": "Arrive TO Yoktur!",
-            "content": "Türk öğrencilerin en sık yaptığı hata 'arrive to' demektir. Çünkü Türkçede '-e varmak' yönelme eki vardır. İngilizcede ise 'bir yerde bulunma' (at/in) mantığı vardır. Arrive = Be at a place finally."
+            "title": "İki Altın Kural: 'Arrive TO' Yoktur ve Pasif Yapılamaz!",
+            "content": "Türkçe düşünen öğrencilerin <b>arrive</b> konusunda düştüğü iki temel tuzak vardır. Birincisi, Türkçedeki '-e/-a varmak' yönelme eki nedeniyle yanlışlıkla <i>*arrive to</i> demektir; oysa İngilizce mantığında <b>arrive</b> hareket yönünü değil varılan noktada bulunmayı vurgular, bu yüzden daima <b>at</b> (nokta/bina) veya <b>in</b> (şehir/ülke) alır. İkincisi ise geçişsiz (intransitive) bir fiil olduğundan asla edilgen (passive) yapılamamasıdır: <i>*The order was arrived</i> yanlıştır, doğrusu <b>The order arrived</b> biçimindedir."
         },
         "business_english": {
-            "title": "Estimated Time of Arrival (ETA)",
-            "content": "Lojistik ve iş dünyasında 'ETA' kısaltması hayati önem taşır. 'What is your ETA?' (Tahmini varış saatin nedir?) günlük konuşmaya da girmiştir.",
+            "title": "ETA (Tahmini Varış Süresi), Tedarik Zinciri ve Uzlaşı Kültürü",
+            "content": "Küresel lojistikte, havacılıkta ve proje yönetiminde <b>ETA (Estimated Time of Arrival)</b> kısaltması günlük iş iletişiminin temel taşlarındandır: <i>'What's your ETA for the client report?'</i> (Müşteri raporu için tahmini teslim zamanın nedir?). Tedarik zincirinde <b>just-in-time arrival</b> (tam zamanında teslimat) maliyet kontrolü için kritikken, yönetim kurulu toplantılarında <b>arrive at a consensus</b> (oybirliğine varmak) profesyonel karar alma dilinin standart kalıbıdır.",
             "keywords": [
-                "ETA",
-                "arrival time"
+                "ETA (Estimated Time of Arrival)",
+                "just-in-time arrival",
+                "arrive at a consensus",
+                "point of arrival",
+                "arrival lounge"
             ]
         },
         "trivia": {
-            "title": "Kıyıya Varmak",
-            "content": "'Arrive' kelimesinin kökü Latince 'ad-ripa' (kıyıya doğru) kelimesinden gelir. Eskiden sadece deniz yolculuğu sonunda karaya ayak basmak için kullanılırdı."
+            "title": "Kıyıya Ayak Basmak: 'Arrive', 'River' ve 'Rival' Aynı Aileden!",
+            "content": "Bugün uçaklar, trenler ve hatta kargolar için kullandığımız <b>arrive</b> fiili, kökeninde bütünüyle bir denizcilik terimiydi! Latince <b>ad</b> (-e doğru) ve <b>rīpa</b> (kıyı, sahil) sözcüklerinin birleşiminden doğan kelime, başlangıçta yalnızca 'geminin kıyıya yanaşması / karaya ayak basmak' anlamına geliyordu. İşin en şaşırtıcı yanı ise aynı <b>rīpa</b> kökünün İngilizceye iki ünlü akraba daha kazandırmış olmasıdır: <b>river</b> (nehir — kıyısı olan akarsu) ve <b>rival</b> (rakip — Roma hukukunda aynı nehrin karşı kıyılarında yaşayıp sulama hakkı için çekişen komşular!)."
         }
     },
     "exam_strategies": {
         "frequency": {
-            "yds": 70,
+            "yds": 75,
             "yokdil": 70,
             "ydt": 85,
-            "description": "Preposition (edat) sorularının vazgeçilmezidir."
+            "description": "YDT, YDS ve YÖKDİL sınavlarında özellikle edat (preposition) sorularında, geçişsiz fiil / edilgen çatı (Passive Voice) elemelerinde ve akademik okuma parçalarında ('arrive at a conclusion', 'the arrival of...') çok yüksek sıklıkla karşınıza çıkar."
         },
         "vocabulary": [
             {
-                "title": "Edat Tuzağı",
-                "content": "Boşluktan sonra şehir/ülke varsa 'IN', bina/istasyon varsa 'AT' seçin. Asla 'TO' seçmeyin.",
-                "example": "He arrived <b>at the hotel</b> late.",
-                "example_tr": "Otele geç vardı (Bina - AT)."
+                "title": "Edat Üçlüsü: Arrive AT / IN / ON Ayrımı",
+                "content": "Boşluktan sonra bina, istasyon, etkinlik veya soyut bir kavram (<i>conclusion, decision, agreement</i>) varsa <b>AT</b>; şehir, ülke veya kıta varsa <b>IN</b>; 'the scene' veya 'time' varsa <b>ON</b> seçin. Seçeneklerdeki <b>arrive to</b> tuzağını düşünmeden eleyin.",
+                "example": "The diplomats <b>arrived in</b> Geneva on Sunday and <b>arrived at</b> a preliminary agreement by Tuesday.",
+                "example_tr": "Diplomatlar pazar günü Cenevre'ye <b>vardılar</b> ve salı gününe kadar ön bir anlaşmaya <b>vardılar</b>."
+            },
+            {
+                "title": "Akademik Paraphrase Köprüsü: Arrive at = Reach / Come to",
+                "content": "YDS ve YÖKDİL okuma ile yakın anlam (restatement) sorularında metindeki <b>arrive at a conclusion / consensus / verdict</b> ifadesi, seçeneklerde sıklıkla <b>reach a conclusion</b>, <b>draw a conclusion</b> veya <b>come to an agreement</b> ile eşleştirilir.",
+                "example": "Independent laboratories <b>arrived at</b> identical results, confirming the validity of the vaccine trial.",
+                "example_tr": "Bağımsız laboratuvarlar aynı sonuçlara <b>vararak</b> aşı denemesinin geçerliliğini doğruladı."
             }
         ],
         "grammar": [
             {
-                "title": "Here/There/Home İstisnası",
-                "content": "'Arrive here', 'arrive there', 'arrive home' yapılarında edat (at/in) KULLANILMAZ.",
-                "example": "What time did you <b>arrive home</b>?",
-                "example_tr": "Eve ne zaman vardın? (Edat yok)"
+                "title": "Geçişsiz Fiil (Intransitive) ve Edilgen Çatı (Passive) Tuzağı",
+                "content": "YDS ve YDT Tense/Passive sorularında <b>arrive, happen, occur, appear, emerge</b> gibi geçişsiz fiillerin edilgen biçimleri (<i>was arrived, has been arrived, is arrived</i>) klasik çeldiricidir. Öznesi cansız (<i>the package, the flight, the train</i>) olsa bile <b>arrive</b> daima etken (active) çekimlenir!",
+                "example": "By the time the rescue helicopter <b>arrived</b> (NOT *was arrived), the storm had already subsided.",
+                "example_tr": "Kurtarma helikopteri <b>vardığında</b> fırtına çoktan dinmişti."
+            },
+            {
+                "title": "Sıfır Edat İstisnası: Home / Here / There / Abroad",
+                "content": "Cloze test ve cümle tamamlama sorularında <b>home, here, there, abroad</b> sözcüklerinin önünde <i>at/in/to</i> bulunmaması gerekir. Ayrıca <b>by the time + Simple Past (arrived), Past Perfect (had + V3)</b> zaman uyumu sınavların en sevilen kalıplarındandır.",
+                "example": "When we finally <b>arrived home</b>, we realized we had left our umbrella on the train.",
+                "example_tr": "Nihayet eve <b>vardığımızda</b> şemsiyemizi trende unuttuğumuzu fark ettik."
             }
         ],
         "reading": [
             {
-                "title": "Zaman Çizelgeleri",
-                "content": "Reading parçalarında tren/uçak saatleri anlatılırken 'arrival' ve 'departure' zıtlığı üzerinden sorular sorulur.",
-                "example": "The train's <b>arrival</b> time is 10:30.",
-                "example_tr": "Trenin varış saati 10:30."
+                "title": "Tarih ve Bilim Metinlerinde 'The Arrival of...' Kalıbı",
+                "content": "YÖKDİL Sosyal ve Fen parçalarında <b>the arrival of the printing press / antibiotics / the internet / railroads</b> gibi ifadeler fiziksel bir yolculuğu değil, bir buluşun veya çağ değiştiren olgunun 'ortaya çıkışını / yaygınlaşmasını' anlatır. Sorularda genellikle 'advent', 'emergence' veya 'introduction' ile eşleştirilir.",
+                "example": "The <b>arrival</b> of affordable air travel in the late twentieth century transformed global tourism permanently.",
+                "example_tr": "Yirminci yüzyılın sonlarında uygun fiyatlı hava yolculuğunun <b>ortaya çıkışı</b>, küresel turizmi kalıcı biçimde dönüştürdü."
+            },
+            {
+                "title": "Zaman Sıralaması İpuçları: Upon Arrival & Prior to Arrival",
+                "content": "Okuma parçalarında olay sırasını ölçen sorularda <b>upon/on arrival</b> (varır varmaz / varışta) hemen ardından gerçekleşen eylemi, <b>prior to arrival</b> (varıştan önce) ise önceki hazırlığı gösterir. <b>Arrival</b> ile <b>departure</b> zıtlığı özellikle lojistik ve seyahat metinlerinde dikkatle takip edilmelidir.",
+                "example": "<b>Upon arrival</b> at the research station, all visiting scientists must attend a mandatory safety briefing.",
+                "example_tr": "Araştırma istasyonuna <b>varışta</b> tüm misafir bilim insanları zorunlu bir güvenlik bilgilendirmesine katılmalıdır."
             }
         ]
     },
     "morphology_tree": {
-        "root": "ad (to) + ripa (shore) -> Latin",
+        "root": "ad- (to, toward) + rīpa (shore, riverbank) -> Vulgar Latin *arripāre",
         "family_members": [
             {
-                "pos": "v",
+                "pos": "verb",
                 "word": "arrive",
                 "level": "A1",
-                "note": "varmak",
-                "example": "We <b>arrived</b> in London at noon.",
-                "example_tr": "Öğlen Londra'ya vardık."
+                "suffix": "-",
+                "note": "Kök fiil (geçişsiz): varmak, ulaşmak, gelip çatmak; (sonuca) varmak.",
+                "example": "We <b>arrived</b> at the wedding ceremony despite harsh weather conditions.",
+                "example_tr": "Zorlu hava koşullarına rağmen düğün törenine <b>vardık</b>."
             },
             {
-                "pos": "n",
+                "pos": "noun",
                 "word": "arrival",
                 "level": "A2",
                 "suffix": "-al",
-                "note": "varış, geliş (arrival)",
-                "example": "Their <b>arrival</b> was delayed.",
-                "example_tr": "Varışları gecikti."
+                "note": "İsim (sayılabilir/sayılamaz): varış, geliş; bir teknolojinin, dönemin veya kişinin ortaya çıkışı.",
+                "example": "The unexpected <b>arrival</b> of spring rains saved the region's wheat harvest.",
+                "example_tr": "Bahar yağmurlarının beklenmedik <b>gelişi</b>, bölgenin buğday hasadını kurtardı."
             },
             {
-                "pos": "n",
+                "pos": "noun",
                 "word": "new arrival",
+                "level": "B1",
+                "note": "Bileşik isim: yeni doğan bebek, bir kuruma/şehre yeni gelen kişi veya mağazaya yeni gelen ürün.",
+                "example": "The bookstore displayed its <b>new arrivals</b> on a wooden table right beside the entrance.",
+                "example_tr": "Kitabevi <b>yeni gelen</b> kitaplarını girişin hemen yanındaki ahşap masada sergiledi."
+            },
+            {
+                "pos": "noun",
+                "word": "late / early arrival",
+                "level": "B1",
+                "note": "Yüksek frekanslı eşdizim: geç varış / erken varış (oteller, uçuşlar, toplantılar ve okullar).",
+                "example": "Guests planning a <b>late arrival</b> after midnight should notify the hotel reception in advance.",
+                "example_tr": "Gece yarısından sonra <b>geç varış</b> planlayan misafirlerin otel resepsiyonuna önceden bilgi vermesi gerekir."
+            },
+            {
+                "pos": "phrase",
+                "word": "on / upon arrival",
                 "level": "B2",
-                "note": "yeni gelen kimse (new arrival)",
-                "example": "They welcomed the <b>new arrival</b> to the team.",
-                "example_tr": "Ekibe yeni katılanı karşıladılar."
+                "note": "Edat öbeği: varır varmaz, varışta (resmi seyahat, gümrük ve akademik metinlerde çok sık kullanılır).",
+                "example": "Tourists from several countries can now obtain a thirty-day entry visa <b>upon arrival</b> at the airport.",
+                "example_tr": "Birçok ülkeden gelen turistler artık havalimanına <b>varışta</b> otuz günlük giriş vizesi alabiliyor."
+            },
+            {
+                "pos": "noun",
+                "word": "non-arrival",
+                "level": "C1",
+                "prefix": "non-",
+                "suffix": "-al",
+                "note": "Resmi/Hukuki isim: bir paketin, sevkiyatın, davetlilerin veya beklenen bir olayın ulaşmaması, gelmemesi.",
+                "example": "The insurance policy compensates buyers for the delay or <b>non-arrival</b> of registered international parcels.",
+                "example_tr": "Sigorta poliçesi, taahhütlü uluslararası kargoların gecikmesi veya <b>ulaşmaması</b> durumunda alıcılara tazminat öder."
             }
         ]
     },
@@ -327,86 +525,100 @@
         "common_errors": [
             {
                 "error_id": "err_prep_to",
-                "incorrect": "I arrived to Istanbul.",
-                "correction": "I arrived in Istanbul.",
-                "explanation": "Arrive fiili yönelme (to) bildirmez, varılan yerde olma (in/at) bildirir."
+                "incorrect": "Our flight arrived to Istanbul thirty minutes early.",
+                "correction": "Our flight <b>arrived in</b> Istanbul thirty minutes early.",
+                "explanation": "Türkçedeki '-e/-a varmak' yönelme eki yüzünden <i>arrive to</i> demek çok yaygındır ama kesinlikle yanlıştır. Şehir ve ülkeler için <b>arrive in</b>, bina ve noktalar için <b>arrive at</b> kullanılır."
             },
             {
-                "error_id": "err_home_at",
-                "incorrect": "I arrived at home.",
-                "correction": "I arrived home.",
-                "explanation": "'Home' kelimesi yer-yön zarfı olarak kullanıldığında edat almaz."
+                "error_id": "err_home_prep",
+                "incorrect": "Call me as soon as you arrive at home.",
+                "correction": "Call me as soon as you <b>arrive home</b>.",
+                "explanation": "<b>Home, here, there, abroad</b> kelimeleri yer zarfı olarak kullanıldığından önlerine 'at', 'in' veya 'to' edatı almaz."
+            },
+            {
+                "error_id": "err_passive_intransitive",
+                "incorrect": "The books I ordered online were arrived yesterday afternoon.",
+                "correction": "The books I ordered online <b>arrived</b> yesterday afternoon.",
+                "explanation": "<b>Arrive</b> geçişsiz (intransitive) bir fiildir; nesne almadığı için asla edilgen (passive: <i>was/were arrived</i>) yapılamaz."
             }
         ],
         "exam_prep": {
-            "ielts_tag": "Travel / Transport",
-            "tip": "'Get to' çok basit kaçabilir. Writing task'te 'reach my destination' veya 'arrive at the venue' demek daha profesyoneldir.",
+            "ielts_tag": "Travel, Urbanization & Historical Change (Reading / Writing Task 2)",
+            "tip": "IELTS Writing ve Speaking bölümlerinde 'get to' veya 'come' gibi temel fiilleri tekrar etmek yerine, somut mekânlar için <b>arrive at the venue</b> / <b>upon arrival</b>, akademik değerlendirmeler için <b>arrive at an informed decision</b> ve teknolojik/toplumsal değişimleri anlatırken <b>the arrival of digital technology</b> (veya <i>the advent of</i>) kalıplarını kullanarak Lexical Resource puanınızı belirgin biçimde yükseltebilirsiniz.",
             "keywords": [
-                "destination",
+                "upon arrival",
+                "arrive at a consensus",
                 "punctual",
-                "delay"
+                "destination",
+                "advent / emergence"
             ]
         },
         "gamification": {
             "challenge_type": "gap_fill",
-            "question": "The Queen arrived ___ the hotel ___ London.",
+            "question": "The diplomatic delegation arrived ____ the conference center ____ Vienna just before the opening speech.",
             "answer": "at / in",
             "distractors": [
                 "to / in",
                 "in / at",
                 "at / at"
             ],
-            "explanation": "Otel (küçük yer) -> at, Londra (şehir) -> in."
+            "explanation": "Konferans merkezi belirli bir bina/nokta olduğu için 'at', Viyana ise bir şehir olduğu için 'in' edatı kullanılır; 'arrive to' asla kullanılmaz."
         }
     },
     "word_journey": {
         "timeline": [
             {
-                "era": "Latin",
-                "word": "ad ripa",
-                "meaning": "to the shore (ad ripa)"
+                "era": "Klasik Latince (MÖ 1.–MS 2. Yüzyıl)",
+                "word": "ad + rīpa",
+                "meaning": "'Ad' (-e doğru) + 'rīpa' (kıyı, nehir kenarı, sahil). Akarsu ve deniz kıyısını ifade eden bu kök aynı zamanda 'river' (nehir) ve 'rival' (karşı kıyıdaki rakip) sözcüklerinin de atasıdır."
             },
             {
-                "era": "Old French",
-                "word": "ariver",
-                "meaning": "to come to land"
+                "era": "Halk Latincesi / Vulgar Latin (4.–8. Yüzyıl)",
+                "word": "*arripāre",
+                "meaning": "Gemilerin kıyıya yanaşması ve denizcilerin karaya çıkması anlamında tek bir denizcilik fiiline dönüştü ('kıyıya getirmek / kıyıya varmak')."
             },
             {
-                "era": "Modern English",
+                "era": "Eski Fransızca ve Orta İngilizce (11.–13. Yüzyıl)",
+                "word": "ariver → ariven",
+                "meaning": "Norman Fethi sonrasında Fransızcadan İngilizceye geçti; ilk yüzyıllarda hâlâ çoğunlukla gemilerin limana ulaşması ve deniz yolculuklarının bitişi için kullanılıyordu."
+            },
+            {
+                "era": "Modern İngilizce (16. Yüzyıldan Günümüze)",
                 "word": "arrive",
-                "meaning": "to reach a destination"
+                "meaning": "Anlamı genişleyerek her türlü kara ve hava yolculuğunu, zamanın ve mevsimlerin gelişini, kargo teslimatını, bir bebeğin doğumunu ve 'arrive at a conclusion' gibi soyut zihinsel sonuçları kapsar hale geldi."
             }
         ],
         "turkish_cognate_hint": {
-            "connection_type": "Mnemonic",
-            "story": "'Arrive' kelimesindeki 'Arr-' sesi ile Türkçedeki 'Araç' kelimesini bağdaştırabiliriz. Araçla bir yere varılır. Ayrıca 'River' (Nehir) kelimesi de 'Ripa' (Kıyı) kökünden gelir. Nehir kıyısına varmak.",
-            "example": "River -> Ar-rive (Nehirden kıyıya varmak)."
+            "word": "River → Ar-rive (Kıyıya Varmak)",
+            "connection_type": "Etymological Cognate & Mnemonic",
+            "story": "<b>Arrive</b> kelimesini hafızanıza kalıcı biçimde kazımanın iki harika yolu vardır! Etimolojik olarak Latince <b>ad</b> (-e doğru) ve <b>rīpa</b> (kıyı) köklerinden doğan <b>arrive</b>, İngilizcedeki <b>river</b> (nehir) ve <b>rival</b> (karşı kıyıdaki rakip) kelimelerinin öz kuzenidir: bir kayıkla <i>nehirden kıyıya varmak</i> (<b>river → ar-rive</b>)! Ses çağrışımı olarak ise kelimenin başındaki 'Arr-' sesini Türkçedeki <b>araç</b> sözcüğüyle eşleştirebilirsiniz: <i>araçla kıyıya / hedefe varmak</i>.",
+            "example": "Latince ad + rīpa (kıyı) → <b>river</b> (nehir) & <b>rival</b> (rakip) → <b>arrive</b> (kıyıya varmak, ulaşmak)."
         }
     },
     "stories": {
         "A1": {
-            "tr": "Okul otobüsü saat 8'de <strong>varır</strong>. Ben otobüsü beklerim. Otobüs okula <strong>varınca</strong> (arrives at school) kapılar açılır. Biz içeri gireriz. Eve geri <strong>dönüşüm</strong> (arrival home) saat 4'tedir. Annem beni bekler.",
-            "en": "The school bus <strong>arrives</strong> at 8 o'clock. I wait for the bus. When the bus <strong>arrives</strong> at school, the doors open. We go inside. My <strong>arrival</strong> home is at 4 o'clock. My mother waits for me."
+            "en": "Every weekday morning, the yellow school bus <strong>arrives</strong> at our street corner at 7:45. I always wait near the bakery with my sister. When the bus <strong>arrives</strong> at our school gate, our teacher smiles and greets us. After our final lesson, we take the bus back home. My <strong>arrival</strong> home is usually around 4:00 p.m., and our dog runs straight to the door whenever we <strong>arrive</strong>.",
+            "tr": "Hafta içi her sabah sarı okul servisi saat 7:45'te sokağımızın köşesine <strong>varır</strong>. Kız kardeşimle her zaman fırının yakınında bekleriz. Servis okul kapımıza <strong>vardığında</strong> öğretmenimiz gülümseyerek bizi karşılar. Son dersimizden sonra servisle eve döneriz. Eve <strong>varışım</strong> genellikle öğleden sonra 4:00 civarındadır ve biz her <strong>geldiğimizde</strong> köpeğimiz doğruca kapıya koşar."
         },
         "A2": {
-            "tr": "Geçen yaz tatil için İtalya'ya gittik. Uçağımız Roma'ya (in Rome) sabah <strong>vardı</strong>. Çok heyecanlıydık. Sonra otelimize (at the hotel) taksiyle gittik. Otele <strong>vardığımızda</strong> odamız hazır değildi. Bavullarımızı bıraktık ve şehri gezmeye başladık.",
-            "en": "Last summer we went to Italy for vacation. Our plane <strong>arrived</strong> in Rome in the morning. We were very excited. Then we went to our hotel by taxi. When we <strong>arrived</strong> at the hotel, our room was not ready. We left our calmness (luggage - note: story says calmness/bavul, assumig luggage) and started to tour the city."
+            "en": "Last July, my family flew to Italy for our first holiday abroad. Our plane <strong>arrived</strong> in Rome early in the morning, and we were thrilled to see the sunny streets. From the airport, we took a taxi and <strong>arrived</strong> at our small hotel near the city center. Because our room was not ready yet, we left our suitcases at the front desk and walked to a nearby café. Just as our hot espresso <strong>arrived</strong> at the table, the receptionist called to say our room was open.",
+            "tr": "Geçen temmuzda ailemle ilk yurt dışı tatilimiz için İtalya'ya uçtuk. Uçağımız sabah erkenden Roma'ya <strong>vardı</strong> ve güneşli sokakları görünce çok heyecanlandık. Havalimanından taksiye binip şehir merkezine yakın küçük otelimize <strong>ulaştık</strong>. Odamız henüz hazır olmadığı için bavullarımızı resepsiyona bırakıp yakındaki bir kafeye yürüdük. Tam sıcak kahvelerimiz masaya <strong>geldiği</strong> sırada resepsiyonist arayıp odamızın hazır olduğunu söyledi."
         },
         "B1": {
-            "tr": "Tren istasyonuna <strong>vardığımda</strong> (at the station) tren çoktan gitmişti. Geç kalmıştım. Bir sonraki treni beklemek zorundaydım. Arkadaşımı aradım ve 'Üzgünüm, partiye geç <strong>varacağım</strong>' dedim. O da 'Sorun değil, sağ salim gel yeter' dedi. Sonunda oraya <strong>ulaştığımda</strong> (got there) herkes eğleniyordu.",
-            "en": "When I <strong>arrived</strong> at the train station, the train had already left. I was late. I had to wait for the next train. I called my friend and said, 'Sorry, I will <strong>arrive</strong> at the party late.' He said, 'No problem, just arrive safe and sound.' When I finally <strong>got there</strong>, everyone was having fun."
+            "en": "Heavy snow had covered the highway all morning, and we worried that we might miss my cousin's wedding. Although traffic moved slowly over the mountain pass, we <strong>arrived</strong> at the wedding ceremony despite harsh weather conditions. Everyone cheered when we stepped inside the hall just five minutes before the vows began. My aunt hugged us warmly and said she was simply grateful that we had <strong>arrived</strong> safe and sound. Later that evening, a cousin who lived abroad surprised the whole family with an unexpected <strong>arrival</strong> right before the cake was cut.",
+            "tr": "Yoğun kar bütün sabah otoyolu kaplamıştı ve kuzenimin düğününü kaçırabileceğimizden endişeleniyorduk. Trafik dağ geçidinde ağır ilerlese de zorlu hava koşullarına rağmen düğün törenine <strong>vardık</strong>. Nikâhın başlamasından sadece beş dakika önce salona adım attığımızda herkes alkışladı. Teyzem bize sımsıcak sarılarak sağ salim <strong>varmamıza</strong> çok sevindiğini söyledi. Gecenin ilerleyen saatlerinde, yurt dışında yaşayan bir kuzenimiz tam pasta kesilmeden önce yaptığı sürpriz <strong>gelişle</strong> tüm aileyi şaşırttı."
         },
         "B2": {
-            "tr": "Kasırga uyarısı yapıldıktan sonra yardım ekipleri bölgeye <strong>intikal etti</strong> (arrived on the scene). Ancak yollar kapalı olduğu için köylere <strong>ulaşmak</strong> (reach) zordu. Helikopterler erzak getirmek için geldi. Yardımların zamanında <strong>varması</strong> hayati önem taşıyordu. Yerel halk, kurtarma ekipleri <strong>geldiğinde</strong> alkışlamaya başladı.",
-            "en": "After the hurricane warning, aid teams <strong>arrived</strong> on the scene. However, since the roads were closed, it was difficult to <strong>reach</strong> the villages. Helicopters arrived to bring supplies. It was vital for the aid to <strong>arrive</strong> on time. The local people started clapping when the rescue teams <strong>arrived</strong>."
+            "en": "When a sudden flash flood cut off two coastal villages in the Black Sea region, disaster response teams <strong>arrived</strong> on the scene within thirty minutes. Because landslides had blocked the main highway, supply trucks could not get through, so rescue helicopters were dispatched immediately. Residents gathered on high ground, anxiously watching the grey sky for the <strong>arrival</strong> of emergency food and medicine. <strong>Upon arrival</strong>, paramedics set up a temporary clinic in the local schoolyard and checked elderly villagers first. Local officials later praised the coordinated effort, noting that every relief package had <strong>arrived</strong> ahead of schedule.",
+            "tr": "Karadeniz bölgesindeki iki sahil köyünün bağlantısı ani bir sel yüzünden kesildiğinde, afet müdahale ekipleri otuz dakika içinde olay yerine <strong>intikal etti</strong>. Heyelanlar ana karayolunu kapattığı için yardım kamyonları geçemedi ve derhal kurtarma helikopterleri sevk edildi. Köy sakinleri yüksek bir noktada toplanarak acil gıda ve ilaçların <strong>ulaşmasını</strong> endişeyle gri gökyüzünden izledi. Bölgeye <strong>varışta</strong> sağlık görevlileri yerel okul bahçesinde geçici bir klinik kurarak önce yaşlı köylüleri muayene etti. Yerel yetkililer, her bir yardım paketinin planlanandan önce <strong>ulaştığını</strong> belirterek bu eşgüdümlü çalışmayı övdü."
         },
         "C1": {
-            "tr": "Bilim insanları yıllarca süren araştırmaların ardından şaşırtıcı bir sonuca <strong>vardılar</strong> (arrived at a conclusion). İklim değişikliği tahmin edilenden daha hızlı ilerliyordu. Bu dönüm noktası (turning point) <strong>gelip çattığında</strong>, dünya liderleri acil bir zirve için toplandı. Artık harekete geçme zamanı <strong>gelmişti</strong>. Gelecek nesillerin kaderi bu karara bağlıydı.",
-            "en": "After years of research, scientists <strong>arrived</strong> at a surprising conclusion. Climate change was progressing faster than estimated. When this turning point <strong>arrived</strong>, world leaders gathered for an emergency summit. The time to act had <strong>arrived</strong>. The fate of future generations depended on this decision."
+            "en": "For nearly a decade, marine biologists debated why certain migratory whales had altered their seasonal routes across the North Atlantic. Only after combining satellite telemetry with historical ocean-temperature logs did the research team <strong>arrive</strong> at a convincing conclusion: warming currents were shifting the whales' primary feeding grounds northward. As soon as autumn <strong>arrives</strong> now, coastal observatories track the <strong>arrival</strong> of the first pods weeks earlier than recorded in the 1990s. The findings prompted maritime authorities to adjust shipping lanes before the winter migration season <strong>arrived</strong>, significantly reducing vessel collisions. Furthermore, the <strong>non-arrival</strong> of a single tracked group in any given bay now serves as an immediate ecological warning signal.",
+            "tr": "Deniz biyologları neredeyse on yıl boyunca, belirli göçmen balinaların Kuzey Atlantik'teki mevsimsel rotalarını neden değiştirdiğini tartıştı. Araştırma ekibi ancak uydu telemetrisini tarihsel okyanus sıcaklığı kayıtlarıyla birleştirdikten sonra ikna edici bir sonuca <strong>varabildi</strong>: ısınan akıntılar balinaların başlıca beslenme alanlarını kuzeye kaydırıyordu. Artık sonbahar <strong>gelip çatar çatmaz</strong>, kıyı gözlemevleri ilk sürülerin <strong>varışını</strong> 1990'larda kaydedilenden haftalar önce izliyor. Bu bulgular, denizcilik yetkililerini kış göç mevsimi <strong>gelmeden</strong> önce gemi rotalarını yeniden düzenlemeye yönelterek tekne çarpışmalarını belirgin biçimde azalttı. Üstelik izlenen tek bir grubun belirli bir koya <strong>gelmemesi</strong> artık anında bir ekolojik uyarı sinyali işlevi görüyor."
         },
         "C2": {
-            "tr": "Başarıya giden yolculukta, asıl mesele hedefe <strong>varmak</strong> değil, o süreçte kim olduğunuzdur. Birçok insan varış noktasına (destination) odaklanarak anı kaçırır. Oysa Taoizm'de söylendiği gibi, 'İyi bir gezginin sabit planları yoktur ve <strong>varmaya</strong> niyeti yoktur.' Mükemmel bir aydınlanma anının <strong>gelmesini</strong> beklemek yerine, her adımın değerini bilmek gerekir.",
-            "en": "In the journey to success, the main issue is not <strong>arriving</strong> at the goal, but who you become in that process. Many people miss the moment by focusing on the destination. However, as said in Taoism, 'A good traveler has no fixed plans and is not intent on <strong>arriving</strong>.' Instead of waiting for a perfect moment of enlightenment to <strong>arrive</strong>, one needs to appreciate the value of every step."
+            "en": "In modern creative careers, people often obsess over the elusive moment when they can finally declare that they have <strong>arrived</strong>—a headline exhibition, a bestselling manuscript, or a standing ovation from skeptical peers. Yet historians of science and art remind us that genuine breakthroughs rarely <strong>arrive</strong> with theatrical fanfare; they emerge quietly from years of disciplined inquiry, false starts, and patient revision. Even the <strong>arrival</strong> of transformative technologies—from the fifteenth-century printing press to contemporary neural networks—only appears sudden in hindsight, once invisible decades of groundwork converge. To <strong>arrive</strong> at enduring mastery, therefore, one must relinquish the illusion of a fixed finish line. As an ancient philosophical proverb observes, a wise traveler values the lucidity gained along the road far more than the fleeting prestige of <strong>arriving</strong>.",
+            "tr": "Modern yaratıcı kariyerlerde insanlar çoğu zaman artık gerçekten <strong>zirveye çıktıklarını</strong> ilan edebilecekleri o ele avuca sığmaz anın—manşetlere taşınan bir serginin, çok satan bir eserin ya da kuşkucu meslektaşlardan gelen ayakta alkışın—peşine düşer. Oysa bilim ve sanat tarihçileri bize gerçek atılımların nadiren görkemli bir gürültüyle <strong>geldiğini</strong> hatırlatır; bunlar yıllar süren disiplinli sorgulamanın, yanlış başlangıçların ve sabırlı düzeltmelerin içinden sessizce doğar. On beşinci yüzyıl matbaasından çağdaş yapay sinir ağlarına kadar dönüştürücü teknolojilerin <strong>ortaya çıkışı</strong> bile yalnızca geriye dönüp bakıldığında, görünmez onlarca yıllık altyapı birleştiğinde ani görünür. Dolayısıyla kalıcı ustalığa <strong>varmak</strong> için sabit bir bitiş çizgisi yanılsamasından vazgeçmek gerekir. Kadim bir felsefi özdeyişin belirttiği gibi, bilge bir gezgin yol boyunca kazanılan berraklığa, hedefe <strong>varmanın</strong> geçici itibarından çok daha fazla değer verir."
         }
     }
 }

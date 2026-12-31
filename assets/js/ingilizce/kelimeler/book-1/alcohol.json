@@ -8,7 +8,7 @@
         ]
     },
     "phonetics": {
-        "ipa": "/ˈæl.kə.hɑːl/",
+        "ipa": "/ˈæl.kə.hɒl/",
         "syllabification": [
             "al",
             "co",
@@ -18,57 +18,105 @@
     "definitions": [
         {
             "sense_id": "def_1",
-            "core_meaning_en": "drinks such as wine and beer that can make people drunk",
-            "core_meaning_tr": "alkol, içki",
+            "core_meaning_en": "Drinks such as beer, wine, or spirits that contain ethanol and can make people intoxicated when consumed.",
+            "core_meaning_tr": "Bira, şarap veya damıtılmış içkiler gibi etanol içeren ve tüketildiğinde sarhoş edici etki yapan içecekler; alkol, içki.",
             "context_tags": [
-                "beverage",
-                "general"
+                "Beverages",
+                "Public Health",
+                "Uncountable"
             ],
+            "grammar_pattern": "[Uncountable] alcohol + singular verb",
             "example": {
-                "sentence": "He doesn't drink alcohol.",
-                "translation": "O alkol (içki) kullanmaz."
+                "sentence": "Doctors advise patients to abstain from <b>alcohol</b> while taking prescription antibiotics.",
+                "translation": "Doktorlar, hastalara reçeteli antibiyotik kullanırken <b>alkolden</b> uzak durmalarını tavsiye eder."
             }
         },
         {
             "sense_id": "def_2",
-            "core_meaning_en": "a chemical substance used in medicines and cleaning products",
-            "core_meaning_tr": "ispirto, etil alkol (kimyasal)",
+            "core_meaning_en": "A colorless, volatile, flammable chemical liquid (ethanol / ethyl alcohol) used in laboratories, medicines, cosmetics, perfumes, and fuel.",
+            "core_meaning_tr": "Laboratuvarlarda, ilaçlarda, kozmetikte, parfümlerde ve yakıt üretiminde kullanılan renksiz, uçucu ve yanıcı kimyasal sıvı; etil alkol, saf alkol.",
             "context_tags": [
-                "chemistry",
-                "medical"
+                "Chemistry",
+                "Laboratory Safety",
+                "Uncountable"
             ],
+            "grammar_pattern": "[Uncountable] pure / ethyl alcohol",
             "example": {
-                "sentence": "This gel contains 70% alcohol.",
-                "translation": "Bu jel %70 alkol içerir."
+                "sentence": "Label this bottle immediately if there is <b>alcohol</b> in it.",
+                "translation": "İçinde <b>alkol</b> varsa bu şişeyi derhal etiketle."
+            }
+        },
+        {
+            "sense_id": "def_3",
+            "core_meaning_en": "An antiseptic solution (such as rubbing alcohol or 70% isopropyl/ethyl alcohol) used to disinfect skin, minor wounds, hands, and medical surfaces.",
+            "core_meaning_tr": "Cildi, küçük yaraları, elleri ve tıbbi yüzeyleri dezenfekte etmek için kullanılan antiseptik çözelti; tıbbi alkol, dezenfektan alkol, ispirto.",
+            "context_tags": [
+                "Medical",
+                "Hygiene",
+                "First Aid"
+            ],
+            "grammar_pattern": "[Uncountable] rubbing alcohol / alcohol-based sanitizer",
+            "example": {
+                "sentence": "Hospital staff regularly use <b>alcohol</b>-based hand gel containing at least 70% ethanol to kill bacteria.",
+                "translation": "Hastane personeli, bakterileri yok etmek için düzenli olarak en az %70 etanol içeren <b>alkol</b> bazlı el jeli kullanır."
+            }
+        },
+        {
+            "sense_id": "def_4",
+            "core_meaning_en": "(Chemistry) Any member of a large class of organic compounds containing one or more hydroxyl (–OH) functional groups bonded to a carbon atom, such as methanol, ethanol, or glycerol.",
+            "core_meaning_tr": "(Kimya) Bir karbon atomuna bağlı bir veya daha fazla hidroksil (–OH) grubu içeren organik bileşikler sınıfından her biri (metanol, etanol, gliserol vb.); alkol bileşiği.",
+            "context_tags": [
+                "Organic Chemistry",
+                "Academic",
+                "Countable"
+            ],
+            "grammar_pattern": "[Countable — Chemistry Only] primary / secondary alcohols",
+            "example": {
+                "sentence": "In organic chemistry, methanol and ethanol are classified as simple <b>alcohols</b> with very different levels of toxicity.",
+                "translation": "Organik kimyada metanol ve etanol, çok farklı zehirlilik düzeylerine sahip basit <b>alkoller</b> olarak sınıflandırılır."
             }
         }
     ],
     "grammar_profile": {
         "structures": [
             {
-                "pattern": "drink alcohol",
+                "pattern": "[Uncountable] alcohol (zero article, singular verb)",
                 "usage_level": "Core",
-                "notes_tr": "İçki içmek eylemi için en standart ifadedir.",
-                "example": "He doesn't drink alcohol due to religious reasons.",
-                "example_tr": "Dini sebeplerden dolayı alkol kullanmaz."
+                "notes_tr": "Günlük, hukuki ve tıbbi İngilizcede <b>alcohol</b> kesinlikle sayılamayan (uncountable) bir isimdir. Önüne asla 'a/an' almaz, çoğul '-s' takısı getirilmez ve daima tekil fiille (is / has / causes) çekimlenir. Bir bardak içkiden söz ederken 'an alcoholic drink' veya 'a drink' kullanılır.",
+                "example": "Excessive <b>alcohol</b> is a major risk factor for liver disease and high blood pressure.",
+                "example_tr": "Aşırı <b>alkol</b>, karaciğer hastalığı ve yüksek tansiyon için önemli bir risk faktörüdür."
             },
             {
-                "pattern": "alcohol-free",
-                "usage_level": "Intermediate",
-                "notes_tr": "Sıfat olarak: 'Alkolsüz' (alcohol-free beer).",
-                "example": "Do you have alcohol-free beer?",
-                "example_tr": "Alkolsüz biranız var mı?"
+                "pattern": "[Compound Noun] alcohol + Noun (consumption / abuse / intake / level)",
+                "usage_level": "Core",
+                "notes_tr": "Akademik, sağlık ve basın metinlerinde <b>alcohol</b> başka isimlerin önüne sıfat/tamlayan olarak gelerek yüksek frekanslı tamlamalar kurar: <i>alcohol consumption</i> (alkol tüketimi), <i>alcohol abuse</i> (alkol kötüye kullanımı), <i>blood alcohol level</i> (kandaki alkol düzeyi), <i>alcohol intake</i> (alkol alımı). Bu konumda daima tekildir.",
+                "example": "Public health campaigns aim to reduce underage <b>alcohol consumption</b> through education.",
+                "example_tr": "Halk sağlığı kampanyaları, eğitim yoluyla reşit olmayanların <b>alkol tüketimini</b> azaltmayı amaçlar."
+            },
+            {
+                "pattern": "[Prepositional Collocations] abstain from alcohol / under the influence of alcohol",
+                "usage_level": "Advanced",
+                "notes_tr": "Resmi, hukuki ve tıp metinlerinde belirli edatlarla kalıplaşır: <b>abstain from alcohol</b> (alkolden uzak durmak/kaçınmak), <b>under the influence of alcohol</b> (alkolün etkisi altında), <b>addicted to alcohol</b> (alkole bağımlı). Sınavlarda özellikle edat (preposition) sorularında test edilir.",
+                "example": "Driving <b>under the influence of alcohol</b> is strictly punishable under traffic law.",
+                "example_tr": "<b>Alkolün etkisi altında</b> araç kullanmak trafik kanununa göre kesin olarak cezalandırılır."
+            },
+            {
+                "pattern": "[Chemistry — Countable Plural] alcohols",
+                "usage_level": "Niche",
+                "notes_tr": "Kelimenin çoğul biçimi (<b>alcohols</b>) günlük İngilizcede kullanılmaz; yalnızca organik kimya ve fen bilimleri metinlerinde farklı hidroksil bileşik türlerini (metanol, etanol, bütanol vb.) sınıflandırırken dilbilgisel olarak doğrudur.",
+                "example": "Short-chain <b>alcohols</b> dissolve easily in water because their hydroxyl groups form hydrogen bonds.",
+                "example_tr": "Kısa zincirli <b>alkoller</b>, hidroksil grupları hidrojen bağları oluşturduğu için suda kolayca çözünür."
             }
         ],
         "tense_logic": {
-            "why_use_it": "Madde veya içecek adı olarak (Uncountable).",
+            "why_use_it": "<b>Alcohol</b> bir isim (noun) olduğundan zaman çekimi almaz; ancak cümledeki özne-fiil uyumunu (<b>is / does / causes</b>) ve miktar belirleyicilerini (<b>much / little / some / any</b>) belirleyen en kritik kural, kelimenin günlük dilde katı biçimde <b>sayılamayan (uncountable)</b> olmasıdır.",
             "critical_comparison": {
-                "context": "Alcohol vs Liquor vs Spirits",
-                "rule": "'Alcohol' genel terimdir (bira dahil). 'Liquor' ve 'Spirits' ise sadece yüksek alkollü sert içkiler (viski, votka vb.) için kullanılır.",
-                "example_wrong": "Beer is a liquor.",
-                "example_wrong_tr": "Bira bir likördür/sert içkidir. (Hatalı sınıflandırma)",
-                "example_right": "Beer is an alcoholic drink. Whiskey is a liquor.",
-                "example_right_tr": "Bira alkollü bir içecektir. Viski sert bir içkidir. (Doğru ayrım)"
+                "context": "Sayılamayan 'alcohol' vs. Sayılabilen 'an alcoholic drink' ve Kimyadaki 'alcohols'",
+                "rule": "Türkçedeki 'bir alkol alayım' veya 'alkoller zararlıdır' ifadeleri İngilizceye doğrudan çevrilmez. Genel madde veya içecek kategorisi olarak daima sayılamayan <b>alcohol</b> kullanılır; tek bir bardak veya şişe için <b>an alcoholic drink / beverage</b> denir. <b>Alcohols</b> çoğulu yalnızca kimya ders kitaplarında organik bileşik sınıfları için geçerlidir.",
+                "example_wrong": "He never drinks <b>an alcohol</b>, and the shop sells many <b>alcohols</b>.",
+                "example_wrong_tr": "Yanlış: Günlük dilde 'an alcohol' ve 'many alcohols' ifadeleri dilbilgisi hatasıdır.",
+                "example_right": "He never drinks <b>alcohol</b>, and the shop sells many types of <b>alcoholic beverages</b>.",
+                "example_right_tr": "Doğru: O hiç <b>alkol</b> içmez ve dükkân birçok türde <b>alkollü içecek</b> satar."
             }
         }
     },
@@ -76,323 +124,479 @@
         "description": "Kelimenin seviyelere göre kullanım karmaşıklığı",
         "levels": [
             {
+                "cefr": "A1",
+                "en": "My parents never drink <b>alcohol</b>, so we always serve tea or fresh fruit juice to our guests.",
+                "tr": "Annemle babam hiç <b>alkol</b> içmez, bu yüzden misafirlerimize her zaman çay veya taze meyve suyu ikram ederiz.",
+                "grammar_focus": "Uncountable noun (zero article) + Present Simple + Conjunction (so)"
+            },
+            {
                 "cefr": "A2",
-                "en": "Do you serve alcohol here?",
-                "tr": "Burada alkol servisi var mı?",
-                "grammar_focus": "Present Simple Question"
+                "en": "Label this bottle immediately if there is <b>alcohol</b> in it.",
+                "tr": "İçinde <b>alkol</b> varsa bu şişeyi derhal etiketle.",
+                "grammar_focus": "Imperative + First Conditional (if + there is) + Uncountable noun"
             },
             {
                 "cefr": "B1",
-                "en": "He decided to give up alcohol for health reasons.",
-                "tr": "Sağlık nedenleriyle alkolü bırakmaya karar verdi.",
-                "grammar_focus": "Phrasal Verb (give up)"
+                "en": "After his doctor warned him about high blood pressure, he decided to give up <b>alcohol</b> and walk every morning.",
+                "tr": "Doktoru onu yüksek tansiyon konusunda uyardıktan sonra, <b>alkolü</b> bırakmaya ve her sabah yürüyüş yapmaya karar verdi.",
+                "grammar_focus": "Past Simple + Phrasal Verb (give up) + Time Clause (after)"
             },
             {
                 "cefr": "B2",
-                "en": "The consumption of alcohol is prohibited in public places.",
-                "tr": "Halka açık yerlerde alkol tüketimi yasaktır.",
-                "grammar_focus": "Formal Subject (consumption)"
+                "en": "Drivers whose blood <b>alcohol</b> level exceeds the legal limit face heavy fines and immediate license suspension.",
+                "tr": "Kandaki <b>alkol</b> düzeyi yasal sınırı aşan sürücüler, ağır para cezalarıyla ve ehliyetlerine derhal el konulmasıyla karşılaşır.",
+                "grammar_focus": "Relative Clause (whose) + Compound Noun (blood alcohol level)"
             },
             {
                 "cefr": "C1",
-                "en": "Alcohol abuse can lead to severe liver damage.",
-                "tr": "Alkol kötüye kullanımı (bağımlılığı) ciddi karaciğer hasarına yol açabilir.",
-                "grammar_focus": "Compound Noun (abuse)"
+                "en": "Not only does chronic <b>alcohol</b> abuse severely impair liver metabolism, but clinical studies have also linked heavy intake to long-term neurological decline.",
+                "tr": "Kronik <b>alkol</b> kötüye kullanımı yalnızca karaciğer metabolizmasını ciddi biçimde bozmakla kalmaz, aynı zamanda klinik araştırmalar aşırı alımı uzun vadeli nörolojik gerilemeyle de ilişkilendirmiştir.",
+                "grammar_focus": "Inversion (Not only does...) + Present Perfect + Academic Collocations"
             }
         ]
     },
     "collocations": {
         "modifiers_adverbs": [
             {
-                "turkish": "saf",
-                "word": "pure",
-                "strength": "medical",
-                "example": "Pure alcohol is used for sterilization.",
-                "example_tr": "Saf alkol sterilizasyon için kullanılır."
+                "turkish": "tıbbi / dezenfektan alkol (ispirto)",
+                "word": "rubbing",
+                "strength": "strong",
+                "example": "Always keep a small bottle of <b>rubbing alcohol</b> in your home first-aid kit to sterilize tweezers.",
+                "example_tr": "Cımbız gibi aletleri sterilize etmek için evdeki ilk yardım çantanızda her zaman küçük bir şişe <b>tıbbi alkol</b> bulundurun."
             },
             {
-                "turkish": "aşırı (tüketim)",
-                "word": "excessive",
-                "strength": "negative",
-                "example": "Excessive alcohol consumption is dangerous.",
-                "example_tr": "Aşırı alkol tüketimi tehlikelidir."
+                "turkish": "alkolsüz (içecek, kozmetik, mekân)",
+                "word": "alcohol-free",
+                "strength": "strong",
+                "example": "Dermatologists often recommend <b>alcohol-free</b> facial cleansers for people with dry or sensitive skin.",
+                "example_tr": "Dermatologlar kuru veya hassas cilde sahip kişiler için genellikle <b>alkolsüz</b> yüz temizleyiciler önerir."
+            },
+            {
+                "turkish": "aşırı / yoğun alkol tüketimi",
+                "word": "heavy / excessive",
+                "strength": "strong",
+                "example": "Medical guidelines clearly state that <b>heavy alcohol</b> consumption increases the risk of cardiovascular disease.",
+                "example_tr": "Tıbbi kılavuzlar, <b>aşırı alkol</b> tüketiminin kalp ve damar hastalığı riskini artırdığını açıkça belirtir."
+            },
+            {
+                "turkish": "ölçülü / ılımlı alkol alımı",
+                "word": "moderate",
+                "strength": "medium",
+                "example": "Recent epidemiological studies question earlier claims that <b>moderate alcohol</b> intake offers heart benefits.",
+                "example_tr": "Son epidemiyolojik çalışmalar, <b>ölçülü alkol</b> alımının kalbe fayda sağladığına dair eski iddiaları sorgulamaktadır."
+            },
+            {
+                "turkish": "saf / etil alkol",
+                "word": "pure / ethyl",
+                "strength": "strong",
+                "example": "Because <b>ethyl alcohol</b> evaporates rapidly, laboratory bottles must be sealed tightly after every experiment.",
+                "example_tr": "<b>Etil alkol</b> hızla buharlaştığı için laboratuvar şişeleri her deneyden sonra sıkıca kapatılmalıdır."
+            },
+            {
+                "turkish": "kandaki alkol düzeyi / oranı (BAC)",
+                "word": "blood (alcohol level)",
+                "strength": "strong",
+                "example": "Police officers use a breathalyzer to measure a driver's <b>blood alcohol level</b> at roadside checkpoints.",
+                "example_tr": "Polis memurları yol kontrol noktalarında sürücünün <b>kandaki alkol düzeyini</b> ölçmek için alkolmetre kullanır."
             }
         ],
         "verbs_preceding": [
             {
-                "turkish": "tüketmek/içmek",
+                "turkish": "alkolden uzak durmak / hiç içmemek",
+                "word": "abstain from",
+                "example": "Athletes preparing for international championships often <b>abstain from alcohol</b> for several months.",
+                "example_tr": "Uluslararası şampiyonalara hazırlanan sporcular genellikle aylarca <b>alkolden uzak durur</b>."
+            },
+            {
+                "turkish": "alkol tüketmek (resmi/akademik)",
                 "word": "consume",
-                "example": "He consumes too much alcohol.",
-                "example_tr": "O çok fazla alkol tüketiyor."
+                "example": "Survey data show that young adults today <b>consume</b> significantly less <b>alcohol</b> than previous generations.",
+                "example_tr": "Anket verileri, günümüzdeki genç yetişkinlerin önceki nesillere kıyasla belirgin şekilde daha az <b>alkol tükettiğini</b> göstermektedir."
             },
             {
-                "turkish": "bırakmak",
-                "word": "give up",
-                "example": "It's hard to give up alcohol.",
-                "example_tr": "Alkolü bırakmak zordur."
+                "turkish": "alkol içermek (etiket / kimya)",
+                "word": "contain",
+                "example": "Check the label carefully, as some cough syrups and mouthwashes still <b>contain alcohol</b>.",
+                "example_tr": "Bazı öksürük şurupları ve ağız gargaraları hâlâ <b>alkol içerdiği</b> için etiketi dikkatlice kontrol edin."
             },
             {
-                "turkish": "kısıtlamak",
-                "word": "restrict",
-                "example": "Doctors advised him to restrict his alcohol intake.",
-                "example_tr": "Doktorlar ona alkol alımını kısıtlamasını tavsiye etti."
+                "turkish": "alkolü bırakmak",
+                "word": "give up / quit",
+                "example": "With support from his family and a counselor, he managed to <b>give up alcohol</b> completely.",
+                "example_tr": "Ailesinin ve bir danışmanın desteğiyle <b>alkolü</b> tamamen <b>bırakmayı</b> başardı."
+            },
+            {
+                "turkish": "alkolü yasaklamak / kısıtlamak",
+                "word": "prohibit / restrict",
+                "example": "University regulations strictly <b>prohibit alcohol</b> inside student dormitories and lecture halls.",
+                "example_tr": "Üniversite yönetmelikleri, öğrenci yurtlarında ve dersliklerde <b>alkolü</b> kesin olarak <b>yasaklar</b>."
             }
         ]
     },
     "lexical_nuance": {
         "synonym_scale": {
-            "concept": "Intoxicating Beverages",
-            "turkishConcept": "Sarhoş Edici İçecekler",
+            "concept": "Beverages, Alcoholic Drinks & Intoxicating Substances",
+            "turkishConcept": "İçecekler, Alkollü Türler ve Sarhoş Edici Maddeler",
+            "description": "Bu ölçek, en geniş ve nötr içecek kavramından (beverage) genel bilimsel/günlük terime (alcohol), oradan yüksek alkollü damıtılmış içkilere (liquor, spirits) ve hukuki/tıbbi en kapsamlı sarhoş edici madde terimine (intoxicant) kadar anlam daralmasını ve yoğunluk artışını gösterir.",
             "scale": [
                 {
-                    "value": 3,
-                    "word": "drink",
-                    "turkish": "içki (drink)",
-                    "note": "Günlük kullanım",
-                    "usage": "Social: 'Let's have a drink.'",
-                    "description_tr": "Genellikle sosyal bağlamda bir kadeh alkollü içeceği kasteder.",
-                    "example_en": "Do you want a drink?",
-                    "example_tr": "Bir içki ister misin?",
-                    "strength": "Hafif"
+                    "value": 2,
+                    "word": "beverage",
+                    "turkish": "içecek (alkollü veya alkolsüz genel resmi terim)",
+                    "note": "Su dışındaki her türlü içeceği (çay, kahve, meyve suyu veya içki) kapsayan resmi ve nötr çatı kelimedir; tek başına alkol içerdiği anlamına gelmez.",
+                    "usage": "Formal / Hospitality & Industry",
+                    "description_tr": "Otellerde, havayollarında ve gıda sektöründe 'food and beverage' (yiyecek ve içecek) şeklinde sıkça kullanılır. Alkollü olduğunu vurgulamak için önüne 'alcoholic' sıfatı getirilir.",
+                    "example_en": "Passengers on the long-haul flight were offered complimentary hot and cold <b>beverages</b>.",
+                    "example_tr": "Uzun mesafeli uçuştaki yolculara ücretsiz sıcak ve soğuk <b>içecekler</b> ikram edildi.",
+                    "strength": "Düşük"
                 },
                 {
                     "value": 5,
                     "word": "alcohol",
-                    "turkish": "alkol",
-                    "note": "Nötr / Teknik",
-                    "usage": "General: 'Contains alcohol.'",
-                    "description_tr": "Maddenin kimyasal veya genel adıdır.",
-                    "example_en": "This product contains alcohol.",
-                    "example_tr": "Bu ürün alkol içerir.",
-                    "strength": "Nötr"
+                    "turkish": "alkol (genel içecek ve kimyasal madde adı)",
+                    "note": "Hem tüm alkollü içecekleri (bira, şarap, sert içkiler) hem de kimyasal etanolü kapsayan standart, nötr temel kelimedir.",
+                    "usage": "Neutral / Medical, Legal & Everyday",
+                    "description_tr": "Sağlık raporlarında, kimya laboratuvarlarında, trafik kurallarında ve günlük konuşmada maddenin kendisini ifade eden ana terimdir.",
+                    "example_en": "Label this bottle immediately if there is <b>alcohol</b> in it.",
+                    "example_tr": "İçinde <b>alkol</b> varsa bu şişeyi derhal etiketle.",
+                    "strength": "Orta"
                 },
                 {
                     "value": 7,
                     "word": "liquor",
-                    "turkish": "sert içki (liquor/spirits)",
-                    "note": "Yüksek alkollü",
-                    "usage": "Bar context: 'Hard liquor'",
-                    "description_tr": "Viski, votka gibi damıtılmış yüksek alkollü içkileri ifade eder.",
-                    "example_en": "He prefers hard liquor.",
-                    "example_tr": "Sert içki tercih eder.",
-                    "strength": "Güçlü"
+                    "turkish": "sert / damıtılmış içki (özellikle ABD)",
+                    "note": "Bira veya şarabı değil, damıtma (distillation) yoluyla elde edilen viski, votka, cin gibi yüksek alkollü içkileri ifade eder.",
+                    "usage": "US English / Retail & Legal",
+                    "description_tr": "Türkçedeki tatlı 'likör' (liqueur) ile karıştırılmamalıdır! İngilizcede 'liquor' (özellikle 'hard liquor') yüksek alkollü damıtılmış sert içkiler ve 'liquor store' (içki satış dükkânı) anlamında kullanılır.",
+                    "example_en": "In several states, supermarkets may sell beer and wine, but only licensed stores can sell <b>liquor</b>.",
+                    "example_tr": "Birçok eyalette süpermarketler bira ve şarap satabilir ancak yalnızca ruhsatlı dükkânlar <b>sert içki</b> satabilir.",
+                    "strength": "Yüksek"
                 },
                 {
-                    "value": 9,
-                    "word": "booze",
-                    "turkish": "içki alemi (booze)",
-                    "note": "Argo / Kaba",
-                    "usage": "Slang: 'Bring some booze.'",
-                    "description_tr": "Argo tabirle içki, zıkkım.",
-                    "example_en": "They bought a lot of booze for the party.",
-                    "example_tr": "Parti için bir sürü içki (booze) aldılar.",
-                    "strength": "Argo"
+                    "value": 8,
+                    "word": "spirits",
+                    "turkish": "damıtılmış yüksek alkollü içkiler (özellikle BK)",
+                    "note": "İngiliz İngilizcesinde ve uluslararası gümrük/ticaret dilinde 'liquor' karşılığıdır ve bu anlamda neredeyse daima çoğul kullanılır.",
+                    "usage": "UK English / Formal & Customs",
+                    "description_tr": "Havaalanlarındaki gümrüksüz satış mağazalarında (duty-free) 'wines and spirits' tabelasıyla sıkça karşılaşılır. Etimolojik olarak simyacıların damıtılmış öze 'ruh' (spirit) demesinden gelir.",
+                    "example_en": "Duty-free regulations limit the exact volume of <b>spirits</b> a traveler may carry across borders.",
+                    "example_tr": "Gümrüksüz satış yönetmelikleri, bir yolcunun sınırlar ötesine taşıyabileceği <b>damıtılmış sert içki</b> miktarını kesin olarak sınırlar.",
+                    "strength": "Yüksek"
+                },
+                {
+                    "value": 10,
+                    "word": "intoxicant",
+                    "turkish": "sarhoş edici / zihin bulandırıcı madde",
+                    "note": "Yalnızca alkolü değil, bilinci ve motor becerileri etkileyen her türlü sarhoş edici veya uyuşturucu maddeyi kapsayan resmi hukuki ve tıbbi terimdir.",
+                    "usage": "Legal / Medical / Academic (C1–C2)",
+                    "description_tr": "YDS ve YÖKDİL Sağlık metinlerinde 'intoxication' (zehirlenme/sarhoşluk) ve 'toxic' (zehirli) kökleriyle bağlantılı olarak maddenin fizyolojik etkisini vurgulamak için kullanılır.",
+                    "example_en": "Aviation safety rules forbid pilots from using any <b>intoxicant</b> within a strict window before duty.",
+                    "example_tr": "Havacılık güvenliği kuralları, pilotların görev öncesindeki katı zaman aralığında herhangi bir <b>sarhoş edici madde</b> kullanmasını yasaklar.",
+                    "strength": "En Üst"
                 }
             ]
         },
         "antonyms": [
             {
                 "value": 0,
-                "word": "sober",
-                "turkish": "ayık (sober)",
-                "note": "Alkol almamış durumu",
-                "description_tr": "Alkol etkisinde olmama veya hiç içmeme durumu.",
-                "example_en": "He has been sober for ten years.",
-                "example_tr": "On yıldır ayık (içki içmiyor)."
+                "word": "non-alcoholic",
+                "turkish": "alkolsüz (içecek / ürün)",
+                "note": "Doğrudan içerik karşıtlığı: İçinde hiç etanol bulunmayan veya yasal sınırın altında eser miktarda içeren içecek ve ürünler.",
+                "description_tr": "Menülerde, ürün etiketlerinde ve sağlık rehberlerinde alkol içeren ürünlerin tam karşısında yer alan standart sıfattır.",
+                "example_en": "The conference banquet offered an impressive selection of <b>non-alcoholic</b> sparkling juices and herbal infusions.",
+                "example_tr": "Konferans yemeğinde, <b>alkolsüz</b> gazlı meyve suları ve bitki çaylarından oluşan etkileyici bir seçki sunuldu."
             },
             {
                 "value": 1,
-                "word": "non-alcoholic",
-                "turkish": "alkolsüz (non-alcoholic/soft drink)",
-                "note": "İçecek türü",
-                "description_tr": "İçinde alkol bulunmayan meşrubat.",
-                "example_en": "I'll have a soft drink.",
-                "example_tr": "Ben bir meşrubat (alkolsüz) alayım."
+                "word": "sobriety",
+                "turkish": "ayıklık / alkolsüz yaşam (sıfatı: sober)",
+                "note": "Durumsal karşıtlık: Alkolün etkisi altında olmama veya alkolden tamamen uzak durma hali.",
+                "description_tr": "Hem trafik güvenliği kontrollerinde ('sobriety test' = ayıklık testi) hem de bağımlılıktan kurtulma süreçlerinde temel kavram olarak kullanılır.",
+                "example_en": "After ten years of <b>sobriety</b>, he began mentoring young people recovering from substance abuse.",
+                "example_tr": "On yıllık <b>ayıklığın</b> ardından, madde bağımlılığından kurtulmaya çalışan gençlere rehberlik etmeye başladı."
             }
         ]
     },
     "pragmatics": {
         "idioms_and_phrases": [
             {
-                "phrase": "under the influence",
-                "meaning_tr": "alkol etkisi altında (sarhoş)",
+                "phrase": "under the influence (of alcohol)",
+                "meaning_tr": "alkolün etkisi altında (özellikle trafik hukukunda: DUI — Driving Under the Influence)",
                 "register": "legal/formal",
-                "example": "Driving under the influence (DUI) is a crime.",
-                "example_tr": "Alkollü araç kullanmak suçtur."
+                "example": "Operating heavy machinery <b>under the influence of alcohol</b> violates workplace safety regulations.",
+                "example_tr": "<b>Alkolün etkisi altında</b> ağır iş makinesi kullanmak iş yeri güvenliği yönetmeliklerini ihlal eder."
             },
             {
-                "phrase": "Dutch courage",
-                "meaning_tr": "cesaret hapı (içkiden gelen yapay cesaret)",
+                "phrase": "alcohol-free",
+                "meaning_tr": "alkolsüz (hem içecek ve kozmetik etiketlerinde hem de alkolün yasak olduğu etkinlik/mekânlarda)",
+                "register": "neutral",
+                "example": "The city council organized an <b>alcohol-free</b> family festival in the central park.",
+                "example_tr": "Belediye meclisi, merkez parkta <b>alkolsüz</b> bir aile festivali düzenledi."
+            },
+            {
+                "phrase": "dry campus / dry month (Dry January)",
+                "meaning_tr": "alkolün yasak olduğu üniversite kampüsü / alkolsüz geçen ay (özellikle ocak ayında sağlık için alkole ara verme akımı)",
+                "register": "cultural/informal",
+                "example": "Thousands of people participate in a <b>dry month</b> every January to improve their sleep and overall health.",
+                "example_tr": "Binlerce kişi uyku kalitesini ve genel sağlığını iyileştirmek için her ocak ayında <b>alkolsüz bir ay</b> kampanyasına katılıyor."
+            },
+            {
+                "phrase": "teetotaler",
+                "meaning_tr": "hayatı boyunca hiç alkol tüketmeyen kişi; yeşilaycı (BK yazımı: teetotaller)",
+                "register": "formal/cultural",
+                "example": "As a lifelong <b>teetotaler</b>, she politely requested sparkling water with lemon at the gala dinner.",
+                "example_tr": "Hayatı boyunca <b>hiç alkol kullanmayan biri</b> olarak gala yemeğinde kibarca limonlu maden suyu istedi."
+            },
+            {
+                "phrase": "on the wagon",
+                "meaning_tr": "alkolü bırakmış, içki içmeme sürecinde olan (deyim)",
                 "register": "idiomatic",
-                "example": "He needed some Dutch courage before talking to her.",
-                "example_tr": "Onunla konuşmadan önce biraz cesaret hapına (içkiye) ihtiyacı vardı."
+                "example": "He has been <b>on the wagon</b> since last spring and says he feels far more energetic every morning.",
+                "example_tr": "Geçen bahardan beri <b>alkolü bırakmış durumda</b> ve her sabah çok daha enerjik hissettiğini söylüyor."
             }
         ],
         "sociolinguistics": {
-            "topic": "Social Drinking",
-            "note_en": "In many Western cultures, 'going for a drink' is the standard way to socialize, even for business. Declining can be tricky; saying 'I don't drink' is respected more than making excuses.",
-            "note_tr": "Batı kültüründe 'bir şeyler içmeye gitmek' sosyalleşmenin standardıdır."
+            "topic": "Health Policy, Cultural Respect, and the Rise of Alcohol-Free Norms",
+            "note_en": "In international academic, medical, and diplomatic settings, 'alcohol' is discussed objectively in terms of chemistry, public health, and legal regulation. Socially, while alcohol is present at many Western business receptions, attitudes have shifted strongly toward inclusivity: politely saying 'No thanks, I don't drink' is widely respected without requiring any personal or religious explanation, and 'alcohol-free' options alongside 'dry campus' and 'Dry January' wellness movements have become mainstream.",
+            "note_tr": "Uluslararası akademik, tıbbi ve diplomatik ortamlarda <b>alcohol</b> kimya, halk sağlığı ve yasal düzenlemeler çerçevesinde tamamen nesnel biçimde ele alınır. Sosyal hayatta ise kapsayıcılık giderek güçlenmiştir: bir davette kibarca 'No thanks, I don't drink' (Teşekkürler, alkol kullanmıyorum) demek herhangi bir kişisel veya dini açıklama gerektirmeden saygıyla karşılanır; üstelik <b>alcohol-free</b> (alkolsüz) seçenekler, <b>dry campus</b> uygulamaları ve <b>Dry January</b> gibi sağlıklı yaşam akımları dünya genelinde yaygınlaşmıştır."
         }
     },
     "cultural_context": {
         "register": {
             "level": "neutral",
-            "description": "Bilimsel ve günlük dilde kullanılır."
+            "description": "Standart ve nötr bir terimdir. Günlük yaşamda, tıp ve kimya bilimlerinde, hukuk metinlerinde ve kamu politikası raporlarında doğrudan kullanılır."
         },
-        "inclusive_language": null,
+        "inclusive_language": {
+            "title": "Tıbbi ve Akademik Metinlerde Kişi-Odaklı Dil (Person-First Language)",
+            "content": "Modern tıp, psikoloji ve halk sağlığı yayınlarında (örneğin Dünya Sağlık Örgütü ve APA kılavuzlarında), bir bireyi hastalığıyla etiketleyen <b>an alcoholic</b> ifadesi yerine giderek daha fazla kişi-odaklı olan <b>a person with alcohol use disorder (AUD)</b> (alkol kullanım bozukluğu olan birey) veya <b>a person recovering from alcohol addiction</b> ifadeleri tercih edilmektedir. IELTS Writing ve YÖKDİL Sağlık metinlerinde bu güncel terminolojiyi bilmek hem akademik hassasiyet hem de okuduğunu anlama açısından büyük avantaj sağlar."
+        },
         "grammar_nuance": {
-            "title": "Countable vs Uncountable",
-            "content": "'Alcohol' sayılamayan (uncountable) bir isimdir. 'Alcohols' sadece kimyada (farklı alkol türleri) kullanılır. Günlük hayatta 'Two alcohols please' denmez, 'Two beers' veya 'Two drinks' denir."
+            "title": "Günlük İngilizcede Sayılamazlık ve Bileşik Sıfat Yazımı",
+            "content": "Günlük İngilizcede <b>alcohol</b> asla sayılmaz: 'a/an' almaz ve çoğul yapılmaz. Miktar belirtirken <i>too much alcohol</i>, <i>a small amount of alcohol</i> veya <i>a bottle of rubbing alcohol</i> kalıpları kullanılır. Ayrıca sıfat türetirken tire (hyphen) kuralına dikkat edilmelidir: bir ismin önünde kullanıldığında <b>alcohol-free</b> (<i>an alcohol-free drink</i>) ve <b>alcohol-based</b> (<i>an alcohol-based sanitizer</i>) ifadeleri tire ile yazılır."
         },
         "business_english": {
-            "title": "Regulations",
-            "content": "İş ilanlarında veya sözleşmelerde 'drug and alcohol-free workplace' (uyuşturucu ve alkolün yasak olduğu iş yeri) tabiri standarttır.",
+            "title": "İş Güvenliği Politikaları, Etiketleme ve Alkolsüz Pazar Büyümesi",
+            "content": "Kurumsal dünyada, havacılık, lojistik, sağlık ve inşaat sektörlerinde <b>drug- and alcohol-free workplace</b> (uyuşturucu ve alkolden arındırılmış iş yeri) ile <b>zero-tolerance policy</b> (sıfır tolerans politikası) standart sözleşme maddeleridir. Tüketici ürünlerinde (ilaç, kozmetik, gıda) şeffaf <b>product labeling</b> yasal zorunluluktur; ayrıca küresel içecek sektöründe <b>alcohol-free</b> (0.0%) ürün segmenti son on yılda en hızlı büyüyen kategorilerden biri haline gelmiştir.",
             "keywords": [
-                "zero tolerance",
-                "sobriety"
+                "alcohol-free workplace",
+                "zero-tolerance policy",
+                "product labeling",
+                "excise tax",
+                "public health regulation"
             ]
         },
         "trivia": {
-            "title": "Arapça Köken",
-            "content": "'Alcohol' kelimesi Arapça 'Al-Kuhl' (Göz sürmesi/tozu) kelimesinden gelir. Eskiden kimyada 'öz/esans' anlamına gelirdi (distilasyon). Zamanla sadece 'şarabın özü' (ethanol) için kullanıldı."
+            "title": "Göz Sürmesinden Laboratuvara ve Türk Kolonyasına Uzanan Yolculuk",
+            "content": "İngilizce <b>alcohol</b> kelimesinin kökleri doğrudan Arapça <b>al-kuḥl (الكحل)</b> sözcüğüne dayanır. Başlangıçta göz kapaklarına sürülen ince antimon tozunu (sürme) ifade eden bu kelime, Orta Çağ İslam ve Avrupa simyacıları tarafından süblimleştirme ve damıtma yoluyla elde edilen 'en ince, saf öz' anlamında kullanıldı. 16. yüzyılda hekim Paracelsus'un 'şarabın saf özü' (<i>alcohol vini</i>) ifadesini kullanmasıyla anlam etanol üzerinde sabitlendi. Günümüzde ise %70–80 oranında etil alkol içeren geleneksel <b>Türk kolonyası</b>, bu kimyasal maddenin hijyen ve misafirperverlik kültüründeki en özgün örneklerinden biri olarak dünya basınında sıkça anılmaktadır."
         }
     },
     "exam_strategies": {
         "frequency": {
-            "yds": 45,
-            "yokdil": 60,
-            "ydt": 30,
-            "description": "Sağlık metinlerinde (bağımlılık, karaciğer) ve trafik kazası haberlerinde sık geçer."
+            "yds": 55,
+            "yokdil": 75,
+            "ydt": 45,
+            "description": "Özellikle YÖKDİL Sağlık (bağımlılık, karaciğer sağlığı, sinir sistemi, dezenfeksiyon) ve YÖKDİL Fen (organik kimya, etanol, fermantasyon, biyoyakıt) sınavlarında çok yüksek frekansla karşınıza çıkar; YDS ve YDT'de ise trafik güvenliği, kamu politikası ve edat sorularında sık görülür."
         },
         "vocabulary": [
             {
-                "title": "Synonyms in Context",
-                "content": "Sınavda 'alcohol' yerine 'beverage' (içecek), 'intoxicant' (uyuşturucu madde) veya 'spirits' (sert içki) kelimeleri kullanılabilir.",
-                "example": "Hotels serve alcoholic <b>beverages</b> to guests.",
-                "example_tr": "Oteller misafirlere alkollü içecekler servis eder."
+                "title": "YÖKDİL Sağlık & Fen Yüksek Frekanslı Eşdizimleri",
+                "content": "Sınav metinlerinde <b>alcohol</b> tek başına değil; genellikle <b>abstain from alcohol</b> (alkolden kaçınmak), <b>alcohol abuse</b> (alkol kötüye kullanımı), <b>ethyl alcohol</b> (etil alkol), <b>rubbing alcohol</b> (tıbbi alkol) ve <b>blood alcohol concentration</b> (kandaki alkol yoğunluğu) kalıplarıyla test edilir.",
+                "example": "Pregnant women are strongly advised to <b>abstain from alcohol</b> throughout every stage of pregnancy.",
+                "example_tr": "Hamile kadınlara gebeliğin her aşamasında <b>alkolden uzak durmaları</b> kesin olarak tavsiye edilir."
+            },
+            {
+                "title": "Paraphrase ve Eş Anlamlı Kelime Tuzağı",
+                "content": "Okuma sorularında metinde <b>alcohol</b> veya <b>ethyl alcohol</b> geçerken, doğru seçenekte <b>ethanol</b>, <b>alcoholic beverage</b>, <b>intoxicant</b> veya <b>substance</b> sözcükleriyle eşleştirme yapılabilir. Buna karşılık <b>liquor/spirits</b> yalnızca yüksek alkollü damıtılmış içkileri kapsar; tüm alkollü içecekleri kapsamaz.",
+                "example": "Unlike fermented drinks, distilled <b>spirits</b> have a substantially higher concentration of <b>ethanol</b>.",
+                "example_tr": "Fermente içeceklerin aksine, damıtılmış <b>sert içkiler</b> önemli ölçüde daha yüksek <b>etanol</b> yoğunluğuna sahiptir."
             }
         ],
-        "grammar": [],
+        "grammar": [
+            {
+                "title": "Sayılamayan İsim (Uncountable) ve Miktar Belirleyici Tuzağı",
+                "content": "Dilbilgisi ve cloze test sorularında <b>alcohol</b> için <b>much, little, a great deal of, less</b> gibi sayılamayan miktar belirleyicileri ile tekil fiil (<b>is / has / causes</b>) aranmalıdır. Kimya bağlamı dışındaki bir cümlede <i>many alcohols</i> veya <i>an alcohol</i> seçeneklerini hemen eleyin.",
+                "example": "Drinking too <b>much alcohol</b> slows reaction time and <b>impairs</b> judgment.",
+                "example_tr": "Çok fazla <b>alkol</b> içmek tepki süresini yavaşlatır ve muhakemeyi <b>bozar</b>."
+            },
+            {
+                "title": "Kritik Edat (Preposition) Kalıpları",
+                "content": "YDS ve YÖKDİL edat sorularında şu dörtlü kalıp altın değerindedir: <b>abstain FROM alcohol</b>, <b>addicted TO alcohol</b>, <b>under the influence OF alcohol</b> ve <b>prohibit/ban someone FROM consuming alcohol</b>.",
+                "example": "The athlete was suspended after testing positive for driving <b>under the influence of alcohol</b>.",
+                "example_tr": "Sporcu, <b>alkolün etkisi altında</b> araç kullandığı tespit edildikten sonra uzaklaştırma cezası aldı."
+            }
+        ],
         "reading": [
             {
-                "title": "Medical Texts",
-                "content": "'Alcohol abuse' (kötüye kullanım), 'addiction' (bağımlılık) ve 'withdrawal' (yoksunluk) terimleri bir arada test edilir.",
-                "example": "Treating <b>alcohol addiction</b> requires professional help.",
-                "example_tr": "Alkol bağımlılığını tedavi etmek profesyonel yardım gerektirir."
+                "title": "YÖKDİL Sağlık Paragrafları: Fizyolojik Etki ve Bağımlılık",
+                "content": "Sağlık metinlerinde <b>alcohol</b> sıklıkla <b>central nervous system depressant</b> (merkezi sinir sistemi baskılayıcısı), <b>liver cirrhosis</b> (karaciğer sirozu), <b>withdrawal symptoms</b> (yoksunluk belirtileri) ve <b>antiseptic disinfection</b> (antiseptik dezenfeksiyon) kavramlarıyla birlikte işlenir.",
+                "example": "Although small doses may initially feel relaxing, <b>alcohol</b> is pharmacologically classified as a central nervous system depressant.",
+                "example_tr": "Küçük dozlar başlangıçta rahatlatıcı hissettirse de <b>alkol</b> farmakolojik olarak merkezi sinir sistemi baskılayıcısı şeklinde sınıflandırılır."
+            },
+            {
+                "title": "YÖKDİL Fen Paragrafları: Kimya, Fermantasyon ve Biyoyakıt",
+                "content": "Fen bilimleri metinlerinde <b>alcohol</b> çoğunlukla içki anlamında değil; <b>hydroxyl group (–OH)</b>, <b>fermentation</b> (fermantasyon), <b>distillation</b> (damıtma), <b>solvent</b> (çözücü) ve yenilenebilir <b>ethanol biofuel</b> (etanol biyoyakıtı) bağlamında geçer.",
+                "example": "Industrial chemists produce bio-<b>ethanol</b>, a renewable <b>alcohol</b> fuel, by fermenting sugars extracted from corn or sugarcane.",
+                "example_tr": "Endüstriyel kimyagerler, mısır veya şeker kamışından elde edilen şekerleri fermente ederek yenilenebilir bir <b>alkol</b> yakıtı olan biyo-<b>etanol</b> üretir."
             }
         ]
     },
     "morphology_tree": {
-        "root": "Al-Kuhl (Arabic)",
+        "root": "al-kuḥl (Arabic: الكحل)",
         "family_members": [
             {
-                "pos": "n",
+                "pos": "noun",
                 "word": "alcohol",
                 "level": "A2",
-                "note": "alkol",
-                "example": "Drinking too much <b>alcohol</b> is harmful.",
-                "example_tr": "Çok fazla alkol içmek zararlıdır."
+                "suffix": "-",
+                "note": "Kök isim (sayılamaz): alkol, alkollü içecek; kimyasal etil alkol / dezenfektan.",
+                "example": "Label this bottle immediately if there is <b>alcohol</b> in it.",
+                "example_tr": "İçinde <b>alkol</b> varsa bu şişeyi derhal etiketle."
             },
             {
-                "pos": "adj",
+                "pos": "adjective",
                 "word": "alcoholic",
                 "level": "B1",
                 "suffix": "-ic",
-                "note": "alkollü / alkolik (kişi)",
-                "example": "He bought an <b>alcoholic</b> drink.",
-                "example_tr": "Alkollü bir içecek aldı."
+                "note": "Sıfat: alkollü, alkol içeren (içecekler, çözeltiler veya maddeler için).",
+                "example": "The restaurant offers both <b>alcoholic</b> and fruit-based drinks on its evening menu.",
+                "example_tr": "Restoran, akşam menüsünde hem <b>alkollü</b> hem de meyve bazlı içecekler sunuyor."
             },
             {
-                "pos": "n",
+                "pos": "noun",
+                "word": "alcoholic",
+                "level": "B2",
+                "suffix": "-ic",
+                "note": "İsim (sayılabilir): alkol bağımlısı kişi (güncel tıbbi dilde 'person with alcohol use disorder' daha sık tercih edilir).",
+                "example": "Support groups provide a safe environment for a recovering <b>alcoholic</b> to rebuild daily routines.",
+                "example_tr": "Destek grupları, iyileşme sürecindeki bir <b>alkol bağımlısının</b> günlük rutinlerini yeniden kurması için güvenli bir ortam sağlar."
+            },
+            {
+                "pos": "noun",
                 "word": "alcoholism",
                 "level": "B2",
-                "note": "alkolizm (bağımlılık)",
-                "example": "<b>Alcoholism</b> is a treatable disease.",
-                "example_tr": "Alkolizm tedavi edilebilir bir hastalıktır."
+                "suffix": "-ism",
+                "note": "İsim (sayılamaz): alkolizm, kronik alkol bağımlılığı hastalığı.",
+                "example": "Medical researchers emphasize that <b>alcoholism</b> is a complex chronic condition requiring clinical care.",
+                "example_tr": "Tıp araştırmacıları, <b>alkolizmin</b> klinik bakım gerektiren karmaşık ve kronik bir rahatsızlık olduğunu vurgulamaktadır."
             },
             {
-                "pos": "adj",
+                "pos": "adjective",
                 "word": "non-alcoholic",
                 "level": "B1",
-                "note": "alkolsüz (non-alcoholic)",
-                "example": "This beer is <b>non-alcoholic</b>.",
-                "example_tr": "Bu bira alkolsüzdür."
+                "prefix": "non-",
+                "note": "Sıfat: alkolsüz (özellikle içecek kategorilerini ve menü seçeneklerini belirtmek için standart terim).",
+                "example": "All participants at the youth sports camp were served chilled <b>non-alcoholic</b> beverages.",
+                "example_tr": "Gençlik spor kampındaki tüm katılımcılara soğutulmuş <b>alkolsüz</b> içecekler ikram edildi."
+            },
+            {
+                "pos": "adjective",
+                "word": "alcohol-free",
+                "level": "B1",
+                "suffix": "-free",
+                "note": "Sıfat: alkolsüz, alkol içermeyen (içeceklerin yanı sıra parfüm, cilt bakım ürünleri, gargara ve etkinlik/kampüs alanları için de çok yaygındır).",
+                "example": "The university maintains an <b>alcohol-free</b> campus policy to ensure a safe learning environment.",
+                "example_tr": "Üniversite, güvenli bir öğrenme ortamı sağlamak için <b>alkolsüz</b> kampüs politikası uygulamaktadır."
             }
         ]
     },
     "pedagogy_engine": {
         "common_errors": [
             {
+                "error_id": "err_uncountable_article",
+                "incorrect": "Do you want an alcohol, or should I order two alcohols?",
+                "correction": "Do you want an <b>alcoholic drink</b>, or should I order two <b>drinks</b>?",
+                "explanation": "<b>Alcohol</b> günlük İngilizcede kesinlikle sayılamaz; 'an alcohol' veya 'two alcohols' denmez. Porsiyon belirtirken <b>an alcoholic drink / beverage</b> veya içeceğin kendi adı kullanılmalıdır."
+            },
+            {
                 "error_id": "err_spelling_h",
-                "incorrect": "alchol / alchohol",
-                "correction": "alcohol",
-                "explanation": "Yazım hatası çok yaygındır. 'co' ve 'hol' hecelerine dikkat edin."
+                "incorrect": "This sanitizer gel contains 70% alchol / alchohol.",
+                "correction": "This sanitizer gel contains 70% <b>alcohol</b>.",
+                "explanation": "İngilizce yazım sınavlarında en sık yapılan hatalardan biri fazla 'h' eklemek veya 'o' harfini yutmaktır. Kelimeyi üç hece halinde kodlayın: <b>al-co-hol</b> (sadece son hecede tek 'h' vardır)."
+            },
+            {
+                "error_id": "err_preposition_abstain",
+                "incorrect": "Patients must abstain of alcohol during antibiotic treatment.",
+                "correction": "Patients must <b>abstain from alcohol</b> during antibiotic treatment.",
+                "explanation": "'Bir şeyden uzak durmak / kaçınmak' anlamındaki <b>abstain</b> fiili daima <b>from</b> edatı ile kullanılır; 'of' ile kullanılmaz."
             }
         ],
         "exam_prep": {
-            "ielts_tag": "Health / Society",
-            "tip": "'Binge drinking' (kısa sürede aşırı içmek) batı toplumlarında büyük bir sorundur ve Speaking sınavlarında 'Social Problems' başlığı altında sorulabilir.",
+            "ielts_tag": "Public Health, Chemistry & Society (Reading / Writing Task 2)",
+            "tip": "IELTS Writing Task 2'de halk sağlığı, trafik güvenliği veya vergilendirme soruları geldiğinde 'drink alcohol' gibi temel ifadeleri tekrarlamak yerine <b>excessive alcohol consumption</b>, <b>abstain from alcohol</b>, <b>binge drinking</b>, <b>blood alcohol concentration</b> ve <b>alcohol-free alternatives</b> gibi akademik eşdizimler kullanarak Lexical Resource puanınızı belirgin biçimde yükseltebilirsiniz.",
             "keywords": [
+                "alcohol consumption",
+                "abstain from",
                 "binge drinking",
-                "prohibition",
-                "taxation"
+                "blood alcohol concentration",
+                "public health policy"
             ]
         },
         "gamification": {
-            "challenge_type": "true_false",
-            "question": "Is 'Alcohol' a countable noun in general English?",
-            "answer": "False",
-            "explanation": "Sayılamaz (Uncountable). 'Bir alkol ver' denmez, 'bir içki ver' denir."
+            "challenge_type": "gap_fill",
+            "question": "Because the medication can interact dangerously with ethanol, doctors instruct patients to abstain ____ alcohol completely.",
+            "answer": "from",
+            "distractors": [
+                "of",
+                "about",
+                "with"
+            ],
+            "explanation": "'Abstain' fiili 'bir şeyden uzak durmak / kaçınmak' anlamında daima 'from' edatı ile kullanılır: abstain from alcohol."
         }
     },
     "word_journey": {
         "timeline": [
             {
-                "era": "Arabic",
-                "word": "Al-Kuhl",
-                "meaning": "fine powder (antimony) for eyes"
+                "era": "Klasik Arapça (8.–10. Yüzyıl)",
+                "word": "al-kuḥl (الكحل)",
+                "meaning": "Gözlere çekilen son derece ince antimon tozu (sürme). İslam dünyasının öncü kimyagerleri (ör. Er-Râzî) bu terimi süblimleştirme yoluyla elde edilen her türlü ultra ince ve saf toz için genelleştirdi."
             },
             {
-                "era": "Medieval Latin",
-                "word": "alcohol",
-                "meaning": "purified essence"
+                "era": "Orta Çağ Latincesi ve Simya (14.–16. Yüzyıl)",
+                "word": "alcohol (alcohol vini)",
+                "meaning": "Avrupa simyacıları ve tıp bilginleri (özellikle Paracelsus) kelimeyi Latinceye alarak 'damıtılmış saf öz / esans' anlamında kullandı; 'alcohol vini' ifadesi 'şarabın damıtılmış özü' demekti."
             },
             {
-                "era": "18th Century",
-                "word": "alcohol",
-                "meaning": "intoxicating ingredient in liquor"
+                "era": "18.–19. Yüzyıl Modern İngilizce ve Kimya",
+                "word": "alcohol / alcohols",
+                "meaning": "Kısalıp tek başına 'alcohol' haline gelerek hem içeceklerdeki sarhoş edici etanol bileşeni hem de 19. yüzyıl organik kimyasında –OH grubu taşıyan tüm bileşikler sınıfı (alcohols) için standart bilim terimine dönüştü."
+            },
+            {
+                "era": "19. Yüzyıl Türkçeye Geçiş",
+                "word": "alcool → alkol",
+                "meaning": "Arapçadan Avrupa dillerine geçen sözcük, Fransızca 'alcool' biçimi üzerinden Osmanlı Türkçesine ve modern Türkçeye 'alkol' olarak döndü; böylece Türkçe ile İngilizce arasında gerçek bir tarihsel akrabalık köprüsü kuruldu."
             }
         ],
         "turkish_cognate_hint": {
-            "connection_type": "Direct Loan",
-            "story": "Hem Türkçe hem İngilizce bu kelimeyi Arapçadan almıştır. 'Al-Kuhl' (Sürme). Kimyada 'bir şeyin en ince/saf hali' demektir. Damıtma işlemiyle elde edilen 'ruh/öz' fikrinden içkiye geçmiştir.",
-            "example": "Al-Kuhl -> Alkol."
+            "word": "Alkol & Al-Kuḥl (Arapçadan Ortak Köken Köprüsü)",
+            "connection_type": "Direct Historical Loanword",
+            "story": "İngilizce <b>alcohol</b> ile Türkçe <b>alkol</b> yalnızca ses benzerliği taşımaz; aynı büyüleyici tarih yolculuğunun iki ucudur! Kelimenin aslı, Arapçada göze çekilen ince sürme tozu anlamına gelen <b>al-kuḥl (الكحل)</b> sözcüğüdür. Orta Çağ simyacıları süblimasyon ve damıtma yoluyla elde ettikleri 'en ince, saf öz' için bu kelimeyi Orta Çağ Latincesine <b>alcohol</b> diye aktardı. Yüzyıllar sonra bu bilim terimi İngilizcede <b>alcohol</b> olarak yerleşirken, Fransızca <b>alcool</b> üzerinden Türkçeye <b>alkol</b> olarak geri döndü. Klasik Türkçedeki 'sürme' anlamındaki <b>kühl</b> kelimesi de aynı kökten gelir!",
+            "example": "Arapça al-kuḥl (الكحل — ince sürme tozu) → Orta Çağ Latincesi alcohol (saf öz) → İngilizce <b>alcohol</b> & Fransızca alcool → Türkçe <b>alkol</b>."
         }
     },
     "stories": {
         "A1": {
-            "tr": "Babam <strong>alkol</strong> içmez. O sadece su ve meyve suyu sever. Bazı insanlar partilerde <strong>alkol</strong> içerler. <strong>Alkol</strong> çocuklar için kötüdür. Doktorlar 'Çok <strong>alkol</strong> içmeyin' diyor.",
-            "en": "My father does not drink <strong>alcohol</strong>. He only likes water and fruit juice. Some people drink <strong>alcohol</strong> at parties. <strong>Alcohol</strong> is bad for children. Doctors say 'Do not drink too much <strong>alcohol</strong>.'"
+            "en": "Every Friday evening, Kerem's grandparents invite the whole family for dinner. Nobody in the house drinks <strong>alcohol</strong>, so the table is always full of fresh lemonade, mint tea, and other <strong>non-alcoholic</strong> drinks. Before they sit down to eat, Kerem's grandmother pours a few drops of lemon cologne onto everyone's hands. The label on the bottle says '80% <strong>alcohol</strong>' because it cleans hands quickly and smells fresh. Kerem knows that this kind of <strong>alcohol</strong> is only for hygiene, never for drinking.",
+            "tr": "Her cuma akşamı Kerem'in dedesi ve babaannesi tüm aileyi akşam yemeğine davet eder. Evde hiç kimse <strong>alkol</strong> içmez, bu yüzden masa her zaman taze limonata, nane çayı ve diğer <strong>alkolsüz</strong> içeceklerle doludur. Yemeğe oturmadan önce Kerem'in babaannesi herkesin eline birkaç damla limon kolonyası döker. Şişenin üzerindeki etikette '%80 <strong>alkol</strong>' yazar çünkü elleri hızla temizler ve ferah kokar. Kerem bu tür <strong>alkolün</strong> yalnızca hijyen için olduğunu, asla içilmeyeceğini bilir."
         },
         "A2": {
-            "tr": "Markete gittik. Bir şişe kolonya aldık. Şişenin üzerinde '%80 <strong>Alkol</strong>' yazıyordu. Bu içmek için değil, temizlik içindir. <strong>Alkol</strong> mikropları öldürür. Ellerimizi temiz tutmak için <strong>alkol</strong>lü jel kullandık.",
-            "en": "We went to the market. We bought a bottle of cologne. It said '80% <strong>Alcohol</strong>' on the bottle. This is not for drinking, it is for cleaning. <strong>Alcohol</strong> kills germs. We used <strong>alcohol</strong> gel to keep our hands clean."
+            "en": "During Tuesday's science class, Ms. Demir prepared an experiment on how liquids evaporate at different speeds. She handed two clear glass flasks to the lab partners—one filled with plain water and the other with pure ethyl <strong>alcohol</strong>. 'Label this bottle immediately if there is <strong>alcohol</strong> in it,' she reminded the class firmly, pointing to the safety poster on the wall. Because <strong>alcohol</strong> catches fire easily, the students kept it far away from the Bunsen burners. After cleaning the table with an <strong>alcohol-free</strong> wipe, everyone carefully wrote down their observations.",
+            "tr": "Salı günkü fen dersinde Demir Öğretmen, sıvıların farklı hızlarda nasıl buharlaştığını gösteren bir deney hazırladı. Laboratuvar ortaklarına iki şeffaf cam şişe verdi; biri sade suyla, diğeri ise saf etil <strong>alkolle</strong> doluydu. Duvardaki güvenlik afişini işaret ederek sınıfa kararlılıkla, 'İçinde <strong>alkol</strong> varsa bu şişeyi derhal etiketle,' diye hatırlattı. <strong>Alkol</strong> kolayca alev aldığı için öğrenciler onu bek alevlerinden uzak tuttular. Masayı <strong>alkolsüz</strong> bir mendille temizledikten sonra herkes gözlemlerini dikkatlice defterine yazdı."
         },
         "B1": {
-            "tr": "Bazı ülkelerde 18 yaşından küçüklere <strong>alkol</strong> satmak yasaktır. Bu bir kanundur. Gençlerin beyinleri hala gelişmektedir ve <strong>alkol</strong> onlara zarar verebilir. Bir restoranda garson kimliğinizi sorabilir. Eğer yaşınız tutmuyorsa, size <strong>alkol</strong> servis etmezler.",
-            "en": "In some countries, it is forbidden to sell <strong>alcohol</strong> to people under 18. This is a law. Teenagers' brains are still developing and <strong>alcohol</strong> can harm them. In a restaurant, the waiter might ask for your ID. If you are not old enough, they won't serve you <strong>alcohol</strong>."
+            "en": "When Leyla started her first semester at university, she was pleasantly surprised to learn that her campus followed an <strong>alcohol-free</strong> policy for all student orientation events. Instead of loud bars, the student union opened a bright, cozy lounge that served herbal teas, specialty coffees, and creative <strong>non-alcoholic</strong> cocktails. During the welcome seminar, a health counselor explained how staying away from <strong>alcohol</strong> during exam periods improves memory, sleep quality, and concentration. Leyla quickly made close friends at the lounge, proving that vibrant university life does not depend on <strong>alcoholic</strong> beverages.",
+            "tr": "Leyla üniversitedeki ilk dönemine başladığında, kampüsünün tüm öğrenci oryantasyon etkinliklerinde <strong>alkolsüz</strong> bir politika izlediğini öğrenince hoş bir şaşkınlık yaşadı. Gürültülü barlar yerine öğrenci birliği; bitki çayları, nitelikli kahveler ve yaratıcı <strong>alkolsüz</strong> kokteyller servis eden aydınlık ve samimi bir salon açmıştı. Hoş geldiniz seminerinde bir sağlık danışmanı, sınav dönemlerinde <strong>alkolden</strong> uzak durmanın hafızayı, uyku kalitesini ve odaklanmayı nasıl iyileştirdiğini anlattı. Leyla o salonda çabucak yakın arkadaşlar edindi ve canlı bir üniversite yaşamının <strong>alkollü</strong> içeceklere bağlı olmadığını gördü."
         },
         "B2": {
-            "tr": "Trafik kazalarının büyük bir kısmı <strong>alkol</strong>ün etkisi altında araç kullanmaktan kaynaklanır. Hükümetler buna karşı sıkı önlemler almaktadır. 'Alkollü araç kullanma' (Drunk driving) ciddi bir suçtur. Bir partideysen ve <strong>alkol</strong> aldıysan, eve taksiyle gitmelisin. Asla direksiyon başına geçmemelisin.",
-            "en": "A large portion of traffic accidents are caused by driving under the influence of <strong>alcohol</strong>. Governments are taking strict measures against this. 'Drunk driving' is a serious crime. If you are at a party and had <strong>alcohol</strong>, you should go home by taxi. You should never get behind the wheel."
+            "en": "As a volunteer paramedic on weekend night shifts, Dr. Emre has seen firsthand how devastating driving under the influence of <strong>alcohol</strong> can be. Even a blood <strong>alcohol</strong> level slightly above the legal limit slows a driver's reflexes enough to turn a routine lane change into a severe collision. Beyond traffic emergencies, Emre regularly speaks to high school students about why doctors instruct patients to abstain from <strong>alcohol</strong> while taking antibiotics or painkillers. By showing real data on preventable injuries and explaining how early heavy drinking can progress into <strong>alcoholism</strong>, he helps young adults make informed, responsible choices.",
+            "tr": "Hafta sonu gece nöbetlerinde görev yapan Dr. Emre, <strong>alkolün</strong> etkisi altında araç kullanmanın ne kadar yıkıcı olabileceğini bizzat gördü. Yasal sınırın biraz üzerindeki bir kan <strong>alkol</strong> düzeyi bile, sıradan bir şerit değişikliğini ağır bir çarpışmaya dönüştürecek kadar sürücünün reflekslerini yavaşlatıyor. Trafik acillerinin ötesinde Emre, doktorların antibiyotik veya ağrı kesici kullanan hastalara neden <strong>alkolden</strong> uzak durmalarını söylediğini lise öğrencilerine düzenli olarak anlatıyor. Önlenebilir kazalara dair gerçek veriler sunarak ve erken yaşta aşırı tüketimin nasıl <strong>alkolizme</strong> dönüşebileceğini açıklayarak genç yetişkinlerin bilinçli ve sorumlu kararlar almasına yardımcı oluyor."
         },
         "C1": {
-            "tr": "Tarih boyunca 'Yasak Dönemi' (Prohibition Era) gibi zamanlarda <strong>alkol</strong> üretimi ve satışı yasa dışı ilan edildi. Ancak bu yasaklar genellikle ters tepti ve karaborsayı (black market) doğurdu. İnsanlar gizli barlarda (speakeasies) <strong>alkol</strong> tüketmeye devam etti. Bu tarihsel deneyim, <strong>alkol</strong>ü tamamen yasaklamanın, onu düzenlemekten ve vergilendirmekten daha zor olduğunu gösterdi.",
-            "en": "Throughout history, during times like the 'Prohibition Era', the production and sale of <strong>alcohol</strong> were declared illegal. However, these bans usually backfired and created a black market. People continued to consume <strong>alcohol</strong> in secret bars (speakeasies). This historical experience showed that banning <strong>alcohol</strong> completely is harder than regulating and taxing it."
+            "en": "In an upper-level organic chemistry lecture, Professor Aydın wrote two deceptively similar formulas on the board: CH₃OH and C₂H₅OH. Both compounds belong to the chemical family of simple <strong>alcohols</strong>, yet while ethanol is widely used as a pharmaceutical solvent and renewable biofuel, even a tiny dose of methanol can cause blindness or fatal poisoning. Next, he asked the class a surprising microbiology question: why does 70% rubbing <strong>alcohol</strong> disinfect laboratory surfaces more effectively than 100% pure <strong>alcohol</strong>? The answer lies in water—pure ethanol evaporates too rapidly and hardens bacterial outer walls instantly, whereas a 70% <strong>alcoholic</strong> solution penetrates the cell membrane slowly and destroys the microorganism completely.",
+            "tr": "İleri düzey bir organik kimya dersinde Profesör Aydın tahtaya aldatıcı biçimde birbirine benzeyen iki formül yazdı: CH₃OH ve C₂H₅OH. Her iki bileşik de basit <strong>alkoller</strong> kimyasal ailesine aittir; ancak etanol eczacılık çözücüsü ve yenilenebilir biyoyakıt olarak yaygın biçimde kullanılırken, küçücük bir metanol dozu bile körlüğe veya ölümcül zehirlenmeye yol açabilir. Ardından sınıfa şaşırtıcı bir mikrobiyoloji sorusu yöneltti: %70'lik tıbbi <strong>alkol</strong>, laboratuvar yüzeylerini neden %100 saf <strong>alkolden</strong> daha etkili dezenfekte eder? Cevap suda gizlidir; saf etanol çok hızlı buharlaşır ve bakteri dış duvarını anında sertleştirirken, %70'lik <strong>alkollü</strong> çözelti hücre zarından yavaşça sızarak mikroorganizmayı tamamen yok eder."
         },
         "C2": {
-            "tr": "Biyokimyasal açıdan <strong>alkol</strong> (etanol), merkezi sinir sistemi üzerinde depresan (baskılayıcı) etki yapar. Başlangıçta verdiği öfori (mutluluk) hissi yanıltıcıdır; aslında beyin fonksiyonlarını yavaşlatır. Kronik <strong>alkolizm</strong>, sadece bireyin sağlığını değil, sosyal dokuyu da yıpratır. Toplumlar, bireysel özgürlük ile halk sağlığı arasındaki hassas dengeyi kurmak için <strong>alkol</strong> politikalarını sürekli revize etmektedir.",
-            "en": "Biochemically, <strong>alcohol</strong> (ethanol) acts as a depressant on the central nervous system. The initial feeling of euphoria is misleading; it actually slows down brain functions. Chronic <strong>alcoholism</strong> erodes not only the individual's health but also the social fabric. Societies constantly revise their <strong>alcohol</strong> policies to establish a delicate balance between individual liberty and public health."
+            "en": "Tracing the linguistic and scientific trajectory of <strong>alcohol</strong> reveals an extraordinary intersection of medieval scholarship, chemistry, and modern public health. Long before contemporary epidemiology framed chronic <strong>alcoholism</strong>—increasingly termed alcohol use disorder in clinical guidelines—as a complex neurobiological condition rather than a moral failing, medieval alchemists borrowed the Arabic word <i>al-kuḥl</i> to describe the finest sublimated essence extracted through distillation. Today, governments face the delicate policy challenge of curbing the immense medical and socioeconomic toll of heavy <strong>alcohol</strong> consumption without repeating the unintended consequences of twentieth-century prohibition. As strict blood <strong>alcohol</strong> regulations, evidence-based rehabilitation, and a booming market for sophisticated <strong>alcohol-free</strong> alternatives converge, societies are quietly renegotiating their centuries-old relationship with this potent chemical compound.",
+            "tr": "<strong>Alkol</strong> kavramının dilsel ve bilimsel izini sürmek; Orta Çağ bilginliği, kimya ve modern halk sağlığının olağanüstü bir kesişimini ortaya çıkarır. Çağdaş epidemiyoloji, klinik kılavuzlarda giderek daha çok alkol kullanım bozukluğu olarak adlandırılan kronik <strong>alkolizmi</strong> ahlaki bir kusurdan ziyade karmaşık bir nörobiyolojik rahatsızlık olarak tanımlamadan çok önce, Orta Çağ simyacıları damıtma yoluyla elde edilen en ince saf özü tarif etmek için Arapça <i>al-kuḥl</i> sözcüğünü ödünç almıştı. Günümüzde hükümetler, yirminci yüzyıldaki yasaklama dönemlerinin istenmeyen sonuçlarını tekrarlamadan, aşırı <strong>alkol</strong> tüketiminin yarattığı devasa tıbbi ve sosyoekonomik yükü azaltma konusunda hassas bir politika sınavıyla karşı karşıya. Sıkı kan <strong>alkol</strong> düzenlemeleri, kanıta dayalı rehabilitasyon programları ve hızla büyüyen nitelikli <strong>alkolsüz</strong> alternatifler pazarı bir araya geldikçe, toplumlar bu güçlü kimyasal bileşikle olan asırlık ilişkisini sessizce yeniden tanımlıyor."
         }
     }
 }

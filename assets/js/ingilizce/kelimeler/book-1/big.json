@@ -1,0 +1,676 @@
+{
+    "id": "big",
+    "meta": {
+        "cefr_level": "A1",
+        "frequency_band": "High Frequency",
+        "part_of_speech": [
+            "adjective",
+            "adverb"
+        ]
+    },
+    "phonetics": {
+        "ipa": "/bɪɡ/",
+        "syllabification": [
+            "big"
+        ]
+    },
+    "definitions": [
+        {
+            "sense_id": "def_1",
+            "core_meaning_en": "Of considerable physical size, height, volume, or extent; larger than average.",
+            "core_meaning_tr": "Fiziksel olarak büyük, iri, geniş, hacimli; ortalamadan daha büyük boyutlu.",
+            "context_tags": [
+                "general",
+                "physical",
+                "size"
+            ],
+            "grammar_pattern": "a / the + big + countable noun; be + big",
+            "example": {
+                "sentence": "I am saving money to buy a <b>big</b> farm.",
+                "translation": "<b>Büyük</b> bir çiftlik satın almak için para biriktiriyorum."
+            }
+        },
+        {
+            "sense_id": "def_2",
+            "core_meaning_en": "Important, serious, significant, or having major consequences.",
+            "core_meaning_tr": "Önemli, ciddi, büyük çaplı, hayati sonuçlar doğuran.",
+            "context_tags": [
+                "abstract",
+                "general",
+                "impact"
+            ],
+            "grammar_pattern": "a big + decision / mistake / problem / difference / step",
+            "example": {
+                "sentence": "Changing your career in your forties is a <b>big</b> decision, yet it can bring lasting fulfillment.",
+                "translation": "Kırklı yaşlarda kariyer değiştirmek <b>büyük (önemli)</b> bir karardır, ancak kalıcı bir tatmin getirebilir."
+            }
+        },
+        {
+            "sense_id": "def_3",
+            "core_meaning_en": "Older in age (especially of a sibling) or grown-up and mature.",
+            "core_meaning_tr": "Yaşça büyük (özellikle abi/abla için); büyümüş, olgunlaşmış.",
+            "context_tags": [
+                "family",
+                "age",
+                "spoken"
+            ],
+            "grammar_pattern": "big brother / big sister; a big boy / girl",
+            "example": {
+                "sentence": "My <b>big</b> sister taught me how to ride a bike and solve my first math puzzles.",
+                "translation": "<b>Ablam (büyük kız kardeşim)</b> bana bisiklet sürmeyi ve ilk matematik bulmacalarımı çözmeyi öğretti."
+            }
+        },
+        {
+            "sense_id": "def_4",
+            "core_meaning_en": "Enthusiastic and keen about something; or (with 'heart') remarkably kind, warm, and generous.",
+            "core_meaning_tr": "Bir şeye tutkuyla bağlı, büyük hayranı olan; ('heart' ile) yüce gönüllü, cömert, merhametli.",
+            "context_tags": [
+                "personality",
+                "informal",
+                "emotion"
+            ],
+            "grammar_pattern": "a big fan of sth; be big on sth; have a big heart",
+            "example": {
+                "sentence": "Although our grandfather rarely spoke loudly, everyone in the village knew he had a <b>big</b> heart.",
+                "translation": "Dedemiz nadiren yüksek sesle konuşsa da köydeki herkes onun <b>cömert (büyük)</b> bir kalbi olduğunu bilirdi."
+            }
+        },
+        {
+            "sense_id": "def_5",
+            "core_meaning_en": "(Adverb, informal) On a grand, ambitious, or impressive scale; with major success or impact.",
+            "core_meaning_tr": "(Zarf, günlük dil) Büyük ölçekte, iddialı biçimde, geniş ufukla veya büyük başarıyla.",
+            "context_tags": [
+                "informal",
+                "idiomatic",
+                "ambition"
+            ],
+            "grammar_pattern": "think / dream / win / score / talk + big",
+            "example": {
+                "sentence": "Startups that dare to <b>think big</b> often reshape industries that established firms ignore.",
+                "translation": "<b>Büyük düşünmeye</b> cesaret eden girişimler, köklü firmaların göz ardı ettiği sektörleri çoğu zaman yeniden şekillendirir."
+            }
+        }
+    ],
+    "grammar_profile": {
+        "structures": [
+            {
+                "pattern": "CVC Çift Harf Kuralı: big → bigger → the biggest",
+                "usage_level": "Core",
+                "notes_tr": "Tek heceli olup 'Ünsüz + Kısa Ünlü + Tek Ünsüz' (CVC: b-i-g) dizilimiyle biten sıfatlar, karşılaştırma (-er) ve en üstünlük (-est) eklerini alırken sondaki ünsüzü <b>çift yazar</b>. Bu kural <b>big → bigger → biggest</b> (ayrıca hot → hotter, thin → thinner, fat → fatter) için zorunludur; 'biger' veya 'bigest' yazımı kesinlikle hatalıdır.",
+                "example": "The new library is much <b>bigger</b> than the old hall, and it houses the <b>biggest</b> manuscript collection in the region.",
+                "example_tr": "Yeni kütüphane eski salondan çok daha <b>büyük</b> ve bölgedeki <b>en büyük</b> el yazması koleksiyonuna ev sahipliği yapıyor."
+            },
+            {
+                "pattern": "Derecelendirilebilir (Gradable) vs. Aşırı (Non-Gradable) Sıfat Kuralı",
+                "usage_level": "Core",
+                "notes_tr": "<b>Big</b> derecelendirilebilir (gradable) bir sıfattır; bu nedenle <b>very, quite, fairly, really, slightly, too</b> zarflarıyla doğal olarak kullanılır ('very big'). Buna karşılık <b>huge, enormous, gigantic, massive</b> zaten en üst anlamı taşıyan aşırı (extreme/non-gradable) sıfatlardır; bunların önüne 'very' getirilmez, yerine <b>absolutely, completely, totally, truly</b> kullanılır!",
+                "example": "The stadium looked <b>very big</b> from the street, but once we stepped inside, it felt <b>absolutely huge</b>.",
+                "example_tr": "Stadyum sokaktan <b>çok büyük</b> görünüyordu, ancak içeri adım attığımızda <b>kesinlikle devasa</b> hissettirdi."
+            },
+            {
+                "pattern": "big vs. large vs. great Eşdizim (Collocation) Ayrımı",
+                "usage_level": "Core",
+                "notes_tr": "Türkçede üçü de çoğu kez 'büyük' diye çevrilse de İngilizcede katı kullanım sınırları vardır: <b>big</b> günlük fiziksel boyut, yaş (big brother) ve somut/soyut olaylar için (big problem, big mistake); <b>large</b> resmi/akademik dilde ve miktar/sayı isimleriyle (a large amount, a large number, a large population); <b>great</b> ise yüksek önem, yoğun duygu ve seçkinlik için (great importance, great pleasure, a great scientist) kullanılır.",
+                "example": "Admitting a <b>big</b> mistake requires <b>great</b> courage, especially when a <b>large</b> number of people are watching.",
+                "example_tr": "Özellikle <b>çok sayıda</b> insan izlerken <b>büyük</b> bir hatayı kabul etmek <b>büyük</b> cesaret gerektirir."
+            },
+            {
+                "pattern": "big enough to + V1 & too big to + V1",
+                "usage_level": "Core",
+                "notes_tr": "Türkçedeki 'yeterince büyük' sırasının aksine İngilizcede <b>enough</b> zarfı sıfattan <b>sonra</b> gelir (<b>big enough</b>; asla 'enough big' denmez!). Aşırılık ve olumsuzluk bildiren <b>too</b> ise sıfattan önce gelir (<b>too big to fail</b>: batmasına izin verilemeyecek kadar büyük).",
+                "example": "Is the suitcase <b>big enough</b> to hold all your winter coats, or is the jacket <b>too big</b> to fold neatly?",
+                "example_tr": "Valiz tüm kışlık kabanlarını alacak kadar <b>büyük mü</b>, yoksa ceket düzgünce katlanamayacak kadar <b>büyük mü</b>?"
+            },
+            {
+                "pattern": "The bigger ..., the + comparative ... (Çift Karşılaştırma)",
+                "usage_level": "Advanced",
+                "notes_tr": "İki değişken arasındaki doğru orantılı ilişkiyi anlatan bu kalıp hem YDT/YDS gramer sorularında hem de IELTS Writing metinlerinde çok yüksek puan getirir. İki yarıda da mutlaka 'the + comparative' yapısı kullanılır.",
+                "example": "<b>The bigger</b> the dataset becomes, <b>the more accurate</b> the predictive model tends to be.",
+                "example_tr": "Veri seti <b>ne kadar büyürse</b>, tahmin modeli de o kadar <b>doğru</b> olma eğilimindedir."
+            }
+        ],
+        "tense_logic": {
+            "why_use_it": "<b>Big</b>, İngilizcenin en yüksek frekanslı ve en çok yönlü sıfatlarından biridir; yalnızca fiziksel hacmi değil, bir kararın ağırlığını (<b>big decision</b>), aile içi yaş sırasını (<b>big sister</b>), duygusal cömertliği (<b>big heart</b>) ve vizyoner tutumu (<b>think big</b>) da taşır. Ancak Türk öğrencilerin en sık puan kaybettiği nokta, Türkçedeki tek 'büyük' kelimesini her İngilizce ismin önüne <b>big</b> olarak yerleştirmektir. Özellikle <b>amount, number, quantity, proportion, majority, population</b> gibi miktar ve ölçek isimleriyle akademik ve resmi İngilizcede <b>big</b> değil, mutlaka <b>large</b> seçilmelidir.",
+            "critical_comparison": {
+                "context": "Miktar ve Akademik İsimlerde: a large amount / number vs. a big amount",
+                "rule": "<b>Amount, number, quantity, scale, proportion, percentage, population, majority</b> gibi nicelik bildiren isimlerle <b>big</b> kullanılmaz; standart ve akademik eşdizim her zaman <b>large</b> (veya <b>substantial / considerable</b>) sıfatıdır. <b>Big</b> ise daha çok <b>problem, mistake, difference, fan, decision, farm, sister</b> gibi isimlerle doğal durur.",
+                "example_wrong": "The laboratory collected a big amount of samples from a big number of patients.",
+                "example_wrong_tr": "Laboratuvar çok sayıda hastadan büyük miktarda örnek topladı. (YANLIŞ: 'amount' ve 'number' ile 'big' değil, 'large' kullanılır!)",
+                "example_right": "The laboratory collected a <b>large</b> amount of samples from a <b>large</b> number of patients.",
+                "example_right_tr": "Laboratuvar <b>çok sayıda (geniş bir)</b> hastadan <b>büyük miktarda</b> örnek topladı."
+            }
+        }
+    },
+    "sentence_progression": {
+        "description": "Kelimenin A1'den C1'e kadar seviyelere göre kullanım karmaşıklığı",
+        "levels": [
+            {
+                "cefr": "A1",
+                "en": "I am saving money to buy a <b>big</b> farm.",
+                "tr": "<b>Büyük</b> bir çiftlik satın almak için para biriktiriyorum.",
+                "grammar_focus": "Present Continuous + Infinitive of Purpose + Attributive Adjective (a big + noun)"
+            },
+            {
+                "cefr": "A2",
+                "en": "Our new apartment is much <b>bigger</b> than the old one, so we have a <b>big</b> balcony for our plants.",
+                "tr": "Yeni dairemiz eskisinden çok daha <b>büyük</b>; bu yüzden bitkilerimiz için <b>geniş (büyük)</b> bir balkonumuz var.",
+                "grammar_focus": "Comparative with double-g (much bigger than) + Result Conjunction (so)"
+            },
+            {
+                "cefr": "B1",
+                "en": "Moving abroad was the <b>biggest</b> step of her life, yet her <b>big</b> sister encouraged her to stay brave.",
+                "tr": "Yurt dışına taşınmak hayatının <b>en büyük</b> adımıydı, ancak <b>ablası</b> onu cesur kalması için yüreklendirdi.",
+                "grammar_focus": "Superlative (the biggest) + Family sense (big sister) + Contrast (yet)"
+            },
+            {
+                "cefr": "B2",
+                "en": "Although small daily habits may seem minor at first, they eventually make a <b>big</b> difference when you step back and view the <b>big</b> picture.",
+                "tr": "Küçük günlük alışkanlıklar başlangıçta önemsiz görünse de geri çekilip <b>büyük</b> resme baktığınızda sonunda <b>büyük</b> bir fark yaratırlar.",
+                "grammar_focus": "Concessive Clause (Although) + Collocation (make a big difference) + Idiom (the big picture)"
+            },
+            {
+                "cefr": "C1",
+                "en": "<b>The bigger</b> a financial institution grows, the greater the systemic danger that it becomes too <b>big</b> to fail without triggering a nationwide crisis.",
+                "tr": "Bir finans kurumu <b>ne kadar büyürse</b>, ülke çapında bir krizi tetiklemeden batmasına izin verilemeyecek kadar <b>büyük</b> hale gelme yönündeki sistemik tehlike de o kadar artar.",
+                "grammar_focus": "Double Comparative (The bigger..., the greater...) + Economic Idiom (too big to fail)"
+            }
+        ]
+    },
+    "collocations": {
+        "modifiers_adverbs": [
+            {
+                "turkish": "çok büyük (en temel derecelendirme)",
+                "word": "very",
+                "strength": "strong",
+                "example": "They built a <b>very big</b> greenhouse to grow organic tomatoes throughout the winter.",
+                "example_tr": "Kış boyunca organik domates yetiştirmek için <b>çok büyük</b> bir sera kurdular."
+            },
+            {
+                "turkish": "oldukça, hayli büyük",
+                "word": "quite",
+                "strength": "medium",
+                "example": "Losing our main supplier turned out to be <b>quite a big</b> setback for the autumn launch.",
+                "example_tr": "Ana tedarikçimizi kaybetmek sonbahar lansmanı için <b>oldukça büyük</b> bir aksilik oldu."
+            },
+            {
+                "turkish": "şaşırtıcı derecede büyük",
+                "word": "surprisingly",
+                "strength": "medium",
+                "example": "Even a modest change in interest rates can have a <b>surprisingly big</b> impact on housing demand.",
+                "example_tr": "Faiz oranlarındaki mütevazı bir değişiklik bile konut talebi üzerinde <b>şaşırtıcı derecede büyük</b> bir etki yaratabilir."
+            },
+            {
+                "turkish": "gerçekten, hakikaten büyük",
+                "word": "really",
+                "strength": "strong",
+                "example": "We owe you a <b>really big</b> thank-you for organizing the charity concert on such short notice.",
+                "example_tr": "Yardım konserini bu kadar kısa sürede organize ettiğin için sana <b>gerçekten büyük</b> bir teşekkür borçluyuz."
+            },
+            {
+                "turkish": "fazla / gereğinden büyük (olumsuz aşırılık)",
+                "word": "too",
+                "strength": "strong",
+                "example": "The wooden dining table was <b>too big</b> to fit through the narrow hallway door.",
+                "example_tr": "Ahşap yemek masası dar koridor kapısından sığmayacak kadar <b>büyüktü</b>."
+            }
+        ],
+        "verbs_preceding": [
+            {
+                "turkish": "büyümek, gelişip iri hale gelmek",
+                "word": "grow",
+                "example": "With regular sunlight and rich soil, these saplings will <b>grow big</b> enough to shade the entire yard.",
+                "example_tr": "Düzenli güneş ışığı ve verimli toprakla bu fidanlar tüm avluyu gölgeleyecek kadar <b>büyüyecek</b>."
+            },
+            {
+                "turkish": "büyümek, giderek daha büyük hale gelmek",
+                "word": "get",
+                "example": "If we postpone maintenance any longer, the crack in the roof will only <b>get bigger</b>.",
+                "example_tr": "Bakımı daha fazla ertelersek çatıdaki çatlak sadece <b>daha da büyüyecek</b>."
+            },
+            {
+                "turkish": "büyük düşünmek, geniş vizyon kurmak",
+                "word": "think",
+                "example": "Our mentor always urged us to start small, learn fast, and never stop <b>thinking big</b>.",
+                "example_tr": "Mentorumuz bizi her zaman küçük başlamaya, hızlı öğrenmeye ve <b>büyük düşünmekten</b> asla vazgeçmemeye teşvik ederdi."
+            },
+            {
+                "turkish": "büyük fark yaratmak / büyük başarı yakalamak",
+                "word": "make",
+                "example": "Clear communication can <b>make a big</b> difference when a team works across four time zones.",
+                "example_tr": "Bir ekip dört farklı saat diliminde çalışırken açık iletişim <b>büyük bir</b> fark yaratabilir."
+            }
+        ]
+    },
+    "lexical_nuance": {
+        "synonym_scale": {
+            "concept": "Size, Scale & Magnitude Intensity",
+            "turkishConcept": "Büyüklük, Ölçek ve Hacim Yoğunluğu",
+            "description": "Gündelik ve çok yönlü temel sıfattan (big), resmi ve nicelik odaklı büyüğe (large), aşırı/derecelendirilemez devasalığa (huge, enormous) ve mitolojik/olağanüstü ölçeğe (giant, tremendous) uzanan yoğunluk ölçeği.",
+            "scale": [
+                {
+                    "value": 5,
+                    "word": "big",
+                    "turkish": "büyük, iri, önemli",
+                    "note": "En yaygın, çok yönlü ve derecelendirilebilir temel sıfat",
+                    "usage": "Günlük konuşma / Nötr / Somut & Soyut",
+                    "description_tr": "Fiziksel boyut, önem, yaş ve duygusal yakınlık için en doğal günlük sıfattır; 'very' ile derecelendirilebilir ancak akademik miktar isimlerinden ('amount/number') kaçınır.",
+                    "example_en": "Buying a <b>big</b> house near the coast was their lifelong dream.",
+                    "example_tr": "Sahile yakın <b>büyük</b> bir ev satın almak onların hayat boyu süren hayaliydi.",
+                    "strength": "Orta"
+                },
+                {
+                    "value": 6,
+                    "word": "large",
+                    "turkish": "geniş, büyük, çok sayıda",
+                    "note": "Resmi, nesnel ve nicelik odaklı",
+                    "usage": "Akademik / Resmi / Miktar isimleriyle (amount, number, scale)",
+                    "description_tr": "Duygusal tondan uzak, daha ölçülebilir ve resmi bir büyüklük bildirir; özellikle 'amount, number, population, proportion, scale' gibi isimlerle zorunlu eşdizim kurar.",
+                    "example_en": "A <b>large</b> proportion of the budget was allocated to clean water infrastructure.",
+                    "example_tr": "Bütçenin <b>büyük</b> bir bölümü temiz su altyapısına ayrıldı.",
+                    "strength": "Orta-Yüksek"
+                },
+                {
+                    "value": 8,
+                    "word": "huge",
+                    "turkish": "kocaman, devasa, muazzam",
+                    "note": "Aşırı (non-gradable) sıfat — 'very' almaz!",
+                    "usage": "Günlük & Yarı-Resmi (vurgulu boyut veya etki)",
+                    "description_tr": "'Very big' anlamını tek başına taşır; hem devasa fiziksel yapılar hem de büyük başarılar, farklar ve sorunlar için güçlü vurgu yaratır ('absolutely huge').",
+                    "example_en": "The documentary sparked a <b>huge</b> public debate on plastic waste.",
+                    "example_tr": "Belgesel, plastik atıklar konusunda <b>muazzam (kocaman)</b> bir kamuoyu tartışması başlattı.",
+                    "strength": "Yüksek"
+                },
+                {
+                    "value": 9,
+                    "word": "enormous",
+                    "turkish": "muazzam, olağanüstü büyük, devasa",
+                    "note": "Akademik ve yazılı metinlerde güçlü aşırı sıfat",
+                    "usage": "Akademik / Resmi / Gazetecilik",
+                    "description_tr": "Normal sınırların (Latince 'ex + norma') çok ötesinde bir ölçek, çaba, baskı veya potansiyel vurgular; YDS ve YÖKDİL metinlerinde 'massive' ve 'tremendous' ile sık eşanlamlı kullanılır.",
+                    "example_en": "Restoring the ancient aqueduct required <b>enormous</b> patience and technical skill.",
+                    "example_tr": "Antik su kemerini restore etmek <b>muazzam</b> bir sabır ve teknik beceri gerektirdi.",
+                    "strength": "Çok Yüksek"
+                },
+                {
+                    "value": 10,
+                    "word": "giant",
+                    "turkish": "dev, dev gibi, devasa",
+                    "note": "Görsel ve çarpıcı en üst ölçek (genellikle isim önünde)",
+                    "usage": "Betimleyici / Bilimsel / Medya ('giant leap', 'tech giant')",
+                    "description_tr": "Bir devin boyutlarını çağrıştıran, hayranlık ya da şaşkınlık uyandıran olağanüstü büyüklüğü ifade eder; isim olarak da ('technology giants') büyük şirketleri tanımlar.",
+                    "example_en": "The telescope captured an image of a <b>giant</b> gas planet orbiting a distant star.",
+                    "example_tr": "Teleskop, uzak bir yıldızın yörüngesinde dönen <b>dev</b> bir gaz gezegeninin görüntüsünü yakaladı.",
+                    "strength": "En Üst"
+                }
+            ]
+        },
+        "antonyms": [
+            {
+                "value": 3,
+                "word": "small",
+                "turkish": "küçük, ufak, az",
+                "note": "En doğrudan, nötr ve nesnel zıt anlamlı",
+                "description_tr": "Fiziksel boyut, sayı, ölçek ve miktar bakımından 'big' ve 'large' sıfatlarının en temel, duygusuz ve standart karşıtıdır.",
+                "example_en": "They sold their spacious city flat and moved to a <b>small</b> cottage in the hills.",
+                "example_tr": "Geniş şehir dairelerini satıp tepelerdeki <b>küçük</b> bir kır evine taşındılar."
+            },
+            {
+                "value": 2,
+                "word": "little",
+                "turkish": "küçük, ufak, minik (çoğu kez duygusal tonlu)",
+                "note": "Sevimlilik, şefkat veya küçümseme nüansı taşır",
+                "description_tr": "Sadece fiziksel küçüklüğü değil, çoğu zaman sıcaklık ve şefkat ('a cute little puppy') veya önemsizleştirme ('a silly little argument') tonunu da taşır; genellikle yüklemde tek başına değil, isimden önce kullanılır.",
+                "example_en": "Her <b>little</b> brother followed her everywhere around the farm.",
+                "example_tr": "<b>Küçük</b> erkek kardeşi çiftliğin her yerinde peşinden ayrılmıyordu."
+            },
+            {
+                "value": 1,
+                "word": "tiny",
+                "turkish": "minicik, küçücük, ufacık",
+                "note": "Aşırı (non-gradable) küçüklük sıfatı",
+                "description_tr": "'Very small' anlamına gelen aşırı sıfattır; 'very tiny' yerine 'absolutely tiny' kullanılır ve 'huge' sıfatının doğrudan zıt dengidir.",
+                "example_en": "A <b>tiny</b> crack in the fuel pipe was enough to ground the entire fleet.",
+                "example_tr": "Yakıt borusundaki <b>minicik</b> bir çatlak tüm filonun uçuşunu durdurmaya yetti."
+            },
+            {
+                "value": 0,
+                "word": "minuscule",
+                "turkish": "zerre kadar, mikroskobik, yok denecek kadar küçük",
+                "note": "Akademik ve yazılı dilde en uç küçüklük",
+                "description_tr": "Gözle neredeyse seçilemeyecek veya istatistiksel olarak ihmal edilebilecek derecede küçük miktarları ve boyutları anlatır; YDS/IELTS C1 seviyesinde çok değerlidir.",
+                "example_en": "Compared to the global carbon budget, the savings from the pilot scheme were <b>minuscule</b>.",
+                "example_tr": "Küresel karbon bütçesiyle karşılaştırıldığında pilot uygulamanın sağladığı tasarruf <b>yok denecek kadar küçüktü</b>."
+            }
+        ]
+    },
+    "pragmatics": {
+        "idioms_and_phrases": [
+            {
+                "phrase": "the big picture",
+                "meaning_tr": "Büyük resim, genel tablo, ayrıntılara boğulmadan bütünü görmek",
+                "register": "neutral",
+                "example": "Don't get distracted by minor formatting edits; let's focus on <b>the big picture</b> of our five-year strategy.",
+                "example_tr": "Küçük biçimlendirme düzeltmeleriyle dikkatiniz dağılmasın; beş yıllık stratejimizin <b>büyük resmine (genel tablosuna)</b> odaklanalım."
+            },
+            {
+                "phrase": "no big deal / a big deal",
+                "meaning_tr": "Önemli değil, abartılacak bir şey yok / (olumlu) büyük mesele, çok önemli olay",
+                "register": "informal",
+                "example": "Winning the regional medal was <b>a big deal</b> for the club, though the captain insisted it was <b>no big deal</b>.",
+                "example_tr": "Bölgesel madalyayı kazanmak kulüp için <b>büyük bir olaydı</b>, gerçi kaptan bunun <b>abartılacak bir şey olmadığını</b> ısrarla söyledi."
+            },
+            {
+                "phrase": "make it big",
+                "meaning_tr": "Büyük başarı kazanmak, çok ünlü veya zengin olmak, zirveye çıkmak",
+                "register": "informal",
+                "example": "After years of playing in tiny neighborhood cafes, the indie band finally <b>made it big</b> with their third album.",
+                "example_tr": "Yıllarca minik mahalle kafelerinde çaldıktan sonra bağımsız müzik grubu üçüncü albümleriyle nihayet <b>büyük çıkış yakaladı (zirveye çıktı)</b>."
+            },
+            {
+                "phrase": "think big",
+                "meaning_tr": "Büyük düşünmek, cesur ve geniş ölçekli hedefler koymak",
+                "register": "neutral",
+                "example": "If you want to solve urban congestion for the next fifty years, city planners have to <b>think big</b>.",
+                "example_tr": "Önümüzdeki elli yılın şehir içi trafik sıkışıklığını çözmek istiyorsanız, şehir plancılarının <b>büyük düşünmesi</b> gerekir."
+            },
+            {
+                "phrase": "Big Brother",
+                "meaning_tr": "Büyük Birader (herkesi izleyen otoriter devlet/sistem); ayrıca günlük dilde ağabey",
+                "register": "idiomatic",
+                "example": "Privacy advocates warned that unchecked facial recognition cameras could turn public squares into a <b>Big Brother</b> state.",
+                "example_tr": "Mahremiyet savunucuları, denetimsiz yüz tanıma kameralarının kamusal meydanları bir <b>Büyük Birader (gözetim)</b> devletine dönüştürebileceği uyarısında bulundu."
+            },
+            {
+                "phrase": "Big Bang / Big Data",
+                "meaning_tr": "Büyük Patlama (evrenin doğuş kuramı) / Büyük Veri (devasa dijital veri kümeleri)",
+                "register": "formal",
+                "example": "Just as astrophysicists study echoes of the <b>Big Bang</b>, modern economists mine <b>Big Data</b> to forecast consumer shifts.",
+                "example_tr": "Tıpkı astrofizikçilerin <b>Büyük Patlama</b>'nın yankılarını incelemesi gibi, modern ekonomistler de tüketici değişimlerini öngörmek için <b>Büyük Veri</b> madenciliği yapıyor."
+            }
+        ],
+        "sociolinguistics": {
+            "topic": "Register Boundaries (Big vs. Large) & The 'Big + Industry' Naming Pattern",
+            "note_en": "In contemporary English media and politics, placing capitalized 'Big' before an industry name—such as 'Big Tech', 'Big Pharma', 'Big Oil', or 'Big Tobacco'—immediately signals concentrated corporate power and often carries a critical or skeptical tone. In everyday interpersonal speech, meanwhile, describing a person's body as 'big' can sound overly blunt unless framed warmly (as in 'a big-hearted host' or 'a big, gentle guy'), whereas in formal writing 'big' is routinely replaced by 'large', 'substantial', or 'major' to preserve an objective academic voice.",
+            "note_tr": "Çağdaş İngilizce medya ve siyaset dilinde bir sektör adının önüne büyük harfle <b>Big</b> getirmek —örneğin <b>Big Tech</b> (dev teknoloji şirketleri), <b>Big Pharma</b> (ilaç devleri), <b>Big Oil</b> (petrol devleri)— yoğunlaşmış kurumsal gücü vurgular ve çoğu zaman eleştirel veya temkinli bir ton taşır. Kişilerarası konuşmada birinin bedeninden doğrudan 'big' diye söz etmek bağlama göre patavatsız tınlayabilirken, <b>big-hearted</b> (yüce gönüllü) son derece sıcak bir övgüdür. Akademik ve kurumsal yazışmalarda ise konuşma dili hissi veren 'big' yerine nesnel bir üslup için <b>large, substantial, considerable</b> veya <b>major</b> tercih edilir."
+        }
+    },
+    "cultural_context": {
+        "register": {
+            "level": "neutral",
+            "description": "Gündelik konuşma dilinde en doğal ve nötr kelimedir; ancak yüksek akademik makalelerde, bilimsel raporlarda ve resmi sınav kompozisyonlarında (IELTS Writing Task 1/2) ölçüm ve miktar anlatırken yerini 'large, substantial, significant, considerable' gibi daha resmi sıfatlara bırakır."
+        },
+        "inclusive_language": {
+            "title": "Beden Dili Hassasiyeti ve Saygılı Tanımlamalar",
+            "content": "İngilizcede bir insanın fiziksel görünümü veya kilosu hakkında istenmeyen yorumlar yapmaktan kaçınmak modern nezaket ve kapsayıcı dilin temel kuralıdır. <b>Big</b> kelimesi giyim endüstrisinde ('big and tall' veya 'plus-size') nötr bir beden kategorisi olarak kullanılsa da, yüz yüze iletişimde birini doğrudan 'big' diye nitelemek kırıcı algılanabilir. Buna karşılık karakteri öven <b>big-hearted</b> (yüce gönüllü, eli açık) ve <b>bigger person</b> (büyüklük gösteren, olgun davranan kişi) ifadeleri son derece olumlu ve kapsayıcıdır."
+        },
+        "grammar_nuance": {
+            "title": "Altın Üçlü (Big vs. Large vs. Great) & Aşırı Sıfat Kuralı",
+            "content": "1) <b>Big vs. Large vs. Great</b>: Fiziksel nesnelerde <i>big</i> daha samimi, <i>large</i> daha resmi ve nesneldir. Sayı/miktar isimleriyle (<i>amount, number, population, quantity, proportion</i>) mutlaka <b>large</b> seçin (✗ a big amount → ✓ <b>a large amount</b>). Soyut yoğunluk ve değerde (<i>importance, pleasure, success, detail</i>) ise <b>great</b> parlar.<br>2) <b>Derecelendirme Tuzağı</b>: <i>Big</i> ve <i>large</i> derecelendirilebilir (<b>very big, quite large</b>); oysa eş anlamlı aşırı sıfatlar olan <b>huge, enormous, gigantic, massive, tremendous</b> asla 'very' almaz — bunlarla <b>absolutely / totally / truly huge</b> kullanılır!"
+        },
+        "business_english": {
+            "title": "Kurumsal İngilizce: Büyük Resim, Big Data ve 'Too Big to Fail'",
+            "content": "İş dünyası İngilizcesinde <b>big</b> tek başına basit dursa da kurduğu kalıplar yönetim kurulu toplantılarının tam merkezindedir. Stratejik liderlikte <b>seeing the big picture</b> (büyük resmi görmek), finans hukukunda <b>too big to fail</b> (batması sistemi çökertecek kadar büyük kurum), denetim sektöründe <b>the Big Four</b> (Deloitte, PwC, EY, KPMG) ve pazarlamada <b>big-name client / sponsor</b> (ünlü büyük müşteri/sponsor) ifadeleri C1 düzeyinde profesyonel akıcılık kazandırır.",
+            "keywords": [
+                "the big picture",
+                "Big Data",
+                "too big to fail",
+                "big-name client",
+                "make a big impact"
+            ]
+        },
+        "trivia": {
+            "title": "Kültür Tarihinin Dört 'Big' Efsanesi: Big Apple, Big Ben, Big Brother ve Big Bang",
+            "content": "İngilizce kültür tarihinde <b>big</b> dört unutulmaz terime damga vurmuştur: 1) New York'un lakabı <b>The Big Apple</b>, 1920'lerde spor yazarları ve caz müzisyenlerinin en prestijli sahneyi 'en büyük ödül elması' olarak anmasından doğdu. 2) Londra'daki <b>Big Ben</b> aslında saat kulesinin değil, kulenin içindeki 13,5 tonluk dev çanın adıdır! 3) <b>Big Brother</b>, George Orwell'in 1949 tarihli distopyası <i>1984</i> ile tüm dünyaya 'gözetleyici otorite' metaforu olarak girdi. 4) <b>The Big Bang</b> (Büyük Patlama) adını ise kuramı aslında <i>eleştirmek ve dalga geçmek</i> isteyen astrofizikçi Fred Hoyle 1949'da bir BBC radyo yayınında icat etti — ancak isim öylesine akılda kalıcıydı ki bilim tarihine yerleşti!"
+        }
+    },
+    "exam_strategies": {
+        "frequency": {
+            "yds": 78,
+            "yokdil": 75,
+            "ydt": 92,
+            "description": "YDT'de doğrudan karşılaştırma (bigger/biggest), sıfat sırası, 'enough/too' ve deyim sorularında çok yüksek sıklıkla çıkar. YDS ve YÖKDİL'de ise 'big' kelimesinin kendisinden çok, onun akademik eşdeğerleri (large, substantial, massive, enormous, tremendous) ile miktar eşdizimi tuzakları test edilir."
+        },
+        "vocabulary": [
+            {
+                "title": "1. Büyük Eşdizim Tuzağı: big vs. large vs. great",
+                "content": "Boşluktan sonra <b>amount, number, quantity, scale, majority, proportion, population</b> geliyorsa seçeneklerdeki 'big' çeldiricisini derhal eleyin ve <b>large</b> (veya <b>substantial / vast</b>) seçin. Boşluktan sonra <b>importance, deal of, extent, pleasure, variety</b> varsa <b>great</b> ön plana çıkar.",
+                "example": "A <b>large</b> number of coastal towns depend to a <b>great</b> extent on seasonal tourism, which creates a <b>big</b> challenge during winter months.",
+                "example_tr": "<b>Çok sayıda</b> kıyı kasabası <b>büyük</b> ölçüde mevsimlik turizme bağlıdır ve bu durum kış aylarında <b>büyük</b> bir zorluk yaratır."
+            },
+            {
+                "title": "2. Zarf–Sıfat Uyumsuzluğu: very big vs. absolutely huge",
+                "content": "Cloze test ve kelime sorularında <b>very, extremely, fairly</b> zarflarının hemen ardından <b>huge, enormous, gigantic</b> gibi aşırı sıfatlar gelmez; buna karşılık <b>absolutely, completely, truly, utterly</b> görüyorsanız 'big' yerine aşırı sıfatlardan (<b>huge / enormous</b>) birini arayın.",
+                "example": "The volcanic crater was not merely <b>very big</b>; from the helicopter it looked <b>absolutely enormous</b>.",
+                "example_tr": "Volkanik krater sadece <b>çok büyük</b> değildi; helikopterden <b>kesinlikle devasa</b> görünüyordu."
+            },
+            {
+                "title": "3. YDS/YÖKDİL Akademik Eş Anlamlı Yükseltmeleri",
+                "content": "Sınav metinlerinde basit 'big' yerine çoğu zaman güçlü eş anlamlılar kullanılır: <b>tremendous</b> (muazzam/olağanüstü), <b>massive</b> (devasa/ağır çaplı), <b>enormous</b> (muazzam), <b>substantial</b> (kayda değer/önemli miktarda), <b>considerable</b> (hatırı sayılır). Özellikle <b>tremendous progress / impact</b> ve <b>massive investment / reduction</b> ikililerini ezberleyin.",
+                "example": "Advances in mRNA research have achieved <b>tremendous</b> progress in addressing a <b>massive</b> global health challenge.",
+                "example_tr": "mRNA araştırmalarındaki ilerlemeler, <b>devasa</b> bir küresel sağlık sorununu ele almada <b>muazzam</b> bir ilerleme kaydetti."
+            }
+        ],
+        "grammar": [
+            {
+                "title": "1. Çift Karşılaştırma & Kıyaslama Zarfları (far / much / slightly bigger)",
+                "content": "Karşılaştırma sıfatı olan <b>bigger</b> önünde asla 'very' kullanılmaz (✗ very bigger)! Dereceyi güçlendirmek için <b>much, far, a lot, significantly, considerably</b>; azaltmak için <b>a bit, slightly, marginally</b> kullanılır. Ayrıca <b>the bigger ..., the more ...</b> kalıbı YDT'nin favori gramer sorusudur.",
+                "example": "Jupiter is <b>far bigger</b> than Earth, and <b>the bigger</b> a planet's mass is, the stronger its gravitational pull becomes.",
+                "example_tr": "Jüpiter Dünya'dan <b>katbekat daha büyüktür</b> ve bir gezegenin kütlesi <b>ne kadar büyükse</b> yerçekimi kuvveti de o kadar güçlü olur."
+            },
+            {
+                "title": "2. 'big enough to V1' vs. 'too big to V1' Sıra Tuzağı",
+                "content": "Türkçe düşünen adayların en sık düştüğü gramer hatası 'enough big' yazmaktır. Kural kesindir: <b>enough + İSİM</b> ('enough space') ama <b>SIFAT + enough</b> ('<b>big enough</b>'). 'Too' ise her zaman sıfattan önce gelir ('<b>too big</b>').",
+                "example": "The lecture hall wasn't <b>big enough</b> to seat all four hundred delegates comfortably.",
+                "example_tr": "Konferans salonu dört yüz delegenin tamamını rahatça oturtacak kadar <b>büyük</b> değildi."
+            },
+            {
+                "title": "3. Sıfat Dizilimi (OSASCOMP): 'big' Nereye Gelir?",
+                "content": "İngilizcede bir ismin önünde birden fazla sıfat varsa sabit bir sıra izlenir: <b>Opinion → Size → Age → Shape → Color → Origin → Material → Purpose</b>. <b>Big</b> bir boyut (Size) sıfatıdır; dolayısıyla görüş sıfatından (lovely, nice) <b>sonra</b>, yaş/renk/malzeme sıfatlarından (old, red, wooden) <b>önce</b> gelir.",
+                "example": "They renovated a charming <b>big</b> old stone farmhouse overlooking the valley.",
+                "example_tr": "Vadiye bakan sevimli, <b>büyük</b>, eski bir taş çiftlik evini yenilediler."
+            }
+        ],
+        "reading": [
+            {
+                "title": "1. Mecazi Kalıpları ve İroni/Ölçek İpuçlarını Çözme",
+                "content": "Okuma parçalarında <b>the big picture</b> (genel tablo), <b>a big leap forward</b> (büyük sıçrama), <b>too big to fail</b> (batması göze alınamayacak kadar büyük) ve <b>Big Tech / Big Pharma</b> (sektör devleri) ifadeleri doğrudan paragrafın ana fikrini ve yazarın tutumunu ele verir.",
+                "example": "By focusing solely on quarterly profits, the board risked losing sight of <b>the big picture</b>.",
+                "example_tr": "Yönetim kurulu yalnızca üç aylık kârlara odaklanarak <b>büyük resmi</b> gözden kaçırma riskini aldı."
+            },
+            {
+                "title": "2. Paraphrase (Eş Anlamlı Yeniden İfade) Eşleştirme",
+                "content": "Parçada <b>plays a big role</b>, <b>a big drop</b> veya <b>a big advantage</b> geçiyorsa doğru seçenekte şu akademik karşılıkları arayın: <b>plays a major/pivotal role</b>, <b>a sharp/substantial decline</b>, <b>a significant/considerable edge</b>.",
+                "example": "Early literacy plays a <b>big</b> role in lifelong earning → Early reading skills have a <b>significant</b> impact on long-term income.",
+                "example_tr": "Erken okuryazarlık yaşam boyu kazançta <b>büyük</b> bir rol oynar → Erken okuma becerilerinin uzun vadeli gelir üzerinde <b>önemli</b> bir etkisi vardır."
+            },
+            {
+                "title": "3. Oransal ve Sayısal Karşılaştırma Kalıpları",
+                "content": "Fen ve sosyal okuma metinlerinde <b>twice as big as</b> (iki katı büyüklüğünde), <b>three times bigger than</b> (üç kat daha büyük) ve <b>nowhere near as big as</b> (yanına bile yaklaşamayacak kadar küçük) yapıları 'True/False' ve çıkarım sorularında kilit rol oynar.",
+                "example": "The newly discovered ice shelf fracture is nearly <b>twice as big as</b> the capital city.",
+                "example_tr": "Yeni keşfedilen buz sahanlığı çatlağı neredeyse başkentin <b>iki katı büyüklüğünde</b>."
+            }
+        ]
+    },
+    "morphology_tree": {
+        "root": "Orta İngilizce big / bigge (güçlü, iri, kuvvetli) → big",
+        "family_members": [
+            {
+                "pos": "adjective",
+                "word": "big",
+                "level": "A1",
+                "note": "Büyük, iri, geniş; önemli, ciddi; yaşça büyük; cömert (temel sıfat)",
+                "example": "Opening a community clinic was a <b>big</b> milestone for the rural district.",
+                "example_tr": "Bir toplum sağlığı kliniği açmak kırsal ilçe için <b>büyük</b> bir dönüm noktasıydı."
+            },
+            {
+                "pos": "adjective",
+                "word": "bigger",
+                "level": "A1",
+                "suffix": "-er (çift g)",
+                "note": "Daha büyük, daha iri, daha önemli (CVC kuralıyla çift 'g' yazılır!)",
+                "example": "As the festival gained popularity, the organizers had to book a much <b>bigger</b> venue.",
+                "example_tr": "Festival popülerlik kazandıkça organizatörler çok daha <b>büyük</b> bir mekân ayırtmak zorunda kaldı."
+            },
+            {
+                "pos": "adjective",
+                "word": "biggest",
+                "level": "A1",
+                "suffix": "-est (çift g)",
+                "note": "En büyük, en iri, en önemli (CVC kuralıyla çift 'g' yazılır!)",
+                "example": "Water scarcity remains one of the <b>biggest</b> threats to Mediterranean agriculture.",
+                "example_tr": "Su kıtlığı, Akdeniz tarımına yönelik <b>en büyük</b> tehditlerden biri olmayı sürdürüyor."
+            },
+            {
+                "pos": "noun",
+                "word": "bigness",
+                "level": "B2",
+                "suffix": "-ness",
+                "note": "Büyüklük, irilik, devasa ölçek (özellikle kurumsal/fiziksel büyüklük tartışmalarında)",
+                "example": "Economists debate whether corporate <b>bigness</b> lowers prices or stifles healthy competition.",
+                "example_tr": "Ekonomistler, kurumsal <b>büyüklüğün</b> fiyatları düşürüp düşürmediğini yoksa sağlıklı rekabeti mi boğduğunu tartışıyor."
+            },
+            {
+                "pos": "adjective",
+                "word": "big-hearted",
+                "level": "B2",
+                "suffix": "-hearted",
+                "note": "Yüce gönüllü, eli açık, cömert, şefkatli (bileşik sıfat)",
+                "example": "A <b>big-hearted</b> neighbor donated dozens of textbooks to the village school library.",
+                "example_tr": "<b>Yüce gönüllü (cömert)</b> bir komşu, köy okulu kütüphanesine onlarca ders kitabı bağışladı."
+            },
+            {
+                "pos": "adjective",
+                "word": "big-name",
+                "level": "B2",
+                "suffix": "-name",
+                "note": "Ünlü, büyük çaplı, tanınmış, star düzeyinde (her zaman isimden önce kullanılır)",
+                "example": "The documentary attracted several <b>big-name</b> sponsors after winning a prize at Cannes.",
+                "example_tr": "Belgesel, Cannes'da ödül kazandıktan sonra birçok <b>ünlü (büyük çaplı)</b> sponsorun ilgisini çekti."
+            },
+            {
+                "pos": "adjective / adverb",
+                "word": "big-time",
+                "level": "C1",
+                "suffix": "-time",
+                "note": "1) (Sıfat) Üst düzey, büyük çaplı, profesyonel; 2) (Zarf, günlük dil) Fena halde, çok büyük ölçüde",
+                "example": "The team underestimated the mountain weather and paid for the mistake <b>big-time</b>.",
+                "example_tr": "Ekip dağ havasını hafife aldı ve bu hatanın bedelini <b>fena halde (ağır biçimde)</b> ödedi."
+            },
+            {
+                "pos": "noun",
+                "word": "bigwig",
+                "level": "C1",
+                "suffix": "-wig",
+                "note": "Kodaman, nüfuzlu kişi, yüksek rütbeli yönetici (18. yy aristokrat/yargıç peruklarından; hafif alaycı ton)",
+                "example": "Several industry <b>bigwigs</b> flew in from London to attend the private summit.",
+                "example_tr": "Sektörün birkaç <b>kodamanı (nüfuzlu ismi)</b> özel zirveye katılmak için Londra'dan uçakla geldi."
+            }
+        ]
+    },
+    "pedagogy_engine": {
+        "common_errors": [
+            {
+                "error_id": "err_big_amount",
+                "incorrect": "The university spent a big amount of money on renewable energy research.",
+                "correction": "The university spent a <b>large amount</b> (veya <b>substantial amount</b>) of money on renewable energy research.",
+                "explanation": "Türkçedeki 'büyük miktarda' ifadesini doğrudan 'big amount' diye çevirmek en yaygın YDT/IELTS hatasıdır. <b>Amount, number, quantity, proportion, population</b> isimleriyle mutlaka <b>large</b> kullanılır."
+            },
+            {
+                "error_id": "err_very_huge",
+                "incorrect": "The ancient amphitheater in Ephesus is very huge and impressive.",
+                "correction": "The ancient amphitheater in Ephesus is <b>absolutely huge</b> (veya <b>very big</b>) and impressive.",
+                "explanation": "<b>Huge, enormous, gigantic</b> zaten 'çok büyük' anlamına gelen aşırı (non-gradable) sıfatlardır; önlerine 'very' getirilmez. Derecelendirme gerekiyorsa <b>very big</b> ya da <b>absolutely / truly huge</b> kullanın."
+            },
+            {
+                "error_id": "err_enough_and_double_g",
+                "incorrect": "This tent is not enough big for four hikers; we need a biger model.",
+                "correction": "This tent is not <b>big enough</b> for four hikers; we need a <b>bigger</b> model.",
+                "explanation": "İki klasik hata bir arada: 1) <b>Enough</b> sıfattan önce değil, daima <b>sonra</b> gelir ('big enough'). 2) <b>Big</b> tek heceli CVC yapısında olduğu için '-er/-est' alırken 'g' harfi çift yazılır: <b>bigger / biggest</b>."
+            }
+        ],
+        "exam_prep": {
+            "ielts_tag": "IELTS Lexical Resource & Grammatical Accuracy (Band 7+ Upgrade)",
+            "tip": "IELTS Writing Task 1 ve Task 2'de her yerde 'big' tekrarlamak Lexical Resource puanını Band 5.5–6.0 bandında tutar. Akademik yazıda 'a big increase' yerine <b>a substantial / dramatic rise</b>, 'a big number' yerine <b>a large proportion</b>, 'a big problem' yerine <b>a major / pressing challenge</b> kullanın. IELTS Speaking'de ise tam tersine <b>see the big picture</b>, <b>a big-hearted person</b> ve <b>it was no big deal</b> gibi doğal deyimler akıcılık puanınızı (Fluency & Idiomaticity) anında yükseltir!",
+            "keywords": [
+                "a large proportion",
+                "substantial impact",
+                "the big picture",
+                "absolutely huge",
+                "the bigger..., the more..."
+            ]
+        },
+        "gamification": {
+            "challenge_type": "multiple_choice",
+            "question": "Before making such a _______ decision, executives should step back, look at the _______ picture, and analyze a _______ amount of market data.",
+            "answer": "big / big / large",
+            "distractors": [
+                "large / large / big",
+                "very huge / great / big",
+                "great / large / big"
+            ]
+        }
+    },
+    "word_journey": {
+        "timeline": [
+            {
+                "era": "Eski İngilizce Dönemi (MS 500–1100)",
+                "word": "micel / grēat (henüz 'big' yok)",
+                "meaning": "Eski İngilizcede 'büyük' için 'micel' (modern 'much') ve 'grēat' kullanılırdı; 'big' kelimesi yazılı kayıtlarda henüz ortaya çıkmamıştı."
+            },
+            {
+                "era": "Kuzey Orta İngilizce (y. 1300)",
+                "word": "big / bigge",
+                "meaning": "İlk kez Kuzey İngiltere ve İskoçya lehçelerinde 'güçlü, iri yapılı, kuvvetli, yiğit' anlamında kaydedildi; kökeni kesin olmasa da çoğu dilbilimci Eski İskandinav/Kuzey Germen lehçelerindeki 'bugge' (güçlü/önemli kişi) köküne bağlar."
+            },
+            {
+                "era": "Geç Orta & Erken Modern İngilizce (15.–16. yy)",
+                "word": "big",
+                "meaning": "Anlamı 'güçlü/kuvvetli'den genel fiziksel büyüklüğe ('iri, hacimli, geniş') doğru genişledi ve eski 'mickle' kelimesinin yerini almaya başladı."
+            },
+            {
+                "era": "Modern İngilizce (17.–19. yy)",
+                "word": "big + compounds (bigwig, big-hearted)",
+                "meaning": "Fiziksel boyuttan önem, cömertlik ve toplumsal statüye yayıldı; 18. yüzyılda yargıçların taktığı dev peruklardan 'bigwig' (nüfuzlu kodaman) türedi."
+            },
+            {
+                "era": "Çağdaş Küresel İngilizce (20.–21. yy)",
+                "word": "Big Bang, Big Brother, Big Data, big picture",
+                "meaning": "Bilim, edebiyat, ekonomi ve teknoloji tarihinin en güçlü kavramsal kalıplarının çekirdeğine dönüştü."
+            }
+        ],
+        "turkish_cognate_hint": {
+            "word": "Büyük & Big (Ses ve Kavram Köprüsü)",
+            "connection_type": "Conceptual",
+            "story": "İngilizce <b>big</b> ile Türkçe <b>büyük</b> kelimelerinin ikisinin de güçlü bir <b>B</b> sesiyle başlaması ve neredeyse aynı mecazları üretmesi öğrenciler için harika bir hafıza köprüsüdür! Bilimsel (etimolojik) olarak farklı dil ailelerinden gelseler de —yani genetik akraba değillerdir— her iki dilde de fiziksel irilikten <b>önem, olgunluk ve gönül genişliği</b> anlamına uzanan birebir paralel bir kavram haritası kurarlar:",
+            "example": "Aynı kavram haritası: <b>büyük karar</b> = <b>big decision</b> | <b>büyük resim</b> = <b>the big picture</b> | <b>büyük yürekli</b> = <b>big-hearted</b> | <b>büyük düşünmek</b> = <b>think big</b>.",
+            "example2": "Köken Farkı (Bilimsel Doğruluk): Türkçe <b>büyük</b>, Eski Türkçe <i>bedü-</i> ('büyümek, gelişmek') fiilinden türeyen <i>bedük</i> biçiminden gelir (Türkçe dil ailesi). İngilizce <b>big</b> ise MS 1300 civarında Kuzey İngiltere'de ortaya çıkan Germen/İskandinav kaynaklı bir kelimedir (Hint-Avrupa dil ailesi).",
+            "example3": "Altın Hatırlatma: 'Büyük' ile 'big' neredeyse her yerde örtüşür — sadece miktar isimlerinde ('büyük miktarda / çok sayıda') İngilizcenin Fransızcadan ödünç aldığı <b>large</b> ('a large amount / a large number') devreye girer!"
+        }
+    },
+    "stories": {
+        "A1": {
+            "tr": "Benim adım Kerem ve ailemle küçük bir kasabada yaşıyorum. <strong>Büyük</strong> bir çiftlik satın almak için her ay düzenli olarak para biriktiriyorum. Şu an sadece küçük bir bahçemiz var ama gelecek yıl çok daha <strong>büyük</strong> bir toprak parçamız olacak. <strong>Büyük</strong> kız kardeşim Zeynep de bana yardım ediyor. O her zaman elma ağaçları ve güneşli tarlalar hayal ediyor. Kasabadaki <strong>en büyük</strong> ağacın altında oturup yeni evimizi çiziyoruz. Hayalimiz gerçekten <strong>büyük</strong> ama her gün çalışırsak onu gerçekleştirebiliriz.",
+            "en": "My name is Kerem, and I live with my family in a small town. I am saving money every month to buy a <strong>big</strong> farm. Right now we only have a small garden, yet next year we will have a much <strong>bigger</strong> piece of land. My <strong>big</strong> sister Zeynep helps me too. She always dreams of apple trees and sunny fields. We sit under the <strong>biggest</strong> tree in town and draw pictures of our new home. Our dream is truly <strong>big</strong>, and if we work every day, we can make it real."
+        },
+        "A2": {
+            "tr": "Geçen yaz Melis ailesiyle birlikte dedesinin Ege'deki köyüne gitti. Dedesi <strong>yüce gönüllü</strong> bir adamdı; ne zaman bir komşu yardıma ihtiyaç duysa bahçesindeki taze sebzeleri paylaşırdı. Köy meydanında eski çeşmenin yanında bölgenin <strong>en büyük</strong> çınar ağacı duruyordu. Melis şehirden gelen küçük bir kızken bu ağaç gözüne her zamankinden de <strong>büyük</strong> görünmüştü. Bu yaz ise dedesine küçük bir sera kurmak gibi <strong>büyük</strong> bir projede yardım etti. Sera bitince öncekinden çok daha <strong>büyük</strong> bir alanda domates ve biber yetiştirmeye başladılar. Melis tatil sonunda eve dönerken çok mutlu hissediyordu, çünkü ailesi için <strong>büyük</strong> bir fark yaratmıştı.",
+            "en": "Last summer, Melis traveled with her family to her grandfather's village in the Aegean region. Her grandfather was a <strong>big-hearted</strong> man; whenever a neighbor needed help, he gladly shared fresh vegetables from his garden. Beside the old fountain in the village square stood the <strong>biggest</strong> plane tree in the area. When Melis was a little girl visiting from the city, that tree had looked even <strong>bigger</strong> to her eyes. This summer, she helped her grandfather with a <strong>big</strong> project: building a sunny greenhouse. Once they finished, they began growing tomatoes and peppers in a much <strong>bigger</strong> space than before. When Melis returned home at the end of the holiday, she felt proud because she had made a <strong>big</strong> difference for her family."
+        },
+        "B1": {
+            "tr": "Genç kemancı Emre, yıllarca küçük kültür merkezlerinde sahne aldıktan sonra şehrin <strong>en büyük</strong> konser salonundan davet aldı. Bu davet kariyeri için gerçekten <strong>büyük</strong> bir dönüm noktasıydı; ancak provalar başladığında salonun akustiği onu biraz korkuttu. Sahne daha önce çaldığı tüm mekanlardan katbekat <strong>büyüktü</strong> ve ön sıralarda birçok <strong>ünlü</strong> müzik eleştirmeni oturacaktı. Konserden bir gece önce öğretmeni Emre'ye sakinleşmesini ve <strong>büyük resme</strong> odaklanmasını söyledi: 'Tek bir notada ufak bir hata yaparsan <strong>büyük bir mesele</strong> değil; önemli olan dinleyiciye müziğin ruhunu aktarmaktır.' Ertesi akşam Emre derin bir nefes alıp sahneye çıktı ve cesaretle çaldı. Gösterinin sonunda salon dakikalarca alkışlandı; Emre artık çok daha <strong>büyük</strong> hedefler kurmaya hazırdı.",
+            "en": "After performing in small cultural centers for years, young violinist Emre received an invitation from the city's <strong>biggest</strong> concert hall. It was a truly <strong>big</strong> turning point for his career, yet when rehearsals began, the hall's acoustics made him nervous. The stage was far <strong>bigger</strong> than any venue he had ever played, and several <strong>big-name</strong> music critics would be sitting in the front rows. The night before the performance, his mentor told him to stay calm and focus on the <strong>big picture</strong>: 'If you miss one tiny note, it is no <strong>big deal</strong>; what matters is sharing the spirit of the music.' The next evening, Emre took a deep breath, stepped into the spotlight, and played with courage. At the finale, the audience applauded for minutes, and Emre felt ready to pursue even <strong>bigger</strong> ambitions."
+        },
+        "B2": {
+            "tr": "Selin, küçük bir atölyede doğal zeytinyağlı sabunlar üreterek kendi markasını kurduğunda çevresindeki pek çok kişi ona <strong>büyük düşünmesini</strong> tavsiye etti. İlk iki yıl boyunca satışlar mütevazı kaldı; ancak sosyal medyada paylaşılan samimi bir üretim videosu bir gecede her şeyi değiştirdi ve marka <strong>büyük bir çıkış</strong> yakaladı. Siparişler aniden patlayınca küçük atölye talebi karşılamakta zorlandı ve Selin çok daha <strong>büyük</strong> bir üretim alanına taşınmak zorunda kaldı. Kısa süre sonra iki <strong>ünlü</strong> perakende zinciri ortaklık teklif etti. Ne var ki Selin hızlı büyümenin getirdiği cazibeye kapılmadan önce durup <strong>büyük resme</strong> baktı. Kontrolsüz bir <strong>büyüklük</strong> uğruna yerel çiftçilerle kurduğu adil ticaret ilkelerinden vazgeçmek istemiyordu. <strong>Yüce gönüllü</strong> yaklaşımını koruyarak köydeki kadın kooperatifini de sürece dahil etti; böylece hem işini büyüttü hem de bölgesinde kalıcı bir değer üretti.",
+            "en": "When Selin launched her own brand crafting natural olive-oil soaps in a tiny workshop, several friends urged her to <strong>think big</strong>. For the first two years, sales remained modest; then a heartfelt behind-the-scenes video went viral overnight, and the brand suddenly started to <strong>make it big</strong>. As orders surged, the cramped studio could no longer keep up, forcing Selin to relocate to a much <strong>bigger</strong> facility. Soon afterward, two <strong>big-name</strong> retail chains approached her with expansion deals. Before saying yes, however, Selin stepped back to evaluate the <strong>big picture</strong>. She refused to sacrifice her fair-trade commitments to local olive growers merely for the sake of corporate <strong>bigness</strong>. Staying true to her <strong>big-hearted</strong> ethos, she brought the village women's cooperative into the supply chain—proving that a business can grow <strong>bigger</strong> without losing its soul."
+        },
+        "C1": {
+            "tr": "Şehir plancısı Hakan, hızla kalabalıklaşan metropol için yirmi yıllık bir toplu taşıma master planı hazırlıyordu. Belediye meclisindeki ilk toplantıda sektörün birkaç <strong>nüfuzlu kodamanı</strong>, devasa çok katlı otoparklar ve daha geniş otoyollar inşa edilmesini savundu. Onlara göre prestijli bir kentin göstergesi yalnızca betonun ve yapıların fiziksel <strong>büyüklüğüydü</strong>. Hakan ise haritaları masaya sererek ekibi <strong>büyük resmi</strong> görmeye davet etti: 'Yollar ne kadar <strong>büyürse</strong>, özel araç trafiği de aynı hızla artar; geçmişte pek çok şehir bu yanılgının bedelini <strong>fena halde</strong> ödedi.' <strong>Büyük Veri</strong> analizlerinden elde ettiği yolculuk desenlerini paylaşan Hakan, <strong>en büyük</strong> verimliliğin bisiklet koridorları ve entegre raylı sistemlerle sağlanacağını kanıtladı. Başlangıçta kuşkulu yaklaşan birkaç <strong>ünlü</strong> yatırımcı bile verilerin tutarlılığı karşısında ikna oldu ve projenin ilk aşaması oy birliğiyle kabul edildi.",
+            "en": "Urban planner Hakan was drafting a twenty-year public transit master plan for a rapidly expanding metropolis. At the opening council hearing, several industry <strong>bigwigs</strong> lobbied aggressively for sprawling expressways and towering parking garages. In their view, civic prestige was measured solely by the physical <strong>bigness</strong> of concrete infrastructure. Spreading his maps across the table, Hakan urged the committee to examine the <strong>big picture</strong>: 'The <strong>bigger</strong> we build our highways, the faster private car congestion grows—and dozens of cities have paid for that illusion <strong>big-time</strong>.' Presenting commuter patterns derived from <strong>Big Data</strong> analytics, he demonstrated that the <strong>biggest</strong> gains in mobility come from integrated rail networks and protected cycling corridors. Even a few skeptical <strong>big-name</strong> developers were persuaded by the evidence, and the first phase of his visionary plan passed unanimously."
+        },
+        "C2": {
+            "tr": "Finans tarihçisi Dr. Arda, 2008 küresel krizinin mimarisini incelediği kitabında modern kapitalizmin en çetin çelişkilerinden birine ışık tutuyordu: Bir kurum ne kadar <strong>büyürse</strong>, çöküşünün tüm toplumu sürükleme riski de o ölçüde derinleşir. Yirminci yüzyılın sonlarında Wall Street'in <strong>nüfuzlu kodamanları</strong> ve <strong>ünlü</strong> yatırım bankaları, ölçek ekonomisi adına durmaksızın birleşerek 'batmasına izin verilemeyecek kadar <strong>büyük</strong>' finans devleri yarattı. İlk bakışta bu devasa <strong>büyüklük</strong> yenilmezlik izlenimi veriyordu; oysa karmaşık türev ürünler zinciri kırıldığında en köklü bilançolar bile <strong>fena halde</strong> sarsıldı. Arda, akademik çevrelerde yankı uyandıran konferansında yalnızca rakamları değil, sıradan ailelerin yaşadığı yıkımı da merkeze alarak dinleyicileri <strong>büyük resmi</strong> yeniden sorgulamaya çağırdı. Ona göre gerçek ekonomik dayanıklılık, kontrolsüz biçimde daha <strong>büyük</strong> yapılar yığmaktan değil, şeffaf denetimden ve toplumun ortak refahını gözeten <strong>yüce gönüllü</strong> kurumsal sorumluluktan geçiyordu.",
+            "en": "In his acclaimed monograph on the architecture of the 2008 financial crisis, economic historian Dr. Arda illuminated one of modern capitalism's sharpest paradoxes: the <strong>bigger</strong> a financial conglomerate grows, the more devastating the systemic shock should it stumble. During the late twentieth century, Wall Street <strong>bigwigs</strong> and <strong>big-name</strong> investment banks pursued relentless mergers in the name of efficiency, forging institutions famously deemed too <strong>big</strong> to fail. On paper, such sheer <strong>bigness</strong> projected invincibility; yet once the intricate web of mortgage derivatives unraveled, even the <strong>biggest</strong> balance sheets faltered <strong>big-time</strong>. Speaking before an international policy forum, Arda urged economists to look beyond quarterly spreadsheets and confront the <strong>big picture</strong>—specifically the ordinary households left to absorb the fallout. Lasting resilience, he argued, stems not from chasing ever <strong>bigger</strong> corporate scale, but from transparent oversight paired with a genuinely <strong>big-hearted</strong> commitment to public stewardship."
+        }
+    }
+}

@@ -1,0 +1,635 @@
+{
+    "id": "birthday",
+    "meta": {
+        "cefr_level": "A1",
+        "frequency_band": "High Frequency",
+        "part_of_speech": [
+            "noun"
+        ]
+    },
+    "phonetics": {
+        "ipa": "/ˈbɜːrθ.deɪ/",
+        "syllabification": [
+            "birth",
+            "day"
+        ]
+    },
+    "definitions": [
+        {
+            "sense_id": "def_1",
+            "core_meaning_en": "the annual anniversary of the day on which a person was born, typically marked by celebrations, gifts, or greetings",
+            "core_meaning_tr": "doğum günü, yaş günü (her yıl kutlanan yıl dönümü)",
+            "context_tags": [
+                "general",
+                "core",
+                "celebrations"
+            ],
+            "grammar_pattern": "on [one's] birthday / celebrate [one's] birthday",
+            "example": {
+                "sentence": "I feel very upset when my friends forget my birthday.",
+                "translation": "Arkadaşlarım doğum günümü unuttuğunda kendimi çok üzgün hissediyorum."
+            }
+        },
+        {
+            "sense_id": "def_2",
+            "core_meaning_en": "the exact calendar day on which a person originally came into the world",
+            "core_meaning_tr": "bir kişinin dünyaya geldiği gün, doğum tarihi (gün ve ay)",
+            "context_tags": [
+                "general",
+                "calendar",
+                "personal"
+            ],
+            "grammar_pattern": "[one's] birthday is on + [date] / share a birthday with [someone]",
+            "example": {
+                "sentence": "Although we grew up in different cities, my roommate and I share the exact same birthday—October 14.",
+                "translation": "Farklı şehirlerde büyümüş olsak da oda arkadaşımla tamamen aynı doğum gününü paylaşıyoruz: 14 Ekim."
+            }
+        },
+        {
+            "sense_id": "def_3",
+            "core_meaning_en": "the anniversary of the founding, launch, or creation of an institution, nation, product, or historic movement",
+            "core_meaning_tr": "kuruluş yıl dönümü (bir kurumun, markanın, şehrin veya eserin ortaya çıkış günü)",
+            "context_tags": [
+                "figurative",
+                "media",
+                "culture"
+            ],
+            "grammar_pattern": "the [ordinal] birthday of + [noun]",
+            "example": {
+                "sentence": "The city orchestra marked its 75th birthday with a free open-air concert in the historic square.",
+                "translation": "Şehir orkestrası 75. kuruluş yıl dönümünü (yaş gününü) tarihi meydanda ücretsiz bir açık hava konseriyle kutladı."
+            }
+        },
+        {
+            "sense_id": "def_4",
+            "core_meaning_en": "relating to, designed for, or traditionally associated with a birthday celebration (used attributively before another noun)",
+            "core_meaning_tr": "doğum gününe özgü, doğum günü için yapılan (isim tamlaması niteleyicisi)",
+            "context_tags": [
+                "compound",
+                "everyday",
+                "celebrations"
+            ],
+            "grammar_pattern": "birthday + [singular/plural noun] (cake, card, wish, party)",
+            "example": {
+                "sentence": "She closed her eyes, made a secret birthday wish, and blew out all thirty candles in one breath.",
+                "translation": "Gözlerini kapattı, gizli bir doğum günü dileği tuttu ve otuz mumun hepsini tek nefeste üfledi."
+            }
+        }
+    ],
+    "grammar_profile": {
+        "structures": [
+            {
+                "pattern": "on + [possessive / ordinal] + birthday",
+                "usage_level": "Core",
+                "notes_tr": "İngilizcede gün ve belirli tarih bildiren tüm ifadeler (haftanın günleri, özel günler, tarihler) daima <b>on</b> edatı alır. Bu nedenle 'doğum günümde' ifadesi her zaman <b>on my birthday</b> şeklindedir; 'in my birthday' veya 'at my birthday' kullanımı kesinlikle YANLIŞTIR. YDT ve YDS edat sorularının klasik tuzaklarından biridir.",
+                "example": "My parents always call me first thing in the morning <b>on my birthday</b>.",
+                "example_tr": "Annemle babam <b>doğum günümde</b> beni her zaman sabah ilk iş olarak arar."
+            },
+            {
+                "pattern": "birthday (day + month) vs. date of birth / DOB (day + month + year)",
+                "usage_level": "Core",
+                "notes_tr": "<b>Birthday</b> yalnızca her yıl tekrarlanan gün ve ayı ifade eder (örneğin 'May 5'). Pasaport, vize başvurusu, hastane kaydı veya resmî formlarda doğum yılının da istendiği alanlar için mutlaka <b>date of birth (DOB)</b> terimi kullanılır (örneğin 'May 5, 1998').",
+                "example": "Her <b>birthday</b> is on May 5, and her <b>date of birth</b> on the passport reads 05/05/1998.",
+                "example_tr": "<b>Doğum günü</b> 5 Mayıs; pasaportundaki <b>doğum tarihi</b> ise 05/05/1998 olarak görünüyor."
+            },
+            {
+                "pattern": "turn + [age] + on [one's] birthday / celebrate [one's] birthday",
+                "usage_level": "Core",
+                "notes_tr": "Türkçedeki '... yaşına girmek' ifadesi İngilizceye asla 'enter 18' şeklinde çevrilmez! Doğal ve doğru yapı <b>turn + sayı</b> fiilidir: 'She turned 18 on her birthday.' Ayrıca doğum günü kutlamaları için <b>have a birthday</b>, <b>celebrate one's birthday</b> ve parti vermek için <b>throw a birthday party</b> kalıpları kullanılır.",
+                "example": "My younger brother will <b>turn 18 on his birthday</b> next Friday, so we are <b>throwing</b> him a surprise party.",
+                "example_tr": "Küçük erkek kardeşim gelecek cuma <b>doğum gününde 18 yaşına girecek</b>; bu yüzden ona sürpriz bir parti <b>veriyoruz</b>."
+            },
+            {
+                "pattern": "[ordinal number] + birthday (1st, 2nd, 3rd, 21st, 50th)",
+                "usage_level": "Core",
+                "notes_tr": "Kaçıncı doğum günü olduğu belirtilirken daima <b>sıra sayısı (ordinal number)</b> kullanılır: 'her 21st birthday', 'his 50th birthday'. Sayma sayısıyla ('her 21 birthday') kullanım dilbilgisi açısından hatalıdır.",
+                "example": "They traveled to Lisbon to celebrate their grandmother's <b>80th birthday</b> together.",
+                "example_tr": "Büyükannelerinin <b>80. doğum gününü</b> birlikte kutlamak için Lizbon'a seyahat ettiler."
+            },
+            {
+                "pattern": "birthday + [noun] (attributive noun modifier)",
+                "usage_level": "Core",
+                "notes_tr": "<b>Birthday</b> sözcüğü başka bir ismin önüne gelerek tamlama oluşturduğunda daima tekil kalır ve çoğul eki almaz: <b>birthday cake</b>, <b>birthday party</b>, <b>birthday presents</b>, <b>birthday wishes</b>. Çoğul eki yalnızca ana isme (presents, wishes) eklenir.",
+                "example": "The table was covered with colorful <b>birthday cards</b>, flowers, and a homemade chocolate <b>birthday cake</b>.",
+                "example_tr": "Masa renkli <b>doğum günü kartları</b>, çiçekler ve ev yapımı çikolatalı bir <b>doğum günü pastasıyla</b> kaplıydı."
+            }
+        ],
+        "tense_logic": {
+            "why_use_it": "'Birthday' tekil ve sayılabilen bir isim olarak cümledeki zamana göre farklı işlevler üstlenir. Değişmez bir takvim gerçeği anlatılırken Present Simple ('My birthday is on April 12' / 'My birthday falls on a Sunday this year'), planlanmış kutlamalarda Present Continuous veya 'be going to' ('We are celebrating her birthday at a seaside café tonight'), geçmişteki belirli bir yaş dönümünde Past Simple ('He turned 40 on his last birthday') kullanılır. 'When my friends forget my birthday' gibi genel alışkanlık ve duygusal tepki cümlelerinde ise yine Present Simple tercih edilir.",
+            "critical_comparison": {
+                "context": "on my birthday vs. in/at my birthday — Doğum Gününde Hangi Edat?",
+                "rule": "Türkçedeki '-de / -da' eki İngilizcede zamana göre 'in', 'on' ve 'at' olarak üçe ayrılır. Aylar ve yıllar 'in' (in May, in 1998), saatler 'at' (at 7 p.m.), fakat içinde 'day' geçen veya belirli bir günü işaret eden tüm ifadeler istisnasız 'on' alır (on Monday, on May 5, on my birthday). 'In my birthday' ya da 'at my birthday' kullanmak en sık yapılan edat hatasıdır.",
+                "example_wrong": "My colleagues surprised me with a cake in my birthday, and I entered 30 in that day.",
+                "example_wrong_tr": "İş arkadaşlarım doğum günümde beni pastayla şaşırttı ('in' edatı yanlış!) ve o gün 30 yaşına girdim ('enter 30' ve 'in that day' yanlış!).",
+                "example_right": "My colleagues surprised me with a cake on my birthday, and I turned 30 on that day.",
+                "example_right_tr": "İş arkadaşlarım doğum günümde beni pastayla şaşırttı ve o gün 30 yaşına girdim."
+            }
+        }
+    },
+    "sentence_progression": {
+        "description": "Kelimenin seviyelere göre kullanım karmaşıklığı",
+        "levels": [
+            {
+                "cefr": "A1",
+                "en": "My birthday is on July 10, and we always eat cake with my family.",
+                "tr": "Doğum günüm 10 Temmuz'da ve ailemle her zaman pasta yeriz.",
+                "grammar_focus": "Preposition of Time (on + date) & Present Simple"
+            },
+            {
+                "cefr": "A2",
+                "en": "I feel very upset when my friends forget my birthday, so I always write their birthdays in my calendar.",
+                "tr": "Arkadaşlarım doğum günümü unuttuğunda kendimi çok üzgün hissediyorum; bu yüzden onların doğum günlerini her zaman takvimime yazarım.",
+                "grammar_focus": "Time Clause (when + Present Simple) & Possessive Adjectives"
+            },
+            {
+                "cefr": "B1",
+                "en": "Although I was traveling abroad on my sister's 25th birthday, I sent her a heartfelt message and wished her a happy belated birthday when I returned.",
+                "tr": "Kız kardeşimin 25. doğum gününde yurt dışında seyahatte olmama rağmen ona içten bir mesaj gönderdim ve döndüğümde geçmiş doğum gününü kutladım.",
+                "grammar_focus": "Concessive Clause (Although) & Ordinal Number + Birthday"
+            },
+            {
+                "cefr": "B2",
+                "en": "Unlike a routine annual celebration, a milestone birthday such as turning 50 often prompts people to reflect on how far they have come since their birthplace.",
+                "tr": "Sıradan bir yıllık kutlamanın aksine, 50 yaşına basmak gibi bir dönüm noktası doğum günü çoğu zaman insanları doğdukları yerden bu yana ne kadar yol katettikleri üzerine düşünmeye yöneltir.",
+                "grammar_focus": "Contrastive Preposition (Unlike) & Present Perfect"
+            },
+            {
+                "cefr": "C1",
+                "en": "Counterintuitive as it may seem, the mathematical birthday paradox demonstrates that in a gathering of merely twenty-three people, the probability of two guests sharing a birthday surpasses fifty percent.",
+                "tr": "Sezgiye ne kadar aykırı görünürse görünsün, matematikteki doğum günü paradoksu yalnızca yirmi üç kişilik bir toplulukta iki konuğun aynı doğum gününü paylaşma olasılığının yüzde elliyi aştığını kanıtlar.",
+                "grammar_focus": "Adjective Fronting (Counterintuitive as it may seem) & Gerund Clause"
+            }
+        ]
+    },
+    "collocations": {
+        "modifiers_adverbs": [
+            {
+                "turkish": "dönüm noktası niteliğinde (18., 30., 50. gibi)",
+                "word": "milestone",
+                "strength": "strong",
+                "example": "Turning 40 is considered a <b>milestone</b> birthday that many people celebrate with a memorable trip.",
+                "example_tr": "40 yaşına girmek, pek çok insanın unutulmaz bir seyahatle kutladığı <b>dönüm noktası niteliğinde</b> bir doğum günü sayılır."
+            },
+            {
+                "turkish": "gecikmiş, geçmiş (kutlama)",
+                "word": "belated",
+                "strength": "strong",
+                "example": "I am so sorry I missed your call yesterday—happy <b>belated</b> birthday!",
+                "example_tr": "Dün aramanı kaçırdığım için çok üzgünüm; <b>geçmiş</b> doğum günün kutlu olsun!"
+            },
+            {
+                "turkish": "yaklaşan",
+                "word": "upcoming",
+                "strength": "strong",
+                "example": "We have been planning a weekend cabin getaway for his <b>upcoming</b> birthday.",
+                "example_tr": "<b>Yaklaşan</b> doğum günü için hafta sonu dağ evi kaçamağı planlıyoruz."
+            },
+            {
+                "turkish": "sürpriz",
+                "word": "surprise",
+                "strength": "strong",
+                "example": "Keeping the guest list secret for her <b>surprise</b> birthday dinner was harder than we expected.",
+                "example_tr": "<b>Sürpriz</b> doğum günü yemeği için davetli listesini gizli tutmak beklediğimizden daha zordu."
+            },
+            {
+                "turkish": "unutulmaz",
+                "word": "memorable",
+                "strength": "medium",
+                "example": "Watching the sunrise from a hot-air balloon in Cappadocia made it my most <b>memorable</b> birthday.",
+                "example_tr": "Kapadokya'da sıcak hava balonundan gün doğumunu izlemek onu en <b>unutulmaz</b> doğum günüm yaptı."
+            }
+        ],
+        "verbs_preceding": [
+            {
+                "turkish": "kutlamak",
+                "word": "celebrate",
+                "example": "Our whole extended family gathered in Izmir to <b>celebrate</b> my grandfather's 90th birthday.",
+                "example_tr": "Dedemin 90. doğum gününü <b>kutlamak</b> için tüm geniş ailemiz İzmir'de bir araya geldi."
+            },
+            {
+                "turkish": "unutmak",
+                "word": "forget",
+                "example": "He promised never to <b>forget</b> his mother's birthday again after she jokingly hid his favorite dessert.",
+                "example_tr": "Annesi şakayla karışık en sevdiği tatlıyı sakladıktan sonra bir daha onun doğum gününü asla <b>unutmayacağına</b> söz verdi."
+            },
+            {
+                "turkish": "düzenlemek, vermek (parti)",
+                "word": "throw",
+                "example": "Her roommates decided to <b>throw</b> a small birthday party on the rooftop terrace.",
+                "example_tr": "Oda arkadaşları çatı terasında küçük bir doğum günü partisi <b>düzenlemeye</b> karar verdi."
+            },
+            {
+                "turkish": "paylaşmak (aynı gün doğmak)",
+                "word": "share",
+                "example": "You might be surprised to learn how many famous scientists <b>share</b> a birthday with you.",
+                "example_tr": "Kaç ünlü bilim insanının sizinle aynı doğum gününü <b>paylaştığını</b> öğrenince şaşırabilirsiniz."
+            },
+            {
+                "turkish": "dilemek (mutlu doğum günü)",
+                "word": "wish",
+                "example": "Before the meeting started, the entire team paused to <b>wish</b> Selin a happy birthday.",
+                "example_tr": "Toplantı başlamadan önce tüm ekip durup Selin'in doğum gününü <b>kutladı</b> (mutlu doğum günü <b>diledi</b>)."
+            }
+        ]
+    },
+    "lexical_nuance": {
+        "synonym_scale": {
+            "concept": "Personal Milestones & Annual Commemorations",
+            "turkishConcept": "Kişisel Dönüm Noktaları ve Yıllık Anmalar",
+            "description": "Doğum günü ve yıllık kutlama kavramları, günlük ve samimi kullanımdan (birthday) daha geniş yıl dönümlerine (anniversary), geleneksel kültürel karşılıklara (name day), edebi/resmî doğum günü ifadesine (natal day) ve büyük ölçekli jübilelere (jubilee) uzanan bir üslup ölçeği oluşturur.",
+            "scale": [
+                {
+                    "value": 2,
+                    "word": "birthday",
+                    "turkish": "doğum günü, yaş günü",
+                    "note": "En yaygın, doğal ve her ortamda kullanılan temel sözcük.",
+                    "usage": "neutral / everyday",
+                    "description_tr": "Günlük konuşmadan haber diline kadar standart kelimedir. Kişilerin her yıl kutlanan doğum yıl dönümü için ilk ve en doğal tercihtir.",
+                    "example_en": "Did you get a chance to call your cousin on his <b>birthday</b>?",
+                    "example_tr": "Kuzenini <b>doğum gününde</b> arama fırsatın oldu mu?",
+                    "strength": "Temel"
+                },
+                {
+                    "value": 4,
+                    "word": "anniversary",
+                    "turkish": "yıl dönümü",
+                    "note": "Evlilik, kuruluş veya tarihsel olaylar dâhil her türlü yıllık anma ('anniversary of birth' = doğum yıl dönümü).",
+                    "usage": "neutral / formal",
+                    "description_tr": "Tek başına en sık evlilik yıl dönümü veya kurum/olay yıl dönümü anlamında kullanılır; resmî biyografilerde 'the 200th anniversary of his birth' kalıbıyla doğum günü anlamını karşılar.",
+                    "example_en": "Scholars gathered in Vienna to mark the 250th <b>anniversary</b> of the composer's birth.",
+                    "example_tr": "Akademisyenler, bestecinin doğumunun 250. <b>yıl dönümünü</b> anmak üzere Viyana'da toplandı.",
+                    "strength": "Orta-Geniş"
+                },
+                {
+                    "value": 6,
+                    "word": "name day",
+                    "turkish": "isim günü",
+                    "note": "Birçok Avrupa kültüründe doğum gününe paralel veya ona eşdeğer kutlanan takvim günü.",
+                    "usage": "cultural / traditional",
+                    "description_tr": "Özellikle Yunanistan, Polonya, İsveç ve Orta Avrupa ülkelerinde kişinin adıyla ilişkili takvim gününde kutlanır; bazı ailelerde doğum günü kadar önemlidir.",
+                    "example_en": "In Greece, celebrating one's <b>name day</b> can sometimes be even livelier than a birthday party.",
+                    "example_tr": "Yunanistan'da kişinin <b>isim gününü</b> kutlamak bazen bir doğum günü partisinden bile daha coşkulu olabilir.",
+                    "strength": "Kültürel"
+                },
+                {
+                    "value": 8,
+                    "word": "natal day",
+                    "turkish": "doğum günü (edebi / törensel)",
+                    "note": "Latince 'natalis' (doğuma ait) kökünden gelen resmî, edebi veya şakacı biçimde abartılı eş anlamlı.",
+                    "usage": "formal / literary",
+                    "description_tr": "Günlük sohbette nadir kullanılır; ancak klasik edebiyatta, resmî tebrik metinlerinde, tarihi anmalarda veya esprili yüksek üslupta 'birthday' yerine geçer.",
+                    "example_en": "On this joyous <b>natal day</b>, the academy honors its founder's enduring contribution to astronomy.",
+                    "example_tr": "Bu mutlu <b>doğum gününde</b> akademi, kurucusunun astronomiye kalıcı katkısını onurlandırıyor.",
+                    "strength": "Resmî / Edebi"
+                },
+                {
+                    "value": 10,
+                    "word": "jubilee",
+                    "turkish": "jübile, büyük yıl dönümü",
+                    "note": "25. (gümüş), 50. (altın) veya 75. (elmas) yıl gibi görkemli dönüm noktaları.",
+                    "usage": "formal / ceremonial",
+                    "description_tr": "Bireysel sıradan bir doğum gününden ziyade kurumların, hükümdarların veya sanatçıların büyük ölçekli yıl dönümü kutlamalarını ifade eder.",
+                    "example_en": "Thousands of alumni attended the university's golden <b>jubilee</b> celebrating fifty years of research.",
+                    "example_tr": "Binlerce mezun, üniversitenin elli yıllık araştırma geçmişini kutlayan altın <b>jübilesine</b> katıldı.",
+                    "strength": "En Üst / Törensel"
+                }
+            ]
+        },
+        "antonyms": [
+            {
+                "value": 1,
+                "word": "death anniversary",
+                "turkish": "ölüm yıl dönümü",
+                "note": "Doğum yıl dönümünün yaşam döngüsü açısından doğrudan karşıtı.",
+                "description_tr": "Bir kişinin vefat ettiği tarihin her yıl anıldığı günü ifade eder; kutlama yerine anma ve saygı tonu taşır.",
+                "example_en": "Every November, readers gather at the museum to mark the poet's <b>death anniversary</b>.",
+                "example_tr": "Her kasım ayında okurlar, şairin <b>ölüm yıl dönümünü</b> anmak için müzede bir araya gelir."
+            },
+            {
+                "value": 2,
+                "word": "unbirthday",
+                "turkish": "doğum günü olmayan gün (yılın diğer 364 günü)",
+                "note": "Lewis Carroll'ın edebiyata kazandırdığı eğlenceli ve kavramsal karşıt.",
+                "description_tr": "İlk kez 'Aynanın İçinden' (Through the Looking-Glass, 1871) kitabında Humpty Dumpty tarafından kullanılan ve doğum günü dışındaki 364 günü anlatan yaratıcı bir sözcüktür.",
+                "example_en": "In Lewis Carroll's whimsical world, you get only one birthday a year, but 364 <b>unbirthdays</b> to celebrate.",
+                "example_tr": "Lewis Carroll'ın hayal dünyasında yılda yalnızca bir doğum gününüz vardır, ama kutlayabileceğiniz 364 <b>doğum günü olmayan gününüz</b> bulunur."
+            }
+        ]
+    },
+    "pragmatics": {
+        "idioms_and_phrases": [
+            {
+                "phrase": "in one's birthday suit",
+                "meaning_tr": "doğduğu gibi, anadan doğma, çırılçıplak",
+                "register": "humorous / informal",
+                "example": "The toddler escaped from the bathroom and ran into the living room <b>in his birthday suit</b>.",
+                "example_tr": "Küçük çocuk banyodan kaçtı ve <b>anadan doğma (çırılçıplak)</b> oturma odasına koştu."
+            },
+            {
+                "phrase": "Happy belated birthday!",
+                "meaning_tr": "Geçmiş doğum günün kutlu olsun!",
+                "register": "neutral / polite",
+                "example": "I was offline all weekend during the conference, so <b>happy belated birthday</b>, Deniz!",
+                "example_tr": "Konferans boyunca tüm hafta sonu çevrimdışıydım, o yüzden <b>geçmiş doğum günün kutlu olsun</b> Deniz!"
+            },
+            {
+                "phrase": "milestone birthday",
+                "meaning_tr": "dönüm noktası doğum günü (18., 21., 30., 40., 50. yaş gibi)",
+                "register": "neutral",
+                "example": "Because turning 30 felt like a <b>milestone birthday</b>, she invited friends from every stage of her life.",
+                "example_tr": "30 yaşına girmek bir <b>dönüm noktası doğum günü</b> gibi hissettirdiği için hayatının her döneminden arkadaşlarını davet etti."
+            },
+            {
+                "phrase": "make a birthday wish",
+                "meaning_tr": "doğum günü dileği tutmak",
+                "register": "neutral",
+                "example": "Everyone fell silent around the table so that Leo could <b>make a birthday wish</b> before blowing out the candles.",
+                "example_tr": "Leo mumları üflemeden önce <b>doğum günü dileği tutabilsin</b> diye masanın etrafındaki herkes sustu."
+            },
+            {
+                "phrase": "Many happy returns (of the day)!",
+                "meaning_tr": "Nice mutlu yıllara! (geleneksel ve nazik doğum günü tebriği)",
+                "register": "formal / traditional",
+                "example": "The handwritten postcard from her British professor simply read: '<b>Many happy returns of the day</b>!'",
+                "example_tr": "İngiliz profesöründen gelen el yazısı kartpostalda kısaca şöyle yazıyordu: '<b>Nice mutlu yıllara</b>!'"
+            },
+            {
+                "phrase": "treat someone on their birthday",
+                "meaning_tr": "doğum gününde birine ısmarlamak / güzel bir jest yapmak",
+                "register": "informal / warm",
+                "example": "Put your wallet away—I am going to <b>treat you to dinner on your birthday</b>.",
+                "example_tr": "Cüzdanını kaldır; <b>doğum gününde akşam yemeğini ben ısmarlayacağım</b>."
+            }
+        ],
+        "sociolinguistics": {
+            "topic": "Kültürlerarası Doğum Günü Görgü Kuralları: Kim Kime Ismarlar?",
+            "note_en": "Birthday etiquette varies strikingly across cultures. In the US, the UK, and Turkey, friends and family typically treat the birthday person to a meal, bring gifts, or organize a surprise gathering. In contrast, across Germany, the Netherlands, and several Central European workplaces, the birthday person is traditionally expected to bring cake or treats for colleagues—and in Germany, wishing someone a happy birthday even a minute early is considered bad luck! Meanwhile, South Korea historically used a traditional age system where everyone gained a year on January 1 regardless of their individual birthday, before officially standardizing international birthday-based age counting in 2023. Knowing these subtle cultural codes prevents awkward moments in international teams.",
+            "note_tr": "Doğum günü görgü kuralları kültürden kültüre şaşırtıcı biçimde değişir. ABD, Birleşik Krallık ve Türkiye'de genellikle arkadaşlar ve aile doğum günü sahibine yemek ısmarlar, hediye alır veya sürpriz kutlama düzenler. Buna karşılık Almanya, Hollanda ve pek çok Orta Avrupa iş yerinde, geleneksel olarak doğum günü olan kişinin çalışma arkadaşlarına pasta ya da ikram getirmesi beklenir; üstelik Almanya'da birinin doğum gününü bir dakika bile erken kutlamak uğursuzluk sayılır! Öte yandan Güney Kore, 2023'te uluslararası doğum günü temelli yaş hesabına resmen geçmeden önce, herkesin doğum gününden bağımsız olarak 1 Ocak'ta bir yaş büyüdüğü geleneksel bir sistem kullanıyordu. Bu ince kültürel kodları bilmek uluslararası çalışma ortamlarında şaşırtıcı yanlış anlaşılmaların önüne geçer."
+        }
+    },
+    "cultural_context": {
+        "register": {
+            "level": "neutral",
+            "description": "'Birthday' kelimesi temel düzeyde tamamen nötrdür; çocuk kitaplarından haber bültenlerine kadar her bağlamda doğaldır. Tonu belirleyen unsur birlikte kullanıldığı yapılardır: 'in one's birthday suit' esprili ve samimi bir deyimdir; 'date of birth (DOB)' resmî/bürokratik dilde, 'natal day' veya 'anniversary of birth' ise törensel ve edebi üslupta yer alır."
+        },
+        "inclusive_language": {
+            "title": "Çok Kültürlü Okul ve İş Yerlerinde Doğum Günü Hassasiyeti",
+            "content": "Küresel şirketlerde ve çok kültürlü sınıflarda herkesin doğum günü kutlamadığını bilmek kapsayıcı iletişimin bir parçasıdır. Bazı inanç toplulukları (örneğin Yehova'nın Şahitleri) doğum günü kutlamaz; bazı çalışanlar ise yaş veya kişisel gizlilik nedeniyle doğum tarihlerinin herkese açık paylaşılmasını istemeyebilir. Bu yüzden modern İK uygulamalarında çalışanların doğum günleri zorunlu listeler yerine <b>opt-in birthday calendar</b> (gönüllü katılım takvimi) ile kutlanır ve resmî belgeler dışında yaş bilgisi kamuya açılmaz."
+        },
+        "grammar_nuance": {
+            "title": "Üç Kritik İnce Ayar: 'Happy belated birthday', 'DOB' ve /θ/ Telaffuzu",
+            "content": "Birincisi: Geleneksel dil kuralcıları gecikenin doğum günü değil tebrik olduğunu savunarak 'Belated happy birthday' yazılmasını önerse de, çağdaş İngilizcede <b>Happy belated birthday</b> açık ara en yaygın ve doğal kalıptır. İkincisi: Resmî formlarda 'birthday' yerine yıl bilgisini de zorunlu kılan <b>date of birth (DOB)</b> istenir. Üçüncüsü ise Türk öğrenciler için telaffuz tuzağıdır: <b>birthday</b> (/ˈbɜːrθ.deɪ/, UK: /ˈbɜːθ.deɪ/) kelimesindeki 'th' sesi dil ucu üst dişlere hafifçe değdirilerek çıkan peltek <b>/θ/</b> sesidir; 'börtdey' (/t/) veya 'börsdey' (/s/) şeklinde telaffuz edilmemelidir."
+        },
+        "business_english": {
+            "title": "İK Politikaları, Müşteri Sadakati ve 'Birthday Marketing'",
+            "content": "Modern iş dünyasında doğum günleri hem insan kaynakları hem de pazarlama stratejilerinin güçlü bir parçasıdır. Birçok şirket çalışan bağlılığını artırmak için <b>birthday leave</b> (doğum günü izni) sunar. Dijital ticarette ise kişiselleştirilmiş <b>birthday marketing</b> kampanyaları ve <b>birthday perks</b> (doğum günü indirimleri/ayrıcalıkları) en yüksek açılma oranına sahip e-postalar arasındadır. Bankacılık ve veri güvenliği alanında ise <b>date of birth (DOB) verification</b> (doğum tarihi doğrulaması) temel kimlik teyit adımlarından biridir.",
+            "keywords": [
+                "birthday leave",
+                "birthday marketing",
+                "birthday perk",
+                "date of birth (DOB) verification",
+                "milestone campaign"
+            ]
+        },
+        "trivia": {
+            "title": "'Happy Birthday to You' Telif Destanı ve Matematikteki 'Doğum Günü Paradoksu'",
+            "content": "Dünyanın en çok söylenen şarkısı <b>'Happy Birthday to You'</b>, 1893'te Patty ve Mildred J. Hill kardeşlerin okul çocukları için bestelediği 'Good Morning to All' ezgisinden doğdu. Onlarca yıl boyunca bir müzik yayınevi bu şarkının telifini elinde tuttuğunu iddia ederek filmlerden ve restoranlardan milyonlarca dolar ücret topladı (eski Amerikan dizilerinde garsonların tuhaf başka şarkılar söylemesinin nedeni buydu!). Nihayet 2015'te ABD federal mahkemesi bu telif iddiasını geçersiz saydı ve şarkı resmen kamuya mal oldu. Bir başka şaşırtıcı gerçek ise matematikteki <b>Doğum Günü Paradoksu</b> (Birthday Paradox): Yalnızca <b>23 kişinin</b> bulunduğu bir odada en az iki kişinin aynı doğum gününü paylaşma olasılığı <b>%50'nin üzerindedir</b> (%50,7); 70 kişide ise bu olasılık <b>%99,9</b>'a çıkar! Çünkü tek bir kişiyle değil, odadaki tüm ikili eşleşmelerle (253 farklı çift) karşılaştırma yapılır."
+        }
+    },
+    "exam_strategies": {
+        "frequency": {
+            "yds": 68,
+            "yokdil": 72,
+            "ydt": 85,
+            "description": "YDT'de özellikle edat (on my birthday), günlük diyalog, yakın anlam ve kelime tuzaklarında çok yüksek sıklıkla çıkar. YDS ve YÖKDİL'de ise doğrudan 'birthday' kelimesinin yanı sıra Doğum Günü Paradoksu (Fen/Matematik) ve 'birthrate / birthplace / rebirth' kök ailesi üzerinden okuma ve cloze test sorularında sıkça karşımıza çıkar."
+        },
+        "vocabulary": [
+            {
+                "title": "Duygu Kelimesi Tuzağı: 'upset' vs. 'nervous'",
+                "content": "Türkçe 'sinirlenmek / bozulmak' mantığıyla birçok öğrenci 'Arkadaşlarım doğum günümü unutunca sinirleniyorum/üzülüyorum' cümlesinde yanlışlıkla <b>nervous</b> seçer. Oysa <b>nervous</b> 'gergin, tedirgin, heyecanlı' (sınav veya sunum öncesi) demektir! Doğum günü unutulduğunda hissedilen kırgınlık ve üzüntü için <b>upset</b>, <b>hurt</b> veya <b>disappointed</b> kullanılır.",
+                "example": "I feel deeply <b>upset</b>—not nervous—when my close friends forget my <b>birthday</b>.",
+                "example_tr": "Yakın arkadaşlarım <b>doğum günümü</b> unuttuğunda gergin değil, derinden <b>üzgün (kırgın)</b> hissediyorum."
+            },
+            {
+                "title": "Üçlü Kavram Ayrımı: 'birthday' vs. 'date of birth' vs. 'anniversary'",
+                "content": "Sınavda kişinin yıllık kutlama günü için <b>birthday</b>, resmî belgede yıl dâhil doğum tarihi için <b>date of birth (DOB)</b>, evlilik veya tarihî bir olayın yıl dönümü için ise <b>anniversary</b> seçilir. 'Wedding birthday' ifadesi İngilizcede YANLIŞTIR; doğrusu <b>wedding anniversary</b> olur.",
+                "example": "Please check your <b>date of birth</b> on the visa application before booking your trip for your wedding <b>anniversary</b>.",
+                "example_tr": "Evlilik <b>yıl dönümünüz</b> için seyahatinizi ayırtmadan önce lütfen vize başvurusundaki <b>doğum tarihinizi</b> kontrol edin."
+            },
+            {
+                "title": "Akademik Kök Ailesi: 'birthrate', 'birthplace' ve 'rebirth'",
+                "content": "YÖKDİL ve YDS metinlerinde 'birth' kökünden türeyen <b>birthrate</b> (doğum oranı — demografi metinlerinin vazgeçilmezi), <b>birthplace</b> (doğum yeri / beşiği — tarih ve kültür metinlerinde) ve <b>rebirth</b> (yeniden doğuş / Rönesans — sanat ve tarih parçalarında) kelimelerini bir paket hâlinde tanımak paragraf hızınızı katlar.",
+                "example": "Italy is widely celebrated as the <b>birthplace</b> of the Renaissance, a cultural <b>rebirth</b> that reshaped Europe.",
+                "example_tr": "İtalya, Avrupa'yı yeniden şekillendiren kültürel bir <b>yeniden doğuş</b> olan Rönesans'ın <b>beşiği (doğum yeri)</b> olarak yaygın biçimde anılır."
+            }
+        ],
+        "grammar": [
+            {
+                "title": "Altın Edat Kuralı: 'on' + Gün vs. 'in' + Ay/Yıl",
+                "content": "YDT ve YDS edat sorularında boşluktan sonra <b>birthday</b>, belirli bir tarih (May 5) veya haftanın günü (Friday) geliyorsa cevap tereddütsüz <b>ON</b> olur. Sadece ay (in May) veya sadece yıl (in 2002) varsa <b>IN</b> seçilir.",
+                "example": "My sister was born <b>in</b> October, specifically <b>on</b> October 12, so we always gather <b>on</b> her <b>birthday</b>.",
+                "example_tr": "Kız kardeşim Ekim <b>ayında</b>, tam olarak 12 Ekim<b>'de</b> doğdu; bu yüzden her zaman onun <b>doğum gününde</b> bir araya geliriz."
+            },
+            {
+                "title": "Yaşına Girmek: 'turn + [age]' Kalıbı",
+                "content": "Türkçeden birebir çeviriyle 'enter 20' yazmak ciddi bir çeviri ve tamamlama hatasıdır. Yeni bir yaşa basmayı anlatan standart İngilizce fiil <b>turn</b>'dür ve kendisinden sonra edat almadan doğrudan sayı gelir: <b>turn 20</b>.",
+                "example": "By the time she <b>turns</b> 30 on her next <b>birthday</b>, she will have finished her doctorate.",
+                "example_tr": "Gelecek <b>doğum gününde</b> 30 yaşına <b>bastığında</b> doktorasını bitirmiş olacak."
+            },
+            {
+                "title": "Sıra Sayısı (Ordinal) ve Tekil İsim Tamlaması Kuralı",
+                "content": "'Kaçıncı doğum günü' sorusunun cevabı daima sıra sayısıdır (<b>21st birthday</b>, asla '21 birthday' değil). Ayrıca 'birthday' başka bir ismi nitelerken tekil kalır (<b>birthday gifts</b>, asla 'birthdays gifts' değil).",
+                "example": "We ordered a custom book for our professor's <b>60th birthday</b> and wrapped all the <b>birthday</b> gifts early.",
+                "example_tr": "Profesörümüzün <b>60. doğum günü</b> için özel bir kitap sipariş ettik ve tüm <b>doğum günü</b> hediyelerini erkenden paketledik."
+            }
+        ],
+        "reading": [
+            {
+                "title": "YÖKDİL Fen/Matematik'in Gözdesi: Sezgiye Aykırı Olasılık ('Birthday Paradox')",
+                "content": "Akademik okuma parçalarında <b>counterintuitive</b> (sezgiye aykırı), <b>probability</b> (olasılık), <b>pairs</b> (ikili eşleşmeler) ve <b>exceed 50 percent</b> (%50'yi aşmak) ifadelerini bir arada görürseniz metin büyük olasılıkla ünlü Doğum Günü Paradoksu'nu veya insan beyninin olasılık hesaplamadaki yanılgılarını anlatıyordur. Ana fikir sorusunda 'human intuition often underestimates exponential growth in pairwise comparisons' benzeri bir çıkarım arayın.",
+                "example": "Because humans instinctively compare others only to themselves rather than counting all possible pairs, the <b>birthday</b> paradox feels strikingly counterintuitive.",
+                "example_tr": "İnsanlar içgüdüsel olarak tüm olası çiftleri saymak yerine başkalarını yalnızca kendileriyle karşılaştırdıkları için <b>doğum günü</b> paradoksu çarpıcı biçimde sezgiye aykırı gelir."
+            },
+            {
+                "title": "YÖKDİL Sosyal ve Sağlık: 'Birthrate' ile Nüfus Metinlerini Çözmek",
+                "content": "Demografi ve kamu sağlığı parçalarında <b>declining birthrate</b> (düşen doğum oranı), <b>maternal care during childbirth</b> (doğum sırasında anne bakımı) ve <b>aging population</b> (yaşlanan nüfus) birlikte kullanılır. Bu kök bağlantısını hızlıca kurmak neden-sonuç ilişkisi sorularını çok kolaylaştırır.",
+                "example": "Advances in safe <b>childbirth</b> reduced infant mortality dramatically, yet urbanization later led to a steady drop in the national <b>birthrate</b>.",
+                "example_tr": "Güvenli <b>doğum</b> alanındaki ilerlemeler bebek ölümlerini çarpıcı biçimde azalttı; ancak kentleşme daha sonra ulusal <b>doğum oranında</b> istikrarlı bir düşüşe yol açtı."
+            }
+        ]
+    },
+    "morphology_tree": {
+        "root": "gebyrd (Old English: birth, origin) + dæg (Old English: day) < *bʰer- (PIE: to bear, carry) + *dʰegʷʰ- (PIE: to burn, bright day)",
+        "family_members": [
+            {
+                "pos": "noun",
+                "word": "birthday",
+                "level": "A1",
+                "suffix": "birth + day",
+                "note": "doğum günü, yaş günü; bir kurumun kuruluş yıl dönümü",
+                "example": "We organized a quiet picnic by the lake on her <b>birthday</b>.",
+                "example_tr": "<b>Doğum gününde</b> göl kenarında sakin bir piknik düzenledik."
+            },
+            {
+                "pos": "noun",
+                "word": "birth",
+                "level": "A2",
+                "suffix": "-",
+                "note": "doğum; bir fikrin, hareketin veya dönemin doğuşu ('give birth to' = doğurmak / yol açmak)",
+                "example": "The invention of the printing press gave <b>birth</b> to modern mass communication.",
+                "example_tr": "Matbaanın icadı modern kitle iletişimini <b>doğurdu</b> (iletişimin <b>doğuşuna</b> yol açtı)."
+            },
+            {
+                "pos": "noun",
+                "word": "day",
+                "level": "A1",
+                "suffix": "-",
+                "note": "gün, gündüz; dönem ('in those days' = o zamanlarda)",
+                "example": "Every <b>day</b> brings a fresh opportunity to learn something meaningful.",
+                "example_tr": "Her <b>gün</b>, anlamlı bir şey öğrenmek için taze bir fırsat sunar."
+            },
+            {
+                "pos": "noun",
+                "word": "birthplace",
+                "level": "B1",
+                "suffix": "birth + place",
+                "note": "doğum yeri; bir kültürün veya fikrin ortaya çıktığı beşik",
+                "example": "Ancient Athens is often described as the <b>birthplace</b> of classical democracy.",
+                "example_tr": "Antik Atina sık sık klasik demokrasinin <b>doğum yeri (beşiği)</b> olarak tanımlanır."
+            },
+            {
+                "pos": "noun",
+                "word": "birthrate",
+                "level": "B2",
+                "suffix": "birth + rate",
+                "note": "doğum oranı (belirli bir yılda her 1.000 kişiye düşen canlı doğum sayısı; 'birth rate' olarak da yazılır)",
+                "example": "Economists warn that a falling <b>birthrate</b> can reshape labor markets within a single generation.",
+                "example_tr": "Ekonomistler, düşen <b>doğum oranının</b> tek bir kuşak içinde iş gücü piyasalarını yeniden şekillendirebileceği konusunda uyarıyor."
+            },
+            {
+                "pos": "noun",
+                "word": "childbirth",
+                "level": "B2",
+                "prefix": "child-",
+                "note": "doğum eylemi, çocuk doğurma (tıbbi ve sosyolojik bağlamda)",
+                "example": "Modern hygiene and skilled midwifery have made <b>childbirth</b> dramatically safer over the past century.",
+                "example_tr": "Modern hijyen ve uzman ebelik hizmetleri, son yüzyılda <b>doğumu</b> çarpıcı biçimde daha güvenli hâle getirdi."
+            },
+            {
+                "pos": "noun",
+                "word": "rebirth",
+                "level": "C1",
+                "prefix": "re-",
+                "note": "yeniden doğuş, diriliş, canlanma (sanat, şehir veya kişisel dönüşümde)",
+                "example": "Restoring the abandoned harbor sparked an artistic and economic <b>rebirth</b> across the entire district.",
+                "example_tr": "Terk edilmiş limanın restore edilmesi, tüm semtte sanatsal ve ekonomik bir <b>yeniden doğuşu</b> ateşledi."
+            }
+        ]
+    },
+    "pedagogy_engine": {
+        "common_errors": [
+            {
+                "error_id": "err_in_my_birthday",
+                "incorrect": "My friends took me to a concert in my birthday.",
+                "correction": "My friends took me to a concert on my birthday.",
+                "explanation": "İçinde 'day' geçen tüm özel günler (on my birthday, on New Year's Day, on Monday) istisnasız 'on' edatı alır; 'in' veya 'at' kullanılmaz."
+            },
+            {
+                "error_id": "err_nervous_vs_upset",
+                "incorrect": "I feel very nervous when my friends forget my birthday.",
+                "correction": "I feel very upset when my friends forget my birthday.",
+                "explanation": "Türkçedeki 'sinirlenmek / canı sıkılmak' ifadesi yüzünden sıkça 'nervous' seçilir; oysa 'nervous' yalnızca gerginlik ve kaygı (örneğin sınav heyecanı) anlatır. Kırgınlık veya üzüntü için 'upset' ya da 'disappointed', öfke için 'angry' veya 'annoyed' kullanılmalıdır."
+            },
+            {
+                "error_id": "err_enter_age_birthday",
+                "incorrect": "Next Sunday I will enter 22 on my birthday.",
+                "correction": "Next Sunday I will turn 22 on my birthday.",
+                "explanation": "Türkçedeki 'yaşına girmek' kalıbı İngilizceye 'enter' ile çevrilmez; yeni bir yaşa basmak için mutlaka 'turn + yaş' fiili kullanılır."
+            },
+            {
+                "error_id": "err_birthday_vs_dob",
+                "incorrect": "Please write your birthday including the year on this passport application.",
+                "correction": "Please write your date of birth on this passport application.",
+                "explanation": "'Birthday' yalnızca her yıl kutlanan gün ve ayı ifade eder; pasaport, banka veya vize gibi yıl bilgisini zorunlu kılan resmî belgelerde 'date of birth (DOB)' kullanılır."
+            }
+        ],
+        "exam_prep": {
+            "ielts_tag": "Speaking Part 1/2 Celebrations & Writing Task 2 Demographics",
+            "tip": "IELTS Speaking Part 1 ve Part 2'de doğum günü kutlamaları ('How do people celebrate birthdays in your country?' / 'Describe a memorable birthday') çok sık sorulur. Sadece 'I had a birthday party' demek yerine 'milestone birthday', 'throw a surprise party', 'make a birthday wish', 'treat someone to dinner' ve 'happy belated birthday' kalıplarını kullanmak Lexical Resource puanınızı belirgin biçimde yükseltir. Writing Task 2'de ise aynı kök ailesindeki 'declining birthrate' ifadesi demografi sorularında yüksek puanlı akademik kelime olarak öne çıkar.",
+            "keywords": [
+                "milestone birthday",
+                "throw a surprise party",
+                "make a birthday wish",
+                "date of birth",
+                "declining birthrate"
+            ]
+        },
+        "gamification": {
+            "challenge_type": "multiple_choice",
+            "question": "She turns 30 ___ her birthday next week, so make sure you verify her exact ___ on the flight ticket before booking.",
+            "answer": "on / date of birth",
+            "distractors": [
+                "in / birthday",
+                "at / date of birth",
+                "on / birthrate"
+            ]
+        }
+    },
+    "word_journey": {
+        "timeline": [
+            {
+                "era": "Proto-Indo-European (~3500 BC)",
+                "word": "*bʰer- + *dʰegʷʰ-",
+                "meaning": "to bear, carry (taşımak, doğurmak) + to burn, bright warm day (yanmak, aydınlık gün)"
+            },
+            {
+                "era": "Old English (c. 900–1000)",
+                "word": "byrddæg / gebyrddæg",
+                "meaning": "birth-day; originally used mainly for the anniversaries of kings, saints, and major religious figures (doğum günü; başlangıçta özellikle krallar ve dinî şahsiyetler için)"
+            },
+            {
+                "era": "Middle English (1300s–1400s)",
+                "word": "birthe-day / burthday",
+                "meaning": "annual day of a person's birth, reshaped in spelling and sound by Old Norse 'byrðr' (Eski Norsçanın etkisiyle 'birth' biçimini alan yıllık doğum günü)"
+            },
+            {
+                "era": "Modern English (1800s–Present)",
+                "word": "birthday",
+                "meaning": "personal annual celebration with cakes, cards, and candles, plus figurative anniversary of institutions and brands (modern doğum günü ve kurumların kuruluş yıl dönümü)"
+            }
+        ],
+        "turkish_cognate_hint": {
+            "word": "Bear (Doğurmak) + Day (Gün) → Birthday",
+            "connection_type": "Compound Logic & Etymological Bridge",
+            "story": "İngilizce <b>birthday</b> kelimesi, tıpkı Türkçedeki <b>doğum + günü</b> birleşiği gibi iki şeffaf parçadan oluşur: <b>birth</b> (doğum) + <b>day</b> (gün). 'Birth' kelimesi, 'taşımak ve dünyaya getirmek' anlamındaki <b>bear</b> fiilinden ('I was <b>born</b>' = doğdum) türemiştir. Bu iki parçalı mantığı bir kez kavradığınızda yalnızca <b>birthday</b> değil, sınavların favori ailesini de zahmetsizce çözersiniz: <b>birthplace</b> (doğum yeri), <b>birthrate</b> (doğum oranı), <b>childbirth</b> (doğum eylemi) ve <b>rebirth</b> (yeniden doğuş / Rönesans).",
+            "example": "birth (doğum) + day (gün) = birthday (doğum günü)",
+            "example2": "birthplace (doğum yeri) | birthrate (doğum oranı) | rebirth (yeniden doğuş)"
+        }
+    },
+    "stories": {
+        "A1": {
+            "tr": "Bugün benim için çok özel bir <strong>gün</strong>, çünkü bugün benim <strong>doğum günüm</strong>! Sabah annem bana sıcak bir kek yaptı ve üzerine dokuz renkli mum koydu. Okulda bütün arkadaşlarım gülümseyerek 'İyi ki doğdun!' dedi. Akşam dedem ve ninem de evimize geldi. Pastanın başında güzel bir <strong>doğum günü</strong> dileği tuttum ve mumları tek nefeste üfledim. Ailemle birlikte olmak bu <strong>günü</strong> harika yaptı.",
+            "en": "Today is a very special <strong>day</strong> for me because it is my <strong>birthday</strong>! In the morning, my mother baked a warm cake and placed nine colorful candles on top. At school, all my friends smiled and wished me a happy <strong>birthday</strong>. In the evening, my grandparents came to our house too. I made a sweet <strong>birthday</strong> wish over the cake and blew out the candles in one breath. Being with my family made this <strong>day</strong> wonderful."
+        },
+        "A2": {
+            "tr": "Eylül ayının yağmurlu bir <strong>günüydü</strong> ve Zeynep o sabah yirmi yaşına giriyordu. Öğlene kadar telefonuna tek bir mesaj bile gelmeyince morali fena hâlde bozuldu; arkadaşları <strong>doğum gününü</strong> unuttuğunda hep çok üzülürdü. Akşamüstü kütüphaneden çıkıp eve döndüğünde kapıyı açtığı an ışıklar yandı. En yakın dört arkadaşı ellerinde çikolatalı bir <strong>doğum günü</strong> pastası ve Zeynep'in <strong>doğum yeri</strong> olan küçük sahil kasabasının eski bir haritasıyla onu bekliyordu. Meğer gün boyu sessiz kalmalarının tek sebebi bu sürprizi gizli tutmakmış.",
+            "en": "It was a rainy <strong>day</strong> in September, and Zeynep was turning twenty that morning. When not a single message arrived on her phone by noon, her mood sank; she always felt very upset when her friends forgot her <strong>birthday</strong>. Late in the afternoon, she walked home from the library and opened the front door to a sudden burst of light. Her four closest friends stood waiting with a chocolate <strong>birthday</strong> cake and a vintage map of the small seaside town that was her <strong>birthplace</strong>. Their silence all <strong>day</strong> had simply been a plan to keep the surprise secret."
+        },
+        "B1": {
+            "tr": "Babaannem yetmişinci <strong>doğum gününü</strong> büyük bir otelde değil, çocukluğunun geçtiği taş evin bahçesinde, yani kendi <strong>doğum yerinde</strong> kutlamak istedi. O <strong>gün</strong> uzun ahşap masanın etrafında üç kuşak bir araya geldi. Pastayı kesmeden önce babam elindeki eski albümü açtı ve benim <strong>doğumumun</strong> hemen ardından çekilmiş sararmış bir fotoğrafı gösterdi. Babaannem fotoğrafa dokunup gülümsedi: 'Her <strong>doğum günü</strong> yalnızca takvimde bir sayının artması değildir; geride bıraktığımız insanları ve başlangıçlarımızı hatırlama fırsatıdır.' O akşam yakılan yetmiş mum, bahçedeki eski zeytin ağaçlarının altında unutulmaz bir sıcaklık bıraktı.",
+            "en": "My grandmother chose not to celebrate her seventieth <strong>birthday</strong> in a grand hotel, preferring the stone-house garden of her childhood—her own <strong>birthplace</strong>. Three generations gathered around a long wooden table on that <strong>day</strong>. Before cutting the cake, my father opened a worn album and showed everyone a faded photograph taken right after my <strong>birth</strong>. My grandmother touched the picture and smiled: 'Every <strong>birthday</strong> is more than a number changing on a calendar; it is a chance to honor where we began and the people beside us.' The seventy candles lit beneath the old olive trees filled the garden with an unforgettable warmth."
+        },
+        "B2": {
+            "tr": "Nüfus bilimci Elif, otuzuncu <strong>doğum gününde</strong> yıllar sonra ilk kez <strong>doğum yeri</strong> olan Anadolu kasabasına döndü. Mesleği gereği sayılarla yaşayan biri olarak, çocukluğunda cıvıl cıvıl olan sokakların ne kadar sessizleştiğini hemen fark etti. Bölgede son yirmi yılda hızla düşen <strong>doğum oranı</strong> yüzünden, kendi <strong>doğumunun</strong> gerçekleştiği eski kadın <strong>doğum</strong> kliniği bile yıllar önce kapanmıştı. Ancak akşam belediye meydanındaki taş fırının önünde beklenmedik bir manzarayla karşılaştı: Genç çiftlerin ve zanaatkârların kasabaya geri dönmesiyle mahallede sessiz bir <strong>yeniden doğuş</strong> başlamıştı. Elif, fırından aldığı taze ekmeğin kokusu eşliğinde, otuzuncu <strong>doğum gününün</strong> hem geçmişe hem de umutlu bir geleceğe açılan bir eşik olduğunu hissetti.",
+            "en": "On her thirtieth <strong>birthday</strong>, demographer Elif returned to her small Anatolian <strong>birthplace</strong> for the first time in years. Accustomed to reading the world through statistics, she immediately noticed how quiet the once-lively streets had grown. Because of a steeply declining <strong>birthrate</strong> over the past two decades, even the modest <strong>childbirth</strong> clinic where her own <strong>birth</strong> had taken place had closed years earlier. Yet by evening, outside the stone bakery in the town square, she witnessed an unexpected sight: young families and artisans moving back from crowded cities had sparked a quiet <strong>rebirth</strong> across the neighborhood. Holding a warm loaf of bread, Elif realized that this milestone <strong>birthday</strong> stood right at the crossroads of memory and renewal."
+        },
+        "C1": {
+            "tr": "Üniversitedeki olasılık semineri tesadüfen Prof. Dr. Tarık Kaya'nın elli beşinci <strong>doğum gününe</strong> denk gelmişti. Derse pastayla başlayan öğrenciler, hocanın tahtaya yalnızca '23' sayısını yazmasını şaşkınlıkla izledi. Tarık Hoca gülümseyerek ünlü <strong>doğum günü</strong> paradoksunu anlattı: Yirmi üç kişilik bir salonda en az iki kişinin aynı <strong>doğum gününü</strong> paylaşma olasılığı yarıdan fazlaydı; üstelik gerçek hayatta mevsimsel <strong>doğum</strong> yoğunlukları bu ihtimali daha da artırıyordu. Konuyu demografiye bağlayarak, bir ülkenin <strong>doğum oranındaki</strong> küçük dalgalanmaların on yıllar sonra emeklilik sistemlerini nasıl dönüştürdüğünü gösterdi. O <strong>gün</strong> sınıftan çıkan öğrenciler, istatistiğin kuru bir hesap değil, dünyayı anlama biçiminde gerçek bir zihinsel <strong>yeniden doğuş</strong> olduğunu fark etti.",
+            "en": "By a charming coincidence, the university's probability seminar fell on Professor Tarık Kaya's fifty-fifth <strong>birthday</strong>. After surprising him with a cake, the students watched curiously as he wrote nothing but the number '23' on the board. Smiling, he introduced the famous <strong>birthday</strong> paradox: in a room of just twenty-three people, the likelihood that at least two share a <strong>birthday</strong> already exceeds fifty percent—and in real life, seasonal clusters of human <strong>birth</strong> push the odds even higher. Connecting mathematics to demographics, he then demonstrated how subtle shifts in a nation's <strong>birthrate</strong> reshape pension systems decades later. Walking out of the lecture hall that <strong>day</strong>, the students realized that statistical thinking was no dry formula, but an intellectual <strong>rebirth</strong> in how they read reality."
+        },
+        "C2": {
+            "tr": "Kentin en eski halk kütüphanesi yüzüncü <strong>doğum gününü</strong> kutlarken, arşiv salonunda açılan sergi ziyaretçileri bir yüzyılın nabzıyla buluşturdu. Kurucusunun <strong>doğum yeri</strong> olan bu sahil şehrinde, kütüphanenin ilk kataloğu ile 1920'lerin belediye kayıtları yan yana sergileniyordu. Sararmış defterlerde tek tek işlenmiş <strong>doğum</strong> tutanakları, zorlu savaş sonrası yıllarda güvenli <strong>doğum</strong> koşullarının ne denli hayati olduğunu ve kentteki <strong>doğum oranının</strong> kuşaklar boyunca nasıl dalgalandığını sessizce belgeliyordu. Kapanış konuşmasını yapan baş arşivci, bir kurumun yüzüncü <strong>doğum gününün</strong> yalnızca geçmişe duyulan bir nostalji olmadığını vurguladı: 'Her yeni okur bu kapıdan içeri adım attığında, bu duvarların içindeki hafıza taze bir <strong>yeniden doğuş</strong> yaşar ve kentin hikâyesi ertesi <strong>güne</strong> taşınır.'",
+            "en": "As the city's oldest public library celebrated its hundredth <strong>birthday</strong>, an exhibition in the archive room invited visitors to feel the pulse of an entire century. In the coastal town that had been its founder's <strong>birthplace</strong>, the institution's first catalog rested beside municipal ledgers from the 1920s. Those yellowed pages—recording individual <strong>birth</strong> entries alongside public health notices—quietly documented how vital safe <strong>childbirth</strong> had been in the hard postwar years and how dramatically the local <strong>birthrate</strong> had fluctuated across generations. Delivering the closing remarks, the chief archivist argued that a library's centenary <strong>birthday</strong> was far more than nostalgia: 'Whenever a new reader crosses this threshold, the collective memory held within these walls undergoes a living <strong>rebirth</strong>, carrying the city's story into the next <strong>day</strong>.'"
+        }
+    }
+}

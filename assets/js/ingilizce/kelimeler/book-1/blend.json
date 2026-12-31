@@ -1,0 +1,660 @@
+{
+    "id": "blend",
+    "meta": {
+        "cefr_level": "B2",
+        "frequency_band": "High Frequency",
+        "part_of_speech": [
+            "verb",
+            "noun"
+        ]
+    },
+    "phonetics": {
+        "ipa": "/blend/",
+        "syllabification": [
+            "blend"
+        ]
+    },
+    "definitions": [
+        {
+            "sense_id": "def_1",
+            "core_meaning_en": "To mix two or more substances together thoroughly until they form a single smooth, uniform substance with no visible borders.",
+            "core_meaning_tr": "İki veya daha fazla maddeyi pürüzsüz, homojen bir kıvama gelene kadar iyice karıştırmak, harmanlamak.",
+            "context_tags": [
+                "culinary",
+                "physical",
+                "transitive"
+            ],
+            "grammar_pattern": "blend + A + with + B / blend + ingredients + in a bowl / into a smooth paste",
+            "example": {
+                "sentence": "<b>Blend</b> the ingredients in a big bowl until the batter looks completely smooth and creamy.",
+                "translation": "Hamur tamamen pürüzsüz ve kremsi görünene kadar malzemeleri büyük bir kâsede iyice <b>karıştırın (harmanlayın)</b>."
+            }
+        },
+        {
+            "sense_id": "def_2",
+            "core_meaning_en": "To combine different styles, ideas, cultures, or qualities in a harmonious, balanced, and appealing way.",
+            "core_meaning_tr": "Farklı tarzları, fikirleri, kültürleri veya nitelikleri uyumlu ve estetik bir bütün oluşturacak biçimde harmanlamak.",
+            "context_tags": [
+                "figurative",
+                "academic",
+                "architecture",
+                "arts"
+            ],
+            "grammar_pattern": "blend + A + with + B / blend + A and B (+ together)",
+            "example": {
+                "sentence": "The renovated museum effortlessly <b>blends</b> historic stone arches with minimalist glass galleries.",
+                "translation": "Yenilenen müze, tarihi taş kemerleri minimalist cam galerilerle zahmetsizce <b>harmanlıyor</b>."
+            }
+        },
+        {
+            "sense_id": "def_3",
+            "core_meaning_en": "To fit smoothly with surroundings, colors, or a social group so as to look natural, camouflaged, or inconspicuous (often 'blend in' or 'blend into').",
+            "core_meaning_tr": "Çevreyle, renklerle veya bir toplulukla kusursuzca bütünleşmek; göze batmamak, kamufle olmak, ortama uyum sağlamak.",
+            "context_tags": [
+                "biology",
+                "sociology",
+                "intransitive",
+                "phrasal"
+            ],
+            "grammar_pattern": "blend in (with + Noun) / blend into + Noun",
+            "example": {
+                "sentence": "Arctic foxes grow thick white fur in winter so they can <b>blend</b> into the snowy landscape and avoid predators.",
+                "translation": "Kutup tilkileri kışın karlı manzarayla <b>bütünleşip</b> yırtıcılardan gizlenebilmek için kalın beyaz kürk geliştirir."
+            }
+        },
+        {
+            "sense_id": "def_4",
+            "core_meaning_en": "A balanced, pleasant mixture or combination of different varieties, ingredients, styles, or qualities.",
+            "core_meaning_tr": "Farklı türlerin, tatların, tarzların veya özelliklerin dengeli ve uyumlu karışımı, harmanı.",
+            "context_tags": [
+                "noun",
+                "culinary",
+                "academic",
+                "general"
+            ],
+            "grammar_pattern": "a + (unique / perfect / rich) + blend of + A + and + B",
+            "example": {
+                "sentence": "Istanbul offers travelers an unforgettable <b>blend</b> of ancient imperial heritage and vibrant contemporary life.",
+                "translation": "İstanbul, gezginlere kadim imparatorluk mirası ile canlı çağdaş yaşamın unutulmaz bir <b>harmanını</b> sunar."
+            }
+        },
+        {
+            "sense_id": "def_5",
+            "core_meaning_en": "In linguistics, a new word formed by fusing parts of two existing words together, also known as a portmanteau (e.g., 'brunch' from 'breakfast' + 'lunch').",
+            "core_meaning_tr": "Dilbilimde iki ayrı kelimenin parçalarının birleştirilmesiyle türetilen yeni melez sözcük (ör. breakfast + lunch = brunch).",
+            "context_tags": [
+                "noun",
+                "linguistics",
+                "academic"
+            ],
+            "grammar_pattern": "a lexical blend / a blend of X and Y",
+            "example": {
+                "sentence": "The environmental term 'smog' is a famous linguistic <b>blend</b> created from the words 'smoke' and 'fog'.",
+                "translation": "Çevre bilimi terimi olan 'smog', 'smoke' ve 'fog' kelimelerinden türetilmiş ünlü bir dilsel <b>birleşim (karma sözcük)</b> örneğidir."
+            }
+        }
+    ],
+    "grammar_profile": {
+        "structures": [
+            {
+                "pattern": "blend A with B / blend A and B (together)",
+                "usage_level": "Core",
+                "notes_tr": "Geçişli fiil olarak iki farklı maddeyi, fikri veya tarzı birbirine karıştırıp ahenkli bir bütün oluşturmak için kullanılır. Malzemenin karıştırıldığı kabı söylerken <b>in</b> ('in a big bowl'), dönüştüğü yeni kıvamı söylerken <b>into</b> ('into a smooth paste') edatı gelir.",
+                "example": "She <b>blends</b> classical Anatolian melodies <b>with</b> electronic rhythms to create her signature sound.",
+                "example_tr": "Kendine özgü tınısını yaratmak için klasik Anadolu ezgilerini elektronik ritimlerle <b>harmanlıyor</b>."
+            },
+            {
+                "pattern": "blend in (with + Noun) / blend into + Noun",
+                "usage_level": "Core",
+                "notes_tr": "YDS ve YÖKDİL biyoloji, ekoloji ve sosyoloji metinlerinin gözde öbek fiilidir. 'Blend in' tek başına kullanılabildiği gibi bir çevre/grup belirtildiğinde <b>blend in with</b> veya doğrudan <b>blend into</b> biçimini alır.",
+                "example": "Newcomers often mirror local customs carefully in order to <b>blend in with</b> the neighborhood.",
+                "example_tr": "Yeni taşınanlar mahalleye <b>uyum sağlamak (göze batmamak)</b> için yerel alışkanlıkları çoğu zaman dikkatle benimser."
+            },
+            {
+                "pattern": "a + (Adj) + blend of + Noun + and + Noun",
+                "usage_level": "Core",
+                "notes_tr": "İsim olarak <b>blend</b> sayılabilen bir isimdir; bu yüzden tekil kullanımda mutlaka <b>a/an/the</b> belirteci alır. IELTS Writing ve akademik paragraflarda 'a unique/harmonious/rare blend of...' kalıbı cümleye yüksek düzeyde doğal akıcılık katar.",
+                "example": "Effective leadership requires <b>a rare blend of</b> analytical clarity and genuine empathy.",
+                "example_tr": "Etkili liderlik, analitik berraklık ile samimi empatinin <b>nadir bir harmanını</b> gerektirir."
+            },
+            {
+                "pattern": "Subject (Plural) + blend (+ smoothly / seamlessly / into one another)",
+                "usage_level": "Advanced",
+                "notes_tr": "<b>Blend</b> ergatif (hem geçişli hem geçişsiz olabilen) bir fiildir. Renkler, sesler, kokular veya sınırlar kendi kendine birbirine karıştığında edilgen çatıya gerek kalmadan özne konumunda doğrudan etken kullanılır.",
+                "example": "At dusk, the warm orange clouds <b>blended seamlessly</b> into the deep violet horizon.",
+                "example_tr": "Alacakaranlıkta sıcak turuncu bulutlar koyu mor ufukla <b>kusursuzca bütünleşti</b>."
+            },
+            {
+                "pattern": "blended + Noun (Compound Academic & Everyday Terms)",
+                "usage_level": "Advanced",
+                "notes_tr": "Geçmiş ortaç <b>blended</b>, modern İngilizcede kalıplaşmış terimler üretir: <b>blended learning</b> (karma eğitim), <b>blended family</b> (karma aile), <b>blended coffee</b> (harman kahve) ve <b>blended finance</b> (karma finansman).",
+                "example": "Post-pandemic universities have heavily invested in <b>blended learning</b> platforms to support flexible study.",
+                "example_tr": "Pandemi sonrası üniversiteler esnek öğrenimi desteklemek amacıyla <b>karma eğitim</b> platformlarına yoğun yatırım yaptı."
+            }
+        ],
+        "tense_logic": {
+            "why_use_it": "<b>Blend</b> fiili bağlama göre farklı zaman ve çatı mantıklarıyla çalışır: Biyolojik kamuflaj ve genel bilimsel gerçeklerde <b>Present Simple</b> ('Chameleons blend into foliage'), yemek tariflerinde ve teknik talimatlarda <b>Imperative</b> ('Blend the ingredients in a big bowl'), endüstriyel üretim süreçlerinde ise <b>Passive Voice</b> ('The beans are carefully blended before roasting') öne çıkar. Ayrıca ergatif yapısı sayesinde 'The flavors blend beautifully' gibi akıcı etken cümleler kurmaya imkân verir.",
+            "critical_comparison": {
+                "context": "Kap/Yer Edatı vs. Dönüşüm Edatı: 'blend ... in a bowl' vs. 'blend ... into a paste'",
+                "rule": "Malzemelerin karıştırıldığı <b>kabı veya mekânı</b> belirtirken daima <b>in</b> kullanılır (<b>in a big bowl</b>, <b>in a blender</b>). <b>Into</b> edatı ise kabı değil, karışımın <b>dönüştüğü yeni kıvamı</b> ('into a smooth puree') veya bir varlığın içinde kaybolduğu <b>ortamı</b> ('blend into the crowd') ifade eder!",
+                "example_wrong": "Blend the ingredients into a big bowl for two minutes.",
+                "example_wrong_tr": "Malzemeleri iki dakika boyunca büyük bir kâseye doğru karıştırın. (YANLIŞ: Kâse bir dönüşüm sonucu değil, işlemin yapıldığı kaptır!)",
+                "example_right": "<b>Blend</b> the ingredients <b>in</b> a big bowl until they turn <b>into</b> a smooth batter.",
+                "example_right_tr": "Malzemeleri büyük bir kâse<b>de</b> pürüzsüz bir hamura <b>dönüşene kadar</b> karıştırın."
+            }
+        }
+    },
+    "sentence_progression": {
+        "description": "Kelimenin A1'den C1'e kadar seviyelere göre kullanım karmaşıklığı",
+        "levels": [
+            {
+                "cefr": "A1",
+                "en": "Please <b>blend</b> the milk and strawberries for breakfast.",
+                "tr": "Lütfen kahvaltı için süt ve çilekleri <b>karıştır (blenderdan geçir)</b>.",
+                "grammar_focus": "Imperative verb (blend + A and B) / Everyday cooking"
+            },
+            {
+                "cefr": "A2",
+                "en": "<b>Blend</b> the flour, butter, and sugar in a big bowl before you add the eggs.",
+                "tr": "Yumurtaları eklemeden önce unu, tereyağını ve şekeri büyük bir kâsede <b>karıştırın</b>.",
+                "grammar_focus": "Imperative + location preposition (in a big bowl) + time clause"
+            },
+            {
+                "cefr": "B1",
+                "en": "When Kerem moved to a new school, he tried to <b>blend</b> in with his classmates by joining the basketball club.",
+                "tr": "Kerem yeni bir okula taşındığında basketbol kulübüne katılarak sınıf arkadaşlarına <b>uyum sağlamaya</b> çalıştı.",
+                "grammar_focus": "Phrasal verb (blend in with) + Past Simple + gerund of means (by + V-ing)"
+            },
+            {
+                "cefr": "B2",
+                "en": "Many modern universities have adopted <b>blended</b> learning, which combines flexible online lectures with interactive classroom workshops.",
+                "tr": "Birçok modern üniversite, esnek çevrimiçi dersleri etkileşimli sınıf atölyeleriyle birleştiren <b>karma eğitimi</b> benimsedi.",
+                "grammar_focus": "Participial adjective (blended learning) + non-defining relative clause"
+            },
+            {
+                "cefr": "C1",
+                "en": "Not only does the architect seamlessly <b>blend</b> traditional timber joinery with solar glass panels, but the finished pavilion also embodies a striking <b>blend</b> of ecological rigor and poetic simplicity.",
+                "tr": "Mimar yalnızca geleneksel ahşap doğramayı güneş enerjili cam panellerle kusursuzca <b>harmanlamakla</b> kalmıyor; tamamlanan pavyon aynı zamanda ekolojik titizlik ile şiirsel sadeliğin çarpıcı bir <b>bileşimini</b> de somutlaştırıyor.",
+                "grammar_focus": "Negative inversion (Not only does...) + dual verb & noun mastery"
+            }
+        ]
+    },
+    "collocations": {
+        "modifiers_adverbs": [
+            {
+                "turkish": "kusursuzca, dikişsizce, geçişi belli olmadan",
+                "word": "seamlessly",
+                "strength": "strong",
+                "example": "The documentary <b>seamlessly blends</b> archival footage with intimate contemporary interviews.",
+                "example_tr": "Belgesel, arşiv görüntülerini samimi güncel röportajlarla <b>kusursuzca harmanlıyor</b>."
+            },
+            {
+                "turkish": "uyumlu bir biçimde, ahenkle",
+                "word": "harmoniously",
+                "strength": "strong",
+                "example": "Local stone cottages <b>blend harmoniously</b> with the surrounding olive groves.",
+                "example_tr": "Yerel taş kır evleri çevredeki zeytinliklerle <b>ahenk içinde bütünleşiyor</b>."
+            },
+            {
+                "turkish": "iyice, baştan aşağı, eksiksiz biçimde",
+                "word": "thoroughly",
+                "strength": "strong",
+                "example": "Make sure you <b>blend</b> the dry spices <b>thoroughly</b> before rubbing them onto the vegetables.",
+                "example_tr": "Sebzelere sürmeden önce kuru baharatları <b>iyice harmanladığınızdan</b> emin olun."
+            },
+            {
+                "turkish": "pürüzsüzce, akıcı bir biçimde",
+                "word": "smoothly",
+                "strength": "medium",
+                "example": "Good makeup artists know how to <b>blend</b> warm and cool tones <b>smoothly</b> across the skin.",
+                "example_tr": "İyi makyaj sanatçıları sıcak ve soğuk tonları cilt üzerinde <b>pürüzsüzce kaynaştırmayı</b> bilir."
+            },
+            {
+                "turkish": "zahmetsizce, doğal bir kolaylıkla",
+                "word": "effortlessly",
+                "strength": "medium",
+                "example": "Her novel <b>effortlessly blends</b> sharp social satire with genuine emotional warmth.",
+                "example_tr": "Romanı, keskin toplumsal hicvi içten bir duygusal sıcaklıkla <b>zahmetsizce harmanlıyor</b>."
+            }
+        ],
+        "verbs_preceding": [
+            {
+                "turkish": "harman oluşturmak, bileşim yaratmak",
+                "word": "create",
+                "example": "The perfumers spent eighteen months trying to <b>create</b> a delicate <b>blend</b> of bergamot and cedarwood.",
+                "example_tr": "Parfümörler bergamot ve sedir ağacından zarif bir <b>harman oluşturmak</b> için on sekiz ay çalıştı."
+            },
+            {
+                "turkish": "eşsiz bir bileşim/harman sunmak",
+                "word": "offer",
+                "example": "This coastal town <b>offers</b> a charming <b>blend</b> of quiet pine forests and lively street markets.",
+                "example_tr": "Bu sahil kasabası, sakin çam ormanları ile hareketli sokak pazarlarının çekici bir <b>harmanını sunuyor</b>."
+            },
+            {
+                "turkish": "dengeli bir harman yakalamak / elde etmek",
+                "word": "achieve",
+                "example": "Few smartphones manage to <b>achieve</b> the ideal <b>blend</b> of compact size and multi-day battery life.",
+                "example_tr": "Çok az akıllı telefon kompakt boyut ile çok günlük pil ömrünün ideal <b>dengesini (harmanını) yakalamayı</b> başarır."
+            },
+            {
+                "turkish": "özel bir karışım üretmek / harmanlamak",
+                "word": "produce",
+                "example": "Roasters combine highland Arabica and washed Robusta beans to <b>produce</b> a rich espresso <b>blend</b>.",
+                "example_tr": "Kavurucular zengin bir espresso <b>harmanı üretmek</b> için yüksek rakımlı Arabica ile yıkanmış Robusta çekirdeklerini birleştirir."
+            }
+        ]
+    },
+    "lexical_nuance": {
+        "synonym_scale": {
+            "concept": "Degree of Combination & Seamlessness",
+            "turkishConcept": "Birleşme ve Bütünleşme Yoğunluğu",
+            "description": "Basit dairesel karıştırma hareketinden (stir), parçaların ayrı seçilebildiği genel karışımlara (mix), sınırların eriyip ahenk doğduğu pürüzsüz harmanlamaya (blend), iki yapının tek çatı altında birleşmesine (merge) ve ayrılmaz biçimde kaynaşmaya (fuse) uzanan yoğunluk ölçeği.",
+            "scale": [
+                {
+                    "value": 2,
+                    "word": "stir",
+                    "turkish": "kaşıkla karıştırmak (dairesel hareket)",
+                    "note": "Yumuşak, mekanik dairesel hareket",
+                    "usage": "Mutfak / Günlük konuşma",
+                    "description_tr": "Sıvı veya sulu bir yiyeceği kaşık, çubuk ya da kepçe yardımıyla dairesel hareketlerle nazikçe karıştırmayı anlatır; yapıyı parçalayıp püre yapmaz.",
+                    "example_en": "<b>Stir</b> the lentil soup occasionally with a wooden spoon so it doesn't stick to the pot.",
+                    "example_tr": "Tencereye yapışmaması için mercimek çorbasını ara sıra tahta kaşıkla <b>karıştırın</b>.",
+                    "strength": "Düşük"
+                },
+                {
+                    "value": 4,
+                    "word": "mix",
+                    "turkish": "karıştırmak (genel birleşim)",
+                    "note": "En geniş ve nötr çatı kelime",
+                    "usage": "Genel / Günlük & Teknik",
+                    "description_tr": "Farklı öğeleri bir araya getirmeyi anlatan en genel fiildir; karışım sonrasında parçalar hâlâ kısmen ayırt edilebilir (ör. karışık kuruyemiş veya salata).",
+                    "example_en": "If you <b>mix</b> blue and yellow paint in equal amounts, you get a bright green.",
+                    "example_tr": "Mavi ve sarı boyayı eşit miktarda <b>karıştırırsanız</b> parlak bir yeşil elde edersiniz.",
+                    "strength": "Orta-Düşük"
+                },
+                {
+                    "value": 6,
+                    "word": "blend",
+                    "turkish": "harmanlamak, pürüzsüzce bütünleştirmek",
+                    "note": "Sınırların kaybolduğu uyumlu bütünleşme",
+                    "usage": "Mutfak / Sanat / Akademik / Biyoloji",
+                    "description_tr": "Öğelerin keskin sınırlarının ortadan kalkarak pürüzsüz, dengeli ve göze/damağa hoş gelen tek bir bütün oluşturmasını vurgular.",
+                    "example_en": "The boutique hotel <b>blends</b> nineteenth-century brickwork with warm Scandinavian interiors.",
+                    "example_tr": "Butik otel, on dokuzuncu yüzyıl tuğla işçiliğini sıcak İskandinav iç mekânlarıyla <b>harmanlıyor</b>.",
+                    "strength": "Orta-Yüksek"
+                },
+                {
+                    "value": 8,
+                    "word": "merge",
+                    "turkish": "birleşmek, tek yapıda bütünleşmek",
+                    "note": "Kurumsal, yapısal veya fiziksel birleşme",
+                    "usage": "İş Dünyası / Trafik / Teknoloji",
+                    "description_tr": "İki ayrı şirketin, şeridin, dosyanın veya nehrin ayrı kimliklerini bırakıp tek bir resmi ya da fiziksel yapıya dönüşmesini anlatır.",
+                    "example_en": "The two regional banks agreed to <b>merge</b> in order to strengthen their digital infrastructure.",
+                    "example_tr": "İki bölgesel banka, dijital altyapılarını güçlendirmek amacıyla <b>birleşme</b> kararı aldı.",
+                    "strength": "Yüksek"
+                },
+                {
+                    "value": 10,
+                    "word": "fuse",
+                    "turkish": "kaynaştırmak, eriterek tek parça yapmak",
+                    "note": "Yüksek enerjiyle ayrılmaz bütünleşme",
+                    "usage": "Bilim / Sanat / Akademik (C1)",
+                    "description_tr": "Genellikle yüksek ısı, basınç veya yaratıcı yoğunlukla iki öğenin bir daha ayrılmayacak biçimde tek bir yeni varlığa dönüşmesini vurgular.",
+                    "example_en": "Nuclear reactions inside stars <b>fuse</b> hydrogen atoms into helium, releasing immense energy.",
+                    "example_tr": "Yıldızların içindeki nükleer tepkimeler hidrojen atomlarını helyuma dönüştürerek <b>kaynaştırır</b> ve muazzam enerji açığa çıkarır.",
+                    "strength": "En Üst"
+                }
+            ]
+        },
+        "antonyms": [
+            {
+                "value": 3,
+                "word": "separate",
+                "turkish": "ayırmak, birbirinden koparmak",
+                "note": "Fiziksel veya kavramsal ayrıştırma",
+                "description_tr": "Bir arada bulunan öğeleri farklı parçalara ayırmayı anlatır; 'blend' eyleminin doğrudan ters yönlü işlemidir.",
+                "example_en": "Before baking the meringue, carefully <b>separate</b> the egg whites from the yolks.",
+                "example_tr": "Beze pişirmeden önce yumurta aklarını sarılarından dikkatlice <b>ayırın</b>."
+            },
+            {
+                "value": 2,
+                "word": "divide",
+                "turkish": "bölmek, parçalara ayırmak",
+                "note": "Bütünü belirgin sınırlara bölme",
+                "description_tr": "Tek bir bütünü kesin sınırlarla iki veya daha fazla parçaya ayırmayı ifade eder.",
+                "example_en": "A narrow glass partition <b>divides</b> the quiet reading zone from the collaborative workspace.",
+                "example_tr": "Dar bir cam bölme, sessiz okuma alanını ortak çalışma alanından <b>ayırıyor (bölüyor)</b>."
+            },
+            {
+                "value": 1,
+                "word": "clash",
+                "turkish": "çatışmak, uyumsuz durmak, sırıtarak göze batmak",
+                "note": "Renk, tarz ve fikir uyumsuzluğu",
+                "description_tr": "Uyumla bütünleşmek (blend) yerine renklerin, mimari tarzların veya fikirlerin sert biçimde çelişip göz tırmalamasını anlatır.",
+                "example_en": "The bright neon billboards <b>clashed</b> harshly with the quiet medieval square.",
+                "example_tr": "Parlak neon reklam panoları sakin Orta Çağ meydanıyla sert biçimde <b>çatışıyordu (uyumsuz duruyordu)</b>."
+            },
+            {
+                "value": 0,
+                "word": "stand out",
+                "turkish": "göze çarpmak, öne çıkmak, ayrışmak",
+                "note": "'Blend in' öbek fiilinin tam zıddı",
+                "description_tr": "Çevre içinde kaybolup uyum sağlamak (blend in) yerine belirgin biçimde fark edilmeyi ve dikkat çekmeyi ifade eder.",
+                "example_en": "Wearing a crimson coat in a sea of gray umbrellas, she immediately <b>stood out</b> in the crowd.",
+                "example_tr": "Gri şemsiyeler denizinde kıpkırmızı bir palto giydiği için kalabalıkta anında <b>göze çarptı</b>."
+            }
+        ]
+    },
+    "pragmatics": {
+        "idioms_and_phrases": [
+            {
+                "phrase": "blend in (with)",
+                "meaning_tr": "Ortama uyum sağlamak, kamufle olmak, göze batmadan aralarına karışmak",
+                "register": "neutral",
+                "example": "Undercover journalists dressed casually to <b>blend in with</b> the festival crowd.",
+                "example_tr": "Gizli görevdeki gazeteciler festival kalabalığına <b>karışıp göze batmamak</b> için gündelik giyindi."
+            },
+            {
+                "phrase": "blended learning",
+                "meaning_tr": "Karma eğitim (çevrimiçi dijital modüller ile yüz yüze sınıf eğitiminin birleşimi)",
+                "register": "formal",
+                "example": "Research suggests that well-designed <b>blended learning</b> boosts both student autonomy and exam performance.",
+                "example_tr": "Araştırmalar, iyi tasarlanmış <b>karma eğitimin</b> hem öğrenci özerkliğini hem de sınav başarısını artırdığını gösteriyor."
+            },
+            {
+                "phrase": "blended family",
+                "meaning_tr": "Karma aile (önceki evlilik veya ilişkilerden gelen çocukların yeni bir aile çatısında birleşmesi)",
+                "register": "neutral",
+                "example": "Building shared weekend rituals helped their <b>blended family</b> feel connected from the start.",
+                "example_tr": "Ortak hafta sonu alışkanlıkları oluşturmak, <b>karma ailelerinin</b> en başından beri bağ kurmasına yardımcı oldu."
+            },
+            {
+                "phrase": "blend into the background",
+                "meaning_tr": "Arka planda eriyip gitmek, hiç dikkat çekmeden sessizce kaybolmak",
+                "register": "idiomatic",
+                "example": "As a documentary photographer, he prefers to <b>blend into the background</b> so people behave naturally.",
+                "example_tr": "Bir belgesel fotoğrafçısı olarak insanların doğal davranabilmesi için <b>arka planda görünmez olmayı</b> tercih ediyor."
+            },
+            {
+                "phrase": "a blend of A and B",
+                "meaning_tr": "A ile B'nin harmanı, dengeli bileşimi",
+                "register": "neutral",
+                "example": "The course succeeds because it offers <b>a blend of</b> rigorous theory and hands-on laboratory practice.",
+                "example_tr": "Ders, titiz kuram ile uygulamalı laboratuvar pratiğinin dengeli bir <b>harmanını</b> sunduğu için başarılı oluyor."
+            }
+        ],
+        "sociolinguistics": {
+            "topic": "Social Adaptation ('Blending In') vs. Identity & Evolving Family Terms",
+            "note_en": "In contemporary English sociology and everyday speech, 'blending in' carries a dual nuance: it can describe positive cultural adaptability (respecting local norms while traveling), or it can signal social pressure on minorities or introverts to hide their individuality just to avoid scrutiny. Separately, in family discourse, 'blended family' has largely replaced older terms like 'broken home' or even the more distant 'stepfamily', because the metaphor of 'blending' emphasizes warmth, mutual integration, and equality among all family members.",
+            "note_tr": "Çağdaş İngilizce sosyolojisinde ve günlük dilde <b>blend in</b> ifadesi iki yönlü bir nüans taşır: Bir yandan seyahat veya yeni bir iş ortamında yerel normlara saygılı, zarif bir <b>uyum sağlama</b> becerisini anlatabilir; öte yandan bireylerin farklılıklarını gizleyip sıradanlaşma baskısı hissetmesini de ima edebilir. Ayrıca aile terminolojisinde <b>blended family</b> (karma aile), eski ve mesafeli tınlayan 'stepfamily' (üvey aile) ifadesinin yerini büyük ölçüde almıştır; çünkü 'harmanlanma' metaforu aile bireyleri arasında eşitlik, sıcaklık ve ortak bütünleşme vurgusu yapar."
+        }
+    },
+    "cultural_context": {
+        "register": {
+            "level": "neutral",
+            "description": "<b>Blend</b> her düzeyde doğal işleyen esnek bir kelimedir: Mutfak tariflerinde ve günlük konuşmada son derece samimi, mimari eleştirilerde, biyoloji makalelerinde ve IELTS/YDS akademik yazılarında ise rafine ve etkileyici bir tını taşır."
+        },
+        "inclusive_language": {
+            "title": "Kapsayıcı Aile Dili: 'Stepfamily' Yerine 'Blended Family'",
+            "content": "Eski İngilizce basında ve resmi metinlerde boşanma sonrası kurulan yeni aileler için mesafeli veya olumsuz çağrışımlı 'broken home' ya da 'stepfamily' terimleri kullanılırdı. Günümüzde psikologlar, eğitimciler ve medya rehberleri, tüm çocukları ve ebeveynleri kapsayan sıcak bir bütünlük sunduğu için <b>blended family</b> (karma aile) terimini tercih etmektedir."
+        },
+        "grammar_nuance": {
+            "title": "Blend vs. Mix vs. Stir: Üçlü Anlam ve Hareket Ayrımı",
+            "content": "Türkçede üçü de çoğu zaman 'karıştırmak' diye çevrilse de İngilizcede işlevleri keskin biçimde ayrılır:<br>1) <b>Stir</b>: Kaşık veya çubukla yapılan <b>dairesel hareket</b> ('stir your tea', 'stir the soup') — malzemeyi parçalayıp püre etmez.<br>2) <b>Mix</b>: En genel birleştirme fiilidir; parçalar hâlâ seçilebilir kalabilir ('mix nuts and dried fruit', 'mix flour and salt').<br>3) <b>Blend</b>: Sınırların tamamen kaybolduğu <b>pürüzsüz, homojen ve ahenkli bütünleşme</b> ('blend fruit into a smoothie', 'blend traditional and modern design'). Kısacası her 'blend' bir karışımdır ama her 'mix' pürüzsüz bir 'blend' değildir!"
+        },
+        "business_english": {
+            "title": "Eğitim Teknolojisi, Finans ve Marka Konumlandırmada 'Blend'",
+            "content": "Kurumsal dünyada <b>blend</b> türevleri hibrit ve yenilikçi modelleri tanımlayan stratejik anahtar kelimelerdir: <b>blended learning</b> (kurumsal çevrimiçi + yüz yüze eğitim), <b>blended workforce</b> (tam zamanlı çalışanlar ile serbest uzmanların bir arada çalıştığı karma iş gücü) ve <b>blended finance</b> (kamu hibeleri ile özel sektör yatırımlarını birleştiren kalkınma finansmanı).",
+            "keywords": [
+                "blended learning",
+                "blended workforce",
+                "blended finance",
+                "seamless blend",
+                "signature blend"
+            ]
+        },
+        "trivia": {
+            "title": "Dilbilim Harikası: 'Blend Word (Portmanteau)' — İki Kelimeden Doğan Melezler!",
+            "content": "Dilbilimde iki ayrı kelimenin parçalarının eritilip tek bir yeni kelimeye dönüştürülmesine <b>lexical blend</b> (veya Lewis Carroll'un <i>Aynanın İçinden</i> romanında icat ettiği adıyla <b>portmanteau</b>) denir! Günlük İngilizcede her gün kullandığımız pek çok sözcük aslında birer <b>blend</b> örneğidir: <b>breakfast + lunch = brunch</b>, <b>smoke + fog = smog</b>, <b>motor + hotel = motel</b>, <b>emotion + icon = emoticon</b>, <b>web + log = blog</b> ve <b>iPod + broadcast = podcast</b>!"
+        }
+    },
+    "exam_strategies": {
+        "frequency": {
+            "yds": 78,
+            "yokdil": 82,
+            "ydt": 76,
+            "description": "Özellikle YÖKDİL Fen (hayvan kamuflajı, biyoloji, kimya) ve YÖKDİL Sosyal / YDS (mimari, kültürlerarası etkileşim, karma eğitim) parçalarında hem 'blend in (with)' öbek fiili hem de 'a blend of' / 'blended learning' kalıplarıyla sıkça test edilir."
+        },
+        "vocabulary": [
+            {
+                "title": "1. YDS / YÖKDİL Öbek Fiil Favorisi: blend in (with) / blend into",
+                "content": "Biyoloji veya ekoloji pasajlarında <b>camouflage, predators, surroundings, coloration, plumage</b> gibi ipuçları varsa boşlukta büyük olasılıkla <b>blend in (with)</b> veya <b>blend into</b> aranıyordur. Zıt anlamlı çeldirici olarak sıkça <b>stand out</b> verilir.",
+                "example": "Many reef-dwelling octopuses rapidly alter their skin texture to <b>blend into</b> surrounding coral formations.",
+                "example_tr": "Resiflerde yaşayan birçok ahtapot, çevredeki mercan oluşumlarıyla <b>bütünleşmek (kamufle olmak)</b> için deri dokusunu hızla değiştirir."
+            },
+            {
+                "title": "2. Eş Anlamlı Çeldiriciler: blend vs. merge vs. clash",
+                "content": "Sanat, mimari, mutfak ve kültür metinlerinde iki farklı üslubun uyumlu birleşimi anlatılıyorsa <b>blend / combine / harmonize</b> doğru yanıttır; şirketlerin hukuki birleşmesinde ise <b>merge</b> öne çıkar. Zıtlık bağlaçları ('rather than', 'instead of') yanında <b>clash with</b> (çatışmak) ikilisine dikkat edin.",
+                "example": "Rather than clashing with the hillside, the terraced residences <b>blend</b> naturally into the terrain.",
+                "example_tr": "Yamaçla çatışmak yerine teraslı konutlar araziyle doğal biçimde <b>bütünleşiyor</b>."
+            },
+            {
+                "title": "3. Eğitim ve Teknoloji Parçaları: blended learning",
+                "content": "YDS ve YDT eğitim pasajlarında <b>blended learning</b> (karma eğitim) veya <b>blended approach</b> ifadeleri gördüğünüzde metnin ana fikri genellikle 'çevrimiçi esneklik ile yüz yüze etkileşimin dengelenmesi' etrafında döner.",
+                "example": "Educators report higher retention rates when <b>blended learning</b> replaces purely passive video lectures.",
+                "example_tr": "Eğitimciler, tamamen pasif video derslerin yerini <b>karma eğitim</b> aldığında akılda kalıcılık oranlarının yükseldiğini bildiriyor."
+            }
+        ],
+        "grammar": [
+            {
+                "title": "1. Edat Kontrolü: blend A with B / in a container / into a result",
+                "content": "Cloze testlerde <b>blend</b> fiilinin hemen ardından gelen edata dikkat edin: İki unsuru birleştirirken <b>with</b>, kabı gösterirken <b>in</b>, dönüşülen kıvamı veya içinde kaybolunan çevreyi gösterirken <b>into</b> kullanılır.",
+                "example": "The artist carefully <b>blends</b> mineral pigments <b>with</b> linseed oil <b>in</b> a ceramic dish.",
+                "example_tr": "Sanatçı, mineral pigmentleri seramik bir kap<b>ta</b> keten tohumu yağı<b>yla</b> özenle <b>harmanlıyor</b>."
+            },
+            {
+                "title": "2. Kısaltılmış Ortaç Cümlecikleri (Blending... / Blended with...)",
+                "content": "Akademik metinlerde cümle başında <b>Blending A with B, ...</b> (Etken: A ile B'yi harmanlayarak...) ve <b>Blended with B, A...</b> (Edilgen: B ile harmanlanan A...) yapıları çok yaygındır. Özne uyumu kontrolüyle şıkları hızla eleyebilirsiniz.",
+                "example": "<b>Blending</b> satellite imagery with ground surveys, the team mapped the glacier's retreat accurately.",
+                "example_tr": "Uydu görüntülerini yer ölçümleriyle <b>harmanlayan</b> ekip, buzulun geri çekilmesini doğru biçimde haritaladı."
+            },
+            {
+                "title": "3. Sayılabilir İsim Kuralı: 'a blend of' vs. Çıplak İsim Hatası",
+                "content": "İsim kullanımında tekil <b>blend</b> önüne belgisiz/belirli tanımlık (a/an/the) ister. Sınavlarda 'offers unique blend of' gibi tanımlıksız yapılar dilbilgisi hatasıdır; doğrusu <b>offers a unique blend of</b> olmalıdır.",
+                "example": "The festival attracts global visitors with <b>a vibrant blend of</b> folk dance and jazz performances.",
+                "example_tr": "Festival, halk dansları ve caz performanslarının <b>canlı bir harmanıyla</b> dünyanın dört bir yanından ziyaretçi çekiyor."
+            }
+        ],
+        "reading": [
+            {
+                "title": "1. YÖKDİL Fen: Kamuflaj ve Evrimsel Uyum Paraphrase'leri",
+                "content": "Metinde <b>blend in with their habitat / blend into the foliage</b> geçtiğinde, doğru seçeneklerde bunu şu ifadelerle yeniden yazılmış (paraphrased) bulabilirsiniz: <b>camouflage themselves, become indistinguishable from their surroundings, evade detection by predators</b>.",
+                "example": "Mottled bark patterns help tree frogs <b>blend into</b> mossy branches → Tree frogs remain <b>virtually invisible</b> against the bark.",
+                "example_tr": "Benekli kabuk desenleri ağaç kurbağalarının yosunlu dallarla <b>bütünleşmesine</b> yardım eder → Ağaç kurbağaları kabuk üzerinde <b>neredeyse görünmez</b> kalır."
+            },
+            {
+                "title": "2. YDS Sosyal & Kültür: 'A Blend of' İle Ana Fikir Yakalama",
+                "content": "Tarih, mimari veya edebiyat pasajlarında <b>'a unique blend of X and Y'</b> ifadesi yazarın olumlu değerlendirmesini (tone: admiring/appreciative) gösterir ve eserin/şehrin çok katmanlı kimliğini özetleyen kilit cümledir.",
+                "example": "Her prose achieves <b>a masterful blend of</b> historical precision and lyrical storytelling.",
+                "example_tr": "Düzyazısı, tarihsel kesinlik ile lirik öykücülüğün <b>ustaca bir harmanına</b> ulaşıyor."
+            },
+            {
+                "title": "3. Olumsuz Ön Ek Uyarısı: unblended",
+                "content": "Kahve, çay, malt viski, boya veya ses mühendisliği parçalarında <b>unblended</b> (harmanlanmamış, saf/tek kökenli) sıfatı 'karıştırılmamış, tek bir kaynaktan gelen' anlamını taşır; 'kötü' değil çoğu zaman 'saf ve katkısız' anlamında olumlu kullanılır.",
+                "example": "Connoisseurs often prefer <b>unblended</b> single-origin teas to appreciate the pure flavor of one valley.",
+                "example_tr": "Uzmanlar, tek bir vadinin saf aromasını takdir edebilmek için çoğu zaman <b>harmanlanmamış (tek kökenli)</b> çayları tercih eder."
+            }
+        ]
+    },
+    "morphology_tree": {
+        "root": "Eski İngilizce blandan / Eski Norsça blanda (karıştırmak, harmanlamak) → blend",
+        "family_members": [
+            {
+                "pos": "verb",
+                "word": "blend",
+                "level": "B2",
+                "note": "Pürüzsüzce karıştırmak, harmanlamak; uyum içinde bütünleşmek",
+                "example": "<b>Blend</b> the roasted tomatoes and basil with olive oil until smooth.",
+                "example_tr": "Közlenmiş domatesleri ve fesleğeni pürüzsüz olana dek zeytinyağıyla <b>harmanlayın (karıştırın)</b>."
+            },
+            {
+                "pos": "noun",
+                "word": "blend",
+                "level": "B2",
+                "note": "Harman, dengeli karışım; dilbilimde iki kelimeden oluşan melez sözcük",
+                "example": "This herbal tea is a soothing <b>blend</b> of chamomile, mint, and dried lemon peel.",
+                "example_tr": "Bu bitki çayı papatya, nane ve kurutulmuş limon kabuğunun rahatlatıcı bir <b>harmanıdır</b>."
+            },
+            {
+                "pos": "noun",
+                "word": "blender",
+                "level": "B1",
+                "suffix": "-er",
+                "note": "Karıştırıcı, mutfak blenderı; (endüstride) çay/kahve/tütün harmanlama uzmanı",
+                "example": "Put the frozen berries and yogurt into the <b>blender</b> and pulse for thirty seconds.",
+                "example_tr": "Dondurulmuş böğürtlenleri ve yoğurdu <b>blendera (karıştırıcıya)</b> koyup otuz saniye çalıştır."
+            },
+            {
+                "pos": "adjective",
+                "word": "blended",
+                "level": "B2",
+                "suffix": "-ed",
+                "note": "Harmanlanmış, karma (blended learning, blended family, blended coffee)",
+                "example": "The school launched a <b>blended</b> curriculum combining digital labs with classroom coaching.",
+                "example_tr": "Okul, dijital laboratuvarları sınıf içi rehberlikle birleştiren <b>karma</b> bir müfredat başlattı."
+            },
+            {
+                "pos": "noun",
+                "word": "blending",
+                "level": "B2",
+                "suffix": "-ing",
+                "note": "Harmanlama işlemi, renk/ses geçişi; dilbilimde karma sözcük türetme süreci",
+                "example": "Soft color <b>blending</b> gives watercolor landscapes their dreamy atmospheric depth.",
+                "example_tr": "Yumuşak renk <b>kaynaştırma (harmanlama)</b>, suluboya manzaralara düşsel bir atmosferik derinlik kazandırır."
+            },
+            {
+                "pos": "adjective",
+                "word": "unblended",
+                "level": "C1",
+                "prefix": "un-",
+                "suffix": "-ed",
+                "note": "Harmanlanmamış, karıştırılmamış, saf ve tek kökenli",
+                "example": "The roastery sells <b>unblended</b> single-estate beans harvested from a single mountainside.",
+                "example_tr": "Kavurma atölyesi, tek bir dağ yamacından toplanmış <b>harmanlanmamış</b> tek çiftlik çekirdekleri satıyor."
+            },
+            {
+                "pos": "phrasal verb",
+                "word": "blend in",
+                "level": "B2",
+                "note": "Ortama uyum sağlamak, kamufle olmak, göze batmadan bütünleşmek ('blend in with')",
+                "example": "The painted wooden shutters help the modern cabin <b>blend in</b> with the pine forest.",
+                "example_tr": "Boyalı ahşap panjurlar modern kulübenin çam ormanıyla <b>bütünleşmesine</b> yardımcı oluyor."
+            }
+        ]
+    },
+    "pedagogy_engine": {
+        "common_errors": [
+            {
+                "error_id": "err_prep_bowl",
+                "incorrect": "Blend the ingredients into a big bowl.",
+                "correction": "<b>Blend</b> the ingredients <b>in</b> a big bowl.",
+                "explanation": "Karıştırma işleminin yapıldığı kabı/yeri belirtirken <b>in</b> kullanılır ('in a big bowl'). <b>Into</b> yalnızca dönüştürülen yeni kıvam için kullanılır ('blend the ingredients <b>into</b> a smooth paste')."
+            },
+            {
+                "error_id": "err_stir_vs_blend",
+                "incorrect": "She blended her hot tea gently with a teaspoon.",
+                "correction": "She <b>stirred</b> her hot tea gently with a teaspoon.",
+                "explanation": "Kaşıkla yapılan nazik dairesel hareket için <b>blend</b> değil <b>stir</b> kullanılır. <b>Blend</b>, maddelerin sınırları kaybolacak biçimde pürüzsüzce bütünleşmesini veya makineden/yoğun işlemden geçmesini anlatır."
+            },
+            {
+                "error_id": "err_blend_in_prep",
+                "incorrect": "The lizard blends with the dry leaves to escape hungry birds.",
+                "correction": "The lizard <b>blends in with</b> / <b>blends into</b> the dry leaves to escape hungry birds.",
+                "explanation": "'Blend A with B' iki ayrı şeyi harmanlamak demektir. Bir canlının veya nesnenin çevreye <b>kamufle olması / uyum sağlaması</b> anlamında mutlaka <b>blend in with</b> veya <b>blend into</b> kullanılır."
+            }
+        ],
+        "exam_prep": {
+            "ielts_tag": "IELTS Writing Task 2 & Speaking Lexical Resource (Band 7.5+)",
+            "tip": "IELTS Writing Task 2'de eğitim teknolojileri sorulursa <b>'blended learning'</b>, mimari veya kültür sorulursa <b>'a harmonious blend of tradition and modernity'</b>, göç veya seyahat konularında ise <b>'blend in with the local community'</b> kalıplarını kullanmak Lexical Resource puanınızı anında yukarı taşır. Her yerde sıradan 'mix' yazmak yerine bağlama uygun <b>blend</b> seçmek doğal C1 üslubu gösterir.",
+            "keywords": [
+                "a unique blend of",
+                "seamlessly blend",
+                "blended learning",
+                "blend in with",
+                "harmonious blend"
+            ]
+        },
+        "gamification": {
+            "challenge_type": "multiple_choice",
+            "question": "Arctic hares grow thick white fur every winter so they can _______ the snowy terrain and evade predators.",
+            "answer": "blend into",
+            "distractors": [
+                "stir into",
+                "blend on",
+                "mix out of"
+            ]
+        }
+    },
+    "word_journey": {
+        "timeline": [
+            {
+                "era": "Proto-Hint-Avrupa (MÖ ~3500)",
+                "word": "*bhlendh-",
+                "meaning": "Bulanıklaşmak, birbirine karışıp seçilmez hale gelmek (hem 'blend' hem de görüşün bulanıklaşması üzerinden 'blind' kelimesinin uzak ortak kökü)."
+            },
+            {
+                "era": "Proto-Cermence (MÖ 500 - MS 200)",
+                "word": "*blandanan",
+                "meaning": "Karıştırmak, sıvıları veya maddeleri birbirine katıp kaynaştırmak."
+            },
+            {
+                "era": "Eski İngilizce & Eski Norsça (8.-11. yy)",
+                "word": "blandan (OE) / blanda (ON)",
+                "meaning": "İskandinav (Viking) yerleşimcilerin getirdiği Eski Norsça 'blanda' fiili, Eski İngilizcede seyrek olan 'blandan' kökünü canlandırıp yaygınlaştırdı."
+            },
+            {
+                "era": "Orta İngilizce (13.-15. yy)",
+                "word": "blenden",
+                "meaning": "İki veya daha fazla maddeyi iyice karıştırmak, harmanlamak; özellikle şarap, tahıl ve boya karışımlarında sık kullanılmaya başlandı."
+            },
+            {
+                "era": "Modern İngilizce (18. yy - Günümüz)",
+                "word": "blend (+ blender, blended)",
+                "meaning": "Çay ve kahve harmanlarından mimariye, biyolojik kamuflajdan ('blend in') karma eğitime ('blended learning') ve dilbilimsel karma sözcüklere kadar zengin bir anlam evrenine ulaştı."
+            }
+        ],
+        "turkish_cognate_hint": {
+            "word": "Blender (Mutfağımızdaki Canlı İngilizce Ödünçleme)",
+            "connection_type": "Loanword",
+            "story": "İngilizce <b>blend</b> kelimesini hatırlamak için uzaklara gitmenize hiç gerek yok; neredeyse her Türk mutfağında duran <b>blender</b> doğrudan bu fiilin '-er' (alet) eki almış halidir! Bir <b>blender</b> çalıştığında içindeki ayrı meyveler, süt ve buz keskin sınırlarını kaybeder ve tek bir pürüzsüz, homojen içeceğe dönüşür. İşte <b>blend</b> kelimesinin tüm mecazi, sanatsal ve akademik anlamları da tam olarak bu görsel mantıktan doğar: Sınırların erimesi ve parçaların ahenkli tek bir bütünde buluşması!",
+            "example": "Mutfaktaki 'blender' nasıl ayrı meyveleri pürüzsüz tek bir karışıma dönüştürüyorsa, 'blend' fiili de farklı kültürleri, renkleri veya eğitim yöntemlerini dikişsiz bir ahenkte harmanlar."
+        }
+    },
+    "stories": {
+        "A1": {
+            "tr": "Pazar sabahı mutfakta güzel bir kahvaltı hazırlıyorum. Masada taze muz, çilek, süt ve biraz bal var. Önce tüm meyveleri yıkayıp küçük parçalara kesiyorum. Sonra bunları <strong>karıştırıcıya</strong> koyuyorum ve düğmeye basıyorum. Makine meyvelerle sütü hızlıca <strong>karıştırıyor</strong>. Bir dakika içinde pembe ve pürüzsüz bir meyve <strong>karışımı</strong> hazır oluyor. Kardeşim ilk yudumu alıyor ve gülümsüyor: 'Muz ile çileğin bu <strong>harmanı</strong> gerçekten harika olmuş!'",
+            "en": "On Sunday morning, I am making a nice breakfast in the kitchen. On the table, there are fresh bananas, strawberries, milk, and a little honey. First, I wash the fruit and cut it into small pieces. Then I put them into the <strong>blender</strong> and press the button. The machine quickly <strong>blends</strong> the fruit with the milk. In one minute, a pink and smooth fruit <strong>blend</strong> is ready. My brother takes his first sip and smiles: 'This sweet <strong>blend</strong> of banana and strawberry tastes amazing!'"
+        },
+        "A2": {
+            "tr": "Deniz bu hafta sonu arkadaşları için sıcak bir mercimek çorbası pişirmek istedi. Önce soğan, havuç ve kırmızı mercimeği tencerede yumuşayana kadar pişirdi. Ardından elindeki <strong>karıştırıcıyı</strong> kullanarak bütün malzemeleri pürüzsüz bir kıvama gelene dek iyice <strong>karıştırdı</strong>. Tatlı olarak da büyük bir kâsede un, kakao ve tereyağını özenle <strong>harmanlayıp</strong> fırına verdi. Akşam yemeğinde misafirleri bu <strong>karıştırılmış</strong> çorbanın kadifemsi dokusunu çok beğendi. Deniz, sade ev yemekleriyle yeni baharatları <strong>harmanlamayı</strong> çok sevdiğini söyledi.",
+            "en": "This weekend, Deniz wanted to cook a warm lentil soup for his friends. First, he boiled onions, carrots, and red lentils in a pot until they were soft. Next, he used his hand <strong>blender</strong> to <strong>blend</strong> all the vegetables until the soup became completely smooth. For dessert, he carefully <strong>blended</strong> flour, cocoa, and butter in a big bowl and put the cake in the oven. At dinner, his guests loved the velvety texture of the <strong>blended</strong> soup. Deniz told them he really enjoys <strong>blending</strong> simple home recipes with new spices."
+        },
+        "B1": {
+            "tr": "Lise son sınıf öğrencisi Selin, babasının işi yüzünden küçük bir sahil kasabasındaki yeni okuluna taşındığında oldukça gergindi. İlk günlerde kimseyi tanımadığı için sınıfta göze batmamak ve çevreye <strong>uyum sağlamak</strong> istiyordu. Okulun modern kütüphanesi onu çok şaşırttı; çünkü burada çevrimiçi videolarla yüz yüze grup derslerini birleştiren <strong>karma</strong> bir eğitim sistemi uygulanıyordu. Selin resim kulübüne katılınca suluboya renklerini kâğıt üzerinde yumuşakça <strong>kaynaştırma</strong> becerisiyle arkadaşlarının ilgisini çekti. Kulüpteki sıcak ortam sayesinde çok geçmeden yeni sınıfına rahatça <strong>uyum sağladı</strong>. Kısa sürede okulunun geleneksel disiplin ile yaratıcı özgürlüğün harika bir <strong>harmanı</strong> olduğunu fark etti.",
+            "en": "High school senior Selin felt quite nervous when she moved to a new school in a small coastal town because of her father's job. During her first days, she knew nobody and simply wanted to <strong>blend in</strong> without drawing attention. She was pleasantly surprised by the school's modern library, which supported a <strong>blended</strong> learning program combining online videos with face-to-face group discussions. When Selin joined the art club, her talent for gently <strong>blending</strong> watercolor shades on paper caught everyone's eye. Thanks to the welcoming atmosphere, she soon managed to <strong>blend in</strong> comfortably with her classmates. Before long, she realized her new school offered a wonderful <strong>blend</strong> of academic focus and creative freedom."
+        },
+        "B2": {
+            "tr": "Kahve kavurma ustası Emre, küçük atölyesinde yıllardır dünyanın farklı bölgelerinden gelen çekirdeklerle çalışıyordu. Müşterilerinin bir kısmı tek bir çiftlikten toplanmış, hiç <strong>harmanlanmamış</strong> saf kahvelerin berrak tadını ararken, çoğunluk sabahları içimi yumuşak ve dengeli bir espresso <strong>harmanı</strong> tercih ediyordu. Emre, Etiyopya'nın çiçeksi notalarını Brezilya çekirdeklerinin çikolatalı gövdesiyle <strong>harmanlayarak</strong> atölyesine özgü yeni bir tarif geliştirmeye karar verdi. Haftalar süren denemeler boyunca doğru kavurma derecesini ve <strong>harmanlama</strong> oranını bulmak için onlarca fincan tattı. Sonunda elde ettiği <strong>harmanlanmış</strong> seri, hem yoğun aroması hem de yumuşak bitişiyle kentin en sevilen kahvesi oldu. Atölyesinin vitrinindeki ahşap raflar da mahallenin tarihi taş dokusuyla kusursuzca <strong>bütünleşiyordu</strong>.",
+            "en": "Coffee roaster Emre had spent years in his small workshop working with beans from different corners of the world. While some customers looked for the crisp clarity of <strong>unblended</strong> single-origin beans harvested from a single farm, the majority preferred a smooth, balanced espresso <strong>blend</strong> for their mornings. Emre decided to create a signature recipe by <strong>blending</strong> the floral notes of Ethiopian beans with the chocolatey richness of Brazilian harvests. For weeks, he tasted dozens of cups to perfect the roasting profile and the exact <strong>blending</strong> ratio. Eventually, his new <strong>blended</strong> series became the neighborhood's favorite coffee thanks to its vibrant aroma and velvety finish. Even the warm timber shelves in his shop window seemed to <strong>blend in</strong> effortlessly with the historic stone street outside."
+        },
+        "C1": {
+            "tr": "Yaban hayatı fotoğrafçısı Yasemin, yüksek yaylalarda yaşayan nadir dağ kekliklerini gözlemlemek için gün doğmadan araziye çıktı. Doğanın sessiz dengesini bozmamak için kayalıkların gri tonlarıyla örtüşen mat kıyafetler giyip çevreyle adeta <strong>bütünleşti</strong>. Dağ kekliklerinin benekli tüyleri, yırtıcı kuşların keskin bakışlarından korunmak için yosunlu taşlarla kusursuzca <strong>kaynaşacak</strong> biçimde evrimleşmişti. Yasemin'in görevi yalnızca sabırla beklemek değildi; çektiği karelerde bilimsel belgecilik ile sanatsal kompozisyonu ustaca <strong>harmanlamak</strong> istiyordu. Gün boyu süren çekimlerin ardından akşam kulübesinde fotoğrafları incelerken, sisli ufuk çizgisinin altın gün batımıyla <strong>harmanlandığı</strong> tek bir kareye uzun süre baktı. O fotoğraf, doğanın hayatta kalma zekâsı ile görsel zarafetin ender bir <strong>bileşimini</strong> yansıtıyordu.",
+            "en": "Wildlife photographer Yasemin headed into the high plateaus before dawn to observe rare mountain partridges. Determined not to disturb the fragile silence of the ridge, she wore muted gray layers so she could <strong>blend in</strong> seamlessly with the surrounding boulders. The birds' mottled plumage had evolved to <strong>blend</strong> effortlessly into the lichen-covered rocks, shielding them from circling raptors. Yasemin's challenge went beyond patience; she sought to <strong>blend</strong> scientific accuracy with evocative visual storytelling in every frame. Reviewing her images in a timber cabin that evening, she lingered over one shot where the misty horizon seemed to <strong>blend</strong> gently into the golden dusk. That single photograph captured a rare <strong>blend</strong> of evolutionary ingenuity and quiet aesthetic grace, proving how vital careful <strong>blending</strong> of light and patience is in field photography."
+        },
+        "C2": {
+            "tr": "Kent mimarı Profesör Tarık, yüzyıllık bir liman deposunu çağdaş bir kültür merkezine dönüştürürken en zorlu tasarım ikilemiyle yüzleşti: Tarihi mirası müzeleştirmeden yenilikle nasıl buluşturacaktı? Geleneksel taş duvarları sert cam bloklarla çatıştırmak yerine, eski yapının sıcak dokusunu sürdürülebilir modern mühendislikle dikişsiz biçimde <strong>harmanlamayı</strong> seçti. İç avluda akustik paneller, ham ve <strong>harmanlanmamış</strong> yerel kireçtaşı kemerlerin arasına öylesine incelikle yerleştirildi ki çağdaş müdahale yapının ruhuyla tamamen <strong>bütünleşti</strong>. Proje yalnızca fiziksel bir yapı değil; dijital sergilerle canlı atölyeleri aynı çatı altında sunan <strong>karma</strong> bir kamusal öğrenme modeli olarak tasarlandı. Açılış konferansında Tarık, kentsel yenilenmede başarılı bir <strong>harmanlamanın</strong> geçmişi silmek değil, farklı dönemlerin seslerini ortak bir ahenkte duyulur kılmak olduğunu vurguladı. Ziyaretçiler avluya adım attıklarında, yüzyılların belleği ile geleceğin vizyonunu taşıyan bu eşsiz <strong>harmanın</strong> dingin gücü karşısında büyülendiler.",
+            "en": "While transforming a century-old harbor warehouse into a contemporary cultural center, urban architect Professor Tarık confronted a classic design dilemma: how to introduce innovation without freezing heritage in glass. Rather than letting stark modern additions clash with the historic masonry, he chose to <strong>blend</strong> the building's weathered stone character with sustainable contemporary engineering. Inside the courtyard, acoustic timber fins were fitted so delicately beside raw, <strong>unblended</strong> local limestone arches that the modern interventions appeared to <strong>blend in</strong> as if they had always belonged there. Beyond architecture, the venue was conceived as a <strong>blended</strong> public learning hub, uniting interactive digital archives with hands-on community studios. Speaking at the inauguration, Tarık emphasized that thoughtful cultural <strong>blending</strong> never erases the past; instead, it allows distinct eras to converse harmoniously. Stepping into the sunlit hall, visitors were captivated by the serene vitality of this extraordinary <strong>blend</strong> of historical memory and forward-looking civic life."
+        }
+    }
+}

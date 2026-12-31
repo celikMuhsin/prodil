@@ -17,181 +17,316 @@
     "definitions": [
         {
             "sense_id": "def_1",
-            "core_meaning_en": "an organization where people and businesses can keep, lend, or borrow money",
-            "core_meaning_tr": "banka (para işlerinin yapıldığı kurum)",
+            "core_meaning_en": "A financial organization where individuals and businesses keep, deposit, withdraw, transfer, or borrow money.",
+            "core_meaning_tr": "Banka (para yatırma, çekme, kredi ve finans işlemlerinin yürütüldüğü kurum).",
             "context_tags": [
                 "finance",
-                "business"
+                "business",
+                "everyday"
             ],
-            "grammar_pattern": "countable noun",
+            "grammar_pattern": "countable noun (at the bank / in the bank / open a bank account)",
             "example": {
-                "sentence": "I need to go to the bank to withdraw some money.",
-                "translation": "Biraz para çekmek için bankaya gitmem lazım."
+                "sentence": "I need to stop by the <b>bank</b> before lunch to deposit a check and ask about a housing loan.",
+                "translation": "Öğle yemeğinden önce bir çek yatırmak ve konut kredisi hakkında bilgi almak için <b>bankaya</b> uğramam gerekiyor."
             }
         },
         {
             "sense_id": "def_2",
-            "core_meaning_en": "sloping land (sides) along a river",
-            "core_meaning_tr": "nehir kıyısı, nehir kenarındaki set",
+            "core_meaning_en": "The raised or sloping land along the edge of a river, canal, or lake.",
+            "core_meaning_tr": "Nehir, kanal veya göl kıyısı; su kenarındaki yükselti veya set.",
             "context_tags": [
                 "geography",
-                "nature"
+                "nature",
+                "environment"
             ],
-            "grammar_pattern": "countable noun",
+            "grammar_pattern": "countable noun (on the bank(s) of a river / river bank)",
             "example": {
-                "sentence": "They sat on the river bank and fished.",
-                "translation": "Nehir kıyısında oturup balık tuttular."
+                "sentence": "Early civilizations flourished on the fertile <b>banks</b> of the Tigris, Euphrates, and Nile rivers.",
+                "translation": "İlk uygarlıklar Dicle, Fırat ve Nil nehirlerinin verimli <b>kıyılarında</b> yeşerdi."
             }
         },
         {
             "sense_id": "def_3",
-            "core_meaning_en": "to tilt an aircraft to one side when turning",
-            "core_meaning_tr": "(uçak vb.) yana yatmak, viraj almak için eğilmek",
+            "core_meaning_en": "A central store or reserve of vital supplies or information kept for future use, or a dense mass or row of similar things (such as clouds or machines).",
+            "core_meaning_tr": "Depo, rezerv/saklama merkezi (kan bankası, veri bankası, tohum bankası) veya yoğun küme/sıra (bulut yığını, ekran sırası).",
+            "context_tags": [
+                "science",
+                "medicine",
+                "technology"
+            ],
+            "grammar_pattern": "countable noun (blood/data/food/memory bank; a bank of + noun)",
+            "example": {
+                "sentence": "The hospital's <b>blood bank</b> urgently requested donors after a thick <b>bank</b> of fog caused a highway pileup.",
+                "translation": "Yoğun bir sis <b>tabakasının (yığınının)</b> otoyolda zincirleme kazaya yol açmasının ardından hastanenin <b>kan bankası</b> acilen bağışçı çağrısı yaptı."
+            }
+        },
+        {
+            "sense_id": "def_4",
+            "core_meaning_en": "To deposit money into a bank account, or to hold an account and conduct financial business with a particular bank.",
+            "core_meaning_tr": "Bankaya para yatırmak; finansal işlemlerini belirli bir bankayla yürütmek ('bank with').",
+            "context_tags": [
+                "finance",
+                "business"
+            ],
+            "grammar_pattern": "transitive verb (bank + money/a check); intransitive verb (bank with + institution)",
+            "example": {
+                "sentence": "Our family has <b>banked</b> with the same local institution for over twenty years.",
+                "translation": "Ailemiz yirmi yılı aşkın süredir aynı yerel kurumla <b>bankacılık işlemi yapıyor (aynı bankayla çalışıyor)</b>."
+            }
+        },
+        {
+            "sense_id": "def_5",
+            "core_meaning_en": "(Of an aircraft or vehicle) to tilt sideways to one side while making a turn.",
+            "core_meaning_tr": "(Uçak veya araç) dönüş yaparken yana yatmak, viraj almak için eğilmek.",
             "context_tags": [
                 "aviation",
+                "transport",
                 "movement"
             ],
-            "grammar_pattern": "intransitive verb",
+            "grammar_pattern": "intransitive / transitive verb (bank sharply/steeply to the left/right)",
             "example": {
-                "sentence": "The plane banked steeply to the left.",
-                "translation": "Uçak sola doğru sertçe yattı (döndü)."
+                "sentence": "The aircraft <b>banked</b> sharply to the left as it aligned with the coastal runway.",
+                "translation": "Uçak kıyıdaki pistle hizalanırken sola doğru keskin bir şekilde <b>yana yattı</b>."
+            }
+        },
+        {
+            "sense_id": "def_6",
+            "core_meaning_en": "To rely heavily on someone or something, or to be confident that something will happen (used with 'on').",
+            "core_meaning_tr": "Güvenmek, bel bağlamak, kesin gözüyle bakmak ('bank on' deyimsel fiiliyle).",
+            "context_tags": [
+                "idiomatic",
+                "communication",
+                "exams"
+            ],
+            "grammar_pattern": "phrasal verb (bank on + sb / sth / V-ing)",
+            "example": {
+                "sentence": "Small coastal hotels are <b>banking on</b> a long, warm summer to recover from last year's losses.",
+                "translation": "Küçük sahil otelleri geçen yılki zararlarını telafi etmek için uzun ve sıcak bir yaza <b>bel bağlıyor</b>."
             }
         }
     ],
     "grammar_profile": {
         "structures": [
             {
-                "pattern": "bank of (river/cloud)",
+                "pattern": "at the bank vs. in the bank",
                 "usage_level": "Core",
-                "notes_tr": "Sadece para için değil, birikinti veya set anlamında da kullanılır.",
-                "example": "A huge bank of clouds appeared.",
-                "example_tr": "Devasa bir bulut kümesi (yığını) belirdi."
+                "notes_tr": "<b>at the bank</b> bir kişinin işlem yapmak veya çalışmak üzere banka şubesinde bulunduğunu anlatır. <b>in the bank</b> ise ya paranın hesapta güvende durduğunu (soyut/finansal) ya da kişinin tam olarak binanın iç mekanında olduğunu vurgular.",
+                "example": "She is waiting <b>at the bank</b> right now, even though she already has enough savings <b>in the bank</b>.",
+                "example_tr": "Hesabında (<b>bankada</b>) zaten yeterli birikimi olmasına rağmen şu an <b>bankada (şubede)</b> bekliyor."
             },
             {
-                "pattern": "bank with (institution)",
+                "pattern": "on the bank(s) of + river / canal / lake",
                 "usage_level": "Core",
-                "notes_tr": "Hangi bankayla çalıştığınızı söylerken 'use' yerine 'bank with' fiili tercih edilir.",
-                "example": "I bank with Chase.",
-                "example_tr": "Bankacılık işlemlerimi Chase ile yapıyorum (Chase müşterisiyim)."
+                "notes_tr": "Nehir veya göl kıyısı bir yüzey/kenar olduğu için İngilizcede daima <b>on</b> edatıyla kullanılır; asla '*in the bank of the river' denmez. Genellikle iki yakayı kapsayan tarihi veya coğrafi anlatımlarda çoğul (<b>on the banks of the Nile</b>) tercih edilir.",
+                "example": "The historic wooden bridge connects two villages built <b>on the banks of</b> the river.",
+                "example_tr": "Tarihi ahşap köprü, nehrin <b>kıyılarında</b> kurulmuş iki köyü birbirine bağlıyor."
+            },
+            {
+                "pattern": "open / close / have a bank account & bank with + [institution]",
+                "usage_level": "Core",
+                "notes_tr": "Finansal İngilizcede <b>bank</b> başka bir isimden önce gelerek tamlama kurar (<b>bank account, bank transfer, bank statement</b>). Hangi bankanın müşterisi olduğunuzu söylerken 'use' yerine doğrudan <b>bank with</b> fiili kullanılır.",
+                "example": "Students must <b>open a bank account</b> before receiving their scholarship; most of them <b>bank with</b> a digital lender.",
+                "example_tr": "Öğrenciler burslarını almadan önce bir <b>banka hesabı açmak</b> zorundadır; çoğu dijital bir kurumla <b>çalışmaktadır</b>."
+            },
+            {
+                "pattern": "bank on + sb / sth / V-ing (or sb + V-ing)",
+                "usage_level": "Advanced",
+                "notes_tr": "YDS, YÖKDİL ve YDT'de çok değerli bir phrasal verb'dür; <b>rely on / count on / depend on</b> ile birebir eş anlamlıdır. <b>on</b> bir edat olduğu için arkasından fiil gelirse kesinlikle <b>V-ing (gerund)</b> alır; asla 'to V1' gelmez.",
+                "example": "You shouldn't <b>bank on</b> the weather <b>staying</b> clear all afternoon in the mountains.",
+                "example_tr": "Dağlarda havanın tüm öğleden sonra açık <b>kalacağına bel bağlamamalısın</b>."
+            },
+            {
+                "pattern": "a bank of + plural / uncountable noun",
+                "usage_level": "Niche",
+                "notes_tr": "Büyük bir bulut, sis veya kar kütlesini ya da yan yana dizilmiş cihaz/düğme/ekran sırasını ifade etmek için kullanılır.",
+                "example": "Inside the control room, engineers monitored a glowing <b>bank of</b> high-resolution screens.",
+                "example_tr": "Kontrol odasının içinde mühendisler parlak bir yüksek çözünürlüklü ekran <b>sırasını (panelini)</b> izliyordu."
             }
         ],
         "tense_logic": {
-            "why_use_it": "Durum bildirdiği için (yer) Geniş Zaman; eylem bildirdiği için (para yatırmak veya güvenmek) Şimdiki Zaman ile kullanılabilir.",
+            "why_use_it": "<b>Bank</b> bir isim olarak tüm zamanlarla rahatça kullanılır. Fiil olarak kullanıldığında ise bir <b>eylem fiili (action verb)</b> gibi davranır: örneğin bir uçağın yana yatması (<b>was banking</b>) veya bir sonuca bel bağlamak (<b>am banking on</b>) <b>Continuous (-ing)</b> zamanlarla son derece doğaldır. Özellikle <b>'I am banking on your help'</b> kalıbı şu anki güçlü beklentiyi ve güveni vurgulamak için Present Continuous ile çok sık tercih edilir.",
             "critical_comparison": {
-                "context": "Bank vs Shore vs Coast",
-                "rule": "'Bank' nehir (river/canal) kenarıdır. 'Shore' göl veya deniz kenarıdır. 'Coast' ülkenin denize kıyısı olan bölgesidir (sahil şeridi).",
-                "example_wrong": "We walked along the sea bank.",
-                "example_wrong_tr": "Deniz seddi/kıyısı (Yanlış: 'Sea shore' veya 'Coast' denmeli).",
-                "example_right": "We walked along the river bank.",
-                "example_right_tr": "Nehir kıyısında yürüdük."
+                "context": "Bank vs. Shore vs. Coast (Coğrafi Kıyı Ayrımı)",
+                "rule": "Türkçede hepsi 'kıyı' diye çevrilse de İngilizcede su kütlesine göre sözcük seçimi katıdır: <b>bank</b> yalnızca <b>nehir, dere, kanal</b> (ve bazen küçük göl) kenarıdır. <b>shore</b> deniz, okyanus veya büyük göl kıyısıdır. <b>coast</b> ise bir ülkenin denizle buluştuğu geniş <b>sahil şeridi / kıyı bölgesi</b>dir.",
+                "example_wrong": "We rented a small cottage right on the sea bank during our summer holiday.",
+                "example_wrong_tr": "Yaz tatilimizde tam deniz kıyısında küçük bir kulübe kiraladık. (YANLIŞ: Deniz için 'bank' kullanılmaz; 'seashore' veya 'coast' denmelidir!)",
+                "example_right": "We rented a small cottage on the peaceful <b>river bank</b>, far away from the crowded <b>coast</b>.",
+                "example_right_tr": "Kalabalık <b>sahil şeridinden</b> çok uzakta, huzurlu <b>nehir kıyısında</b> küçük bir kulübe kiraladık."
             }
         }
     },
     "sentence_progression": {
-        "description": "Temel finans kurumundan soyut 'güvenme' anlamına geçiş.",
+        "description": "Temel günlük banka kullanımından coğrafi anlama, havacılık fiiline ve akademik phrasal verb yapısına aşamalı geçiş.",
         "levels": [
             {
                 "cefr": "A1",
-                "en": "Is there a bank near here?",
-                "tr": "Buralarda bir banka var mı?",
-                "grammar_focus": "There is / There are"
+                "en": "Is there a <b>bank</b> near the train station where I can exchange money?",
+                "tr": "Tren istasyonunun yakınında para bozdurabileceğim bir <b>banka</b> var mı?",
+                "grammar_focus": "There is / Is there + location preposition (near)"
             },
             {
                 "cefr": "A2",
-                "en": "I put my money in the bank to keep it safe.",
-                "tr": "Paramı güvende tutmak için bankaya koydum.",
-                "grammar_focus": "Infinitives of Purpose"
+                "en": "Last Sunday, we had a quiet picnic on the grassy <b>bank</b> of the river.",
+                "tr": "Geçen pazar nehrin çimenli <b>kıyısında</b> sakin bir piknik yaptık.",
+                "grammar_focus": "Past Simple + 'on the bank of' geographical phrase"
             },
             {
                 "cefr": "B1",
-                "en": "The plane banked to the right before landing.",
-                "tr": "Uçak inişten önce sağa yattı.",
-                "grammar_focus": "Past Simple (Verb usage)"
+                "en": "Before moving abroad, you should open an international <b>bank</b> account to avoid high transfer fees.",
+                "tr": "Yurt dışına taşınmadan önce yüksek transfer ücretlerinden kaçınmak için uluslararası bir <b>banka</b> hesabı açmalısın.",
+                "grammar_focus": "Modal advice (should) + infinitive of purpose + compound noun"
             },
             {
                 "cefr": "B2",
-                "en": "Don't bank on him helping you; he is very unreliable.",
-                "tr": "Onun sana yardım edeceğine bel bağlama; çok güvenilmezdir.",
-                "grammar_focus": "Phrasal Verbs (Bank on)"
+                "en": "Don't <b>bank</b> on receiving the grant this month; the committee has already delayed its review twice.",
+                "tr": "Hibeyi bu ay alacağına <b>bel bağlama</b>; komite incelemesini şimdiden iki kez erteledi.",
+                "grammar_focus": "Phrasal verb (bank on + V-ing) + Present Perfect context"
             },
             {
                 "cefr": "C1",
-                "en": "The central bank intervened to stabilize the currency.",
-                "tr": "Merkez bankası para birimini istikrara kavuşturmak için müdahale etti.",
-                "grammar_focus": "Economic Terminology"
+                "en": "Having intervened aggressively to curb inflation, the central <b>bank</b> still had to reassure investors that commercial lenders would not go bankrupt.",
+                "tr": "Enflasyonu dizginlemek için kararlı bir müdahalede bulunmuş olan merkez <b>bankası</b>, yine de yatırımcılara ticari kredi kuruluşlarının iflas etmeyeceği konusunda güvence vermek zorunda kaldı.",
+                "grammar_focus": "Perfect participle clause + macroeconomic terminology"
             }
         ]
     },
     "collocations": {
         "modifiers_adverbs": [
             {
-                "turkish": "dik, sarp",
-                "word": "steep",
-                "strength": "medium",
-                "example": "A steep river bank.",
-                "example_tr": "Sarp (dik) bir nehir kıyısı."
+                "turkish": "merkez bankası",
+                "word": "central bank",
+                "strength": "strong",
+                "example": "The <b>central bank</b> kept interest rates unchanged to support steady economic growth.",
+                "example_tr": "<b>Merkez bankası</b> istikrarlı ekonomik büyümeyi desteklemek için faiz oranlarını sabit tuttu."
             },
             {
-                "turkish": "merkez",
-                "word": "central",
+                "turkish": "yatırım bankası",
+                "word": "investment bank",
                 "strength": "strong",
-                "example": "The Central Bank raised interest rates.",
-                "example_tr": "Merkez Bankası faiz oranlarını artırdı."
+                "example": "She was recruited by a leading <b>investment bank</b> in London shortly after graduation.",
+                "example_tr": "Mezuniyetinden kısa süre sonra Londra'daki önde gelen bir <b>yatırım bankası</b> tarafından işe alındı."
+            },
+            {
+                "turkish": "nehir kıyısı",
+                "word": "river bank",
+                "strength": "strong",
+                "example": "Heavy spring rainfall eroded nearly ten meters of the muddy <b>river bank</b>.",
+                "example_tr": "Şiddetli bahar yağışları çamurlu <b>nehir kıyısının</b> neredeyse on metresini aşındırdı."
+            },
+            {
+                "turkish": "banka hesabı",
+                "word": "bank account",
+                "strength": "strong",
+                "example": "Please double-check your <b>bank account</b> number before confirming the payment.",
+                "example_tr": "Ödemeyi onaylamadan önce lütfen <b>banka hesabı</b> numaranızı iki kez kontrol edin."
+            },
+            {
+                "turkish": "banka havalesi / transferi",
+                "word": "bank transfer",
+                "strength": "strong",
+                "example": "Tuition fees can be paid either by credit card or by direct <b>bank transfer</b>.",
+                "example_tr": "Öğrenim ücretleri kredi kartıyla ya da doğrudan <b>banka havalesiyle</b> ödenebilir."
+            },
+            {
+                "turkish": "kan bankası / veri bankası",
+                "word": "blood / data bank",
+                "strength": "strong",
+                "example": "Researchers cross-checked the patient's genetic profile against an international <b>data bank</b> while securing plasma from the regional <b>blood bank</b>.",
+                "example_tr": "Araştırmacılar, bölge <b>kan bankasından</b> plazma temin ederken hastanın genetik profilini uluslararası bir <b>veri bankasıyla</b> karşılaştırdı."
             }
         ],
         "verbs_preceding": [
             {
-                "turkish": "para yatırmak",
-                "word": "deposit",
-                "example": "I need to deposit this check at the bank.",
-                "example_tr": "Bu çeki bankaya yatırmam lazım."
+                "turkish": "bankaya para yatırmak",
+                "word": "deposit (money) in",
+                "example": "He walked downtown to <b>deposit</b> his monthly earnings in the <b>bank</b>.",
+                "example_tr": "Aylık kazancını <b>bankaya yatırmak</b> için şehir merkezine yürüdü."
             },
             {
-                "turkish": "soymak",
+                "turkish": "bankadan para çekmek",
+                "word": "withdraw (money) from",
+                "example": "Tourists can easily <b>withdraw</b> local currency from any major <b>bank</b> using an international card.",
+                "example_tr": "Turistler uluslararası bir kartla herhangi bir büyük <b>bankadan</b> kolayca yerel para birimi <b>çekebilir</b>."
+            },
+            {
+                "turkish": "banka soymak",
                 "word": "rob",
-                "example": "They planned to rob a bank.",
-                "example_tr": "Banka soymayı planladılar."
+                "example": "In the classic thriller, three retired engineers plot to <b>rob</b> a high-security <b>bank</b> without firing a shot.",
+                "example_tr": "Klasik gerilim filminde üç emekli mühendis, tek kurşun sıkmadan yüksek güvenlikli bir <b>bankayı soymayı</b> planlar."
+            },
+            {
+                "turkish": "banka hesabı açmak / kapatmak",
+                "word": "open / close an account at",
+                "example": "You will need a valid passport and proof of address to <b>open an account at</b> a British <b>bank</b>.",
+                "example_tr": "Bir İngiliz <b>bankasında hesap açmak</b> için geçerli bir pasaport ve adres belgesine ihtiyacınız olacak."
+            },
+            {
+                "turkish": "(nehir) kıyılarını / yataklarını aşmak, taşmak",
+                "word": "burst / overflow its",
+                "example": "After three days of relentless downpours, the swollen river finally <b>burst its banks</b>.",
+                "example_tr": "Üç gün süren aralıksız sağanakların ardından kabaran nehir sonunda <b>kıyılarını aştı (taştı)</b>."
             }
         ]
     },
     "lexical_nuance": {
         "synonym_scale": {
-            "concept": "Financial Institutions",
-            "turkishConcept": "Finans Kurumları",
-            "description": "Para yönetilen yerler",
+            "concept": "Waterfront & Land-Edge Geography (River to Ocean Scale)",
+            "turkishConcept": "Su Kıyısı ve Sahil Coğrafyası (Nehirden Okyanusa Ölçek)",
+            "description": "Türkçede hepsi 'kıyı' veya 'sahil' olarak karşılanabilen ancak İngilizce okuma parçalarında (YDS/YÖKDİL/IELTS) suyun türüne, insan müdahalesine ve coğrafi ölçeğe göre keskin biçimde ayrılan beş temel terim.",
             "scale": [
                 {
-                    "value": 5,
+                    "value": 2,
                     "word": "bank",
-                    "turkish": "banka",
-                    "note": "Genel ticari kurum",
-                    "usage": "General public",
-                    "description_tr": "Bireysel ve ticari işlemlerin yapıldığı standart kurum.",
-                    "example_en": "Open a bank account.",
-                    "example_tr": "Banka hesabı açmak.",
-                    "strength": "Standard"
+                    "turkish": "nehir / kanal kıyısı",
+                    "note": "Akarsu ve kanal kenarı",
+                    "usage": "Nehir, dere, kanal ve küçük göllerin doğal eğimli iki yakası için kullanılır.",
+                    "description_tr": "Deniz veya okyanus için kesinlikle kullanılmaz; bir akarsuyun yatağını çevreleyen toprak veya çimenli eğimli kenardır.",
+                    "example_en": "Willow trees leaned gracefully over the eastern <b>bank</b> of the stream.",
+                    "example_tr": "Söğüt ağaçları derenin doğu <b>kıyısına</b> doğru zarifçe eğilmişti.",
+                    "strength": "Dar / İç Su"
                 },
                 {
-                    "value": 7,
-                    "word": "credit union",
-                    "turkish": "kredi birliği (kooperatif)",
-                    "note": "Üye odaklı, kar amacı gütmeyen",
-                    "usage": "Members only",
-                    "description_tr": "Genellikle belirli bir grubun (ör: öğretmenler) üye olduğu, kar amacı gütmeyen finans kuruluşu.",
-                    "example_en": "Join a credit union.",
-                    "example_tr": "Kredi birliğine katılmak.",
-                    "strength": "Specific"
+                    "value": 4,
+                    "word": "embankment",
+                    "turkish": "set, rıhtım dolgusu, taşkın duvarı",
+                    "note": "İnsan yapımı yükseltilmiş kıyı/set",
+                    "usage": "Selleri önlemek ya da yol/demiryolu geçirmek için nehir kenarına inşa edilen taş veya toprak yapıdır.",
+                    "description_tr": "Doğal 'bank' kelimesinden türemiştir (em- + bank + -ment); doğallıktan mühendislik yapısına geçişi gösterir.",
+                    "example_en": "Victorian engineers built the Thames <b>Embankment</b> to protect central London from flooding.",
+                    "example_tr": "Viktorya dönemi mühendisleri Londra merkezini sellerden korumak için Thames <b>Setini (Rıhtımını)</b> inşa etti.",
+                    "strength": "Yapay / Mühendislik"
                 },
                 {
-                    "value": 9,
-                    "word": "treasury",
-                    "turkish": "hazine",
-                    "note": "Devletin kasası",
-                    "usage": "Government",
-                    "description_tr": "Devletin mali işlerini yöneten en üst kurum.",
-                    "example_en": "US Treasury Department.",
-                    "example_tr": "ABD Hazine Bakanlığı.",
-                    "strength": "Highest Authority"
+                    "value": 6,
+                    "word": "beach",
+                    "turkish": "plaj, kumsal",
+                    "note": "Kum veya çakıl kaplı dinlenme alanı",
+                    "usage": "Yüzmek, güneşlenmek veya yürümek için uygun kumlu/çakıllı deniz ya da göl kenarıdır.",
+                    "description_tr": "Coğrafi sınırdan çok yüzey dokusuna (kum/çakıl) ve tatil/dinlenme işlevine odaklanır.",
+                    "example_en": "Families gathered on the sandy <b>beach</b> to watch the Mediterranean sunset.",
+                    "example_tr": "Aileler Akdeniz gün batımını izlemek için kumlu <b>plajda</b> toplandı.",
+                    "strength": "Orta / Yerel"
+                },
+                {
+                    "value": 8,
+                    "word": "shore",
+                    "turkish": "deniz veya göl kıyısı",
+                    "note": "Suyun karayla buluştuğu sınır çizgisi",
+                    "usage": "Deniz, okyanus veya büyük göllerin karayla temas ettiği kenar şerididir; genellikle denizden karaya bakan bakış açısında kullanılır.",
+                    "example_en": "The exhausted swimmers finally spotted the lights of the <b>shore</b> through the mist.",
+                    "example_tr": "Bitkin düşen yüzücüler sisin arasından nihayet <b>kıyının</b> ışıklarını seçebildi.",
+                    "strength": "Geniş / Su Sınırı"
+                },
+                {
+                    "value": 10,
+                    "word": "coast",
+                    "turkish": "sahil şeridi, kıyı bölgesi",
+                    "note": "Harita ve ülke ölçeğinde deniz kıyısı",
+                    "usage": "Bir ülkenin veya kıtanın deniz/okyanus boyunca uzanan geniş coğrafi bölgesini anlatır (asla göl veya nehir için kullanılmaz).",
+                    "description_tr": "En büyük coğrafi ölçeğe sahiptir; iklim, haritacılık, turizm ve ekonomi metinlerinde kullanılır (örn. Aegean coast).",
+                    "example_en": "Turkey's southern <b>coast</b> attracts millions of international visitors every summer.",
+                    "example_tr": "Türkiye'nin güney <b>kıyı şeridi</b> her yaz milyonlarca uluslararası ziyaretçiyi çeker.",
+                    "strength": "En Geniş / Bölgesel"
                 }
             ]
         },
@@ -200,141 +335,203 @@
     "pragmatics": {
         "idioms_and_phrases": [
             {
-                "phrase": "break the bank",
-                "meaning_tr": "çok pahalı olmak, cep yakmak (olumsuz cümlede: bütçeyi sarsmak)",
-                "register": "informal",
-                "example": "Buying a new car won't break the bank.",
-                "example_tr": "Yeni bir araba almak bütçeyi sarsmaz (çok da pahalı değil). "
-            },
-            {
-                "phrase": "bank on (someone/something)",
+                "phrase": "bank on (someone / something)",
                 "meaning_tr": "bel bağlamak, kesin gözüyle bakmak, güvenmek",
                 "register": "idiomatic",
-                "example": "I'm banking on your support.",
-                "example_tr": "Desteğine güveniyorum (bel bağlıyorum)."
+                "example": "You can <b>bank on</b> Leyla to deliver the financial report ahead of the deadline.",
+                "example_tr": "Leyla'nın finansal raporu son tarihten önce teslim edeceğine <b>kesinlikle güvenebilirsin</b>."
+            },
+            {
+                "phrase": "break the bank",
+                "meaning_tr": "bütçeyi sarsmak, çok pahalıya patlamak (genellikle olumsuz cümlede 'cep yakmamak' anlamında)",
+                "register": "informal",
+                "example": "Cooking healthy meals at home doesn't have to <b>break the bank</b>.",
+                "example_tr": "Evde sağlıklı yemekler pişirmek <b>bütçeyi sarsmak (cep yakmak)</b> zorunda değil."
+            },
+            {
+                "phrase": "laugh all the way to the bank",
+                "meaning_tr": "eleştirilere aldırış etmeden kolayca veya zahmetsizce çok para kazanıp keyfini sürmek",
+                "register": "idiomatic",
+                "example": "Critics mocked the simple puzzle app, yet its creators are <b>laughing all the way to the bank</b>.",
+                "example_tr": "Eleştirmenler bu basit bulmaca uygulamasıyla dalga geçti ama geliştiricileri <b>parayı kırıp keyfini sürüyor</b>."
+            },
+            {
+                "phrase": "piggy bank",
+                "meaning_tr": "kumbara (özellikle çocukların bozuk para biriktirdiği domuz biçimli kumbara)",
+                "register": "informal",
+                "example": "He smashed his childhood <b>piggy bank</b> to buy his sister a birthday bicycle.",
+                "example_tr": "Kız kardeşine doğum günü bisikleti almak için çocukluk <b>kumbarasını</b> kırdı."
+            },
+            {
+                "phrase": "bank holiday",
+                "meaning_tr": "(İngiltere ve İrlanda'da) resmi tatil günü",
+                "register": "neutral",
+                "example": "Traffic along the motorway is always heavy on the August <b>bank holiday</b> weekend.",
+                "example_tr": "Ağustos ayındaki <b>resmi tatil</b> hafta sonunda otoyoldaki trafik her zaman yoğundur."
             }
         ],
         "sociolinguistics": {
-            "topic": "Polysemy (Çok Anlamlılık)",
-            "note_en": "'Bank' is a classic example of polysemy. Context is key. 'Meeting at the bank' could mean a financial meeting or a picnic by the river.",
-            "note_tr": "'Bank' kelimesi bağlama göre çok değişir. 'Bankada buluşalım' cümlesi para çekmek için de olabilir, nehir kenarında piknik yapmak için de."
+            "topic": "Polysemy & Transatlantic Banking Vocabulary (UK vs. US)",
+            "note_en": "'Bank' is a textbook example of polysemy whose meaning depends entirely on context: 'meeting by the bank' can refer to a financial branch or a riverside picnic. Moreover, everyday banking terms diverge sharply between British and American English: UK speakers say 'bank holiday', 'banknote', 'current account', and 'cashier', whereas US speakers prefer 'federal holiday', 'bill', 'checking account', and 'bank teller'.",
+            "note_tr": "<b>'Bank'</b>, anlamı tamamen bağlama bağlı olan klasik bir çok anlamlı (polysemous) kelimedir; <b>'meeting at the bank'</b> finansal bir randevuyu, <b>'meeting on the bank'</b> ise nehir kenarında bir buluşmayı anlatır. Ayrıca İngiliz (UK) ve Amerikan (US) İngilizcesi arasında günlük bankacılık sözlüğünde önemli farklar vardır: İngiltere'de <b>bank holiday</b> (resmi tatil), <b>banknote</b> (kağıt para), <b>current account</b> (vadesiz hesap) ve <b>cashier</b> (gişe görevlisi) yaygınken; ABD'de sırasıyla <b>federal holiday</b>, <b>bill</b>, <b>checking account</b> ve <b>bank teller</b> tercih edilir."
         }
     },
     "cultural_context": {
         "register": {
             "level": "neutral",
-            "description": "Her alanda kullanılır."
+            "description": "En temel A1 günlük diyaloglardan ('Where is the nearest bank?') en üst düzey makroekonomi, coğrafya, tıp ('blood bank') ve havacılık metinlerine kadar her düzeyde doğal biçimde kullanılan çekirdek bir sözcüktür."
         },
         "inclusive_language": {
-            "title": "N/A",
-            "content": "Nötr."
+            "title": "Finansal Kapsayıcılık Terminolojisi: 'Unbanked' ve 'Underbanked'",
+            "content": "Küresel ekonomi, kalkınma ve IELTS/YDS okuma metinlerinde banka hesabına erişimi olmayan bireyler için küçümseyici ifadeler yerine tarafsız ve teknik <b>'unbanked'</b> (bankacılık sistemine dahil olmayan) ve <b>'underbanked'</b> (bankacılık hizmetlerinden yetersiz yararlanan) terimleri kullanılır. Mobil bankacılık (fintech) bağlamında <b>'financial inclusion'</b> (finansal kapsayıcılık) kavramıyla sıkça birlikte geçer."
         },
         "grammar_nuance": {
-            "title": "Bank Holiday",
-            "content": "İngiltere'de (UK) resmi tatillere 'Bank Holiday' denir, çünkü bankalar kapalıdır. ABD'de 'Federal Holiday' denir."
+            "title": "İngiltere'de Resmi Tatil Neden 'Bank Holiday'dir?",
+            "content": "1871 yılında Birleşik Krallık Parlamentosu'nda kabul edilen <b>Bank Holidays Act</b> (Banka Tatilleri Yasası) ile bankaların kapalı olacağı belirli günler resmiyet kazandı. Bankalar kapanınca ticaret ve iş yerleri de durduğu için bu günler zamanla tüm toplumun resmi tatili haline geldi. Ayrıca coğrafi kullanımda büyük nehirlerin iki yakasını anlatırken kelime sıkça çoğul kullanılır: <b>'on the banks of the Thames / Nile / Euphrates'</b>."
         },
         "business_english": {
-            "title": "Banking Terminology",
-            "content": "Finans dünyasında 'Investment Banking', 'Central Banking', 'Online Banking' gibi onlarca alt dal vardır.",
+            "title": "Küresel Finans, Kriz ve Rezerv Terminolojisi",
+            "content": "Kurumsal ve akademik ekonomi metinlerinde <b>central bank</b> (merkez bankası), <b>investment bank</b> (yatırım bankası) ve <b>bankrupt</b> (iflas etmiş — İtalyanca <i>banca rotta</i>: kırık tezgâh!) en yüksek frekanslı terimler arasındadır. Buna ek olarak strateji toplantılarında <b>bank on</b> (bir öngörüye güvenmek/bel bağlamak) ve teknoloji-sağlık sektörlerinde <b>data bank</b> (veri bankası) ile <b>blood bank</b> (kan bankası) gibi bileşik terimler modern iş İngilizcesinin vazgeçilmezlerindendir.",
             "keywords": [
-                "overdraft",
-                "interest rate",
-                "teller"
+                "central bank",
+                "investment bank",
+                "bankrupt",
+                "bank on",
+                "data bank",
+                "blood bank",
+                "bank transfer",
+                "overdraft"
             ]
         },
         "trivia": {
-            "title": "Kelime Kökeni (Masa)",
-            "content": "Bank kelimesi İtalyanca 'banca' (masa/dizüstü tezgah) kelimesinden gelir. Eskiden tefeciler/bankerler işlemlerini pazar yerlerinde bir bank/masa üzerinde yaparlardı. İflas edenlerin masası kırılırdı (Banca Rotta -> Bankrupt)."
+            "title": "Kırık Masa = İflas! (Banca Rotta → Bankrupt)",
+            "content": "Rönesans İtalya'sında (özellikle Floransa ve Venedik'te) sarraflar ve para tacirleri pazar meydanlarında ahşap bir masa veya tezgâh üzerinde işlem yapardı. İtalyancada bu masaya <b>banca</b> denirdi ('bank' ve 'banka' buradan gelir!). Bir sarraf borçlarını ödeyemeyip müşterilerini dolandırdığında veya parası bittiğinde, şehir yetkilileri herkesin gözü önünde o sarrafın ahşap tezgâhını baltayla kırardı. İşte İtalyanca <b>'banca rotta'</b> (kırık masa/tezgâh) ifadesi İngilizceye <b>bankrupt</b> (iflas etmiş) olarak geçmiştir!"
         }
     },
     "exam_strategies": {
         "frequency": {
-            "yds": 60,
-            "yokdil": 50,
-            "ydt": 55,
-            "description": "Ekonomi metinlerinde birincil anlamıyla, doğa metinlerinde ikincil anlamıyla (nehir kıyısı) sıkça çıkar."
+            "yds": 72,
+            "yokdil": 68,
+            "ydt": 78,
+            "description": "YDS, YÖKDİL ve YDT'de üç ana eksende karşınıza çıkar: (1) Ekonomi metinlerinde merkez/yatırım bankaları ve iflas ('bankrupt'), (2) Ekoloji ve tarih parçalarında 'river bank' (nehir kıyısı) çok anlamlılık tuzağı, (3) Phrasal verb sorularında 'bank on' (= rely on / count on)."
         },
         "vocabulary": [
             {
-                "title": "Çeldirici Anlam",
-                "content": "Sınavda bir ekoloji parçası okuyorsanız ve 'They destroyed the banks' diyorsa, bankaları soymadılar, nehir kıyılarını tahrip ettiler demektir. Bağlama dikkat edin.",
-                "example": "Erosion of the river <b>banks</b>.",
-                "example_tr": "Nehir kıyılarının erozyonu."
+                "title": "Çok Anlamlılık (Polysemy) Tuzağı: Finans mı, Nehir Kıyısı mı?",
+                "content": "YÖKDİL Fen/Sosyal veya YDS okuma parçalarında arkeoloji, tarım ya da ekoloji anlatılırken <b>'banks'</b> kelimesini görürseniz aklınıza hemen finans kurumu gelmesin! <b>'erode the banks'</b> (kıyıları aşındırmak), <b>'settle along the banks'</b> (kıyılara yerleşmek) veya <b>'overflow its banks'</b> (taşmak) ifadeleri tamamen nehir/kanal kıyısını anlatır.",
+                "example": "Rapid deforestation has accelerated the erosion of the river <b>banks</b> across the valley.",
+                "example_tr": "Hızlı ormansızlaşma, vadi boyunca nehir <b>kıyılarının</b> erozyonunu hızlandırdı."
+            },
+            {
+                "title": "Etimolojiyle Çekirdek Kelime Avı: Bankrupt & Embankment",
+                "content": "Kökenini bildiğinizde iki zor C1/B2 sınav kelimesini zahmetsizce çözersiniz: <b>bankrupt</b> (kırık masa → iflas etmiş / <b>go bankrupt</b> = iflas etmek) ekonomi sorularının, <b>embankment</b> (kıyıya kurulan dolgu/set) ise coğrafya ve mühendislik metinlerinin vazgeçilmezidir.",
+                "example": "Without emergency state loans, several regional airlines could go <b>bankrupt</b> within months.",
+                "example_tr": "Acil devlet kredileri olmadan birkaç bölgesel havayolu şirketi aylar içinde <b>iflas edebilir</b>."
             }
         ],
         "grammar": [
             {
-                "title": "Phrasal Verb (Bank on)",
-                "content": "'Rely on', 'Count on', 'Depend on' ve 'Bank on' eş anlamlıdır. Hepsi 'on' edatı alır ve güvenmek/bel bağlamak demektir.",
-                "example": "You can <b>bank on</b> it.",
-                "example_tr": "Buna güvenebilirsin."
+                "title": "YDS / YDT Phrasal Verb Eşdeğerliği: Bank on = Rely on / Count on",
+                "content": "Phrasal verb ve eş anlam (restatement) sorularında <b>bank on</b> doğrudan <b>rely on, count on, depend on</b> yerine kullanılır. Kritik gramer kuralı: <b>on</b> edatından sonra fiil gelirse mutlaka <b>V-ing</b> alır (örn. <b>bank on winning</b> — asla '*bank on to win' değil!).",
+                "example": "Exporters cannot <b>bank on</b> currency rates <b>remaining</b> stable throughout the fiscal year.",
+                "example_tr": "İhracatçılar döviz kurlarının mali yıl boyunca sabit <b>kalacağına bel bağlayamazlar</b>."
+            },
+            {
+                "title": "Edat (Preposition) Tuzakları: on the bank / at the bank / bank with",
+                "content": "Sınavdaki edat boşluklarında su kenarı için daima <b>on the bank(s) of</b>, banka şubesinde fiziksel bulunma için <b>at the bank</b>, hesapta para tutma için <b>in the bank</b> ve bir bankanın müşterisi olma için <b>bank with</b> seçilir.",
+                "example": "Ancient traders built stone warehouses <b>on the banks of</b> the canal to store grain.",
+                "example_tr": "Antik tüccarlar tahıl depolamak için kanalın <b>kıyılarında</b> taş ambarlar inşa ettiler."
             }
         ],
         "reading": [
             {
-                "title": "Kelime Oyunu",
-                "content": "'Food Bank' (Gıda Bankası) veya 'Blood Bank' (Kan Bankası) terimlerinde para değil, 'biriktirme ve dağıtma merkezi' anlamı vardır.",
-                "example": "Donating to the food bank.",
-                "example_tr": "Gıda bankasına bağış yapmak."
+                "title": "YÖKDİL Sağlık & Fen Metinlerinde Rezerv Bileşikleri",
+                "content": "Paragraflarda <b>blood bank</b> (kan bankası), <b>seed bank</b> (tohum bankası), <b>gene bank</b> (gen bankası), <b>food bank</b> (gıda bankası) veya <b>data bank</b> (veri bankası) gördüğünüzde kelimenin 'para' değil, <b>'kritik kaynakların korunduğu ve gerektiğinde dağıtıldığı merkezi rezerv'</b> anlamında kullanıldığını hemen fark edin.",
+                "example": "The Svalbard Global Seed Vault acts as a backup <b>seed bank</b> for humanity's agricultural biodiversity.",
+                "example_tr": "Svalbard Küresel Tohum Deposu, insanlığın tarımsal biyoçeşitliliği için yedek bir <b>tohum bankası</b> işlevi görür."
+            },
+            {
+                "title": "Doğa ve İklim Paragraflarında Taşkın İfadeleri",
+                "content": "İklim değişikliği konulu YDS/IELTS metinlerinde <b>'burst its banks'</b> veya <b>'overflow its banks'</b> kalıpları sel felaketinin başlangıcını işaret eder ve hemen ardından sonuç/neden sorusu gelir.",
+                "example": "Unusually rapid snowmelt caused the river to <b>overflow its banks</b>, submerging surrounding farmland.",
+                "example_tr": "Alışılmadık derecede hızlı kar erimesi nehrin <b>kıyılarını aşmasına (taşmasına)</b> ve çevredeki tarım arazilerinin sular altında kalmasına yol açtı."
             }
         ]
     },
     "morphology_tree": {
-        "root": "Banca (Italian - bench/table)",
+        "root": "Proto-Germanic *bankiz (yığın, set, sıra) → İtalyanca banca (sarraf masası / tezgâh)",
         "family_members": [
             {
                 "pos": "noun",
                 "word": "bank",
                 "level": "A1",
-                "suffix": "N/A",
-                "note": "banka veya kıyı",
-                "example": "Where is the bank?",
-                "example_tr": "Banka nerede?"
+                "suffix": "— (kök)",
+                "note": "Banka (finans kurumu); nehir/kanal kıyısı; depo/rezerv merkezi",
+                "example": "The historic stone <b>bank</b> stands right across from the wooded river <b>bank</b>.",
+                "example_tr": "Tarihi taş <b>banka</b>, ağaçlık nehir <b>kıyısının</b> tam karşısında yer alıyor."
             },
             {
                 "pos": "noun",
                 "word": "banker",
                 "level": "B1",
                 "suffix": "-er",
-                "note": "bankacı",
-                "example": "He works as a banker.",
-                "example_tr": "Bankacı olarak çalışıyor."
+                "note": "Bankacı, üst düzey banka yöneticisi veya finansçı",
+                "example": "After a decade as an investment <b>banker</b>, he retired to teach economics at a university.",
+                "example_tr": "On yıl yatırım <b>bankacısı</b> olarak çalıştıktan sonra bir üniversitede ekonomi öğretmek için emekli oldu."
             },
             {
                 "pos": "noun",
                 "word": "banking",
-                "level": "B2",
+                "level": "B1",
                 "suffix": "-ing",
-                "note": "bankacılık sektörü/işlemleri",
-                "example": "Online banking is fast.",
-                "example_tr": "İnternet bankacılığı hızlıdır."
+                "note": "Bankacılık sektörü veya bankacılık işlemleri (mobile/online banking)",
+                "example": "Mobile <b>banking</b> has made it possible to pay bills from anywhere in seconds.",
+                "example_tr": "Mobil <b>bankacılık</b>, dünyanın her yerinden saniyeler içinde fatura ödemeyi mümkün kıldı."
             },
             {
                 "pos": "noun",
                 "word": "banknote",
                 "level": "B1",
-                "suffix": "compound",
-                "note": "kağıt para",
-                "example": "A 10-dollar banknote.",
-                "example_tr": "10 dolarlık banknot."
+                "suffix": "compound (bank + note)",
+                "note": "Kağıt para, banknot (UK; ABD'de daha çok 'bill')",
+                "example": "Modern polymer <b>banknotes</b> are far harder to counterfeit than traditional paper money.",
+                "example_tr": "Modern polimer <b>banknotların</b> sahtesini basmak geleneksel kağıt paralara kıyasla çok daha zordur."
+            },
+            {
+                "pos": "noun",
+                "word": "riverbank",
+                "level": "B1",
+                "suffix": "compound (river + bank)",
+                "note": "Nehir kıyısı (bitişik 'riverbank' veya ayrı 'river bank' şeklinde yazılır)",
+                "example": "Children skipped flat stones along the quiet <b>riverbank</b> until dusk.",
+                "example_tr": "Çocuklar hava kararana kadar sakin <b>nehir kıyısında</b> yassı taşlar sektirdi."
             },
             {
                 "pos": "adjective",
                 "word": "bankrupt",
                 "level": "B2",
-                "suffix": "etymology",
-                "note": "iflas etmiş (kırık masa)",
-                "example": "The company went bankrupt.",
-                "example_tr": "Şirket iflas etti."
+                "suffix": "etymological compound (banca + rotta)",
+                "note": "İflas etmiş, borcunu ödeyemez duruma düşmüş ('go bankrupt'); mecazen çökmüş ('morally bankrupt')",
+                "example": "Poor risk management forced the century-old retail chain to go <b>bankrupt</b>.",
+                "example_tr": "Kötü risk yönetimi, yüz yıllık perakende zincirini <b>iflas etmeye</b> zorladı."
+            },
+            {
+                "pos": "noun",
+                "word": "bankruptcy",
+                "level": "C1",
+                "suffix": "-cy",
+                "note": "İflas, iflas durumu ('file for bankruptcy' = iflas başvurusunda bulunmak)",
+                "example": "The board filed for <b>bankruptcy</b> protection to restructure its overwhelming debt.",
+                "example_tr": "Yönetim kurulu, ağır borçlarını yeniden yapılandırmak için <b>iflas</b> koruması başvurusunda bulundu."
             },
             {
                 "pos": "noun",
                 "word": "embankment",
                 "level": "C2",
-                "prefix": "em-",
-                "note": "sed, set, dolgu (nehir kenarına yapılan)",
-                "example": "They built an embankment to stop floods.",
-                "example_tr": "Selleri durdurmak için set yaptılar."
+                "suffix": "em- ... -ment",
+                "note": "Taşkın seti, rıhtım dolgusu, yol veya demiryolu için yükseltilmiş toprak/taş set",
+                "example": "Engineers reinforced the concrete <b>embankment</b> along the canal before the monsoon season.",
+                "example_tr": "Mühendisler muson mevsiminden önce kanal boyunca uzanan beton <b>seti</b> güçlendirdi."
             }
         ]
     },
@@ -342,79 +539,105 @@
         "common_errors": [
             {
                 "error_id": "err_bench_confusion",
-                "incorrect": "I sat on the bank in the park. (Eğer oturma sırası kastediliyorsa yanlıştır)",
-                "correction": "I sat on the bench.",
-                "explanation": "Türkçedeki 'Parktaki Bank' (oturma yeri), İngilizcede 'Bench'tir. İngilizce 'Bank' finans kurumu veya nehir kıyısıdır."
+                "incorrect": "We sat on a wooden bank in the park and drank tea.",
+                "correction": "We sat on a wooden <b>bench</b> in the park and drank tea.",
+                "explanation": "Türkçedeki en tehlikeli sahte eşdeğer (false friend) tuzaklarından biridir! Parkta oturulan sıra İngilizcede <b>bench</b>'tir. 'Sat on the bank' derseniz karşınızdaki kişi çimenli nehir kenarına oturduğunuzu düşünür."
+            },
+            {
+                "error_id": "err_sea_bank",
+                "incorrect": "Our hotel was located directly on the sea bank.",
+                "correction": "Our hotel was located directly on the <b>seashore</b> / on the <b>coast</b>.",
+                "explanation": "<b>Bank</b> yalnızca nehir, dere ve kanal kıyısıdır. Deniz ve okyanus kıyısı için mutlaka <b>coast</b>, <b>shore</b> veya <b>beach</b> kullanılmalıdır."
+            },
+            {
+                "error_id": "err_bank_on_infinitive",
+                "incorrect": "Do not bank on to win the scholarship without preparing thoroughly.",
+                "correction": "Do not <b>bank on winning</b> the scholarship without preparing thoroughly.",
+                "explanation": "<b>bank on</b> bir phrasal verb'dür ve 'on' edatıyla biter. İngilizcede tüm edatlardan sonra gelen fiil <b>-ing (gerund)</b> biçiminde yazılır; 'to V1' gelmez."
             }
         ],
         "exam_prep": {
-            "ielts_tag": "Finance & Economy",
-            "tip": "Writing Task 2'de ekonomi konularında 'financial institution' yerine çeşitlilik (variety) olsun diye ara sıra 'banking sector' veya 'lenders' kullanın.",
+            "ielts_tag": "IELTS Academic Writing Task 2 & YDS/YÖKDİL Economics & Environment",
+            "tip": "IELTS Writing Task 2'de finans, kredi veya dijital ödeme konularında sürekli 'banks' kelimesini tekrarlamak yerine <b>financial institutions</b>, <b>commercial lenders</b>, <b>the banking sector</b> ve <b>central banks</b> gibi yüksek puanlı eşdeğerlerle çeşitlilik oluşturun. Çevre ve sel konularında ise <b>riverbanks</b> ve <b>flood embankments</b> ifadeleri Lexical Resource bandınızı doğrudan yükseltir.",
             "keywords": [
-                "loan",
-                "interest",
-                "currency"
+                "central bank",
+                "banking sector",
+                "bankruptcy",
+                "financial inclusion",
+                "bank on",
+                "riverbank erosion"
             ]
         },
         "gamification": {
-            "challenge_type": "gap_fill",
-            "question": "The company went ___ after losing all its customers.",
-            "answer": "bankrupt",
+            "challenge_type": "multiple_choice",
+            "question": "Because the seasonal rains have become increasingly unpredictable, local farmers can no longer _______ the river staying safely within its banks.",
+            "answer": "bank on",
             "distractors": [
-                "banking",
-                "banker",
-                "broke"
+                "bankrupt",
+                "bank with",
+                "break the bank"
             ]
         }
     },
     "word_journey": {
         "timeline": [
             {
-                "era": "Germanic",
-                "word": "bank",
-                "meaning": "heap, earthwork (river bank origin)"
+                "era": "Proto-Cermence (MÖ ~500)",
+                "word": "*bankiz / *bankon",
+                "meaning": "Eğimli toprak yığını, set, tepecik ve aynı zamanda ahşap oturma sırası / tezgâh (hem 'river bank' hem de 'bench' kelimesinin ortak atası)."
             },
             {
-                "era": "Italian",
-                "word": "banca",
-                "meaning": "table, bench (money bank origin)"
+                "era": "Eski İskandinavca & Orta İngilizce (12.-13. yy)",
+                "word": "bakki / banke",
+                "meaning": "Nehir kenarındaki yükselti, yamaç veya su kıyısı (coğrafi 'river bank' anlamı İngilizceye ilk olarak bu koldan yerleşti)."
             },
             {
-                "era": "Modern English",
+                "era": "Rönesans İtalyancası (14.-15. yy)",
+                "word": "banca / banco",
+                "meaning": "Cermen kökeninden İtalyancaya geçen kelime, Floransa ve Venedikli sarrafların para bozup kredi verdiği 'ahşap tezgâh / masa' anlamını kazandı."
+            },
+            {
+                "era": "Orta Fransızca & İtalyan Hukuku (15.-16. yy)",
+                "word": "banque & banca rotta",
+                "meaning": "Fransızca 'banque' üzerinden İngilizceye finans kurumu anlamı taşındı; iflas eden sarrafın kırılan masası (banca rotta) ise 'bankrupt' sözcüğünü doğurdu."
+            },
+            {
+                "era": "Modern İngilizce (17. yy - Günümüz)",
                 "word": "bank",
-                "meaning": "Merged meaning"
+                "meaning": "İki tarihsel dal tek yazımda birleşti: finans kurumu, nehir kıyısı, rezerv merkezi (blood/data bank), uçağın yana yatması ve 'bank on' (güvenmek) deyimsel fiili."
             }
         ],
         "turkish_cognate_hint": {
-            "connection_type": "False Friend Warning",
-            "story": "⚠️ **DİKKAT:** Türkçedeki 'Parktaki Bank' (oturulan yer) İngilizcede **'BENCH'**tir. İngilizce **'BANK'** ise ya para çekilen yerdir ya da nehir kenarıdır. 'Bankta oturdum' derken 'Sat on the bank' derseniz, İngilizler nehir kenarında çimlerde oturduğunuzu sanır.",
-            "example": "Park Bankı = BENCH | Para Bankası = BANK"
+            "word": "Banka & Bench (Tezgâh / Masa) + Nehir Kıyısı",
+            "connection_type": "Cognate & False Friend Warning",
+            "story": "<b>DİKKAT:</b> Türkçedeki <b>banka</b> ile İngilizcedeki <b>bank</b> aynı İtalyanca <b>banca</b> (sarraf masası/tezgâhı) kökünden gelen gerçek akrabalardır; hatta iflas anlamındaki <b>bankrupt</b> da 'kırık tezgâh' (<i>banca rotta</i>) demektir! Ancak büyük bir sahte eşdeğer tuzağı vardır: Türkçedeki 'parktaki oturma bankı' İngilizcede <b>'BENCH'</b>tir, <b>'BANK'</b> değildir! İngilizcede <b>'BANK'</b> derseniz ya para yatırılan kurumu ya da nehir kıyısını kastetmiş olursunuz. Yani 'Parktaki bankta oturdum' derken sakın '*I sat on the bank' demeyin; İngilizler nehir kenarındaki çimenlere oturduğunuzu sanır!",
+            "example": "Parktaki Oturma Bankı = BENCH | Para Bankası & Nehir Kıyısı = BANK | Kırık Tezgâh (İflas) = BANKRUPT"
         }
     },
     "stories": {
         "A1": {
-            "tr": "Bay Green bir <strong>bankacı</strong>. O büyük bir <strong>banka</strong>da çalışıyor. İnsanlar oraya para getiriyor. O çok meşgul. Öğle yemeğini nehir <strong>kıyısı</strong>nda yiyor. Orası çok sessiz.",
-            "en": "Mr. Green is a <strong>banker</strong>. He works in a big <strong>bank</strong>. People bring money there. He is very busy. He eats his lunch on the river <strong>bank</strong>. It is very quiet there."
+            "tr": "Bay Green çok nazik bir <strong>bankacıdır</strong>. Şehir merkezindeki büyük bir <strong>bankada</strong> çalışır. Her sabah birçok insan para yatırmak ya da çekmek için bu <strong>bankaya</strong> gelir. Bay Green öğle arasında işten kısa bir süre ayrılır ve nehir <strong>kıyısına</strong> yürür. Suyun yanındaki yeşil <strong>kıyıda</strong> sandviçini yer ve sessizliği dinler. Öğleden sonra <strong>bankaya</strong> döner ve müşterilere gülümseyerek yardım eder.",
+            "en": "Mr. Green is a very kind <strong>banker</strong>. He works in a big <strong>bank</strong> in the city center. Every morning, many people come to this <strong>bank</strong> to deposit or withdraw money. At lunchtime, Mr. Green leaves the office for a short break and walks to the river <strong>bank</strong>. He eats his sandwich on the green <strong>bank</strong> beside the water and enjoys the quiet view. In the afternoon, he returns to the <strong>bank</strong> and helps customers with a smile."
         },
         "A2": {
-            "tr": "Dün <strong>banka</strong>ya gittim çünkü hiç <strong>banknot</strong>um (kağıt param) yoktu. <strong>Bankacı</strong> bana gülümsedi. Paramı çektim. Sonra parktaki nehir <strong>kıyısı</strong>na doğru yürüdüm. Orada ördekler vardı. Hafta sonu resmi tatil (<strong>bank holiday</strong>) olduğu için her yer kalabalıktı.",
-            "en": "Yesterday I went to the <strong>bank</strong> because I had no <strong>banknotes</strong>. The <strong>banker</strong> smiled at me. I withdrew my money. Then I walked to the river <strong>bank</strong> in the park. There were ducks. Because it was a <strong>bank holiday</strong>, everywhere was crowded."
+            "tr": "Dün sabah cüzdanımda hiç <strong>banknot</strong> kalmadığını fark ettim, bu yüzden köşedeki <strong>bankaya</strong> gittim. Gişedeki güler yüzlü <strong>bankacı</strong> bana yeni bir <strong>banka</strong> hesabı açmamda ve telefonuma mobil <strong>bankacılık</strong> uygulamasını kurmamda yardım etti. İşim bitince güneşli havanın tadını çıkarmak için parktaki nehir <strong>kıyısına</strong> doğru yürüdüm. İngiltere'de <strong>resmi tatil</strong> olduğu için <strong>nehir kıyısında</strong> piknik yapan aileler ve ördekleri besleyen çocuklar vardı.",
+            "en": "Yesterday morning, I realized I had no <strong>banknotes</strong> left in my wallet, so I went to the <strong>bank</strong> on the corner. The friendly <strong>banker</strong> at the counter helped me open a new <strong>bank</strong> account and set up a mobile <strong>banking</strong> app on my phone. After finishing my errands, I walked to the river <strong>bank</strong> in the park to enjoy the sunny weather. Because it was a <strong>bank holiday</strong>, families were having picnics along the <strong>riverbank</strong> while children fed the ducks."
         },
         "B1": {
-            "tr": "Büyükbabam eskiden nehir <strong>kıyısı</strong>ndaki bir evi almak istiyordu. Ama yeterli parası yoktu. Bu yüzden <strong>bankacılık</strong> uygulamasını kullandı ve kredi başvurusunda bulundu. <strong>Banka</strong> ona güvendi (<strong>banked on</strong> him) ve parayı verdi. Şimdi o evde yaşıyor ve nehirdeki gemileri izliyor.",
-            "en": "My grandfather used to want to buy a house on the river <strong>bank</strong>. But he didn't have enough money. So he used a <strong>banking</strong> app and applied for a loan. The <strong>bank banked on</strong> him and gave the money. Now he lives in that house and watches the ships on the river."
+            "tr": "Dedem yıllarca nehir <strong>kıyısındaki</strong> küçük taş bir evi satın almayı hayal etmişti ama birikimi yetmiyordu. Bir gün internet <strong>bankacılığı</strong> üzerinden kredi başvurusunda bulundu ve yıllardır çalıştığı yerel <strong>banka</strong> onun düzenli gelirine <strong>güvenip</strong> krediyi onayladı. Şimdi o huzurlu <strong>nehir kıyısında</strong> yaşıyor, sabahları balkondan geçen tekneleri izliyor ve gökyüzünde yavaşça <strong>yana yatıp</strong> dönen uçaklara bakarak çayını yudumluyor. Bütçeyi <strong>sarsmadan</strong> hayalini gerçekleştirdiği için çok mutlu.",
+            "en": "For years, my grandfather dreamed of buying a small stone house on the river <strong>bank</strong>, but his savings were not enough. One day, he applied for a loan through online <strong>banking</strong>, and the local <strong>bank</strong> he had always <strong>banked</strong> with <strong>banked on</strong> his steady income and approved it. Now he lives on that peaceful <strong>riverbank</strong>, watching boats glide past from his balcony and sipping tea as small planes gently <strong>bank</strong> across the sky. He is thrilled to have achieved his dream without breaking the <strong>bank</strong>."
         },
         "B2": {
-            "tr": "Ekonomik kriz sırasında birçok şirket <strong>iflas</strong> etti (went <strong>bankrupt</strong>). İnsanlar <strong>banka</strong>lara koştu ama paralarını alamadılar. Bu kaosun ortasında, nehir <strong>seddi</strong> (<strong>embankment</strong>) üzerinde yürüyen yaşlı bir adam gördüm. O, paraya <strong>bel bağlama</strong>nın (<strong>banking on</strong> money) yanlış olduğunu söylüyordu. Gerçek zenginlik huzurdu.",
-            "en": "During the economic crisis, many companies went <strong>bankrupt</strong>. People ran to the <strong>banks</strong> but couldn't get their money. In the middle of this chaos, I saw an old man walking on the river <strong>embankment</strong>. He was saying that <strong>banking on</strong> money was wrong. Real wealth was peace."
+            "tr": "Ani ekonomik kriz patlak verdiğinde, aşırı borçlanan pek çok şirket birbiri ardına <strong>iflas etti</strong>. Endişeli vatandaşlar tasarruflarını kurtarmak için <strong>banka</strong> şubelerinin önünde uzun kuyruklar oluşturdu. O gergin akşamüstü, şehir merkezindeki yüksek nehir <strong>seti</strong> boyunca yürüyen yaşlı bir emekli <strong>bankacı</strong> ile sohbet ettim. Bana, insanların yalnızca kâğıt <strong>banknotlara</strong> ve faiz oranlarına <strong>bel bağlamasının</strong> tehlikeli olduğunu anlattı. Krizler geçerdi ama sağlam bir <strong>bankacılık</strong> sisteminin temeli her zaman dürüstlük ve toplumsal güvendi.",
+            "en": "When the sudden financial crisis struck, numerous heavily indebted companies went <strong>bankrupt</strong> one after another. Anxious citizens formed long lines outside <strong>bank</strong> branches to protect their savings. That tense afternoon, I spoke with a retired <strong>banker</strong> walking along the high stone <strong>embankment</strong> overlooking the river. He explained that <strong>banking on</strong> paper <strong>banknotes</strong> and short-term interest rates alone was always risky. Crises eventually passed, yet a resilient <strong>banking</strong> system always rested on honesty and public trust."
         },
         "C1": {
-            "tr": "Londra'daki Thames Nehri'nin güney <strong>kıyısı</strong> (South <strong>Bank</strong>), bir kültür merkezidir. Eskiden burası sadece depolarla doluydu, ancak kentsel dönüşüm bölgeyi canlandırdı. Şimdi orada modern sanat galerileri var. Hükümet bu projeye büyük yatırım yaptı, yani başarısına kesin gözüyle bakıyorlardı (they were <strong>banking on</strong> its success). Ancak, nehir seviyesinin yükselmesi riskine karşı <strong>setler</strong>i (<strong>embankment</strong>s) güçlendirmeleri gerekiyor.",
-            "en": "The South <strong>Bank</strong> of the River Thames in London is a cultural hub. Formerly it was full of warehouses, but urban regeneration revived the area. Now there are modern art galleries there. The government invested heavily in this project, meaning they were <strong>banking on</strong> its success. However, they need to reinforce the <strong>embankments</strong> against the risk of rising river levels."
+            "tr": "Londra'daki Thames Nehri'nin güney <strong>kıyısı</strong>, bir zamanlar terk edilmiş antrepolarla doluyken kapsamlı bir kentsel dönüşümle canlı bir kültür merkezine dönüştü. Yatırımcılar ve kent plancıları, sanat galerilerinin ve konser salonlarının bölgeye kalıcı bir değer katacağına <strong>bel bağlayarak</strong> projeyi büyük bir yatırım <strong>bankasının</strong> finansmanıyla hayata geçirdi. Ancak iklim uzmanları kritik bir uyarıda bulunuyor: Yükselen gelgitler karşısında nehrin tarihi <strong>setleri</strong> acilen güçlendirilmezse, olası bir taşkın bölgedeki işletmeleri <strong>iflas</strong> eşiğine sürükleyebilir.",
+            "en": "The South <strong>Bank</strong> of the River Thames in London, once lined with abandoned warehouses, was transformed through urban regeneration into a vibrant cultural hub. Investors and city planners <strong>banked on</strong> art galleries and concert halls creating lasting value, financing the venture through a major investment <strong>bank</strong>. Climate specialists, however, issue a sobering warning: unless the river's historic <strong>embankments</strong> are urgently reinforced against rising tides, a severe flood could push local enterprises to the brink of <strong>bankruptcy</strong>."
         },
         "C2": {
-            "tr": "Modern <strong>bankacılık</strong> sistemi, güven üzerine kuruludur. Eğer herkes aynı anda sistemden çıkmak isterse, en güçlü kurumlar bile <strong>iflas</strong>ın (<strong>bankruptcy</strong>) eşiğine gelir. Bu, nehir <strong>kıyısındaki</strong> kumdan kalelere benzer; güçlü görünürler ama bir dalgayla yıkılabilirler. Yatırımcılar, merkez <strong>banka</strong>larının piyasayı dengeleyeceğine <strong>bel bağlarlar</strong> (<strong>bank on</strong>). Ancak tarih, hiçbir finansal <strong>setin</strong> (<strong>embankment</strong>) spekülasyon selini sonsuza dek tutamayacağını göstermiştir.",
-            "en": "The modern <strong>banking</strong> system is built on trust. If everyone wanted to exit the system simultaneously, even the strongest institutions would come to the verge of <strong>bankruptcy</strong>. This is akin to sandcastles on a river <strong>bank</strong>; they look strong but can be destroyed by a wave. Investors <strong>bank on</strong> central <strong>banks</strong> to stabilize the market. However, history has shown that no financial <strong>embankment</strong> can hold back the flood of speculation forever."
+            "tr": "Küresel <strong>bankacılık</strong> mimarisi, tıpkı büyük bir nehrin <strong>kıyılarını</strong> koruyan mühendislik <strong>setleri</strong> gibi görünmez ama hayati bir güven dengesi üzerine kuruludur. Piyasa aktörleri, kriz anlarında merkez <strong>bankalarının</strong> likidite sağlayarak zincirleme bir <strong>iflas</strong> dalgasını önleyeceğine <strong>bel bağlarlar</strong>; aynı zamanda dijital çağın dev <strong>veri bankaları</strong> bu riskleri saniyeler içinde ölçmeye çalışır. Ne var ki ekonomi tarihi acı bir gerçeği defalarca kanıtlamıştır: Spekülasyon seli <strong>kıyılarını aştığında</strong>, en köklü finans <strong>bankaları</strong> bile toplumsal itimadı yitirirse ayakta kalamaz.",
+            "en": "The architecture of global <strong>banking</strong> rests on an invisible yet vital balance of trust, much like the engineered <strong>embankments</strong> that guard the <strong>banks</strong> of a mighty river. Market participants <strong>bank on</strong> central <strong>banks</strong> to supply liquidity during crises and avert a cascading wave of <strong>bankruptcy</strong>, while vast digital <strong>data banks</strong> attempt to model those risks in milliseconds. Yet economic history has repeatedly demonstrated a humbling truth: once a flood of speculation bursts its <strong>banks</strong>, not even the most prestigious financial <strong>banks</strong> can survive if public confidence collapses."
         }
     }
 }

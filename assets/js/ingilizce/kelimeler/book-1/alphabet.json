@@ -18,183 +18,288 @@
     "definitions": [
         {
             "sense_id": "def_1",
-            "core_meaning_en": "a set of letters arranged in a fixed order",
-            "core_meaning_tr": "alfabe, abece",
+            "core_meaning_en": "A standardized set of letters arranged in a fixed order, used to represent the basic speech sounds of a language in writing.",
+            "core_meaning_tr": "Bir dilin temel seslerini yazıya dökmek için belirli bir sıraya göre düzenlenmiş standart harf dizisi; alfabe, abece.",
             "context_tags": [
                 "language",
-                "writing"
+                "writing",
+                "education"
             ],
+            "grammar_pattern": "the + [Language] + alphabet (countable)",
             "example": {
-                "sentence": "The English alphabet has 26 letters.",
-                "translation": "İngiliz alfabesinde 26 harf vardır."
+                "sentence": "There are 26 letters in the English <b>alphabet</b>, whereas Turkish has 29.",
+                "translation": "İngiliz <b>alfabesinde</b> 26 harf vardır, oysa Türkçede 29 harf bulunur."
             }
         },
         {
             "sense_id": "def_2",
-            "core_meaning_en": "the basic elements of any subject (rudiments)",
-            "core_meaning_tr": "temel ilkeler, alfabe (mecazi)",
+            "core_meaning_en": "A specialized or coded system of symbols, tactile dots, hand signs, or standardized codewords used to represent letters or sounds in technical and accessible communication.",
+            "core_meaning_tr": "Havacılık, dilbilim veya erişilebilir iletişimde harfleri ya da sesleri temsil eden özel sembol, kod sözcüğü veya kabartma işaret sistemi.",
             "context_tags": [
-                "figurative"
+                "aviation",
+                "linguistics",
+                "accessibility"
             ],
+            "grammar_pattern": "the + phonetic / Braille / manual + alphabet",
             "example": {
-                "sentence": "The alphabet of genetics.",
-                "translation": "Genetiğin alfabesi (temelleri)."
+                "sentence": "Air traffic controllers rely on the NATO phonetic <b>alphabet</b> to avoid mishearing letters over static.",
+                "translation": "Hava trafik kontrolörleri, parazitli telsiz hatlarında harfleri yanlış duymamak için NATO fonetik <b>alfabesine</b> güvenir."
+            }
+        },
+        {
+            "sense_id": "def_3",
+            "core_meaning_en": "The fundamental principles, elementary building blocks, or basic rudiments of any field of knowledge or skill.",
+            "core_meaning_tr": "Bir bilgi alanının, sanatın veya mesleğin en temel ilkeleri; bir işin alfabesi (mecazi).",
+            "context_tags": [
+                "figurative",
+                "academic",
+                "literature"
+            ],
+            "grammar_pattern": "the alphabet of + [subject/field]",
+            "example": {
+                "sentence": "Four chemical bases form the genetic <b>alphabet</b> that encodes all living organisms.",
+                "translation": "Dört kimyasal baz, tüm canlı organizmaları kodlayan genetik <b>alfabeyi</b> oluşturur."
+            }
+        },
+        {
+            "sense_id": "def_4",
+            "core_meaning_en": "In computer science and formal logic, a finite, non-empty set of discrete symbols from which valid strings, codes, or expressions are constructed.",
+            "core_meaning_tr": "Bilgisayar biliminde ve biçimsel mantıkta, dizgelerin ve kodların üretildiği sonlu ve boş olmayan sembol kümesi.",
+            "context_tags": [
+                "computing",
+                "mathematics",
+                "technology"
+            ],
+            "grammar_pattern": "a binary / finite + alphabet",
+            "example": {
+                "sentence": "Digital computers ultimately process information using a binary <b>alphabet</b> consisting solely of 0 and 1.",
+                "translation": "Dijital bilgisayarlar bilgiyi nihayetinde yalnızca 0 ve 1'den oluşan ikili bir <b>alfabe</b> kullanarak işler."
             }
         }
     ],
     "grammar_profile": {
         "structures": [
             {
-                "pattern": "in alphabetical order",
+                "pattern": "the [Language / System] alphabet",
                 "usage_level": "Core",
-                "notes_tr": "En sık kullanılan kalıptır: 'Alfabetik sırayla' (e.g., The books are arranged in alphabetical order).",
-                "example": "The names are listed in alphabetical order.",
-                "example_tr": "İsimler alfabetik sırayla listelenmiştir."
+                "notes_tr": "<b>Alphabet</b> sayılabilir tekil bir isimdir ve belirli bir dilin ya da yazı geleneğinin alfabesinden söz ederken mutlaka belirli tanımlık <b>the</b> ile kullanılır (<i>the English alphabet</i>, <i>the Latin alphabet</i>, <i>the Greek alphabet</i>). Türkçe konuşan öğrenciler sıklıkla <b>the</b> tanımlığını düşürme hatasına düşer.",
+                "example": "In 1928, Turkey officially adopted <b>the Latin alphabet</b> to improve literacy.",
+                "example_tr": "1928 yılında Türkiye, okuryazarlığı artırmak amacıyla <b>Latin alfabesini</b> resmen kabul etti."
             },
             {
-                "pattern": "the [Language] alphabet",
+                "pattern": "in alphabetical order",
+                "usage_level": "Core",
+                "notes_tr": "İngilizcedeki en yüksek frekanslı eşdizimlerden biridir. Edat mutlaka <b>in</b> olur (asla <i>with</i> veya <i>by</i> değil) ve <b>order</b> önünde tanımlık kullanılmaz. 'Ters alfabetik sırayla' demek için <b>in reverse alphabetical order</b> kalıbı tercih edilir.",
+                "example": "All bibliography entries must be arranged <b>in alphabetical order</b> by the author's surname.",
+                "example_tr": "Tüm kaynakça kayıtları yazarın soyadına göre <b>alfabetik sırayla</b> düzenlenmelidir."
+            },
+            {
+                "pattern": "learn / recite / master the alphabet",
+                "usage_level": "Core",
+                "notes_tr": "Alfabeyi öğrenmek, ezbere saymak veya bütünüyle kavramak için doğrudan <b>the alphabet</b> nesne olarak kullanılır. Çocukların alfabeyi baştan sona söylemesi için <b>say the alphabet</b> ya da daha akıcı olarak <b>recite the alphabet</b> tercih edilir.",
+                "example": "Most children can <b>recite the alphabet</b> confidently before they start primary school.",
+                "example_tr": "Çoğu çocuk ilkokula başlamadan önce <b>alfabeyi</b> özgüvenle <b>ezbere sayabilir</b>."
+            },
+            {
+                "pattern": "a [modifier] alphabet / plural: alphabets",
                 "usage_level": "Intermediate",
-                "notes_tr": "Belirli bir dilin alfabesinden bahsederken 'the' kullanılır (the Greek alphabet).",
-                "example": "The Cyrillic alphabet can be difficult to learn.",
-                "example_tr": "Kiril alfabesini öğrenmek zor olabilir."
+                "notes_tr": "Birden fazla yazı sisteminden söz edildiğinde <b>alphabets</b> çoğul kullanılabilir (<i>European alphabets</i>). Yeni tasarlanan ya da tür belirten bir sistemden bahsederken belirsiz tanımlık <b>a/an</b> kullanılır (<i>a phonetic alphabet</i>).",
+                "example": "Comparative linguists examine how ancient <b>alphabets</b> evolved along Mediterranean trade routes.",
+                "example_tr": "Karşılaştırmalı dilbilimciler, antik <b>alfabelerin</b> Akdeniz ticaret yolları boyunca nasıl evrildiğini inceler."
+            },
+            {
+                "pattern": "transliterate [something] into the [Language] alphabet",
+                "usage_level": "Advanced",
+                "notes_tr": "Bir kelimenin anlamını çevirmeden yalnızca harflerini başka bir alfabeye aktarmak için <b>transliterate into + the ... alphabet</b> yapısı kullanılır. Bu yapı akademik tarih, dilbilim ve YDS/YÖKDİL metinlerinde çok değerlidir.",
+                "example": "Street signs in Athens are routinely <b>transliterated into the Latin alphabet</b> for international visitors.",
+                "example_tr": "Atina'daki sokak tabelaları, uluslararası ziyaretçiler için düzenli olarak <b>Latin alfabesine harf çevirisi yapılarak</b> yazılır."
             }
         ],
         "tense_logic": {
-            "why_use_it": "Bir sistem veya sıralama bütünü olarak.",
+            "why_use_it": "Türkçe konuşan öğrenciler <b>alphabet</b> kelimesini kullanırken iki kronik hata yapar: (1) Tek bir harf (<b>letter</b>) yerine bütün setin adı olan <b>alphabet</b> kelimesini çoğul kullanmak; (2) Dil adlarıyla kurulan <b>the English alphabet</b> gibi öbeklerde <b>the</b> tanımlığını unutmak.",
             "critical_comparison": {
-                "context": "Alphabet vs Letter",
-                "rule": "'Letter' tek bir harftir (A, B, C). 'Alphabet' ise bu harflerin oluşturduğu setin tamamıdır.",
-                "example_wrong": "I learned the alphabets A and B.",
-                "example_wrong_tr": "A ve B alfabelerini öğrendim. (Hatalı - harfler öğrenilir, alfabe bir bütündür)",
-                "example_right": "I learned the letters A and B.",
-                "example_right_tr": "A ve B harflerini öğrendim. (Doğru)"
+                "context": "Alphabet (Alfabe) vs. Letter (Harf) ve 'The' Tanımlığı",
+                "rule": "<b>Letter</b> tek bir harftir (A, B, C); <b>alphabet</b> ise tüm harfleri barındıran eksiksiz sistemdir. Ayrıca tek bir dilden söz ederken <b>the</b> zorunludur: <i>English alphabet</i> yerine <b>the English alphabet</b> denir.",
+                "example_wrong": "English alphabet has 26 alphabets, and I still mix up two alphabets.",
+                "example_wrong_tr": "İngiliz alfabesinde 26 alfabe var ve hâlâ iki alfabeyi karıştırıyorum. (Hatalı: 'the' eksik ve 'letters' yerine 'alphabets' kullanılmış)",
+                "example_right": "The English alphabet has 26 letters, and I still mix up two letters.",
+                "example_right_tr": "İngiliz alfabesinde 26 harf var ve hâlâ iki harfi karıştırıyorum."
             }
         }
     },
     "sentence_progression": {
-        "description": "Kelimenin seviyelere göre kullanım karmaşıklığı",
+        "description": "Kelimenin A1'den C1'e doğru dilbilgisi ve bağlam derinliği",
         "levels": [
             {
                 "cefr": "A1",
-                "en": "A is the first letter of the alphabet.",
-                "tr": "A, alfabenin ilk harfidir.",
-                "grammar_focus": "Superlative (first)"
+                "en": "There are 26 letters in the English alphabet, and A is the first letter.",
+                "tr": "İngiliz alfabesinde 26 harf vardır ve A ilk harftir.",
+                "grammar_focus": "Existential 'there are' + definite article (the English alphabet)"
             },
             {
                 "cefr": "A2",
-                "en": "Can you say the alphabet backwards?",
-                "tr": "Alfabeyi tersten sayabilir misin?",
-                "grammar_focus": "Adverb (backwards)"
+                "en": "Can you recite the whole alphabet backwards without making a mistake?",
+                "tr": "Hata yapmadan tüm alfabeyi tersten ezbere sayabilir misin?",
+                "grammar_focus": "Modal 'can' + verb collocation (recite) + preposition + gerund"
             },
             {
                 "cefr": "B1",
-                "en": "Please arrange these files in alphabetical order.",
-                "tr": "Lütfen bu dosyaları alfabetik sıraya göre düzenleyin.",
-                "grammar_focus": "Imperative + Collocation"
+                "en": "Please put the student folders in alphabetical order before you leave the office.",
+                "tr": "Ofisten ayrılmadan önce lütfen öğrenci dosyalarını alfabetik sıraya koyun.",
+                "grammar_focus": "Imperative + fixed prepositional phrase (in alphabetical order) + time clause"
             },
             {
                 "cefr": "B2",
-                "en": "The Cyrillic alphabet is used in Russia and Bulgaria.",
-                "tr": "Kiril alfabesi Rusya ve Bulgaristan'da kullanılır.",
-                "grammar_focus": "Passive Voice"
+                "en": "Although Serbian can be written in both the Cyrillic and Latin alphabets, official documents typically favor Cyrillic.",
+                "tr": "Sırpça hem Kiril hem de Latin alfabesiyle yazılabilse de resmî belgeler genellikle Kiril alfabesini tercih eder.",
+                "grammar_focus": "Concessive clause (Although) + passive voice + plural 'alphabets'"
             },
             {
                 "cefr": "C1",
-                "en": "The phonetic alphabet is crucial for clear communication in aviation.",
-                "tr": "Fonetik alfabe, havacılıkta net iletişim için hayati önem taşır.",
-                "grammar_focus": "Specific Terminology"
+                "en": "By assigning distinct symbols to vowels as well as consonants, the ancient Greek alphabet catalyzed an unprecedented expansion in public literacy.",
+                "tr": "Antik Yunan alfabesi, ünsüzlerin yanı sıra ünlülere de ayrı semboller atayarak kamusal okuryazarlıkta eşi görülmemiş bir genişlemeyi hızlandırdı.",
+                "grammar_focus": "Prepositional gerund phrase (By + V-ing) + academic cause-and-effect lexis"
             }
         ]
     },
     "collocations": {
         "modifiers_adverbs": [
             {
-                "turkish": "fonetik/sesçil",
-                "word": "phonetic",
-                "strength": "technical",
-                "example": "NATO phonetic alphabet (NATO fonetik alfabesi - Alpha, Bravo...)",
-                "example_tr": "Havacılıkta NATO fonetik alfabesi kullanılır."
-            },
-            {
-                "turkish": "Latin",
+                "turkish": "Latin (alfabesi)",
                 "word": "Latin",
-                "strength": "standard",
-                "example": "Turkish uses the Latin alphabet.",
-                "example_tr": "Türkçe Latin alfabesini kullanır."
+                "strength": "strong",
+                "example": "Over two-thirds of the world's countries use the <b>Latin alphabet</b> for daily communication.",
+                "example_tr": "Dünyadaki ülkelerin üçte ikisinden fazlası günlük iletişimde <b>Latin alfabesini</b> kullanır."
             },
             {
-                "turkish": "Kiril",
+                "turkish": "fonetik / sesçil (alfabe)",
+                "word": "phonetic",
+                "strength": "strong",
+                "example": "Dictionaries use the International <b>Phonetic Alphabet</b> to show exact pronunciation.",
+                "example_tr": "Sözlükler kesin telaffuzu göstermek için Uluslararası <b>Fonetik Alfabeyi</b> kullanır."
+            },
+            {
+                "turkish": "Kiril (alfabesi)",
                 "word": "Cyrillic",
-                "strength": "specific",
-                "example": "Russian is written in the Cyrillic alphabet.",
-                "example_tr": "Rusça Kiril alfabesiyle yazılır."
+                "strength": "strong",
+                "example": "Travelers visiting Sofia quickly learn to read basic street signs in the <b>Cyrillic alphabet</b>.",
+                "example_tr": "Sofya'yı ziyaret eden gezginler <b>Kiril alfabesindeki</b> temel sokak tabelalarını okumayı çabucak öğrenir."
+            },
+            {
+                "turkish": "Yunan (alfabesi)",
+                "word": "Greek",
+                "strength": "strong",
+                "example": "Mathematicians and physicists borrow symbols like pi and delta from the <b>Greek alphabet</b>.",
+                "example_tr": "Matematikçiler ve fizikçiler pi ve delta gibi sembolleri <b>Yunan alfabesinden</b> ödünç alır."
+            },
+            {
+                "turkish": "Braille / kabartma (alfabe)",
+                "word": "Braille",
+                "strength": "strong",
+                "example": "Modern elevators include raised dots from the <b>Braille alphabet</b> beside every floor button.",
+                "example_tr": "Modern asansörlerde her kat düğmesinin yanında <b>Braille alfabesinden</b> kabartma noktalar yer alır."
+            },
+            {
+                "turkish": "antik / kadim (alfabe)",
+                "word": "ancient",
+                "strength": "medium",
+                "example": "Archaeologists uncovered a clay tablet inscribed with an <b>ancient alphabet</b> near the harbor.",
+                "example_tr": "Arkeologlar liman yakınlarında <b>antik bir alfabeyle</b> kazınmış bir kil tablet ortaya çıkardı."
             }
         ],
         "verbs_preceding": [
             {
-                "turkish": "ezbere okumak",
+                "turkish": "ezbere saymak / okumak",
                 "word": "recite",
-                "example": "The child can recite the alphabet.",
-                "example_tr": "Çocuk alfabeyi ezbere sayabiliyor."
+                "example": "Even at age four, Maya could <b>recite</b> the entire alphabet without pausing.",
+                "example_tr": "Maya henüz dört yaşındayken bile tüm alfabeyi duraksamadan <b>ezbere sayabiliyordu</b>."
             },
             {
-                "turkish": "icat etmek/tasarlamak",
+                "turkish": "tamamen öğrenmek / ustalaşmak",
+                "word": "master",
+                "example": "Once you <b>master</b> the Korean alphabet, Hangul, reading signs becomes surprisingly straightforward.",
+                "example_tr": "Kore alfabesi Hangul'da <b>ustalaştığınızda</b> tabelaları okumak şaşırtıcı derecede kolaylaşır."
+            },
+            {
+                "turkish": "benimsemek / kabul etmek",
+                "word": "adopt",
+                "example": "Several Central Asian republics have moved to <b>adopt</b> a Latin-based alphabet in recent decades.",
+                "example_tr": "Birçok Orta Asya cumhuriyeti son on yıllarda Latin tabanlı bir alfabeyi <b>benimseme</b> yoluna gitti."
+            },
+            {
+                "turkish": "tasarlamak / icat etmek",
                 "word": "devise",
-                "example": "He devised a new alphabet for the language.",
-                "example_tr": "Dil için yeni bir alfabe tasarladı."
+                "example": "Missionaries and linguists worked together to <b>devise</b> an alphabet for the previously unwritten language.",
+                "example_tr": "Misyonerler ve dilbilimciler, daha önce yazıya geçirilmemiş dil için bir alfabe <b>tasarlamak</b> üzere birlikte çalıştı."
             },
             {
-                "turkish": "harf çevirisi yapmak",
-                "word": "transliterate",
-                "example": "Names are transliterated into the Latin alphabet.",
-                "example_tr": "İsimler Latin alfabesine çevrilir (harf harf)."
+                "turkish": "reform yapmak / yenilemek",
+                "word": "reform",
+                "example": "Education leaders debated how to <b>reform</b> the alphabet so spelling would match spoken sounds more closely.",
+                "example_tr": "Eğitim liderleri, yazımın konuşma sesleriyle daha yakından örtüşmesi için alfabede nasıl <b>reform yapılacağını</b> tartıştı."
             }
         ]
     },
     "lexical_nuance": {
         "synonym_scale": {
-            "concept": "Writing Systems",
-            "turkishConcept": "Yazı Sistemleri",
+            "concept": "From Single Written Unit to Complete Writing Standard",
+            "turkishConcept": "Tekil Harften Kapsamlı Yazım Sistemine",
+            "description": "Bir dildeki en küçük harf biriminden (letter) genel sembollere (character), sıralı harf kümesine (alphabet), görsel yazı sistemine (script) ve tüm imla kurallarını yöneten yazım bilimine (orthography) uzanan kavramsal genişlik skalası.",
             "scale": [
                 {
-                    "value": 5,
-                    "word": "alphabet",
-                    "turkish": "alfabe/abece",
-                    "note": "Harflerden oluşan ses temelli set (A, B, C)",
-                    "description_tr": "Her sesin bir harfle karşılandığı standart yazı sistemidir.",
-                    "example_en": "The Greek alphabet is thousands of years old.",
-                    "example_tr": "Yunan alfabesi binlerce yıllıktır.",
-                    "strength": "Fonetik"
+                    "value": 2,
+                    "word": "letter",
+                    "turkish": "harf",
+                    "note": "Alfabeyi oluşturan tekil ses sembolüdür.",
+                    "usage": "Tek bir harften veya harf sayısından bahsederken kullanılır (26 letters, capital letter).",
+                    "description_tr": "Alfabedeki her bir bağımsız öğeyi (A, B, Ç vb.) adlandırır; asla 'alphabet' ile karıştırılmamalıdır.",
+                    "example_en": "In English, the <b>letter</b> 'k' is silent in words like 'knight' and 'knee'.",
+                    "example_tr": "İngilizcede 'knight' ve 'knee' gibi kelimelerde 'k' <b>harfi</b> okunmaz.",
+                    "strength": "En Dar"
+                },
+                {
+                    "value": 4,
+                    "word": "character",
+                    "turkish": "karakter / yazı simgesi",
+                    "note": "Harfleri, rakamları, noktalama işaretlerini ve Çince gibi ideogramları kapsar.",
+                    "usage": "Bilgisayar sistemleri, şifre kuralları ve harf temelli olmayan Doğu Asya yazıları için idealdir.",
+                    "description_tr": "Sadece fonetik harfleri değil; rakam, sembol ve Çin/Japon yazı işaretlerini de içeren daha geniş birimdir.",
+                    "example_en": "Your password must be at least twelve <b>characters</b> long and include a symbol.",
+                    "example_tr": "Şifreniz en az on iki <b>karakter</b> uzunluğunda olmalı ve bir sembol içermelidir.",
+                    "strength": "Geniş Birim"
                 },
                 {
                     "value": 6,
-                    "word": "script",
-                    "turkish": "yazı sistemi/hat",
-                    "note": "Bir dilin yazım şekli (Arabic Script, cursive script)",
-                    "description_tr": "Bir dilin karakterlerinin el yazısı veya basılı özgün biçimidir.",
-                    "example_en": "Urdu is written in the Arabic script.",
-                    "example_tr": "Urduca Arap yazısıyla (hattıyla) yazılır.",
-                    "strength": "Teknik"
-                },
-                {
-                    "value": 9,
-                    "word": "character set",
-                    "turkish": "karakter seti",
-                    "note": "Dijital ortamdaki sembollerin tamamı (ASCII, Unicode)",
-                    "description_tr": "Bilgisayar sistemlerinde kullanılan tüm harf ve sembollerin listesidir.",
-                    "example_en": "UTF-8 covers almost every character set.",
-                    "example_tr": "UTF-8 neredeyse tüm karakter setlerini kapsar.",
-                    "strength": "Dijital"
+                    "word": "alphabet",
+                    "turkish": "alfabe / abece",
+                    "note": "Ünlü ve ünsüz sesleri temsil eden sabit sıralı harf bütünüdür.",
+                    "usage": "Latin, Yunan, Kiril veya fonetik harf sistemleri ve sıralama düzeni için kullanılır.",
+                    "description_tr": "Temel olarak sesleri harflerle eşleştiren, sabit bir sıraya sahip standart yazı setidir.",
+                    "example_en": "The Phoenician <b>alphabet</b> laid the groundwork for both Greek and Latin writing.",
+                    "example_tr": "Fenike <b>alfabesi</b> hem Yunan hem de Latin yazısının temelini attı.",
+                    "strength": "Sistem"
                 },
                 {
                     "value": 8,
-                    "word": "hieroglyphics",
-                    "turkish": "hiyeroglif",
-                    "note": "Resim yazısı (harf değil sembol)",
-                    "description_tr": "Antik Mısır'da kullanılan resim temelli yazı sistemidir.",
-                    "example_en": "They deciphered the hieroglyphics on the wall.",
-                    "example_tr": "Duvardaki hiyeroglifleri çözdüler.",
-                    "strength": "Tarihi"
+                    "word": "script",
+                    "turkish": "yazı sistemi / hat",
+                    "note": "Alfabeden daha kapsayıcıdır; harf, hece veya resim temelli tüm yazı biçimlerini içerir.",
+                    "usage": "Arap yazısı (Arabic script), Japon yazısı veya tarihsel el yazısı gelenekleri için dilbilimde tercih edilir.",
+                    "description_tr": "Bir dilin görsel yazı biçimini ve karakter geleneğini anlatır; aynı 'script' pek çok farklı dilin alfabesinde kullanılabilir.",
+                    "example_en": "Both Persian and Urdu are written using adaptations of the Arabic <b>script</b>.",
+                    "example_tr": "Hem Farsça hem de Urduca, Arap <b>yazı sisteminin</b> uyarlamalarıyla yazılır.",
+                    "strength": "Üst Sistem"
+                },
+                {
+                    "value": 10,
+                    "word": "orthography",
+                    "turkish": "imla / yazım düzeni",
+                    "note": "Alfabeye ek olarak yazım kurallarını, noktalama ve büyük-küçük harf standartlarını kapsar.",
+                    "usage": "Akademik dilbilim, YDS/YÖKDİL Sosyal Bilimler ve eğitim politikası metinlerinde geçer.",
+                    "description_tr": "Bir dilin harflerinin nasıl birleştirileceğini, heceleneceğini ve yazılacağını belirleyen bütüncül kurallar sistemidir.",
+                    "example_en": "English <b>orthography</b> reflects centuries of historical sound shifts and borrowed vocabulary.",
+                    "example_tr": "İngiliz <b>imla düzeni</b>, yüzyıllar süren tarihsel ses değişimlerini ve ödünç sözcükleri yansıtır.",
+                    "strength": "En Kapsamlı"
                 }
             ]
         },
@@ -202,11 +307,20 @@
             {
                 "value": 1,
                 "word": "illiteracy",
-                "turkish": "cahillik / okuma yazma bilmeme",
-                "note": "Alfabeye hakim olmama durumu",
-                "description_tr": "Okuma yazma becerisinin olmaması durumudur.",
-                "example_en": "They started a campaign to fight illiteracy.",
-                "example_tr": "Cahillikle (okuma yazma bilmemekle) savaşmak için kampanya başlattılar."
+                "turkish": "okuryazar olmama / ümmilik",
+                "note": "Somut bir yazı sistemi olan 'alphabet'in doğrudan yapısal zıttı yoktur; toplumsal işlev açısından karşıt kutbudur.",
+                "description_tr": "Bir dilin alfabesini okuyup yazma becerisinden yoksun olma durumu.",
+                "example_en": "Public schools launched evening classes to eliminate adult <b>illiteracy</b> across rural districts.",
+                "example_tr": "Devlet okulları, kırsal bölgelerde yetişkin <b>okuryazar olmama sorununu</b> ortadan kaldırmak için akşam kursları başlattı."
+            },
+            {
+                "value": 3,
+                "word": "pictograph",
+                "turkish": "piktograf / resim yazısı",
+                "note": "Ses temelli alfabenin aksine, kavramları doğrudan çizim ve görsel sembolle aktaran yazı biçimidir.",
+                "description_tr": "Konuşma seslerini harflerle kodlamak yerine nesnelerin basitleştirilmiş resmiyle anlam ileten sistem.",
+                "example_en": "Before phonetic letters emerged, ancient scribes recorded grain harvests using simple <b>pictographs</b>.",
+                "example_tr": "Fonetik harfler ortaya çıkmadan önce eski kâtipler tahıl hasatlarını basit <b>resim yazılarıyla</b> kaydediyordu."
             }
         ]
     },
@@ -214,200 +328,285 @@
         "idioms_and_phrases": [
             {
                 "phrase": "alphabet soup",
-                "meaning_tr": "kısaltma çorbası (çok fazla kısaltma içeren metin)",
+                "meaning_tr": "kısaltma çorbası (anlaşılması zor, aşırı kısaltma ve teknik kodla dolu metin/ortam)",
                 "register": "humorous",
-                "example": "The report was a veritable alphabet soup of government agencies.",
-                "example_tr": "Rapor, devlet kurumlarının kısaltmalarıyla dolu bir çorbaya dönmüştü."
+                "example": "New interns are often overwhelmed by the <b>alphabet soup</b> of corporate acronyms like KPI, ROI, and SLA.",
+                "example_tr": "Yeni stajyerler genellikle KPI, ROI ve SLA gibi kurumsal kısaltmalardan oluşan <b>kısaltma çorbası</b> karşısında bunalır."
+            },
+            {
+                "phrase": "NATO phonetic alphabet",
+                "meaning_tr": "NATO fonetik alfabesi (telsiz ve telefonda harfleri kodlayan Alpha, Bravo, Charlie sistemi)",
+                "register": "technical",
+                "example": "To confirm my booking reference over the noisy line, I spelled it out using the <b>NATO phonetic alphabet</b>.",
+                "example_tr": "Gürültülü hatta rezervasyon kodumu teyit etmek için onu <b>NATO fonetik alfabesini</b> kullanarak kodladım."
+            },
+            {
+                "phrase": "know something from A to Z",
+                "meaning_tr": "bir konuyu A'dan Z'ye, baştan sona ve en ince ayrıntısına kadar bilmek",
+                "register": "idiomatic",
+                "example": "Having worked in the archive for thirty years, she knows Ottoman calligraphy <b>from A to Z</b>.",
+                "example_tr": "Otuz yıl boyunca arşivde çalıştığı için Osmanlı hat sanatını <b>A'dan Z'ye</b> biliyor."
             },
             {
                 "phrase": "the ABCs of something",
-                "meaning_tr": "bir işin alfabesi (temel kuralları)",
+                "meaning_tr": "bir işin alfabesi, en temel başlangıç kuralları",
                 "register": "idiomatic",
-                "example": "He taught me the ABCs of investing.",
-                "example_tr": "Bana yatırım yapmanın alfabesini (temelini) öğretti."
+                "example": "The workshop begins with <b>the ABCs of</b> personal budgeting before tackling complex tax strategies.",
+                "example_tr": "Atölye, karmaşık vergi stratejilerine geçmeden önce kişisel bütçe yönetiminin <b>alfabesiyle</b> başlıyor."
+            },
+            {
+                "phrase": "alphabet agencies",
+                "meaning_tr": "kısaltmalarla anılan devlet/federal kurumları (FBI, CIA, SEC, EPA vb.)",
+                "register": "journalistic",
+                "example": "During the 1930s New Deal era, Washington created dozens of <b>alphabet agencies</b> to revive the economy.",
+                "example_tr": "1930'lardaki Yeni Düzen döneminde Washington, ekonomiyi canlandırmak için onlarca <b>kısaltma isimli federal kurum</b> kurdu."
             }
         ],
         "sociolinguistics": {
-            "topic": "Code Names",
-            "note_en": "Government agencies often use 'Alphabet Agencies' (FBI, CIA, NSA) as a term. It refers to organizations known by their acronyms.",
-            "note_tr": "FBI, CIA gibi kurumlar 'Alphabet Agencies' olarak bilinir."
+            "topic": "Alfabetik Sıra Yanlılığı (Alphabetical Bias) ve Kurumsal Kısaltma Kültürü",
+            "note_en": "Alphabetical order feels neutral, yet sociolinguists and economists have documented 'alphabetical bias': people whose surnames start with A–D are disproportionately called on first, cited more often in co-authored papers, and even win slightly more votes on alphabetical ballots. Meanwhile, in bureaucratic and tech cultures, 'alphabet soup' serves as a witty critique of exclusionary jargon.",
+            "note_tr": "Alfabetik sıra ilk bakışta tamamen tarafsız görünür; ancak toplumdilbilimciler ve ekonomistler <b>'alphabetical bias'</b> (alfabetik sıra yanlılığı) olgusunu belgelemektedir: Soyadı A–D ile başlayan kişiler sınıf yoklamalarında ilk söz hakkını alma, ortak yazarlı makalelerde daha görünür olma ve hatta alfabetik oy pusulalarında hafif bir avantaj elde etme eğilimindedir. Bürokrasi ve teknoloji dünyasında ise <b>'alphabet soup'</b> deyimi, dışlayıcı kısaltma jargonuna yönelik zekice bir eleştiri işlevi görür."
         }
     },
     "cultural_context": {
         "register": {
             "level": "neutral",
-            "description": "Akademik ve günlük dilde ortaktır."
+            "description": "<b>Alphabet</b> hem ilkokul düzeyindeki günlük konuşmada hem de dilbilim, arkeoloji, hukuk ve bilgisayar bilimi gibi yüksek akademik alanlarda tamamen doğal karşılanan nötr bir terimdir. Türevleri (<b>alphabetize</b>, <b>alphanumeric</b>) profesyonel ve teknik yazışmalarda yüksek prestij taşır."
         },
-        "inclusive_language": null,
+        "inclusive_language": {
+            "title": "Erişilebilir İletişim: Braille Alfabesi ve İşaret Dili Parmak Alfabesi",
+            "content": "<b>Alphabet</b> kavramı yalnızca görsel basılı harflerle sınırlı değildir. Görme engelli bireyler için 1824'te Louis Braille tarafından geliştirilen dokunsal <b>Braille alphabet</b> ve işitme engelli toplulukların özel isimleri veya teknik terimleri harf harf kodlamak için kullandığı <b>manual alphabet</b> (fingerspelling / parmak alfabesi), dilin kapsayıcı erişilebilirliğinin temel taşlarıdır."
+        },
         "grammar_nuance": {
-            "title": "Alphabet vs Letters",
-            "content": "İngilizcede 26 'harf' (letters) vardır, 26 'alfabe' değil. 'Alphabet' tekil bir setin adıdır. 'Do you know your alphabets?' sorusu yanlıştır, 'Do you know your letters?' denir."
+            "title": "Tekil Set vs. Çoğul Harfler ve Sabit 'In Alphabetical Order' Kuralı",
+            "content": "İngilizcede 'Alfabeyi biliyor musun?' sorusu <b>Do you know the alphabet?</b> biçiminde tekil sorulur; <i>alphabets</i> derseniz birden fazla dilin yazı sistemini (ör. Latin ve Yunan) kastetmiş olursunuz. Sıralama bildirirken ise <b>in alphabetical order</b> kalıbında ne edat değişir ne de <i>order</i> önüne <i>an</i> getirilir."
         },
         "business_english": {
-            "title": "Alphabet Inc.",
-            "content": "Google'ın çatı şirketi 'Alphabet Inc.'dir. Bu isim, dilin temeli (alfabe) ve yatırım getirisi (Alpha-bet) kelime oyununa dayanır."
+            "title": "Kurumsal İletişimde Kısaltma Yükü, Veri Sıralama ve 'Alphabet Inc.'",
+            "content": "Modern iş dünyasında <b>alphabet</b> üç somut bağlamda öne çıkar: (1) Çok fazla kısaltma içeren sunum ve raporları eleştiren <b>alphabet soup</b> uyarısı (net iş iletişiminde kısaltmalar ilk geçtiği yerde açılmalıdır); (2) Müşteri veritabanlarını ve stok kodlarını düzenleyen <b>alphabetize</b> (alfabetik dizmek) ve <b>alphanumeric</b> (harf-rakam bileşimli) veri standartları; (3) Google'ın çatı şirketi <b>Alphabet Inc.</b> — isim hem insanlığın en büyük yeniliklerinden biri olan dil/alfabeye hem de finansta piyasa üstü getiri anlamına gelen 'alpha-bet' kelime oyununa gönderme yapar.",
+            "keywords": [
+                "alphabet soup",
+                "alphabetical order",
+                "alphabetize",
+                "alphanumeric",
+                "Alphabet Inc."
+            ]
         },
         "trivia": {
-            "title": "& (Ampersand)",
-            "content": "Eskiden '&' işareti alfabenin 27. harfi sayılırdı ve 'and, per se, and' olarak okunurdu. Zamanla 'Ampersand' ismini aldı."
+            "title": "Bir Öküz Başından 'A' Harfine ve 27. Harf Ampersand (&) Hikâyesi",
+            "content": "Bugün klavyenizde bastığınız büyük <b>A</b> harfi, aslında baş aşağı çevrilmiş bir öküz başıdır! Fenikelilerin ilk harfi <i>aleph</i> (öküz) boynuzlu bir öküz başı çizimiydi; Yunanlılar bunu yan yatırıp ters çevirince <b>Alpha (A)</b> ortaya çıktı. Ayrıca 19. yüzyıla kadar İngiliz çocukları alfabeyi 'X, Y, Z, and per se and' diye bitirirdi; 27. harf gibi sayılan <b>&</b> işaretinin hızlı okunuşu zamanla bugünkü <b>ampersand</b> adına dönüştü."
         }
     },
     "exam_strategies": {
         "frequency": {
-            "yds": 30,
-            "yokdil": 50,
-            "ydt": 40,
-            "description": "Linguistics (Dilbilim) ve Tarih metinlerinde (Fenikeliler vb.) çıkar."
+            "yds": 48,
+            "yokdil": 65,
+            "ydt": 58,
+            "description": "Özellikle YÖKDİL Sosyal Bilimler ve YDS tarih/dilbilim okuma parçalarında (Fenike ve Yunan alfabesi, çivi yazısından fonetik yazıya geçiş, okuryazarlık oranları) yüksek sıklıkla geçer. YDT'de ise edat (<b>in alphabetical order</b>) ve kelime ayrımı (<b>alphabetical</b> vs. <b>literate</b>) sorularında karşınıza çıkar."
         },
         "vocabulary": [
             {
-                "title": "Acronym vs Initialism",
-                "content": "NATO (okunur) bir 'Acronym', FBI (harf harf okunur) bir 'Initialism'dir. Her ikisi de alfabe temellidir.",
-                "example": "NASA is an acronym, but FBI is an initialism.",
-                "example_tr": "NASA bir kısaltmadır (kelime gibi okunur), FBI ise baş harflerdir (harf harf okunur)."
+                "title": "Kavram Ayrımı: 'Alphabetical' vs. 'Literate' & 'Illiterate'",
+                "content": "Sınav şıklarında öğrenciler <b>alphabetical</b> (alfabetik sıraya göre) ile <b>literate</b> (okuryazar) veya <b>illiterate</b> (okuma yazma bilmeyen) sıfatlarını karıştırabilir. <b>Alphabetical</b> yalnızca sıralama veya alfabeye ilişkinlik bildirir; bir kişinin okuma yazma bildiğini söylemek için asla <i>alphabetical</i> değil <b>literate</b> kullanılır.",
+                "example": "While the museum catalog is arranged in <b>alphabetical</b> order, historical studies examine whether ancient merchants were <b>literate</b>.",
+                "example_tr": "Müze kataloğu <b>alfabetik</b> sıraya göre düzenlenirken, tarihsel çalışmalar antik tüccarların <b>okuryazar</b> olup olmadığını inceler."
             },
             {
-                "title": "Vowel & Consonant",
-                "content": "Sınavda 'vowel' (ünlü) ve 'consonant' (ünsüz) terimleri 'alphabet' ile bağlantılı sorulabilir.",
-                "example": "There are 5 vowels in the English <b>alphabet</b>.",
-                "example_tr": "İngiliz alfabesinde 5 sesli harf vardır."
+                "title": "Dilbilim Kelime Ağı: 'Vowel', 'Consonant', 'Transliterate' & 'Script'",
+                "content": "<b>Alphabet</b> içeren YDS/YÖKDİL metinlerinde bu dört kelime sıklıkla birlikte görünür: <b>vowel</b> (ünlü harf), <b>consonant</b> (ünsüz harf), <b>script</b> (yazı sistemi) ve <b>transliterate</b> (anlamı çevirmeden başka bir alfabeye harf harf aktarmak — <i>translate</i> ile karıştırmayın!).",
+                "example": "Unlike the Phoenician system of consonants alone, the Greek <b>alphabet</b> introduced dedicated letters for <b>vowels</b>.",
+                "example_tr": "Yalnızca ünsüzlerden oluşan Fenike sisteminin aksine, Yunan <b>alfabesi</b> <b>ünlüler</b> için özel harfler getirdi."
             }
         ],
-        "grammar": [],
+        "grammar": [
+            {
+                "title": "Edat Tuzağı: 'In Alphabetical Order' (Asla 'With' veya 'By' Değil)",
+                "content": "Türkçedeki 'alfabetik sırayla / sıraya göre' ifadesi öğrencileri <i>with alphabetical order</i> veya <i>by alphabetical order</i> hatasına iter. Cloze testlerde ve cümle tamamlamada doğru edat her zaman <b>in</b> olur.",
+                "example": "Candidates' examination files are stored strictly <b>in alphabetical order</b> inside the registrar's vault.",
+                "example_tr": "Adayların sınav dosyaları, öğrenci işleri kasasında kesinlikle <b>alfabetik sırayla</b> saklanır."
+            },
+            {
+                "title": "Sayılabilirlik ve Tanımlık Kontrolü: 'The' + Tekil 'Alphabet'",
+                "content": "Belirli bir dilin alfabesinden söz edilirken <b>the</b> zorunludur (<i>the Cyrillic alphabet</i>). Ayrıca harf sayısı verilirken çoğul olarak <b>letters</b> kullanılır, <i>alphabets</i> değil.",
+                "example": "Scholars disagree on the exact century in which <b>the Greek alphabet</b> first appeared on pottery.",
+                "example_tr": "Bilim insanları <b>Yunan alfabesinin</b> çömlekler üzerinde ilk kez tam olarak hangi yüzyılda görüldüğü konusunda görüş ayrılığı yaşar."
+            }
+        ],
         "reading": [
             {
-                "title": "Tarihsel Metinler",
-                "content": "Parçada 'cuneiform' (çivi yazısı) veya 'hieroglyph' geçiyorsa, konu muhtemelen alfabenin evrimi ve yazı tarihidir.",
-                "example": "Ancient Egyptians used hieroglyphs before the <b>alphabet</b>.",
-                "example_tr": "Antik Mısırlılar alfabeden önce hiyeroglif kullanırdı."
+                "title": "YDS / YÖKDİL Sosyal Bilimler: Yazının Evrimi ve Okuryazarlık Parçaları",
+                "content": "Paragrafta <b>Phoenician</b> (Fenikeli), <b>cuneiform</b> (çivi yazısı), <b>hieroglyph</b> (hiyeroglif) veya <b>scribe</b> (kâtip) ifadeleri geçiyorsa ana fikir neredeyse kesin olarak 'alfabenin icadının yazı öğrenimini kolaylaştırıp okuryazarlığı elit sınıftan halka yayması' (democratization of literacy) üzerinedir.",
+                "example": "Because an <b>alphabet</b> required memorizing fewer than thirty symbols, it dramatically lowered the barrier to widespread <b>literacy</b>.",
+                "example_tr": "Bir <b>alfabe</b> otuzdan az sembol ezberlemeyi gerektirdiği için yaygın <b>okuryazarlığın</b> önündeki engeli çarpıcı biçimde azalttı."
             }
         ]
     },
     "morphology_tree": {
-        "root": "Alpha + Beta (Greek)",
+        "root": "alpha (α) + beta (β) [Ancient Greek] → alphabetum [Late Latin]",
         "family_members": [
             {
-                "pos": "n",
+                "pos": "noun",
                 "word": "alphabet",
                 "level": "A2",
-                "note": "alfabe",
-                "example": "He learned the <b>alphabet</b> in school.",
-                "example_tr": "Okulda alfabeyi öğrendi."
+                "suffix": "root",
+                "note": "Temel kök isim: bir dilin sabit sıralı harf dizisi; alfabe.",
+                "example": "Every child in the kindergarten practiced writing the <b>alphabet</b> with colored chalk.",
+                "example_tr": "Anaokulundaki her çocuk renkli tebeşirle <b>alfabeyi</b> yazma alıştırması yaptı."
             },
             {
-                "pos": "adj",
+                "pos": "adjective",
                 "word": "alphabetical",
                 "level": "B1",
                 "suffix": "-ical",
-                "note": "alfabetik, abecesel",
-                "example": "The names are in <b>alphabetical</b> order.",
-                "example_tr": "İsimler alfabetik sıradadır."
+                "note": "Alfabetik, abecesel; özellikle 'in alphabetical order' kalıbında yüksek frekanslıdır.",
+                "example": "The glossary at the back of the textbook is organized in strict <b>alphabetical</b> order.",
+                "example_tr": "Ders kitabının arkasındaki sözlükçe katı bir <b>alfabetik</b> sıraya göre düzenlenmiştir."
             },
             {
-                "pos": "v",
+                "pos": "adverb",
+                "word": "alphabetically",
+                "level": "B2",
+                "suffix": "-ically",
+                "note": "Alfabetik olarak, abece sırasına göre.",
+                "example": "The database automatically sorts incoming customer records <b>alphabetically</b> by last name.",
+                "example_tr": "Veritabanı gelen müşteri kayıtlarını soyadına göre otomatik olarak <b>alfabetik biçimde</b> sıralar."
+            },
+            {
+                "pos": "verb",
                 "word": "alphabetize",
                 "level": "C1",
                 "suffix": "-ize",
-                "note": "alfabetik sıraya koymak",
-                "example": "Please <b>alphabetize</b> these files.",
-                "example_tr": "Lütfen bu dosyaları alfabetik sıraya diz."
+                "note": "Alfabetik sıraya dizmek/koymak (İngiliz İngilizcesinde <i>alphabetise</i> yazımı da görülür).",
+                "example": "It took the assistant less than five minutes to <b>alphabetize</b> the entire guest list.",
+                "example_tr": "Asistanın tüm davetli listesini <b>alfabetik sıraya dizmesi</b> beş dakikadan az sürdü."
             },
             {
-                "pos": "n",
-                "word": "literacy",
-                "level": "B2",
-                "note": "okuryazarlık (alfabe bilgisi)",
-                "example": "<b>Literacy</b> rates have increased.",
-                "example_tr": "Okuryazarlık oranları arttı."
+                "pos": "noun",
+                "word": "alphabetization",
+                "level": "C1",
+                "suffix": "-ization",
+                "note": "Alfabetik sıralama işlemi; tarih ve eğitim bilimlerinde 'alfabetik okuryazarlık kazandırma' anlamında da kullanılır.",
+                "example": "Consistent <b>alphabetization</b> makes large archival indexes much faster for researchers to navigate.",
+                "example_tr": "Tutarlı <b>alfabetik sıralama</b>, araştırmacıların büyük arşiv dizinlerinde çok daha hızlı yol almasını sağlar."
             },
             {
-                "pos": "adj",
+                "pos": "adjective",
+                "word": "alphanumeric",
+                "level": "C1",
+                "suffix": "alpha- + numeric (compound)",
+                "note": "Hem harflerden (alpha) hem rakamlardan (numeric) oluşan; şifre, plaka ve seri numaralarında sık kullanılır.",
+                "example": "Each shipment is tracked through a unique ten-digit <b>alphanumeric</b> code.",
+                "example_tr": "Her gönderi, benzersiz on haneli <b>alfanümerik (harf-rakam bileşimli)</b> bir kodla takip edilir."
+            },
+            {
+                "pos": "adjective",
                 "word": "illiterate",
                 "level": "B2",
-                "note": "okuma yazma bilmeyen",
-                "example": "He remained <b>illiterate</b> all his life.",
-                "example_tr": "Tüm hayatı boyunca okuma yazma bilmeden yaşadı."
+                "suffix": "il- + littera (contrast note)",
+                "note": "Sınav karşıtlığı notu: Aynı kökten değil Latince 'littera' (harf) kökünden gelir; 'alfabeyi okuyup yazamayan / okuryazar olmayan' anlamıyla YDS/YÖKDİL metinlerinde 'alphabet' ile doğrudan eşleşir.",
+                "example": "Before the printing press expanded access to books, a vast majority of Europe remained <b>illiterate</b>.",
+                "example_tr": "Matbaa kitaplara erişimi genişletmeden önce Avrupa'nın büyük bir çoğunluğu <b>okuma yazma bilmeden</b> yaşıyordu."
             }
         ]
     },
     "pedagogy_engine": {
         "common_errors": [
             {
-                "error_id": "err_plural_count",
-                "incorrect": "English contains 26 alphabets.",
-                "correction": "English contains 26 letters.",
-                "explanation": "İngilizcede 1 alfabe (set), 26 harf (parça) vardır. 'Alphabets' derseniz birden fazla dil sistemi (Yunan, Latin, Arap vb.) kastedersiniz."
+                "error_id": "err_1",
+                "incorrect": "There are 26 alphabets in English.",
+                "correction": "There are 26 letters in the English alphabet.",
+                "explanation": "Türkçedeki 'harf' sözcüğünün karşılığı <b>letter</b>'dır. <b>Alphabet</b> ise 26 harfin oluşturduğu sistemin tamamıdır. <i>26 alphabets</i> derseniz 26 farklı dilin yazı sisteminden söz etmiş olursunuz."
+            },
+            {
+                "error_id": "err_2",
+                "incorrect": "English alphabet does not have the letters 'ş' and 'ğ'.",
+                "correction": "The English alphabet does not have the letters 'ş' and 'ğ'.",
+                "explanation": "Belirli bir dilin alfabesinden bahsederken tekil sayılabilir isim olan <b>alphabet</b> önünde mutlaka <b>the</b> tanımlığı kullanılır: <b>the English alphabet</b>, <b>the Turkish alphabet</b>."
+            },
+            {
+                "error_id": "err_3",
+                "incorrect": "The teacher wrote our names with alphabetical order.",
+                "correction": "The teacher wrote our names in alphabetical order.",
+                "explanation": "Türkçedeki 'alfabetik sırayla' (-la/-le) ekinden yapılan doğrudan aktarım <i>with</i> hatasına yol açar. İngilizcede sabit ve tek doğru edat <b>in</b>'dir: <b>in alphabetical order</b>."
             }
         ],
         "exam_prep": {
-            "ielts_tag": "Linguistics",
-            "tip": "Reading parçalarında 'literacy rate' (okuryazarlık oranı) konusu geçtiğinde 'alphabet equivalent' veya 'script' kelimelerine dikkat edin.",
+            "ielts_tag": "IELTS Reading (Linguistics & History) & Academic Writing",
+            "tip": "IELTS Reading'de yazı sistemleri ve iletişim tarihi metinleri çok sevilir. Sorularda <b>alphabet</b> kelimesi doğrudan tekrar edilmek yerine metinde <b>phonetic script</b>, <b>writing system</b> veya <b>set of graphemes</b> olarak yeniden ifade (paraphrase) edilebilir; bu eşleşmeleri hızlıca yakalayın.",
             "keywords": [
-                "phoneme",
-                "grapheme",
-                "transliteration"
+                "phonetic script",
+                "in alphabetical order",
+                "literacy rate",
+                "transliteration",
+                "alphanumeric code"
             ]
         },
         "gamification": {
-            "challenge_type": "sequence",
-            "question": "Which comes first in alphabetical order?",
-            "answer": "Abacus",
+            "challenge_type": "multiple_choice",
+            "question": "To help researchers locate historical manuscripts quickly, the head librarian arranged all five thousand index cards ______ alphabetical order.",
+            "answer": "in",
             "distractors": [
-                "Abandon",
-                "Ability",
-                "Abroad"
+                "with",
+                "by",
+                "on"
             ],
-            "explanation": "Abacus (A-B-A), Abandon (A-B-A-N)... C, N'den önce gelir."
+            "explanation": "'Alfabetik sırayla' anlamındaki sabit İngilizce edat kalıbı daima 'in alphabetical order' şeklindedir."
         }
     },
     "word_journey": {
         "timeline": [
             {
-                "era": "Phoenician",
+                "era": "Phoenician (M.Ö. ~1200–1000)",
                 "word": "aleph + beth",
-                "meaning": "ox + house (first two letters)"
+                "meaning": "'Öküz' (aleph) ve 'ev' (beth) — yalnızca ünsüzleri gösteren ilk Akdeniz ticaret harf dizisinin ilk iki sembolü."
             },
             {
-                "era": "Greek",
-                "word": "alpha + beta",
-                "meaning": "first two letters of Greek alphabet"
+                "era": "Ancient Greek (M.Ö. ~800)",
+                "word": "alpha (α) + beta (β)",
+                "meaning": "Yunanlıların Fenike sistemine ünlü harfleri ekleyerek oluşturduğu ilk tam fonetik alfabenin ilk iki harfi."
             },
             {
-                "era": "Latin",
+                "era": "Late Latin (M.S. ~300–400)",
                 "word": "alphabetum",
-                "meaning": "list of letters"
+                "meaning": "Yunan alfabesinin ilk iki harfinin birleşmesiyle türetilen 'harfler dizisi, abece' terimi."
+            },
+            {
+                "era": "Modern English & Turkish (1500–Günümüz)",
+                "word": "alphabet / alfabe",
+                "meaning": "Latince 'alphabetum' ve Fransızca 'alphabet' yoluyla hem İngilizceye 'alphabet' hem Türkçeye 'alfabe' olarak yerleşen ortak kültür sözcüğü."
             }
         ],
         "turkish_cognate_hint": {
-            "connection_type": "Direct Loan",
-            "story": "Türkçedeki 'Alfabe' ile İngilizce 'Alphabet' %100 aynı kökten gelir: Yunan alfabesinin ilk iki harfi 'Alpha' (A) ve 'Beta' (B). Nasıl ki biz eskiden 'Elif-Ba' (Arap alfabesinin ilk iki harfi) diyorsak, batı dilleri de 'Alpha-Beta' demiştir.",
-            "example": "Alpha (A) + Beta (B) = Alphabet."
+            "word": "Alfabe (Alpha + Beta)",
+            "connection_type": "Direct Cognate",
+            "story": "İngilizce <b>alphabet</b> ile Türkçe <b>alfabe</b> birebir aynı kökten gelen doğrudan akraba (cognate) sözcüklerdir! Antik Yunancanın ilk iki harfi olan <b>alpha (α)</b> ve <b>beta (β)</b>, Geç Latincede <b>alphabetum</b> adını aldı; oradan İngilizceye <b>alphabet</b>, Fransızca aracılığıyla da Türkçeye <b>alfabe</b> olarak geçti. Aynı mantıkla Arap alfabesinin ilk iki harfinden 'Elifba', Türk alfabesinin ilk üç harfinden ise 'Abece' türetilmiştir.",
+            "example": "<b>Alpha</b> (α) + <b>Beta</b> (β) → Late Latin <b>alphabetum</b> → English <b>alphabet</b> = Turkish <b>alfabe</b>."
         }
     },
     "stories": {
         "A1": {
-            "tr": "Okulda <strong>alfabe</strong>yi öğreniyoruz. Öğretmenimiz tahtaya 'A, B, C' yazıyor. Biz şarkı söylüyoruz. 'A elma (apple) için, B top (ball) için.' <strong>Alfabe</strong> şarkısını çok seviyorum. Tüm harfleri biliyorum.",
-            "en": "We are learning the <strong>alphabet</strong> at school. Our teacher writes 'A, B, C' on the board. We sing a song. 'A is for apple, B is for ball.' I love the <strong>alphabet</strong> song. I know all the letters."
+            "tr": "Küçük Zeynep bugün ilkokuldaki ilk dersine girdi. Öğretmen tahtaya renkli tebeşirle tüm <strong>alfabeyi</strong> yazdı. 'İngiliz <strong>alfabesinde</strong> yirmi altı harf vardır,' dedi gülümseyerek. Çocuklar hep birlikte neşeli bir şarkı söyleyerek <strong>alfabeyi</strong> ezbere okudular. Eve dönünce Zeynep defterini açtı ve tüm harfleri <strong>alfabetik</strong> sırayla temizce yazdı. Annesi ona sarılıp, 'Harika! Artık İngilizce okumaya hazırsın,' dedi.",
+            "en": "Little Zeynep walked into her first primary school lesson today. The teacher wrote the whole <strong>alphabet</strong> on the board with colored chalk. 'There are twenty-six letters in the English <strong>alphabet</strong>,' she said with a smile. Together, the children sang a cheerful song and recited the <strong>alphabet</strong>. When Zeynep got home, she opened her notebook and neatly wrote every letter in <strong>alphabetical</strong> order. Her mother hugged her and said, 'Wonderful! Now you are ready to read in English.'"
         },
         "A2": {
-            "tr": "Kütüphanede kitap bulmak kolaydır. Çünkü kitaplar <strong>alfabetik</strong> sıraya (alphabetical order) göredir. Yazarın adını biliyorsan, kitabı bulabilirsin. 'Z' harfindeki bir kitabı arıyorsan, en sona bakmalısın. <strong>Alfabe</strong> bize düzen sağlar.",
-            "en": "Finding a book in the library is easy. Because books are in <strong>alphabetical order</strong>. If you know the author's name, you can find the book. If you are looking for a book at the letter 'Z', you must look at the very end. The <strong>alphabet</strong> provides us order."
+            "tr": "Emre yaz tatilinde mahalle kütüphanesinde gönüllü olarak çalışmaya başladı. İlk gün kütüphaneci ona masanın üzerindeki elli yeni romanı gösterdi. 'Bu kitapları yazar soyadına göre <strong>alfabetik</strong> sıraya dizebilir misin?' diye sordu. Emre başta biraz yavaş ilerledi ama kısa sürede tüm <strong>alfabeyi</strong> zihninde hızla taramaya alıştı. Öğlene doğru raflar kusursuz görünüyordu. Kütüphaneci ona soğuk limonata ikram etti ve 'İyi bir <strong>alfabe</strong> düzeni olmadan hiçbir kütüphane çalışamaz,' dedi.",
+            "en": "During the summer holiday, Emre started volunteering at the neighborhood library. On his first day, the librarian showed him fifty new novels stacked on a table. 'Could you arrange these books in <strong>alphabetical</strong> order by the author's last name?' she asked. Emre worked a bit slowly at first, but he soon got used to scanning the whole <strong>alphabet</strong> quickly in his head. By noon, the shelves looked spotless. The librarian offered him cold lemonade and said, 'No library can run without good <strong>alphabetical</strong> organization.'"
         },
         "B1": {
-            "tr": "Tarihte ilk gerçek <strong>alfabe</strong>yi Fenikeliler icat etti. Onlar tüccardı ve hızlı yazmaları gerekiyordu. Mısırlıların hiyeroglifleri (resim yazısı) çok zordu. Fenikeliler her ses için bir sembol yaptı. Bu sistem çok basitti. Yunanlılar bunu alıp geliştirdiler ve bugünkü <strong>alfabe</strong>mizin temelini attılar.",
-            "en": "In history, the Phoenicians invented the first real <strong>alphabet</strong>. They were merchants and needed to write quickly. Egyptian hieroglyphs (picture writing) were too difficult. Phoenicians made one symbol for each sound. This system was very simple. The Greeks took this and improved it, laying the foundation of our current <strong>alphabet</strong>."
+            "tr": "Genç pilot adayı Kerem, ilk telsiz simülasyonu sırasında kulaklıktan gelen parazit yüzünden küçük bir panik yaşadı. Kule görevlisi uçağın kuyruk kodunu tekrar etmesini istediğinde 'M' ve 'N' harfleri neredeyse aynı duyuluyordu. Eğitmeni hemen araya girip, 'Bu yüzden havacılıkta NATO fonetik <strong>alfabesini</strong> kullanıyoruz,' diye hatırlattı. Kerem derin bir nefes aldı ve kodu 'Mike, November, Alpha, Bravo' diyerek net biçimde okudu. O gün standart bir kodlama <strong>alfabesinin</strong> gökyüzünde hayat kurtardığını bizzat yaşayarak öğrendi.",
+            "en": "Young trainee pilot Kerem felt a flash of panic during his first radio simulation because of static in the headset. When the tower controller asked him to repeat the aircraft's tail code, the letters 'M' and 'N' sounded almost identical. His instructor immediately stepped in and reminded him, 'That is exactly why we use the NATO phonetic <strong>alphabet</strong> in aviation.' Kerem took a deep breath and clearly read out the code as 'Mike, November, Alpha, Bravo.' That day, he learned firsthand that a standardized phonetic <strong>alphabet</strong> saves lives in the sky."
         },
         "B2": {
-            "tr": "Uluslararası uçuşlarda pilotlar ve kuleler NATO Fonetik <strong>Alfabe</strong>sini kullanır. Bir harfi yanlış anlamak felakete yol açabilir. Bu yüzden 'B' demezler, 'Bravo' derler. 'M' ve 'N' telefonda çok karışır, bu yüzden 'Mike' ve 'November' kullanılır. Bu standartlaştırılmış <strong>alfabe</strong>, dünya çapında havacılık güvenliğini sağlar.",
-            "en": "On international flights, pilots and towers use the NATO Phonetic <strong>Alphabet</strong>. Misunderstanding a letter can lead to disaster. That's why they don't say 'B', they say 'Bravo'. 'M' and 'N' get confused easily on the phone, so 'Mike' and 'November' are used. This standardized <strong>alphabet</strong> ensures aviation safety worldwide."
+            "tr": "Büyük bir teknoloji şirketinde staja başlayan Selin, ilk toplantı notlarını okurken kendini gerçek bir <strong>kısaltma çorbasının</strong> ortasında buldu; her satırda açıklaması olmayan üç harfli kodlar sıralanıyordu. Şirketin müşteri arşivini yenileme görevi kendisine verildiğinde ise işler daha da ilginçleşti. Binlerce dosya ne <strong>alfabetik</strong> biçimde sıralanmıştı ne de tutarlı bir <strong>alfanümerik</strong> kimlik numarası taşıyordu. Selin hafta sonunu küçük bir yazılım betiği yazarak geçirdi ve tüm kayıtları saniyeler içinde <strong>alfabetik sıraya dizdi</strong>. Pazartesi sabahı müdürü ekrana baktığında, 'Yıllardır süren kaosu tek bir hamlede çözdün,' diyerek onu tebrik etti.",
+            "en": "Starting an internship at a major tech firm, Selin found herself wading through a dense <strong>alphabet soup</strong> as she read her first meeting notes; every line was packed with unexplained three-letter acronyms. When she was assigned to modernize the company's client archive, things grew even more challenging. Thousands of folders were neither sorted <strong>alphabetically</strong> nor labeled with a consistent <strong>alphanumeric</strong> ID. Selin spent the weekend writing a short script that managed to <strong>alphabetize</strong> every record in seconds. Looking at the screen on Monday morning, her manager congratulated her: 'You just untangled years of chaos in a single move.'"
         },
         "C1": {
-            "tr": "Türkiye Cumhuriyeti'nin kuruluşuyla birlikte yapılan en büyük devrimlerden biri Harf Devrimi'ydi. 1928'de Arap alfabesinden Latin <strong>alfabe</strong>sine geçildi. Bu sadece bir sembol değişikliği (transliterasyon) değildi; kültürel bir yön değişimiydi. Yeni <strong>alfabe</strong>, Türkçenin sesli harf yapısına (vokal uyumu) daha uygundu ve okuryazarlık oranının hızla artmasını sağladı.",
-            "en": "One of the greatest revolutions following the foundation of the Turkish Republic was the Letter Revolution. In 1928, there was a shift from the Arabic script to the Latin <strong>alphabet</strong>. This was not merely a change of symbols (transliteration); it was a cultural reorientation. The new <strong>alphabet</strong> was more suitable for the vowel structure of Turkish and facilitated a rapid increase in the literacy rate."
+            "tr": "1928 yılında Türkiye'de gerçekleştirilen Harf Devrimi, yalnızca Arap yazısından Latin <strong>alfabesine</strong> yapılan teknik bir geçiş değil, toplumsal ölçekte kapsamlı bir okuryazarlık seferberliğiydi. Yeni sistem Türkçenin sekiz ünlü sesini berrak biçimde karşıladığı için, yüzyıllarca seçkin bir zümreyle sınırlı kalan okuma yazma becerisi hızla köylere ve kasabalara yayıldı. Dil tarihçileri, bu dönüşümü incelerken yalnızca yeni <strong>alfabenin</strong> sesbilimsel uyumuna değil, aynı zamanda kitapların, sözlüklerin ve devlet arşivlerinin <strong>alfabetik sıralama</strong> yoluyla nasıl modernleştirildiğine de dikkat çeker. Böylece bir yazı sistemi, bir ulusun bilgiye erişim hızını temelden yeniden şekillendirmiştir.",
+            "en": "Turkey's 1928 Alphabet Reform was not merely a technical shift from the Arabic script to the Latin <strong>alphabet</strong>; it was a nationwide campaign for mass literacy. Because the new system clearly represented all eight Turkish vowels, reading and writing—long restricted to an educated elite—spread rapidly across villages and towns. When examining this transformation, language historians highlight not only the phonological fit of the new <strong>alphabet</strong>, but also how dictionaries, textbooks, and public archives were modernized through systematic <strong>alphabetization</strong>. In doing so, a writing system fundamentally reshaped how quickly an entire nation could access knowledge."
         },
         "C2": {
-            "tr": "Medeniyet tarihçileri, <strong>alfabe</strong>nin icadını insan zihninin en büyük soyutlama başarısı olarak görür. Somut bir resmi (bir öküz başı) alıp onu soyut bir sesi (/a/) temsil eden bir çizgiye indirgemek, bilişsel bir sıçramadır. Bu 'demokratik' teknoloji, bilgiyi elit rahiplerin tekelinden çıkarıp sıradan insana sunmuştur. Marshall McLuhan'ın dediği gibi, 'Fonetik <strong>alfabe</strong>, gözü kulağa tercih eden, rasyonel ve çizgisel düşünen modern insanı yaratmıştır.'",
-            "en": "Historians of civilization view the invention of the <strong>alphabet</strong> as the human mind's greatest feat of abstraction. Taking a concrete image (an ox head) and reducing it to a line representing an abstract sound (/a/) is a cognitive leap. This 'democratic' technology took knowledge out of the monopoly of elite priests and offered it to the common man. As Marshall McLuhan said, 'The phonetic <strong>alphabet</strong> created the modern man who prefers the eye to the ear and thinks rationally and linearly.'"
+            "tr": "Akdeniz limanlarında gemi yüklerini kayıt altına alan Fenikeli tüccarlar, karmaşık çivi yazısı ve hiyeroglifler yerine otuzdan az işaretten oluşan bir ses dizgesi geliştirdiklerinde insanlık tarihinin en devrimci bilişsel teknolojisini başlattıklarının farkında değillerdi. Somut bir öküz başını soyut bir ses simgesine indirgeyen bu kadim <strong>alfabe</strong>, Yunanlıların ünlü harfleri eklemesiyle konuşulan dilin neredeyse her tınısını kağıda sabitleyebilen evrensel bir araca dönüştü. Bilgi artık yalnızca tapınak kâtiplerinin tekelinde saklanan gizemli bir miras değildi; birkaç haftada <strong>alfabeyi</strong> kavrayan sıradan yurttaşlar yasaları okuyabiliyor, sözleşmeleri denetleyebiliyor ve düşüncelerini kuşaklar ötesine aktarabiliyordu. Bugün dijital çağın ikili kodlarından küresel veritabanlarını <strong>alfabetik</strong> olarak tarayan algoritmalara kadar her şey, o ilk iki harfin—<i>alpha</i> ve <i>beta</i>'nın—attığı soyutlama temelinin üzerinde yükselmektedir.",
+            "en": "When Phoenician merchants tallying cargo along Mediterranean harbors replaced intricate cuneiform and hieroglyphs with fewer than thirty sound-based signs, they could scarcely have realized they were launching humanity's most transformative cognitive technology. By distilling a concrete ox head into an abstract phonetic symbol, this ancient <strong>alphabet</strong>—soon expanded with dedicated vowels by the Greeks—became a universal instrument capable of capturing nearly every cadence of human speech on clay and papyrus. Knowledge was no longer an esoteric monopoly guarded by temple scribes; ordinary citizens who mastered the <strong>alphabet</strong> within weeks could read statutes, audit contracts, and transmit ideas across generations. Even today, from the binary codes of the digital age to algorithms that scan global archives <strong>alphabetically</strong>, modern information architecture still rests upon that primordial leap of abstraction forged by <i>alpha</i> and <i>beta</i>."
         }
     }
 }

@@ -1,0 +1,618 @@
+{
+    "id": "booklet",
+    "meta": {
+        "cefr_level": "B1",
+        "frequency_band": "Medium Frequency",
+        "part_of_speech": [
+            "noun"
+        ]
+    },
+    "phonetics": {
+        "ipa": "/ˈbʊk.lət/",
+        "syllabification": [
+            "book",
+            "let"
+        ]
+    },
+    "definitions": [
+        {
+            "sense_id": "def_1",
+            "core_meaning_en": "A small, thin book with a soft paper cover that provides concise information, advice, or practical guidance on a particular subject or place.",
+            "core_meaning_tr": "Belirli bir konu, kurum veya gezi noktası hakkında özet bilgiler ve pratik rehberlik sunan ince kâğıt kapaklı kitapçık.",
+            "context_tags": [
+                "information",
+                "tourism",
+                "daily_life"
+            ],
+            "grammar_pattern": "a booklet on/about + [topic] (countable)",
+            "example": {
+                "sentence": "There is a <b>booklet</b> on the coffee table about tourist attractions in Turkey.",
+                "translation": "Sehpanın üzerinde Türkiye'deki turistik yerler hakkında bir <b>kitapçık</b> var."
+            }
+        },
+        {
+            "sense_id": "def_2",
+            "core_meaning_en": "A stapled or bound set of printed exam papers containing test questions and instructions distributed to candidates in a formal examination.",
+            "core_meaning_tr": "Resmî sınavlarda adaylara dağıtılan, sınav sorularını ve kurallarını içeren basılı soru kitapçığı.",
+            "context_tags": [
+                "education",
+                "exams",
+                "academic"
+            ],
+            "grammar_pattern": "a question/exam/test booklet | in the booklet",
+            "example": {
+                "sentence": "Candidates must check that every page of their question <b>booklet</b> is clearly printed before the exam begins.",
+                "translation": "Adaylar sınav başlamadan önce soru <b>kitapçıklarının</b> her sayfasının net basıldığını kontrol etmelidir."
+            }
+        },
+        {
+            "sense_id": "def_3",
+            "core_meaning_en": "A compact manual or operating guide packaged with a household appliance, electronic device, flat-pack furniture, or medication to explain safe usage and assembly.",
+            "core_meaning_tr": "Ev aleti, elektronik cihaz, demonte mobilya veya ilaç kutusunun içinden çıkan kullanım kılavuzu kitapçığı.",
+            "context_tags": [
+                "technology",
+                "consumer",
+                "instructions"
+            ],
+            "grammar_pattern": "an instruction/safety/accompanying booklet",
+            "example": {
+                "sentence": "Do not throw away the instruction <b>booklet</b> that came with the espresso machine; it contains the warranty details and descaling steps.",
+                "translation": "Espresso makinesiyle birlikte gelen kullanım <b>kitapçığını</b> atma; garanti ayrıntılarını ve kireç temizleme adımlarını içeriyor."
+            }
+        },
+        {
+            "sense_id": "def_4",
+            "core_meaning_en": "A printed program, souvenir guide, or liner-notes insert accompanying a concert, museum exhibition, theater performance, or physical music release.",
+            "core_meaning_tr": "Konser, sergi, tiyatro gösterisi veya CD/plak albümleriyle birlikte sunulan program ya da tanıtım kitapçığı.",
+            "context_tags": [
+                "culture",
+                "music",
+                "arts"
+            ],
+            "grammar_pattern": "a program/CD/souvenir booklet",
+            "example": {
+                "sentence": "The collector's edition CD includes a twenty-page <b>booklet</b> featuring handwritten lyrics and backstage photographs.",
+                "translation": "Koleksiyon baskısı CD, el yazısı şarkı sözlerini ve kulis fotoğraflarını içeren yirmi sayfalık bir <b>kitapçık</b> barındırıyor."
+            }
+        }
+    ],
+    "grammar_profile": {
+        "structures": [
+            {
+                "pattern": "a booklet / [number]-page booklet (Countable Noun)",
+                "usage_level": "Core",
+                "notes_tr": "<b>Booklet</b> sayılabilir bir isimdir; tekil kullanımda mutlaka <b>a</b>, <b>the</b> veya bir iyelik sıfatı alır (<i>a booklet</i>, <i>your exam booklet</i>). Önüne sayfa sayısı bildiren tireli bir niteleyici geldiğinde <b>page</b> sözcüğü daima tekil kalır: <i>a 24-page booklet</i> (asla <i>24-pages booklet</i> değil).",
+                "example": "The hospital published a clear <b>16-page booklet</b> explaining postoperative care to patients and their families.",
+                "example_tr": "Hastane, hastalara ve yakınlarına ameliyat sonrası bakımı anlatan anlaşılır <b>16 sayfalık bir kitapçık</b> yayımladı."
+            },
+            {
+                "pattern": "a booklet on / about + [topic]",
+                "usage_level": "Core",
+                "notes_tr": "Kitapçığın konusunu belirtmek için hem <b>about</b> hem <b>on</b> kullanılır. Günlük ve genel konularda <b>about</b> (<i>a booklet about local parks</i>), daha teknik, akademik veya kurumsal konularda ise <b>on</b> (<i>a booklet on earthquake preparedness</i>) tercih edilir.",
+                "example": "The municipality mailed every household a practical <b>booklet on</b> emergency water conservation.",
+                "example_tr": "Belediye her haneye acil durum su tasarrufu <b>konusunda</b> pratik bir <b>kitapçık</b> postaladı."
+            },
+            {
+                "pattern": "[noun] + booklet (Compound Noun Patterns)",
+                "usage_level": "Core",
+                "notes_tr": "İngilizcede kitapçığın işlevini belirten en doğal yapı, önüne tekil bir isim koyarak oluşturulan bileşik isimlerdir: <b>question booklet</b> (soru kitapçığı), <b>exam booklet</b> (sınav kitapçığı), <b>instruction booklet</b> (kullanım kılavuzu), <b>information booklet</b> (bilgi kitapçığı), <b>coupon booklet</b> (kupon kitapçığı) ve <b>welcome booklet</b> (hoş geldiniz kitapçığı).",
+                "example": "Every new university student receives a campus <b>information booklet</b> during orientation week.",
+                "example_tr": "Her yeni üniversite öğrencisi oryantasyon haftasında bir kampüs <b>bilgi kitapçığı</b> alır."
+            },
+            {
+                "pattern": "in the booklet (Preposition for Printed Content)",
+                "usage_level": "Core",
+                "notes_tr": "Kitapçığın sayfalarında yer alan soru, kural, harita veya bilgiden söz ederken mutlaka <b>in</b> edatı kullanılır (<i>in the booklet</i>). Türkçedeki 'kitapçıkta' ifadesini <i>at the booklet</i> ya da <i>on the booklet</i> diye çevirmek yaygın bir hatadır; <b>on</b> yalnızca kapağın fiziksel üst yüzeyi için kullanılır (<i>Write your name on the front of the booklet</i>).",
+                "example": "All official exam rules are clearly summarized <b>in the booklet</b>, and your ID number must be written <b>on</b> the cover.",
+                "example_tr": "Tüm resmî sınav kuralları <b>kitapçıkta</b> açıkça özetlenmiştir ve kimlik numaranız kapağın <b>üzerine</b> yazılmalıdır."
+            },
+            {
+                "pattern": "accompanying / enclosed booklet (Formal Participial Modifiers)",
+                "usage_level": "Advanced",
+                "notes_tr": "Resmî yazışmalar, akademik belgeler, sınav yönergeleri ve ürün paketlemelerinde bir belgeye veya ürüne eşlik eden kitapçık için <b>accompanying booklet</b> (beraberindeki kitapçık) ve <b>enclosed booklet</b> (ekteki kitapçık) kalıpları yüksek düzeyde doğal bir ifade sağlar.",
+                "example": "Please consult the <b>accompanying booklet</b> for full troubleshooting steps before contacting customer support.",
+                "example_tr": "Müşteri desteğiyle iletişime geçmeden önce eksiksiz sorun giderme adımları için lütfen <b>beraberindeki kitapçığa</b> başvurun."
+            }
+        ],
+        "tense_logic": {
+            "why_use_it": "Türkçede 'kitapçık' ve 'broşür' sözcükleri gündelik dilde sıkça birbirinin yerine geçebildiği için öğrenciler İngilizcede de <b>booklet</b>, <b>brochure</b>, <b>leaflet</b> ve <b>pamphlet</b> arasında ayrım yapmakta zorlanır. Özellikle sınav, kullanım kılavuzu ve kurumsal rehber bağlamlarında doğru sözcüğü seçmek hem akıcılığı hem de sınav başarısını doğrudan belirler.",
+            "critical_comparison": {
+                "context": "Sözcük Seçimi Tuzağı: 'exam booklet' (Sınav Kitapçığı) vs. 'brochure / leaflet' (Tanıtım Broşürü / Tek Yaprak El İlanı)",
+                "rule": "Birden fazla sayfası zımbalanmış veya ciltlenmiş, bilgilendirme/sınav/kılavuz amaçlı ince yayınlar için mutlaka <b>booklet</b> kullanılır. <b>Brochure</b> ticari/turistik reklam kataloğudur; <b>leaflet</b> ise tek bir yaprağın katlanmasıyla oluşturulan reklam veya duyuru kâğıdıdır. ÖSYM, IELTS veya TOEFL soru kitapçığına asla <i>brochure</i> ya da <i>leaflet</i> denmez.",
+                "example_wrong": "Do not open your exam brochure until the invigilator announces the start of the test.",
+                "example_wrong_tr": "Gözetmen sınavın başladığını duyurana kadar sınav broşürünüzü açmayın. (Hatalı: 'brochure' ticari tanıtım kataloğudur; sınav kitapçığı için 'booklet' kullanılır)",
+                "example_right": "Do not open your exam booklet until the invigilator announces the start of the test.",
+                "example_right_tr": "Gözetmen sınavın başladığını duyurana kadar sınav kitapçığınızı açmayın."
+            }
+        }
+    },
+    "sentence_progression": {
+        "description": "Kelimenin seviyelere göre kullanım karmaşıklığı",
+        "levels": [
+            {
+                "cefr": "A1",
+                "en": "Please read this short booklet before you start.",
+                "tr": "Başlamadan önce lütfen bu kısa kitapçığı oku.",
+                "grammar_focus": "Imperative + Demonstrative Adjective + Countable Noun"
+            },
+            {
+                "cefr": "A2",
+                "en": "There is a booklet on the coffee table about tourist attractions in Turkey.",
+                "tr": "Sehpanın üzerinde Türkiye'deki turistik yerler hakkında bir kitapçık var.",
+                "grammar_focus": "Existential 'There is' + Prepositional Phrase (about + topic)"
+            },
+            {
+                "cefr": "B1",
+                "en": "Before answering the first question, make sure that none of the pages in your exam booklet are missing.",
+                "tr": "İlk soruyu yanıtlamadan önce sınav kitapçığındaki hiçbir sayfanın eksik olmadığından emin ol.",
+                "grammar_focus": "Time Clause + Compound Noun (exam booklet) + Preposition (in)"
+            },
+            {
+                "cefr": "B2",
+                "en": "The accompanying instruction booklet, which is printed in six languages, walks buyers step by step through assembling the desk safely.",
+                "tr": "Altı dilde basılan beraberindeki kullanım kitapçığı, alıcıları masayı güvenli biçimde kurma sürecinde adım adım yönlendiriyor.",
+                "grammar_focus": "Non-defining Relative Clause + Participial Modifier (accompanying)"
+            },
+            {
+                "cefr": "C1",
+                "en": "By distilling dense legal jargon into a concise, booklet-sized citizen's guide, the ministry dramatically narrowed the gap between public policy and everyday comprehension.",
+                "tr": "Bakanlık, yoğun hukuk jargonunu özlü ve kitapçık boyutunda bir yurttaş rehberine indirgeyerek kamu politikası ile gündelik anlaşılırlık arasındaki uçurumu çarpıcı biçimde daralttı.",
+                "grammar_focus": "Prepositional Gerund (By distilling...) + Compound Adjective (booklet-sized)"
+            }
+        ]
+    },
+    "collocations": {
+        "modifiers_adverbs": [
+            {
+                "turkish": "soru / sınav (kitapçığı)",
+                "word": "question / exam",
+                "strength": "strong",
+                "example": "Each student was handed a sealed <b>question booklet</b> and an optical answer sheet.",
+                "example_tr": "Her öğrenciye mühürlü bir <b>soru kitapçığı</b> ve optik cevap kâğıdı dağıtıldı."
+            },
+            {
+                "turkish": "kullanım kılavuzu (kitapçığı)",
+                "word": "instruction",
+                "strength": "strong",
+                "example": "Whenever a warning light flashes on the washing machine, I check the <b>instruction booklet</b> first.",
+                "example_tr": "Çamaşır makinesinde bir uyarı ışığı yandığında ilk olarak <b>kullanım kitapçığına</b> bakarım."
+            },
+            {
+                "turkish": "bilgilendirme / bilgi (kitapçığı)",
+                "word": "information",
+                "strength": "strong",
+                "example": "The clinic placed free <b>information booklets</b> on seasonal allergies in the waiting room.",
+                "example_tr": "Klinik, bekleme salonuna mevsimsel alerjiler hakkında ücretsiz <b>bilgi kitapçıkları</b> yerleştirdi."
+            },
+            {
+                "turkish": "beraberindeki / ekindeki (kitapçık)",
+                "word": "accompanying",
+                "strength": "strong",
+                "example": "The vocabulary audio tracks are designed to be studied alongside the <b>accompanying booklet</b>.",
+                "example_tr": "Kelime ses kayıtları, <b>beraberindeki kitapçıkla</b> birlikte çalışılacak şekilde tasarlanmıştır."
+            },
+            {
+                "turkish": "resimli / görselli (kitapçık)",
+                "word": "illustrated",
+                "strength": "medium",
+                "example": "The botanical garden sells an <b>illustrated booklet</b> identifying over eighty native wildflowers.",
+                "example_tr": "Botanik bahçesi, seksenden fazla yerli kır çiçeğini tanıtan <b>resimli bir kitapçık</b> satıyor."
+            }
+        ],
+        "verbs_preceding": [
+            {
+                "turkish": "dağıtmak (elden ele)",
+                "word": "hand out / distribute",
+                "example": "Volunteers stood at the museum entrance to <b>hand out</b> bilingual visitor booklets.",
+                "example_tr": "Gönüllüler, iki dilli ziyaretçi kitapçıklarını <b>dağıtmak</b> için müze girişinde bekledi."
+            },
+            {
+                "turkish": "sayfalarını hızlıca karıştırmak",
+                "word": "flip through / leaf through",
+                "example": "While waiting for her flight, she <b>flipped through</b> a travel booklet about the Aegean coast.",
+                "example_tr": "Uçağını beklerken Ege kıyılarıyla ilgili bir gezi kitapçığının <b>sayfalarını karıştırdı</b>."
+            },
+            {
+                "turkish": "başvurmak / bakmak",
+                "word": "consult / refer to",
+                "example": "If you are unsure about the dosage, always <b>consult</b> the patient booklet or ask a pharmacist.",
+                "example_tr": "Dozaj konusunda emin değilseniz her zaman hasta kitapçığına <b>başvurun</b> veya bir eczacıya danışın."
+            },
+            {
+                "turkish": "yayımlamak / çıkarmak",
+                "word": "publish / issue",
+                "example": "The fire department <b>issued</b> an updated safety booklet ahead of the dry summer season.",
+                "example_tr": "İtfaiye teşkilatı, kurak yaz mevsimi öncesinde güncellenmiş bir güvenlik kitapçığı <b>yayımladı</b>."
+            }
+        ]
+    },
+    "lexical_nuance": {
+        "synonym_scale": {
+            "concept": "Printed Guides & Short Publications (From Single Sheet to Full Reference)",
+            "turkishConcept": "Basılı Kılavuzlar ve Kısa Yayınlar (Tek Yapraktan El Kitabına)",
+            "description": "Tek bir katlanmış yapraktan siyasi risaleye, parlak tanıtım kataloğundan zımbalı kitapçığa ve kapsamlı el kitabına uzanan fiziksel boyut ve işlev skalası.",
+            "scale": [
+                {
+                    "value": 2,
+                    "word": "leaflet",
+                    "turkish": "tek yaprak broşür / el ilanı",
+                    "note": "Ciltli veya zımbalı değildir; tek bir kâğıt yaprağının düz ya da katlanmış hâlidir (leaf + -let = küçük yaprak).",
+                    "usage": "Sokakta dağıtılan duyurular, restoran menüleri, ilaç kutularındaki katlı prospektüsler ve kampanya el ilanları için kullanılır.",
+                    "description_tr": "En ince ve en ucuz basılı duyuru biçimidir; çoğunlukla hızlı okunup atılmak üzere tek sayfa olarak basılır.",
+                    "example_en": "Someone slipped a pizza delivery <b>leaflet</b> under our apartment door this morning.",
+                    "example_tr": "Bu sabah birisi apartman kapımızın altından pizza servisi <b>el ilanı</b> bırakmış.",
+                    "strength": "En İnce"
+                },
+                {
+                    "value": 4,
+                    "word": "pamphlet",
+                    "turkish": "risale / küçük inceleme broşürü",
+                    "note": "Genellikle ciltsiz, ince ve az sayfalıdır; ticari reklamdan çok siyasi, toplumsal, dinî veya düşünsel bir görüşü savunur.",
+                    "usage": "Tarih, siyaset bilimi, halk sağlığı kampanyaları ve tartışma metinlerinde (özellikle Aydınlanma ve devrim tarihlerinde) öne çıkar.",
+                    "description_tr": "Bir fikri yaymak veya kamuoyunu bilgilendirmek amacıyla hazırlanmış küçük, kâğıt kapaklı veya kapaksız metindir.",
+                    "example_en": "In 1776, Thomas Paine's political <b>pamphlet</b> 'Common Sense' sparked widespread debate across the colonies.",
+                    "example_tr": "1776'da Thomas Paine'in 'Sağduyu' adlı siyasi <b>risalesi</b> koloniler genelinde geniş çaplı bir tartışma başlattı.",
+                    "strength": "Düşük-Orta"
+                },
+                {
+                    "value": 6,
+                    "word": "brochure",
+                    "turkish": "tanıtım broşürü / kataloğu",
+                    "note": "Parlak (kuşe) kâğıda renkli fotoğraflarla basılan, temel amacı satış, turizm veya kurumsal pazarlama olan yayındır.",
+                    "usage": "Seyahat acenteleri, oteller, özel okullar, otomobil galerileri ve emlak projeleri için standart sözcüktür.",
+                    "description_tr": "Görsel çekiciliği ön planda tutarak bir ürünü, tatil paketini veya hizmeti tanıtıp satmayı hedefler.",
+                    "example_en": "The travel agency handed us a glossy holiday <b>brochure</b> packed with photos of Mediterranean resorts.",
+                    "example_tr": "Seyahat acentesi bize Akdeniz tatil köylerinin fotoğraflarıyla dolu parlak bir tatil <b>broşürü</b> verdi.",
+                    "strength": "Orta"
+                },
+                {
+                    "value": 7,
+                    "word": "booklet",
+                    "turkish": "kitapçık",
+                    "note": "Birden fazla yaprağın ortadan zımbalanarak veya yapıştırılarak ince bir kâğıt kapakla birleştirildiği küçük kitaptır.",
+                    "usage": "Sınav kitapçıkları (question booklet), kullanım kılavuzları (instruction booklet), bilgi ve müze rehberleri için en doğru terimdir.",
+                    "description_tr": "Reklamdan çok düzenli bilgi, talimat veya sınav soruları sunan, saklanmaya ve sayfa sayfa incelenmeye uygun ince kitaptır.",
+                    "example_en": "Every exam candidate received a numbered test <b>booklet</b> containing eighty multiple-choice questions.",
+                    "example_tr": "Her sınav adayı, seksen çoktan seçmeli soru içeren numaralı bir sınav <b>kitapçığı</b> aldı.",
+                    "strength": "Standart"
+                },
+                {
+                    "value": 9,
+                    "word": "handbook",
+                    "turkish": "el kitabı / başvuru kılavuzu",
+                    "note": "Kitapçıktan daha kalın ve kapsamlıdır; bir meslek, kurum veya uzmanlık alanında temel başvuru kaynağı işlevi görür.",
+                    "usage": "Çalışan el kitapları (employee handbook), öğrenci yönetmelikleri (student handbook) ve teknik başvuru kitapları için kullanılır.",
+                    "description_tr": "Elde kolayca taşınabilecek boyutta olmakla birlikte bir alanın tüm temel ilke ve prosedürlerini sistematik biçimde toplar.",
+                    "example_en": "New hires are expected to read the company's 120-page employee <b>handbook</b> during their first week.",
+                    "example_tr": "Yeni işe alınanların ilk haftalarında şirketin 120 sayfalık çalışan <b>el kitabını</b> okumaları beklenir.",
+                    "strength": "Kapsamlı"
+                }
+            ]
+        },
+        "antonyms": [
+            {
+                "value": 1,
+                "word": "tome",
+                "turkish": "kalın ciltli dev eser",
+                "note": "İncecik bir kitapçığın tam tersi; genellikle yüzlerce sayfalık, ağır ve bilimsel/akademik dev kitabı anlatır.",
+                "description_tr": "Kısa ve pratik bir 'booklet' ile kıyaslandığında ağırlığı, hacmi ve derinliğiyle göz korkutan kalın bir ciltli kitabı ifade eder.",
+                "example_en": "Instead of a brief introductory booklet, the professor assigned a 900-page scholarly <b>tome</b> on Roman law.",
+                "example_tr": "Kısa bir giriş kitapçığı yerine profesör, Roma hukuku üzerine 900 sayfalık kalın bir akademik <b>eser</b> ödev verdi."
+            },
+            {
+                "value": 3,
+                "word": "encyclopedia",
+                "turkish": "ansiklopedi",
+                "note": "Tek bir konuda özet bilgi veren kitapçığın aksine, tüm bilgi dallarını kapsamlı ve çok ciltli biçimde ele alan başvuru kaynağıdır.",
+                "description_tr": "Sınırlı bir konuyu birkaç sayfada özetleyen 'booklet' karşısında kapsamlı ve sistematik bilgi bütünlüğünü temsil eder.",
+                "example_en": "A pocket booklet can only scratch the surface of Ottoman architecture; for deep research, you need an <b>encyclopedia</b>.",
+                "example_tr": "Bir cep kitapçığı Osmanlı mimarisine ancak yüzeysel değinebilir; derin araştırma için bir <b>ansiklopediye</b> ihtiyacınız vardır."
+            }
+        ]
+    },
+    "pragmatics": {
+        "idioms_and_phrases": [
+            {
+                "phrase": "question booklet / test booklet",
+                "meaning_tr": "soru kitapçığı / sınav kitapçığı (ÖSYM, IELTS, TOEFL gibi sınavlarda soruların basılı olduğu kitapçık)",
+                "register": "academic / institutional",
+                "example": "Remember to mark your <b>question booklet</b> type clearly on the optical form before answering.",
+                "example_tr": "Yanıtlamaya başlamadan önce <b>soru kitapçığı</b> türünüzü optik forma açıkça işaretlemeyi unutmayın."
+            },
+            {
+                "phrase": "instruction booklet",
+                "meaning_tr": "kullanım kılavuzu kitapçığı (bir cihazın veya ürünün nasıl kurulup kullanılacağını gösteren kitapçık)",
+                "register": "neutral",
+                "example": "I tried assembling the bookshelf without reading the <b>instruction booklet</b> and ended up with three extra screws.",
+                "example_tr": "<b>Kullanım kitapçığını</b> okumadan kitaplığı kurmaya çalıştım ve sonunda elimde üç fazla vida kaldı."
+            },
+            {
+                "phrase": "information booklet",
+                "meaning_tr": "bilgilendirme kitapçığı (kamu kurumu, hastane, okul veya müzelerin hazırladığı rehber kitapçık)",
+                "register": "neutral / formal",
+                "example": "The embassy website offers a downloadable <b>information booklet</b> for students applying for a visa.",
+                "example_tr": "Büyükelçilik web sitesi, vizeye başvuran öğrenciler için indirilebilir bir <b>bilgilendirme kitapçığı</b> sunuyor."
+            },
+            {
+                "phrase": "coupon booklet",
+                "meaning_tr": "indirim kuponu kitapçığı (koparılabilir indirim veya yemek fişlerinden oluşan küçük kitapçık)",
+                "register": "everyday / commercial",
+                "example": "Tourists who buy the city pass also receive a <b>coupon booklet</b> offering discounts at local cafes.",
+                "example_tr": "Şehir kartı satın alan turistler, yerel kafelerde indirim sunan bir <b>kupon kitapçığı</b> da alıyor."
+            },
+            {
+                "phrase": "accompanying booklet",
+                "meaning_tr": "beraberindeki / ek kitapçık (bir albüm, dil seti, kutu oyunu veya raporla birlikte sunulan kitapçık)",
+                "register": "formal / publishing",
+                "example": "The archival vinyl set comes with an <b>accompanying booklet</b> written by a renowned music historian.",
+                "example_tr": "Arşivlik plak seti, tanınmış bir müzik tarihçisinin kaleme aldığı <b>beraberindeki kitapçıkla</b> birlikte geliyor."
+            }
+        ],
+        "sociolinguistics": {
+            "topic": "Sınav Kültürü, Basılı Güvenilirlik ve QR Kodlu Dijital Dönüşüm",
+            "note_en": "In English-speaking societies and international testing environments, 'booklet' carries an aura of practical order and official authority—unlike 'leaflet' or 'flyer', which are frequently associated with unwanted junk mail. For Turkish learners preparing for YDT, YDS, or YÖKDİL, the phrase 'question booklet' immediately resonates with the iconic 'A/B Kitapçığı' exam ritual. Meanwhile, modern sustainability campaigns are steadily replacing printed instruction booklets with QR codes linking to digital booklets, creating a generational divide between readers who prefer flipping through physical pages and digital natives who search PDFs on their phones.",
+            "note_tr": "İngilizce konuşulan kültürlerde ve uluslararası sınav ortamlarında <b>booklet</b> sözcüğü düzen, güvenilirlik ve resmîyet çağrıştırır; sıkça istenmeyen reklam kâğıdı gibi algılanan <b>leaflet</b> ya da <b>flyer</b> sözcüklerinden bu yönüyle ayrılır. YDT, YDS ve YÖKDİL öğrencileri için <b>question booklet</b> kavramı, sınav sabahı mühürlü paketten çıkarılan o tanıdık soru kitapçığı ritüeliyle anında zihinsel bağ kurar. Günümüzde sürdürülebilirlik akımlarıyla birlikte pek çok firma basılı kullanım kitapçıklarını QR kodlu <b>digital booklet</b> sürümleriyle değiştirse de, kritik güvenlik ve sağlık konularında fiziksel kitapçık hâlâ güven sembolü olmayı sürdürmektedir."
+        }
+    },
+    "cultural_context": {
+        "register": {
+            "level": "neutral",
+            "description": "<b>Booklet</b> günlük yaşamdan resmî sınav yönergelerine, sağlık broşürlerinden akademik sergi kataloglarına kadar her ortamda doğal karşılanan tamamen nötr bir isimdir. Ne sokak jargonu kadar gayriresmîdir ne de yalnızca akademik metinlere sıkışmıştır."
+        },
+        "inclusive_language": {
+            "title": "Erişilebilir Yayıncılıkta Kapsayıcı Kitapçık Türleri",
+            "content": "Kamu kurumları, hastaneler ve müzeler, bilgiye eşit erişimi sağlamak için geleneksel kitapçıkların yanında kapsayıcı formatlar üretir: görme güçlüğü yaşayan okurlar için <b>large-print booklet</b> (iri puntolu kitapçık) ve <b>Braille booklet</b> (Braille alfabeli kitapçık), öğrenme güçlüğü olan veya dili yeni öğrenen bireyler içinse sadeleştirilmiş görselli <b>easy-read booklet</b> (kolay okunur kitapçık) ifadeleri çağdaş İngilizcede standart erişilebilirlik terimleridir."
+        },
+        "grammar_nuance": {
+            "title": "Altın Ek Analizi: '-let' Küçültme Eki ve 'Booklet / Leaflet / Brochure / Pamphlet' Dörtlüsü",
+            "content": "<b>Booklet</b> kelimesindeki <b>-let</b> eki, Türkçedeki <b>-cik / -cık</b> küçültme ekinin İngilizcedeki tam karşılığıdır: <b>book + -let</b> = kitapçık, <b>leaf + -let</b> = yaprakçık (tek yaprak el ilanı), <b>drop + -let</b> = damlacık, <b>pig + -let</b> = domuz yavrusu, <b>brace + -let</b> = bilezik, <b>star + -let</b> = genç yıldız adayı, <b>isle + -let</b> = adacık! Aynı zamanda basılı yayın dörtlüsünü zihinde net ayırmak gerekir: <b>leaflet</b> = tek yaprak; <b>brochure</b> = parlak reklam kataloğu; <b>pamphlet</b> = siyasi/düşünsel ciltsiz risale; <b>booklet</b> = ince kapaklı, zımbalı bilgi/sınav/kılavuz kitapçığı."
+        },
+        "business_english": {
+            "title": "Kurumsal İletişim, Turizm ve Ürün Yönetiminde 'Booklet'",
+            "content": "İş dünyasında <b>booklet</b> özellikle müşteri deneyimi, insan kaynakları ve satış sonrası destek süreçlerinde karşımıza çıkar. Yeni çalışanlara sunulan yan haklar kılavuzu <b>benefits booklet</b>, otel odalarındaki misafir rehberi <b>welcome booklet</b>, cihaz kutularındaki garanti belgesi ise <b>warranty booklet</b> olarak adlandırılır. Pazarlama ekipleri tüm basılı tanıtım kitapçık ve broşürlerini topluca <b>marketing collateral</b> (pazarlama materyalleri) başlığı altında sınıflandırır.",
+            "keywords": [
+                "welcome booklet",
+                "benefits booklet",
+                "warranty booklet",
+                "digital booklet",
+                "marketing collateral"
+            ]
+        },
+        "trivia": {
+            "title": "Buharlı Matbaanın Çocuğu: 'Booklet' Sandığınızdan Çok Daha Genç!",
+            "content": "<b>Book</b> kelimesi bin yılı aşkın bir Eski İngilizce geçmişine sahipken, <b>booklet</b> sözcüğü şaşırtıcı biçimde oldukça gençtir: İngilizce yazılı kaynaklarda ilk kez <b>1856</b> yılında ortaya çıkmıştır! 19. yüzyıl ortasında buharlı matbaaların ve ucuz kâğıt üretiminin yaygınlaşmasıyla demiryolu şirketleri, müzeler ve turizm rehberleri (örneğin ünlü Baedeker serisi) halka cepte taşınabilir ince kitapçıklar dağıtmaya başladı. 'Küçük kitap' demek için hem Fransızca kökenli <b>-let</b> ekini hem de yerli <b>book</b> kökünü birleştiren bu pratik sözcük, kısa sürede tüm İngilizce konuşulan dünyada yerleşti."
+        }
+    },
+    "exam_strategies": {
+        "frequency": {
+            "yds": 40,
+            "yokdil": 35,
+            "ydt": 65,
+            "description": "YDT'de hem günlük yaşam, turizm ve eğitim metinlerinde hem de bizzat sınav kapağındaki yönergelerde sıkça karşınıza çıkar. YDS ve YÖKDİL'de ise doğrudan <b>booklet</b> sözcüğünün yanı sıra aynı <b>-let</b> küçültme ekini taşıyan <b>droplet</b> (damlacık), <b>platelet</b> (trombosit), <b>leaflet</b> (yaprakçık/broşür) ve <b>outlet</b> (çıkış/mecra) gibi yüksek frekanslı akademik kelimeleri çözmek için altın bir anahtar sunar."
+        },
+        "vocabulary": [
+            {
+                "title": "YDS / YÖKDİL Kelime Şifresi: '-let' Küçültme Eki (= -cik / -cık)",
+                "content": "Sınavda daha önce hiç görmediğiniz <b>-let</b> ile biten bir isimle karşılaşırsanız köke odaklanıp 'küçük ...' anlamını verin! Bu taktik özellikle YÖKDİL Fen ve Sağlık metinlerinde hayat kurtarır: <b>booklet</b> (küçük kitap → kitapçık), <b>leaflet</b> (küçük yaprak → broşür/yaprakçık), <b>droplet</b> (küçük damla → damlacık, örn. <i>respiratory droplets</i>), <b>islet</b> (küçük ada → adacık), <b>platelet</b> (küçük plak/pul → kan pulcuğu/trombosit), <b>ringlet</b> (küçük halka/lüle).",
+                "example": "Public health officials distributed an information <b>booklet</b> explaining how respiratory <b>droplets</b> transmit seasonal viruses.",
+                "example_tr": "Halk sağlığı yetkilileri, solunum <b>damlacıklarının</b> mevsimsel virüsleri nasıl bulaştırdığını açıklayan bir bilgi <b>kitapçığı</b> dağıttı."
+            },
+            {
+                "title": "Yakın Anlamlılar Tuzağı: 'Booklet' vs. 'Leaflet' vs. 'Brochure' vs. 'Pamphlet'",
+                "content": "Kelime ve eş anlam sorularında bu dört sözcük bazen genel 'basılı rehber' çatısı altında birbirinin yakın anlamlısı olarak verilebilir; ancak boşluk doldurma sorularında bağlam belirleyicidir: <i>exam / question / instruction</i> → <b>booklet</b>; <i>travel agency / holiday / glossy</i> → <b>brochure</b>; <i>single folded sheet / handed out on the street</i> → <b>leaflet</b>; <i>political / revolutionary / ideological tract</i> → <b>pamphlet</b>.",
+                "example": "While the hotel lobby displayed glossy travel <b>brochures</b>, the national park office offered a detailed safety <b>booklet</b> for hikers.",
+                "example_tr": "Otel lobisinde parlak gezi <b>broşürleri</b> sergilenirken, millî park ofisi doğa yürüyüşçüleri için ayrıntılı bir güvenlik <b>kitapçığı</b> sunuyordu."
+            },
+            {
+                "title": "Cloze Test Fiil Eşdizimleri: 'Hand Out / Distribute / Consult'",
+                "content": "<b>Booklet</b> nesnesiyle en sık test edilen fiiller <b>distribute</b> (dağıtmak), <b>hand out</b> (elden dağıtmak), <b>issue</b> (resmî olarak yayımlamak) ve <b>consult / refer to</b> (bilgi için başvurmak) fiilleridir. Özellikle phrasal verb sorularında <b>hand out a booklet</b> ile <b>hand in an answer sheet</b> (teslim etmek) zıtlığına dikkat edin!",
+                "example": "Proctors <b>hand out</b> the exam <b>booklets</b> ten minutes before the bell and collect them when time expires.",
+                "example_tr": "Gözetmenler zilden on dakika önce sınav <b>kitapçıklarını dağıtır</b> ve süre dolduğunda onları toplar."
+            }
+        ],
+        "grammar": [
+            {
+                "title": "Tireli Sayısal Sıfat Kuralı: 'a 20-page booklet' (Çoğul -s Yok!)",
+                "content": "Dilbilgisi ve çeviri sorularında sıkça çıkan bir kuraldır: Bir ismin (<b>booklet</b>) önüne sıfat göreviyle gelen 'sayı + birim' yapısı (<i>a 20-page booklet</i>, <i>a three-part booklet</i>) daima tekil yazılır ve araya tire konur. <i>'a 20-pages booklet'</i> kesinlikle yanlıştır; ancak sıfat değil yüklemse çoğul olur (<i>The booklet has 20 pages</i>).",
+                "example": "The museum published <b>a 32-page booklet</b> summarizing the excavation findings, and the <b>booklet</b> contains 32 richly illustrated <b>pages</b>.",
+                "example_tr": "Müze, kazı bulgularını özetleyen <b>32 sayfalık bir kitapçık</b> yayımladı ve bu <b>kitapçık</b> zengin biçimde resimlenmiş 32 <b>sayfa</b> içeriyor."
+            },
+            {
+                "title": "Edat Seçimi: 'a booklet on/about' vs. 'in the booklet'",
+                "content": "Boşluk doldurma sorularında <b>booklet</b> kelimesinin solundaki ve sağındaki edatları ayrı değerlendirin: Bilgi, kural veya sorunun kitapçık içinde bulunması <b>in the booklet</b>; kitapçığın konusunun belirtilmesi ise <b>a booklet on/about [topic]</b> ile ifade edilir.",
+                "example": "The dietary guidelines printed <b>in</b> the clinic's new <b>booklet on</b> heart health are remarkably easy to follow.",
+                "example_tr": "Kliniğin kalp sağlığı <b>üzerine</b> yeni <b>kitapçığında</b> basılı beslenme ilkelerini uygulamak son derece kolay."
+            }
+        ],
+        "reading": [
+            {
+                "title": "Halk Sağlığı ve Eğitim Metinlerinde Bilgilendirici Materyal Vurgusu",
+                "content": "YDS ve IELTS okuma parçaları, karmaşık bilimsel veya tıbbi bilgilerin halka ulaştırılmasını anlatırken sıkça <b>information booklet</b>, <b>patient guide</b> ve <b>printed leaflet</b> ifadelerini birbiriyle değiştirerek (paraphrasing) kullanır. Soru kökünde <i>printed educational material</i> geçiyorsa metinde <b>booklet</b> ifadesini arayın.",
+                "example": "Patients who received a clear take-home <b>booklet</b> adhered to their physical therapy exercises far more consistently.",
+                "example_tr": "Eve götürebilecekleri anlaşılır bir <b>kitapçık</b> alan hastalar, fizik tedavi egzersizlerine çok daha düzenli bağlı kaldı."
+            },
+            {
+                "title": "Tarih ve İletişim Parçalarında Matbaa Etkisi",
+                "content": "YÖKDİL Sosyal ve YDS tarih metinlerinde ucuz basılı yayınların (<b>pamphlets</b>, <b>booklets</b>, <b>leaflets</b>) okuryazarlığı, turizmi veya toplumsal hareketleri nasıl hızlandırdığı sık işlenen bir temadır. Yazar bu sözcükleri genellikle <i>accessible, portable, affordable</i> gibi sıfatlarla birlikte kullanır.",
+                "example": "Affordable railway <b>booklets</b> transformed nineteenth-century travel by empowering ordinary citizens to plan journeys independently.",
+                "example_tr": "Uygun fiyatlı demiryolu <b>kitapçıkları</b>, sıradan yurttaşlara yolculuklarını bağımsız planlama gücü vererek on dokuzuncu yüzyıl seyahatini dönüştürdü."
+            }
+        ]
+    },
+    "morphology_tree": {
+        "root": "bōc (Eski İngilizce — 'kitap') + -let (küçültme eki)",
+        "family_members": [
+            {
+                "pos": "noun",
+                "word": "booklet",
+                "level": "B1",
+                "suffix": "book + -let (diminutive)",
+                "note": "Temel hedef kelime: 'küçük kitap', ince kâğıt kapaklı sınav, bilgi veya kullanım kitapçığı.",
+                "example": "Check the back of the instruction <b>booklet</b> to find the troubleshooting chart.",
+                "example_tr": "Sorun giderme tablosunu bulmak için kullanım <b>kitapçığının</b> arkasına bak."
+            },
+            {
+                "pos": "noun / verb",
+                "word": "book",
+                "level": "A1",
+                "suffix": "root (Old English bōc)",
+                "note": "Ana kök: isim olarak 'kitap', fiil olarak 'rezervasyon yaptırmak / yer ayırtmak' anlamına gelir.",
+                "example": "She finished reading a historical <b>book</b> about Anatolia before we <b>booked</b> our train tickets.",
+                "example_tr": "Tren biletlerimizi <b>ayırtmadan</b> önce Anadolu hakkında tarihsel bir <b>kitabı</b> okumayı bitirdi."
+            },
+            {
+                "pos": "adjective",
+                "word": "bookish",
+                "level": "C1",
+                "suffix": "book + -ish",
+                "note": "Kitap kurdu, okumaya ve teorik bilgiye düşkün; bazen 'pratik hayattan çok kitaplara gömülü' nüansıyla kullanılır.",
+                "example": "Despite his quiet, <b>bookish</b> demeanor, he proved to be an inspiring field researcher.",
+                "example_tr": "Sessiz ve <b>kitap kurdu</b> tavrına rağmen ilham verici bir saha araştırmacısı olduğunu kanıtladı."
+            },
+            {
+                "pos": "adjective",
+                "word": "booklet-sized",
+                "level": "B2",
+                "suffix": "booklet + -sized (compound)",
+                "note": "Kitapçık boyutunda, cepte veya çantada kolayca taşınabilir ölçüde.",
+                "example": "The festival organizers printed a <b>booklet-sized</b> map that folded neatly into a jacket pocket.",
+                "example_tr": "Festival düzenleyicileri, ceket cebine düzgünce sığan <b>kitapçık boyutunda</b> bir harita bastırdı."
+            },
+            {
+                "pos": "noun",
+                "word": "handbook",
+                "level": "B2",
+                "suffix": "hand + book (compound)",
+                "note": "El kitabı; kitapçıktan daha kapsamlı, elde kolayca başvurulabilen sistematik rehber.",
+                "example": "Every intern receives a comprehensive editorial <b>handbook</b> on their first day at the newspaper.",
+                "example_tr": "Her stajyer, gazetedeki ilk gününde kapsamlı bir editöryal <b>el kitabı</b> alır."
+            },
+            {
+                "pos": "noun",
+                "word": "notebook",
+                "level": "A1",
+                "suffix": "note + book (compound)",
+                "note": "Not defteri; öğrencilerin, yazarların ve araştırmacıların not tuttuğu defter (aynı zamanda dizüstü bilgisayar).",
+                "example": "He jotted down every new English idiom in a small spiral <b>notebook</b>.",
+                "example_tr": "Her yeni İngilizce deyimi küçük spiralli bir <b>not defterine</b> not aldı."
+            },
+            {
+                "pos": "noun",
+                "word": "leaflet",
+                "level": "B1",
+                "suffix": "leaf + -let (diminutive cousin)",
+                "note": "Aynı '-let' küçültme ekiyle türeyen yakın akraba: 'küçük yaprak' → tek yaprak el ilanı veya katlı prospektüs.",
+                "example": "Always read the folded patient <b>leaflet</b> inside the medicine box before taking a new prescription.",
+                "example_tr": "Yeni bir reçeteli ilacı almadan önce kutunun içindeki katlı hasta <b>prospektüsünü</b> mutlaka okuyun."
+            },
+            {
+                "pos": "noun",
+                "word": "droplet",
+                "level": "B2",
+                "suffix": "drop + -let (diminutive cousin)",
+                "note": "Aynı '-let' küçültme ekiyle türeyen yüksek frekanslı YÖKDİL sözcüğü: 'küçük damla' → damlacık.",
+                "example": "Microscopic water <b>droplets</b> suspended in the cool mountain air formed a silvery morning mist.",
+                "example_tr": "Serin dağ havasında asılı kalan mikroskobik su <b>damlacıkları</b> gümüşi bir sabah sisi oluşturdu."
+            }
+        ]
+    },
+    "pedagogy_engine": {
+        "common_errors": [
+            {
+                "error_id": "err_brochure_vs_booklet",
+                "incorrect": "Please write your candidate number on the cover of the exam brochure.",
+                "correction": "Please write your candidate number on the cover of the exam booklet.",
+                "explanation": "Türkçede 'broşür' ve 'kitapçık' zaman zaman karışsa da İngilizcede <b>brochure</b> turizm veya ticari ürün tanıtım kataloğudur. Sınav soru kitapçığı için mutlaka <b>exam booklet</b> veya <b>question booklet</b> kullanılır."
+            },
+            {
+                "error_id": "err_plural_compound_modifier",
+                "incorrect": "The museum gave each visitor a 24-pages booklet about Hittite art.",
+                "correction": "The museum gave each visitor a 24-page booklet about Hittite art.",
+                "explanation": "Bir ismin önüne tireyle bağlanarak sıfat görevi üstlenen sayısal niteleyicilerde birim ismi asla çoğul <b>-s</b> eki almaz: <b>a 24-page booklet</b> doğrudur."
+            },
+            {
+                "error_id": "err_preposition_on_vs_in",
+                "incorrect": "You can find all the assembly steps on the instruction booklet.",
+                "correction": "You can find all the assembly steps in the instruction booklet.",
+                "explanation": "Kitapçığın sayfaları içinde yer alan yazılı bilgi, kural veya adımlar için <b>on</b> değil <b>in</b> edatı kullanılır (<b>in the instruction booklet</b>). <b>On</b> yalnızca kapağın dış yüzeyi için geçerlidir."
+            }
+        ],
+        "exam_prep": {
+            "ielts_tag": "IELTS Listening Sections 1–2 (Tourism & Orientation) & Reading",
+            "tip": "IELTS Listening Bölüm 1 ve 2'de (müze ziyareti, kütüphane kaydı, üniversite oryantasyonu) görevlilerin sıkça 'You'll find the map in the <b>welcome booklet</b>' veya 'Pick up a free <b>information booklet</b> at the reception desk' dediğini duyarsınız. Form tamamlama sorularında <b>booklet</b> sözcüğünün doğru yazımına (tek 't', çift 'o') ve tekil/çoğul ipuçlarına dikkat edin.",
+            "keywords": [
+                "information booklet",
+                "welcome booklet",
+                "question booklet",
+                "instruction booklet",
+                "printed guide"
+            ]
+        },
+        "gamification": {
+            "challenge_type": "multiple_choice",
+            "question": "Before the proctor starts the timer, verify that all sixteen pages of your question ______ are intact and legible.",
+            "answer": "booklet",
+            "distractors": [
+                "brochure",
+                "flyer",
+                "poster"
+            ]
+        }
+    },
+    "word_journey": {
+        "timeline": [
+            {
+                "era": "Old English (M.S. 8.–11. yy)",
+                "word": "bōc",
+                "meaning": "Yazılı belge, ferman, el yazması kitap (Cermence '*bōkō' kökünden; kayın ağacı levhalarına runik yazı kazıma geleneğiyle ilişkilendirilir)."
+            },
+            {
+                "era": "Middle English & Old French (13.–15. yy)",
+                "word": "-elet → -let",
+                "meaning": "Eski Fransızca küçültme ekleri '-el' ve '-et' birleşerek İngilizceye 'küçük ...' anlamı katan son derece üretken '-let' eki olarak yerleşti (bracelet, hamlet, circlet)."
+            },
+            {
+                "era": "Mid-19th Century (1856)",
+                "word": "booklet",
+                "meaning": "Buharlı matbaaların ve ucuz kâğıdın yükselişiyle 'book + -let' birleşimi 'ince, küçük kitapçık' anlamında ilk kez basılı İngilizce kaynaklara girdi."
+            },
+            {
+                "era": "Modern & Digital Era (20.–21. yy)",
+                "word": "question / instruction / digital booklet",
+                "meaning": "Standart sınav kitapçıklarının, ev aleti kılavuzlarının, albüm içi notların ve QR kodla açılan çevrimiçi dijital kitapçıkların temel adı oldu."
+            }
+        ],
+        "turkish_cognate_hint": {
+            "word": "Book + -let = Kitap + -çık!",
+            "connection_type": "Morphological Parallel (Diminutive Suffix)",
+            "story": "İngilizcedeki <b>-let</b> eki, Türkçedeki <b>-cik / -cık / -çuk</b> küçültme ekiyle birebir aynı mantıkla çalışır! <b>Book</b> (kitap) + <b>-let</b> (-çık) = <b>booklet</b> (kitapçık)! Bu formülü bir kez kavradığınızda onlarca İngilizce kelime bir anda şeffaflaşır: <b>leaf</b> (yaprak) + <b>-let</b> = <b>leaflet</b> (yaprakçık → tek yaprak broşür); <b>drop</b> (damla) + <b>-let</b> = <b>droplet</b> (damlacık); <b>pig</b> (domuz) + <b>-let</b> = <b>piglet</b> (domuz yavrusu); <b>isle</b> (ada) + <b>-let</b> = <b>islet</b> (adacık)!",
+            "example": "<b>Book + -let</b> = kitapçık | <b>Leaf + -let</b> = yaprakçık (el ilanı) | <b>Drop + -let</b> = damlacık | <b>Isle + -let</b> = adacık!"
+        }
+    },
+    "stories": {
+        "A1": {
+            "tr": "Cumartesi sabahı Ece ailesiyle birlikte yeni bir müzeye gitti. Kapıdaki görevli ona renkli bir <strong>kitapçık</strong> verdi. <strong>Kitapçık</strong> çok ince ve hafifti. İçinde müzenin haritası ve kısa bilgiler vardı. Ece çantasından küçük <strong>not defterini</strong> çıkardı. En sevdiği heykellerin adlarını yazdı. Eve dönerken bu güzel <strong>kitapçığı</strong> ve yeni bir tarih <strong>kitabını</strong> mutlu bir şekilde çantasında sakladı.",
+            "en": "On Saturday morning, Ece went to a new museum with her family. The staff member at the door gave her a colorful <strong>booklet</strong>. The <strong>booklet</strong> was very thin and light. Inside, there was a map of the museum and short facts. Ece took her small <strong>notebook</strong> out of her bag. She wrote down the names of her favorite statues. On the way home, she happily kept the nice <strong>booklet</strong> and a new history <strong>book</strong> in her bag."
+        },
+        "A2": {
+            "tr": "Mert yeni bir kahve makinesi aldı ama onu nasıl çalıştıracağını bilemedi. Kutunun dibine bakınca beyaz kapaklı bir kullanım <strong>kitapçığı</strong> buldu. Önce kahve dükkânından aldığı tek yapraklık bir <strong>el ilanını</strong> kenara bıraktı, sonra <strong>kitapçığın</strong> sayfalarını dikkatle okudu. İkinci sayfada temiz ve anlaşılır resimler vardı. Mert adımları tek tek uyguladı ve birkaç dakika içinde sıcak kahvesini hazırladı. Ertesi gün benzer bir sorun yaşamamak için <strong>kitapçığı</strong> mutfak çekmecesine özenle yerleştirdi.",
+            "en": "Mert bought a new coffee maker, but he did not know how to operate it. Looking at the bottom of the box, he found a white instruction <strong>booklet</strong>. First, he set aside a single-page café <strong>leaflet</strong> he had picked up earlier, and then he read the pages of the <strong>booklet</strong> carefully. On the second page, there were clear and helpful pictures. Mert followed the steps one by one and made his hot coffee within minutes. So he would not face the same problem again, he neatly stored the <strong>booklet</strong> in the kitchen drawer."
+        },
+        "B1": {
+            "tr": "YDT sabahı okul bahçesinde heyecanlı bir sessizlik vardı. Sınav salonuna giren Zeynep, masasının üzerinde şeffaf ambalajlı bir soru <strong>kitapçığı</strong> gördü. Gözetmen paketi açma izni verince Zeynep önce <strong>kitapçığın</strong> bütün sayfalarını hızla kontrol etti; eksik ya da silik baskı yoktu. Çalışma dönemi boyunca kullandığı kalın dilbilgisi <strong>el kitabı</strong> ve özet <strong>not defteri</strong> aklından geçti, derin bir nefes aldı. İlk okuma metninde bile yağmur <strong>damlacıkları</strong> hakkında bir paragraf görünce gülümsedi ve soruları sakin bir ritimle çözmeye başladı.",
+            "en": "On the morning of the YDT exam, an excited hush settled over the schoolyard. Walking into the testing room, Zeynep saw a sealed question <strong>booklet</strong> resting on her desk. Once the proctor gave permission to open the plastic wrap, Zeynep quickly checked every page of the <strong>booklet</strong> to make sure nothing was missing or smudged. Remembering the thick grammar <strong>handbook</strong> and summary <strong>notebook</strong> she had studied all year, she took a deep breath. When she even spotted a paragraph about rain <strong>droplets</strong> in the opening passage, she smiled and began answering the questions at a steady pace."
+        },
+        "B2": {
+            "tr": "Kaçkar Dağları'nda yürüyüşe çıkmadan önce doğa kulübü tüm katılımcılara suya dayanıklı, <strong>kitapçık boyutunda</strong> bir rota rehberi dağıttı. Ekibin en <strong>kitap kurdu</strong> üyesi olan Selim, yola koyulmadan bir akşam önce hem bu <strong>kitapçığı</strong> hem de kulübün ilk yardım <strong>el kitabını</strong> satır satır incelemişti. Ertesi gün öğleden sonra vadiye aniden yoğun bir sis çöktü ve soğuk su <strong>damlacıkları</strong> haritanın plastik kılıfında birikmeye başladı. Telefonların şebekesi tamamen kesilince herkes Selim'e döndü; o da cebindeki <strong>kitapçıkta</strong> işaretli acil sığınak rotasını açarak grubu güvenle köy meydanına ulaştırdı.",
+            "en": "Before setting out on a hike in the Kaçkar Mountains, the outdoor club distributed a waterproof, <strong>booklet-sized</strong> trail guide to every participant. Selim, the most <strong>bookish</strong> member of the team, had carefully studied both this <strong>booklet</strong> and the club's first-aid <strong>handbook</strong> the night before departure. The next afternoon, dense fog unexpectedly rolled into the valley, and chilly water <strong>droplets</strong> began gathering on the plastic map sleeves. When every mobile phone lost signal, the hikers turned to Selim, who opened the emergency shelter route marked in his pocket <strong>booklet</strong> and led the group safely back to the village square."
+        },
+        "C1": {
+            "tr": "Tarihî yarımadadaki küçük bir sahafı düzenleyen Deniz, tozlu bir kutunun içinde 1920'lerden kalma, kenarları sararmış bir turizm <strong>kitapçığı</strong> keşfetti. Sokaklarda dağıtılıp birkaç saat içinde buruşturulan sıradan bir <strong>el ilanından</strong> farklı olarak bu ince <strong>kitapçık</strong>, vapur tarifelerinden eski kahvehanelere kadar kentin gündelik dokusunu zarif gravürlerle belgeliyordu. Deniz, <strong>kitap kurdu</strong> dedesinden miras kalan deri kaplı <strong>not defterini</strong> açıp kitapçığın basım tarihini ve matbaa mührünü karşılaştırdı. Bir zamanlar yalnızca gezginlere pratik yön göstermek için basılan o mütevazı yayın, bir yüzyıl sonra kentsel belleği aydınlatan paha biçilmez bir tarih <strong>kitabı</strong> kadar değer kazanmıştı.",
+            "en": "While reorganizing a tiny secondhand bookshop on the historic peninsula, Deniz uncovered a yellowed 1920s tourism <strong>booklet</strong> tucked inside a dusty crate. Unlike an ordinary street <strong>leaflet</strong> crumpled and discarded within hours, this slender <strong>booklet</strong> documented the city's everyday fabric—from ferry timetables to vanished coffeehouses—through delicate engravings. Deniz opened the leather-bound <strong>notebook</strong> inherited from his <strong>bookish</strong> grandfather and cross-checked the publication date and printer's stamp. What had once been issued merely as a practical guide for travelers had acquired, a century later, the archival worth of a treasured history <strong>book</strong> illuminating urban memory."
+        },
+        "C2": {
+            "tr": "Çağdaş bilgi mimarisinde en büyük paradokslardan biri, sonsuz dijital erişimin her zaman gerçek kavrayış üretmemesidir. Kamu sağlığı kampanyalarını inceleyen araştırmacılar, yurttaşların karmaşık çevrimiçi portallarda kaybolmak yerine sade ve iyi tasarlanmış bir basılı <strong>kitapçığa</strong> çok daha yüksek düzeyde güvendiğini ortaya koymuştur. Yüzeysel sloganlarla dolu bir <strong>el ilanı</strong> okuru ikna etmekte yetersiz kalırken, ansiklopedik bir teknik <strong>el kitabı</strong> da yoğunluğu yüzünden gündelik okuru ürkütebilir. Tam bu iki uç arasında duran <strong>kitapçık boyutundaki</strong> nitelikli bir rehber, hem <strong>kitap kurdu</strong> uzmanların aradığı doğruluğu korur hem de bilgiyi sindirilebilir küçük <strong>damlacıklar</strong> hâlinde sunarak toplumsal okuryazarlığı sessizce dönüştürür.",
+            "en": "One of the defining paradoxes of contemporary information architecture is that infinite digital access does not automatically generate genuine comprehension. Researchers studying public health outreach have repeatedly observed that citizens place far greater trust in a lucid, thoughtfully structured printed <strong>booklet</strong> than in labyrinthine online portals. Whereas a slogan-heavy <strong>leaflet</strong> rarely sustains lasting engagement, an exhaustive technical <strong>handbook</strong> often intimidates everyday readers through sheer density. Positioned squarely between those extremes, a well-crafted, <strong>booklet-sized</strong> guide preserves the rigor demanded by <strong>bookish</strong> specialists while delivering vital knowledge in digestible <strong>droplets</strong> that quietly elevate civic literacy."
+        }
+    }
+}

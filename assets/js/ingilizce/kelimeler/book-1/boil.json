@@ -1,0 +1,636 @@
+{
+    "id": "boil",
+    "meta": {
+        "cefr_level": "A2",
+        "frequency_band": "High Frequency",
+        "part_of_speech": [
+            "verb",
+            "noun"
+        ]
+    },
+    "phonetics": {
+        "ipa": "/bɔɪl/",
+        "syllabification": [
+            "boil"
+        ]
+    },
+    "definitions": [
+        {
+            "sense_id": "def_1",
+            "core_meaning_en": "When a liquid reaches the temperature at which it rapidly forms bubbles and turns into vapor (100°C for pure water at sea level), or to heat a liquid or its container until it reaches this state.",
+            "core_meaning_tr": "(Sıvı) kaynamak, fokurdayarak buharlaşmak; (bir sıvıyı veya içindeki kabı) kaynama derecesine kadar ısıtıp kaynatmak.",
+            "context_tags": [
+                "science",
+                "daily_life",
+                "cooking"
+            ],
+            "grammar_pattern": "boil (intransitive) / boil + liquid or kettle (transitive)",
+            "example": {
+                "sentence": "At sea level, pure water <b>boils</b> at 100°C, so I'll <b>boil</b> the kettle for tea right now.",
+                "translation": "Deniz seviyesinde saf su 100°C'de <b>kaynar</b>; şimdi çay için çaydanlığı <b>kaynatayım</b>."
+            }
+        },
+        {
+            "sense_id": "def_2",
+            "core_meaning_en": "To cook food such as eggs, potatoes, pasta, rice, or vegetables by placing it in boiling water or broth.",
+            "core_meaning_tr": "(Yiyeceği) kaynar suda pişirmek, haşlamak (yumurta, patates, makarna, sebze vb.).",
+            "context_tags": [
+                "cooking",
+                "food",
+                "daily_life"
+            ],
+            "grammar_pattern": "boil + food (for + duration / for + meal)",
+            "example": {
+                "sentence": "I've <b>boiled</b> some eggs for breakfast. Would you like to join us?",
+                "translation": "Kahvaltı için biraz yumurta <b>haşladım</b>. Bize katılmak ister misin?"
+            }
+        },
+        {
+            "sense_id": "def_3",
+            "core_meaning_en": "To experience intense, barely controllable anger or agitation, or (of water, seas, or crowds) to churn and surge violently.",
+            "core_meaning_tr": "(Öfke, hırs veya heyecandan) içi kaynamak, köpürmek, çileden çıkmak; (deniz veya kalabalık) şiddetle çalkalanmak.",
+            "context_tags": [
+                "emotions",
+                "figurative",
+                "literature"
+            ],
+            "grammar_pattern": "boil with + emotion / make someone's blood boil",
+            "example": {
+                "sentence": "Watching the manager take credit for his interns' hard work made everyone's blood <b>boil</b>.",
+                "translation": "Müdürün stajyerlerin emeğine sahip çıktığını izlemek herkesin kanını beynine sıçrattı (herkesi <b>öfkeden kaynattı</b>)."
+            }
+        },
+        {
+            "sense_id": "def_4",
+            "core_meaning_en": "(Noun) The state or temperature at which a liquid is actively boiling, commonly used in culinary and figurative phrases like 'bring to a boil' or 'come to the boil'.",
+            "core_meaning_tr": "(İsim) Kaynama hâli veya derecesi ('bring to a boil' = kaynamaya getirmek, 'come to the boil' = kaynamaya başlamak / kritik noktaya ulaşmak).",
+            "context_tags": [
+                "cooking",
+                "physics",
+                "idiomatic"
+            ],
+            "grammar_pattern": "bring something to a/the boil / come to a/the boil",
+            "example": {
+                "sentence": "Bring the salted water to a rolling <b>boil</b> before dropping the fresh pasta into the pot.",
+                "translation": "Taze makarnayı tencereye atmadan önce tuzlu suyu gürül gürül <b>kaynama hâline</b> getirin."
+            }
+        },
+        {
+            "sense_id": "def_5",
+            "core_meaning_en": "(Noun — Medical) A painful, swollen, pus-filled lump under the skin caused by a bacterial infection of a hair follicle (furuncle).",
+            "core_meaning_tr": "(İsim — Tıp) Çıban, kan çıbanı (kıl kökünün bakteriyel enfeksiyonu sonucu deri altında oluşan ağrılı, iltihaplı şişlik).",
+            "context_tags": [
+                "medicine",
+                "health"
+            ],
+            "grammar_pattern": "a painful boil (on + body part) / lance or treat a boil",
+            "example": {
+                "sentence": "The dermatologist warned him never to squeeze the painful <b>boil</b> on his neck and prescribed a warm compress.",
+                "translation": "Dermatolog onu boynundaki ağrılı <b>çıbanı</b> asla sıkmaması konusunda uyardı ve sıcak kompres önerdi."
+            }
+        }
+    ],
+    "grammar_profile": {
+        "structures": [
+            {
+                "pattern": "Ergative Kullanım: Subject (Liquid) + boil (Intransitive) vs. Subject (Person) + boil + Object (Transitive)",
+                "usage_level": "Core",
+                "notes_tr": "<b>boil</b> çift yönlü (ergative) bir fiildir: Nesnesiz kullanıldığında sıvının kendiliğinden kaynadığını anlatır ve bilimsel gerçeklerde daima <b>Present Simple</b> alır (<b>Water boils at 100°C</b>). Nesneli kullanıldığında ise birinin sıvıyı kaynattığını ya da yiyeceği haşladığını bildirir (<b>She boiled the water</b>).",
+                "example": "Water <b>boils</b> at 100°C at sea level, so she <b>boiled</b> the water for three minutes before brewing the tea.",
+                "example_tr": "Su deniz seviyesinde 100°C'de <b>kaynar</b>; bu yüzden çayı demlemeden önce suyu üç dakika <b>kaynattı</b>."
+            },
+            {
+                "pattern": "Ortaç Sıfat Ayrımı: boiling (V-ing) vs. boiled (V3) & Bileşik Sıfatlar (hard-boiled, soft-boiled)",
+                "usage_level": "Core",
+                "notes_tr": "YDT ve YDS'nin en sevdiği sıfat tuzaklarından biridir. <b>boiling water</b> o anda fokurdamakta olan, dokunulamayacak kadar yakıcı kaynar sudur (etken süreç). <b>boiled water</b> ise daha önce kaynatılıp mikroplardan arındırılmış sudur (soğumuş bile olabilir!). Yumurta için <b>hard-boiled</b> (katı haşlanmış) ve <b>soft-boiled</b> (rafadan) kalıpları kullanılır.",
+                "example": "Do not pour <b>boiling</b> water into a cold glass jar; wait until the <b>boiled</b> water cools down slightly.",
+                "example_tr": "Soğuk bir cam kavanoza <b>kaynar (fokurdayan)</b> su dökmeyin; <b>kaynatılmış</b> suyun biraz soğumasını bekleyin."
+            },
+            {
+                "pattern": "boil down to + Noun / Gerund (V-ing)",
+                "usage_level": "Advanced",
+                "notes_tr": "YDS, YÖKDİL ve IELTS'in altın değerindeki öbek fiilidir; 'özünde şuna dayanmak, son tahlilde şuna indirgenmek' anlamına gelir. Sondaki <b>to</b> mastar eki değil edattır; bu nedenle arkasından mutlaka isim ya da <b>V-ing</b> (gerund) gelir (<s>boil down to solve</s> değil, <b>boil down to solving</b>).",
+                "example": "Ultimately, the entire negotiation <b>boils down to</b> building mutual trust between both sides.",
+                "example_tr": "Son tahlilde tüm müzakere, iki taraf arasında karşılıklı güven <b>inşa etmeye dayanıyor</b>."
+            },
+            {
+                "pattern": "boil over (into + Noun)",
+                "usage_level": "Core",
+                "notes_tr": "Hem tenceredeki süt veya çorbanın köpürüp taşmasını hem de uzun süre bastırılan öfke, gerilim ya da toplumsal huzursuzluğun kontrolden çıkıp patlak vermesini anlatır. Sonuç belirtirken <b>into</b> edatı alır.",
+                "example": "Turn down the stove before the milk <b>boils over</b>! / Months of frustration finally <b>boiled over</b> into street protests.",
+                "example_tr": "Süt <b>taşmadan</b> ocağı kıs! / Aylarca biriken hayal kırıklığı sonunda sokak protestolarına dönüşerek <b>taştı (patlak verdi)</b>."
+            },
+            {
+                "pattern": "bring (something) to a/the boil & come to a/the boil",
+                "usage_level": "Core",
+                "notes_tr": "Yemek tariflerinde 'kaynama noktasına getirmek' (<b>bring to a boil</b>) ve 'kaynamaya başlamak' (<b>come to a boil</b>) kalıpları son derece yaygındır. Amerikan İngilizcesi genellikle <b>a boil</b>, Britanya İngilizcesi ise sıklıkla <b>the boil</b> tercih eder; ikinci kalıp mecazen bir krizin patlama eşiğine gelmesi için de kullanılır.",
+                "example": "<b>Bring</b> the lentil soup <b>to a boil</b>, then lower the flame and cover the pot.",
+                "example_tr": "Mercimek çorbasını <b>kaynamaya getirin (kaynatın)</b>, ardından ateşi kısıp tencerenin kapağını kapatın."
+            }
+        ],
+        "tense_logic": {
+            "why_use_it": "<b>boil</b> fiziksel bir doğa yasasını ifade ederken her zaman <b>Present Simple</b> alır (<b>Water boils at 100°C</b>). O an ocakta fokurdayan bir süreci ya da taşmak üzere olan bir tencereyi anlatırken <b>Present/Past Continuous</b> (<b>The kettle is boiling</b>), kahvaltı veya hijyen için tamamlanmış sonucu vurgularken ise <b>Present Perfect</b> (<b>I've boiled some eggs</b>) kullanılır.",
+            "critical_comparison": {
+                "context": "boil vs. simmer vs. steam vs. fry — Isı Şiddeti ve Pişirme Ortamı",
+                "rule": "<b>boil</b> sıvıyı 100°C'de iri kabarcıklarla fokurdatarak kaynatmak/haşlamaktır. <b>simmer</b> kaynama noktasının hemen altında (85–95°C) kısık ateşte yavaşça tıngırdatmaktır. <b>steam</b> yiyeceği suya batırmadan yalnızca su buharında pişirmek, <b>fry</b> ise su yerine kızgın yağda tavada kızartmaktır.",
+                "example_wrong": "Lower the heat and boil the delicate cream sauce gently for forty minutes, or fry the eggs in water.",
+                "example_wrong_tr": "(Yanlış: Kısık ateşte yavaşça pişirmek için 'boil' değil 'simmer' kullanılır; yumurtayı suyun içinde pişirmek de 'fry' değil 'boil'dur.)",
+                "example_right": "Bring the broth to a <b>boil</b> first, then let it <b>simmer</b> gently while you <b>steam</b> the broccoli and <b>fry</b> the garlic.",
+                "example_right_tr": "Önce et suyunu <b>kaynatın</b>, sonra brokoliyi <b>buharda pişirip</b> sarımsağı <b>yağda kavururken</b> et suyunu kısık ateşte <b>tıngırdamaya</b> bırakın."
+            }
+        }
+    },
+    "sentence_progression": {
+        "description": "Seviyelere göre fiilin fiziksel, mutfak ve soyut akademik bağlamlarda derinleşmesi",
+        "levels": [
+            {
+                "cefr": "A1",
+                "en": "Can you <b>boil</b> some water for our tea, please?",
+                "tr": "Lütfen çayımız için biraz su <b>kaynatabilir</b> misin?",
+                "grammar_focus": "Modal (Can) + boil + object + for"
+            },
+            {
+                "cefr": "A2",
+                "en": "I've <b>boiled</b> some eggs for breakfast; would you like to join us?",
+                "tr": "Kahvaltı için biraz yumurta <b>haşladım</b>; bize katılmak ister misin?",
+                "grammar_focus": "Present Perfect + Transitive Culinary Use"
+            },
+            {
+                "cefr": "B1",
+                "en": "Pure water always <b>boils</b> at 100°C at sea level, unless you climb to a much higher altitude.",
+                "tr": "Çok daha yüksek bir rakıma çıkmadığınız sürece, saf su deniz seviyesinde daima 100°C'de <b>kaynar</b>.",
+                "grammar_focus": "Scientific Present Simple + Ergative Verb + Unless Clause"
+            },
+            {
+                "cefr": "B2",
+                "en": "Be careful not to touch the <b>boiling</b> water; wait until the <b>boiled</b> water cools before drinking it.",
+                "tr": "<b>Kaynar (fokurdayan)</b> suya dokunmamaya dikkat et; içmeden önce <b>kaynatılmış</b> suyun soğumasını bekle.",
+                "grammar_focus": "Participial Adjectives Contrast (V-ing vs. V3)"
+            },
+            {
+                "cefr": "C1",
+                "en": "After weeks of diplomatic deadlock, the crisis <b>boiled down to</b> securing an energy agreement before regional tensions <b>boiled over</b>.",
+                "tr": "Haftalar süren diplomatik tıkanmanın ardından kriz, bölgesel gerilimler <b>taşmadan (patlak vermeden)</b> önce bir enerji anlaşmasının güvence altına alınmasına <b>indirgendi (dayandı)</b>.",
+                "grammar_focus": "Advanced Phrasal Verbs (boil down to + V-ing / boil over)"
+            }
+        ]
+    },
+    "collocations": {
+        "modifiers_adverbs": [
+            {
+                "turkish": "katı haşlanmış (yumurta); duygusuz, sert mizaçlı",
+                "word": "hard-boiled",
+                "strength": "strong",
+                "example": "She packed two <b>hard-boiled</b> eggs and an apple for the long train journey.",
+                "example_tr": "Uzun tren yolculuğu için iki <b>katı haşlanmış</b> yumurta ve bir elma hazırladı."
+            },
+            {
+                "turkish": "rafadan / kayısı kıvamında haşlanmış",
+                "word": "soft-boiled",
+                "strength": "strong",
+                "example": "He prefers a <b>soft-boiled</b> egg with toasted sourdough bread on Sunday mornings.",
+                "example_tr": "Pazar sabahları kızarmış ekşi mayalı ekmekle <b>rafadan haşlanmış</b> yumurta tercih eder."
+            },
+            {
+                "turkish": "gürül gürül, şiddetli (kaynama)",
+                "word": "rolling",
+                "strength": "strong",
+                "example": "Wait until the pot reaches a <b>rolling boil</b> before you stir in the rice.",
+                "example_tr": "Pirinci ekleyip karıştırmadan önce tencerenin <b>gürül gürül kaynamasını</b> bekleyin."
+            },
+            {
+                "turkish": "kaynar derece sıcak, yakıcı sıcak",
+                "word": "boiling hot",
+                "strength": "strong",
+                "example": "We stayed indoors all afternoon because it was <b>boiling hot</b> outside.",
+                "example_tr": "Dışarısı <b>kavurucu (kaynar) derecede sıcak</b> olduğu için bütün öğleden sonra içeride kaldık."
+            },
+            {
+                "turkish": "hızla, harlı fokurdayarak",
+                "word": "rapidly",
+                "strength": "medium",
+                "example": "Once the syrup starts <b>boiling rapidly</b>, reduce the flame to prevent it from burning.",
+                "example_tr": "Şerbet <b>hızla fokurdamaya</b> başladığında yanmasını önlemek için ateşi kısın."
+            }
+        ],
+        "verbs_preceding": [
+            {
+                "turkish": "kaynamaya getirmek, kaynama noktasına ulaştırmak",
+                "word": "bring to a boil",
+                "example": "<b>Bring</b> the chicken stock <b>to a boil</b> over high heat and skim off any foam.",
+                "example_tr": "Tavuk suyunu harlı ateşte <b>kaynamaya getirin</b> ve üzerindeki köpüğü alın."
+            },
+            {
+                "turkish": "kaynamaya başlamak; (kriz/gerilim) patlama noktasına gelmek",
+                "word": "come to a boil",
+                "example": "As soon as the milk <b>comes to a boil</b>, remove the saucepan from the burner immediately.",
+                "example_tr": "Süt <b>kaynamaya başlar başlamaz</b> tencereyi hemen ocaktan alın."
+            },
+            {
+                "turkish": "kaynamaya bırakmak, kaynamasına izin vermek",
+                "word": "let ... boil",
+                "example": "<b>Let</b> the potatoes <b>boil</b> for fifteen minutes until you can pierce them easily with a fork.",
+                "example_tr": "Çatalla kolayca batırılana kadar patatesleri on beş dakika <b>kaynamaya bırakın</b>."
+            },
+            {
+                "turkish": "kaynamasını sürdürmek, hararetini korumak",
+                "word": "keep ... boiling",
+                "example": "In winter, the restaurant <b>keeps</b> a large cauldron of bone broth <b>boiling</b> all day long.",
+                "example_tr": "Kışın lokanta, gün boyu büyük bir kazan kemik suyunu <b>kaynar hâlde tutar</b>."
+            }
+        ]
+    },
+    "lexical_nuance": {
+        "synonym_scale": {
+            "concept": "Moist-Heat Cooking & Figurative Thermal/Emotional Intensity",
+            "turkishConcept": "Nemli Isıyla Pişirme ve Mecazi Hararet/Öfke Şiddeti",
+            "description": "Yiyeceği suya değdirmeden buharla pişirmekten (steam) kısık ateşte yavaş tıngırdamaya (simmer), ağır ateşte uzun süre pişirmeye (stew), 100°C'de fokurdayarak kaynamaya (boil) ve hem sıvıda hem öfkede şiddetle köpürmeye (seethe) uzanan anlamsal ölçek.",
+            "scale": [
+                {
+                    "value": 2,
+                    "word": "steam",
+                    "turkish": "buharda pişirmek",
+                    "note": "Yiyecek suya batmaz; kaynayan suyun üzerindeki buharla nazikçe pişer.",
+                    "usage": "Sebze, balık, mantı; vitamin kaybını en aza indiren sağlıklı yöntem",
+                    "description_tr": "Sıvının doğrudan teması olmadan, yalnızca yükselen su buharının ısısıyla yiyeceği yumuşatıp pişirme.",
+                    "example_en": "I prefer to <b>steam</b> green beans rather than boil them so they keep their crisp texture.",
+                    "example_tr": "Taze fasulyenin çıtır dokusunu koruması için haşlamak yerine <b>buharda pişirmeyi</b> tercih ederim.",
+                    "strength": "Düşük (Nazik Buhar)"
+                },
+                {
+                    "value": 4,
+                    "word": "simmer",
+                    "turkish": "kısık ateşte yavaşça kaynamak / tıngırdamak",
+                    "note": "Kaynama noktasının hemen altında (85–95°C), küçük ve sakin kabarcıklarla; mecazen içten içe süren gerilim.",
+                    "usage": "Çorba, sos, et suyu; diplomaside alttan alta süren anlaşmazlık",
+                    "description_tr": "Sıvıyı fokurdatmadan, yüzeyinde yalnızca minik kıpırtılar oluşacak düşük sıcaklıkta yavaşça pişirme.",
+                    "example_en": "Let the tomato sauce <b>simmer</b> slowly for an hour so the flavors deepen.",
+                    "example_tr": "Lezzetlerin derinleşmesi için domates sosunu bir saat boyunca kısık ateşte yavaşça <b>tıngırdatın</b>.",
+                    "strength": "Orta-Düşük (Sakin Isı)"
+                },
+                {
+                    "value": 6,
+                    "word": "stew",
+                    "turkish": "kendi suyunda/sosta ağır ağır pişirmek (yahni yapmak)",
+                    "note": "Kapalı tencerede az sıvıyla uzun süre pişirme; mecazen kendi kendine kuruntulanıp sinirlenmek.",
+                    "usage": "Kuşbaşı et, güveç, kuru meyve kompostosu; mecazen 'stew over a mistake'",
+                    "description_tr": "Sert etleri veya meyveleri kısık ateşte kapalı kapta uzun saatler boyunca yumuşayana dek pişirme.",
+                    "example_en": "We <b>stewed</b> the beef with onions and thyme until the meat fell apart.",
+                    "example_tr": "Dana etini soğan ve kekikle tel tel ayrılana kadar ağır ateşte <b>pişirdik</b>.",
+                    "strength": "Orta (Uzun Süreli Nemli Isı)"
+                },
+                {
+                    "value": 8,
+                    "word": "boil",
+                    "turkish": "kaynamak, kaynatmak, haşlamak",
+                    "note": "100°C'de iri kabarcıklarla şiddetli fokurdama; mecazen açık ve yakıcı öfke.",
+                    "usage": "Su, çay, makarna, yumurta, patates; fizik ve günlük konuşma",
+                    "description_tr": "Sıvının tamamen buharlaşma noktasına ulaşarak hızla fokurdaması veya bu suda yiyecek haşlanması.",
+                    "example_en": "You need to <b>boil</b> the drinking water for at least one minute during a power outage.",
+                    "example_tr": "Elektrik kesintisi sırasında içme suyunu en az bir dakika <b>kaynatmanız</b> gerekir.",
+                    "strength": "Yüksek (Tam Kaynama)"
+                },
+                {
+                    "value": 10,
+                    "word": "seethe",
+                    "turkish": "şiddetle fokurdamak; öfkeden kudurmak / içi içine sığmamak",
+                    "note": "Çok güçlü edebi/gazetecilik fiili; taşmak üzere olan yoğun öfkeyi veya çalkantıyı verir.",
+                    "usage": "İleri düzey haber metinleri, romanlar (seethe with rage/resentment)",
+                    "description_tr": "Sıvının vahşice köpürüp çalkalanması ya da bir kişinin dışarıdan bastırsa bile içten içe şiddetli öfkeyle yanması.",
+                    "example_en": "Although he remained polite on stage, he was <b>seething</b> with resentment underneath.",
+                    "example_tr": "Sahnede kibarlığını korusa da içten içe büyük bir hınçla <b>köpürüyordu</b>.",
+                    "strength": "En Üst (Taşan Şiddet)"
+                }
+            ]
+        },
+        "antonyms": [
+            {
+                "value": 0,
+                "word": "freeze",
+                "turkish": "donmak, dondurmak",
+                "note": "Termodinamik ve faz değişimi zıttı (100°C kaynama noktasına karşılık 0°C donma noktası).",
+                "description_tr": "Sıvının ısı kaybederek katı hâle geçmesi veya bir nesneyi sıfırın altında dondurmak.",
+                "example_en": "Pure water <b>freezes</b> at 0°C and boils at 100°C under standard atmospheric pressure.",
+                "example_tr": "Standart atmosfer basıncında saf su 0°C'de <b>donar</b> ve 100°C'de kaynar."
+            },
+            {
+                "value": 2,
+                "word": "cool down",
+                "turkish": "soğumak, soğutmak; sakinleşmek, öfkesi yatışmak",
+                "note": "Hem fiziksel sıcaklığın düşmesi hem de kaynayan öfkenin yatışması anlamında tam zıtlık kurar.",
+                "description_tr": "Kaynar durumdaki bir sıvının ısısını düşürmek ya da öfkeden köpüren birini yatıştırmak.",
+                "example_en": "Let the soup <b>cool down</b> before tasting it, and give him ten minutes to <b>cool down</b> after the argument.",
+                "example_tr": "Tadına bakmadan önce çorbanın <b>soğumasını</b> bekle; tartışmadan sonra ona da <b>sakinleşmesi</b> için on dakika tanı."
+            }
+        ]
+    },
+    "pragmatics": {
+        "idioms_and_phrases": [
+            {
+                "phrase": "make someone's blood boil",
+                "meaning_tr": "Birinin kanını beynine sıçratmak, tepesini attırmak, çileden çıkarmak.",
+                "register": "informal",
+                "example": "It really <b>makes my blood boil</b> when drivers ignore pedestrians at a crosswalk.",
+                "example_tr": "Sürücülerin yaya geçidindeki yayaları görmezden gelmesi gerçekten <b>kanımı beynime sıçratıyor</b>."
+            },
+            {
+                "phrase": "boil down to (something)",
+                "meaning_tr": "Özünde şuna dayanmak, bütün mesele gelip şuna bağlanmak / indirgenmek.",
+                "register": "neutral",
+                "example": "When you strip away the technical jargon, the debate <b>boils down to</b> a simple question of fairness.",
+                "example_tr": "Teknik jargonu ayıkladığınızda tartışma, basit bir adalet sorusuna <b>indirgeniyor (dayanıyor)</b>."
+            },
+            {
+                "phrase": "reach boiling point",
+                "meaning_tr": "Kaynama noktasına ulaşmak; sabrı taşmak, gerilim patlama sınırına dayanmak.",
+                "register": "neutral",
+                "example": "With rent prices doubling in two years, tenant anger in the city has finally <b>reached boiling point</b>.",
+                "example_tr": "Kira fiyatlarının iki yılda ikiye katlanmasıyla şehirdeki kiracı öfkesi sonunda <b>patlama (kaynama) noktasına ulaştı</b>."
+            },
+            {
+                "phrase": "a watched pot never boils",
+                "meaning_tr": "Beklenen şey geç olur; gözünü dikip sabırsızlıkla beklediğin iş bir türlü bitmez.",
+                "register": "idiomatic",
+                "example": "Stop refreshing your inbox every ten seconds for the exam results—remember, <b>a watched pot never boils</b>.",
+                "example_tr": "Sınav sonuçları için on saniyede bir gelen kutunu yenilemeyi bırak; unutma, <b>beklenen şey geç olur</b>."
+            },
+            {
+                "phrase": "boil over",
+                "meaning_tr": "(Süt/çorba) tencereden taşmak; (bastırılmış öfke, gerilim, çatışma) taşmak, patlak vermek.",
+                "register": "neutral",
+                "example": "Years of unresolved border disputes threatened to <b>boil over</b> into an open diplomatic crisis.",
+                "example_tr": "Yıllardır çözümsüz kalan sınır anlaşmazlıkları, açık bir diplomatik krize dönüşerek <b>taşma (patlak verme)</b> tehdidi yarattı."
+            },
+            {
+                "phrase": "boil the ocean",
+                "meaning_tr": "İmkânsız derecede büyük ve kapsamlı bir işi tek seferde yapmaya çalışarak zaman ve kaynak tüketmek (İş İngilizcesi).",
+                "register": "idiomatic",
+                "example": "Let's launch a focused pilot in one city first instead of trying to <b>boil the ocean</b> on day one.",
+                "example_tr": "İlk günden <b>imkânsız büyüklükte bir işe tek seferde kalkışmak</b> yerine önce tek bir şehirde odaklı bir pilot uygulama başlatalım."
+            }
+        ],
+        "sociolinguistics": {
+            "topic": "Kettle Hospitality and the Universal Thermal Metaphor of Anger",
+            "note_en": "In British social culture, 'putting the kettle on to boil' is far more than making tea—it functions as an emotional reset button during grief, shock, or friendly visits. Notice also how speakers use metonymy: 'The kettle is boiling' literally refers to the water inside, not the metal pot. Cognitively, linguist George Lakoff famously demonstrated that 'ANGER IS A HOT FLUID IN A CONTAINER' is a cross-cultural conceptual metaphor, explaining why English ('make someone's blood boil', 'boil over', 'boiling point') and Turkish ('kan beynine sıçramak', 'içi kaynamak', 'sabrı taşmak') map human rage onto the exact same physics of boiling liquid.",
+            "note_tr": "Britanya toplum kültüründe 'çaydanlığı kaynamaya koymak' (<b>put the kettle on to boil</b>) yalnızca çay demlemek değil, kötü bir haberde, şokta veya dostça bir ziyarette duygusal bir rahatlama ritüelidir. Ayrıca İngilizcede çok yaygın bir düzdeğişmece (metonymy) görülür: <b>The kettle is boiling</b> dendiğinde kaynayan şey metal çaydanlık değil, içindeki sudur. Bilişsel dilbilimci George Lakoff'un ortaya koyduğu <b>'ÖFKE, KAPALI BİR KAPTAKİ SICAK SIVIDIR'</b> kavramsal metaforu ise neden hem İngilizcede (<b>make someone's blood boil</b>, <b>boil over</b>, <b>boiling point</b>) hem de Türkçede ('kan beynine sıçramak', 'içi kaynamak', 'sabrı taşmak') insan öfkesinin birebir kaynayan su fiziğiyle anlatıldığını açıklar."
+        }
+    },
+    "cultural_context": {
+        "register": {
+            "level": "neutral",
+            "description": "Temel 'kaynamak/haşlamak' anlamında her yaştan konuşucunun kullandığı günlük, nötr bir kelimedir. Fizik ve kimyada (<b>boiling point</b>, <b>boiling curve</b>) kesin bir bilim terimi; tıpta (<b>boil</b> = çıban) klinik bir terim; yönetim, gazetecilik ve akademik makalelerde ise <b>boil down to</b> ve <b>boil the ocean</b> kalıplarıyla keskin bir analitik ifade olarak işlev görür."
+        },
+        "inclusive_language": {
+            "title": "'Hard-Boiled' Sıfatının Tarihsel Cinsiyet Kalıbından Günümüzdeki Dönüşümü",
+            "content": "1920–1940'larda Amerikan polisiye edebiyatında (Dashiell Hammett, Raymond Chandler) doğan <b>hard-boiled detective</b> (duygusuz, alaycı, sert mizaçlı dedektif) arketipi başlangıçta katı bir erkeklik kalıbıyla özdeşleştirilmişti. Modern İngilizcede ise <b>hard-boiled</b> sıfatı cinsiyetten bağımsız biçimde her tür deneyimli, gerçekçi ve kolay etkilenmeyen profesyoneli (ör. <b>a hard-boiled investigative reporter</b> veya <b>a hard-boiled negotiator</b>) tanımlamak için kullanılır. Bununla birlikte iş ortamında meslektaşları duygusuz diye etiketlemek yerine daha yapıcı olan <b>pragmatic</b> (gerçekçi) veya <b>unsentimental</b> (duygusallıktan uzak) gibi ifadeler tercih edilebilir."
+        },
+        "grammar_nuance": {
+            "title": "Düzdeğişmece ('The kettle is boiling') ve 'boiling' vs. 'boiled' Ayrımı",
+            "content": "İngilizcede <b>The kettle is boiling</b> (Çaydanlık kaynıyor) veya <b>The pot is boiling over</b> (Tencere taşıyor) cümleleri Türkçedeki kullanım gibi tamamen doğaldır; burada kap adı içindeki sıvının yerine geçer. Öte yandan ortaç sıfatlarda kesin bir anlam farkı vardır: <b>boiling water</b> şu an kaynayan/yakıcı su iken, <b>boiled water</b> hijyen amacıyla daha önce kaynatılmış (ve içilebilmesi için soğutulmuş) sudur."
+        },
+        "business_english": {
+            "title": "Strateji Toplantılarından Finans Jargonuna 'Boil' Terimleri",
+            "content": "Kurumsal yönetim ve danışmanlık dilinde <b>don't boil the ocean</b> (okyanusu kaynatmaya kalkma = kapsamı gereksiz yere büyütüp kaynakları tüketme) proje odaklanmasını koruyan en ünlü uyarılardan biridir. Yönetici sunumlarında karmaşık bir raporu tek cümlede özetlerken <b>let's boil it down to three priorities</b> (bunu üç temel önceliğe indirgeyelim) kalıbı kullanılır. Finans dünyasında ise <b>boiler room</b>, yüksek baskılı telefon satışlarıyla değersiz hisseleri pazarlayan yasa dışı dolandırıcılık ofislerini tanımlar; kamu yönetimi ve altyapı haberlerinde ise şebeke suyunun kontamine olduğu durumlarda ilan edilen <b>boil-water advisory</b> (suyu kaynatarak tüketme uyarısı) sıkça geçer.",
+            "keywords": [
+                "boil the ocean",
+                "boil down to",
+                "boiler room",
+                "boil-water advisory",
+                "boiling point"
+            ]
+        },
+        "trivia": {
+            "title": "İki Ayrı Kelimenin Gizli Birleşmesi ve Everest'te Yumurta Haşlama Bilmecesi",
+            "content": "İlginç bir dilbilim gerçeği: 'Kaynamak' anlamındaki fiil <b>boil</b> (Latince <i>bullire</i> / <i>bulla</i> 'kabarcık') ile tıpta 'çıban' anlamındaki isim <b>boil</b> (Eski İngilizce <i>bȳl</i> 'şişlik') aslında köken olarak birbirinden tamamen farklı iki kelimedir; yüzyıllar içinde sesleri ve yazılışları çakıştığı için eşsesli (homonym) hâle gelmişlerdir. Fizik cephesinde ise şaşırtıcı bir <b>boiling point</b> gerçeği vardır: Yükseklik arttıkça atmosfer basıncı düştüğü için Everest Dağı'nın zirvesinde (8.848 m) su 100°C yerine yalnızca yaklaşık <b>68°C</b>'de kaynar—bu sıcaklık yumurta akının tam katılaşması için yetersiz olduğundan zirvede açık tencerede <b>hard-boiled egg</b> yapmak fiilen imkânsızdır!"
+        }
+    },
+    "exam_strategies": {
+        "frequency": {
+            "yds": 76,
+            "yokdil": 72,
+            "ydt": 78,
+            "description": "Sınavların her üçünde de son derece yüksek verimlilik taşır. YDS ve YÖKDİL'de özellikle <b>boil down to</b> ve <b>boil over</b> öbek fiilleri soru köklerinin gediklisidir; YÖKDİL Fen/Sağlık pasajlarında <b>boiling point</b> ve <b>boiled water</b> sık görülür. YDT'de ise <b>boiling vs. boiled</b> ortaç ayrımı, bilimsel Present Simple (<b>Water boils at 100°C</b>) ve pişirme fiilleri ayrımı sıkça yoklanır."
+        },
+        "vocabulary": [
+            {
+                "title": "YDS & YÖKDİL Altın Phrasal Verb: 'boil down to'",
+                "content": "Phrasal verb sorularında boşluktan sonra bir sorunun 'temel nedeni, özü veya nihai sonucu' özetleniyorsa doğru seçenek çok yüksek ihtimalle <b>boil down to</b> (eş anlamlıları: <b>come down to</b>, <b>amount to</b>, <b>essentially be</b>) olur. Şıklarda <b>boil over</b> (taşmak/patlak vermek) ile çeldirici olarak birlikte verilebilir; özetleme varsa <b>down to</b>, öfke/kriz taşması varsa <b>over</b> seçilir.",
+                "example": "Despite dozens of policy papers, the debate over urban congestion <b>boils down to</b> investing in reliable public transit.",
+                "example_tr": "Düzinelerce politika belgesine rağmen şehir içi trafik sıkışıklığı tartışması, güvenilir toplu taşımaya yatırım yapmaya <b>dayanıyor (indirgeniyor)</b>."
+            },
+            {
+                "title": "YDT Kelime Çeldiricisi: 'boil' vs. 'simmer' vs. 'steam' vs. 'fry'",
+                "content": "Mutfak ve beslenme bağlamlı boşluk doldurma sorularında ipucu kelimelere bakın: <b>100°C / bubbles / kettle / eggs / pasta</b> varsa <b>boil</b>; <b>gently / low heat / slowly</b> varsa <b>simmer</b>; <b>vapor / healthy / without oil or water contact</b> varsa <b>steam</b>; <b>hot oil / pan / crispy</b> varsa <b>fry</b> seçilmelidir.",
+                "example": "To preserve heat-sensitive vitamins, nutritionists often recommend <b>steaming</b> vegetables rather than <b>boiling</b> them for too long.",
+                "example_tr": "Isıya duyarlı vitaminleri korumak için beslenme uzmanları sebzeleri uzun süre <b>haşlamak</b> yerine sıklıkla <b>buharda pişirmeyi</b> önerir."
+            },
+            {
+                "title": "YÖKDİL Sağlık İpucu: 'boil' (Çıban) ve 'boil-water advisory'",
+                "content": "YÖKDİL Sağlık Bilimleri metinlerinde <b>boil</b> tekil isim olarak (<b>a painful boil</b>, <b>skin boils</b>) geçiyorsa kaynama değil, bakteriyel deri enfeksiyonu olan <b>çıban (furuncle)</b> anlamındadır. Halk sağlığı metinlerindeki <b>boil-water advisory/notice</b> ise salgın riskine karşı musluk suyunu kaynatarak içme uyarısıdır.",
+                "example": "Following the flood, municipal health officials issued a <b>boil-water advisory</b> to prevent waterborne bacterial infections.",
+                "example_tr": "Selin ardından belediye sağlık yetkilileri, su kaynaklı bakteriyel enfeksiyonları önlemek için <b>suyu kaynatarak tüketme uyarısı</b> yayımladı."
+            }
+        ],
+        "grammar": [
+            {
+                "title": "YDT & YDS Ortaç (Participle) Tuzağı: 'boiling' (V-ing) vs. 'boiled' (V3)",
+                "content": "Sıfat görevindeki ortaç sorularında eylemin şu an sürüp sürmediğine bakın. Fokurdamakta olan, yakıcı sıcaklıktaki su için <b>boiling water</b> (V-ing); daha önce kaynatılarak sterilize edilmiş ya da pişirilmiş yiyecek/su için <b>boiled water / boiled eggs</b> (V3) seçilir.",
+                "example": "Hikers should drink only <b>boiled</b> or filtered water, and wait until the <b>boiling</b> liquid cools before filling plastic flasks.",
+                "example_tr": "Doğa yürüyüşçüleri yalnızca <b>kaynatılmış</b> veya filtrelenmiş su içmeli ve plastik mataraları doldurmadan önce <b>kaynar (fokurdayan)</b> sıvının soğumasını beklemelidir."
+            },
+            {
+                "title": "Bilimsel Gerçeklerde Present Simple ve Ergative Fiil Kuralı",
+                "content": "YDT/YDS zaman ve çatı sorularında <b>Water _____ at 100°C</b> gibi evrensel doğa yasalarında özne cansız diye <s>is boiled</s> (pasif) işaretlenmemelidir. <b>boil</b> ergative fiil olduğundan doğru cevap etken <b>Present Simple</b> yani <b>boils</b> olur.",
+                "example": "If you add salt to a pot of water, it <b>boils</b> at a slightly higher temperature than pure water does.",
+                "example_tr": "Bir tencere suya tuz eklerseniz, saf suya kıyasla biraz daha yüksek bir sıcaklıkta <b>kaynar</b>."
+            },
+            {
+                "title": "Edat + Gerund Tuzağı: 'boil down to + V-ing'",
+                "content": "<b>look forward to</b> ve <b>be used to</b> gibi, <b>boil down to</b> öbek fiilindeki <b>to</b> da mastar değil edattır. Bu yüzden ardından fiil gelirse yalın hâl (V1) değil mutlaka <b>V-ing</b> (gerund) alır.",
+                "example": "Long-term financial stability often <b>boils down to</b> <b>avoiding</b> impulsive debt rather than earning a huge salary.",
+                "example_tr": "Uzun vadeli finansal istikrar, dev bir maaş kazanmaktan ziyade dürtüsel borçlanmadan <b>kaçınmaya dayanır</b>."
+            }
+        ],
+        "reading": [
+            {
+                "title": "YDS & YÖKDİL Sosyal Bilimler: 'boiling point' ve 'boil over' ile Kriz Okuması",
+                "content": "Tarih, siyaset bilimi ve sosyoloji paragraflarında <b>tensions reached boiling point</b> (gerilimler patlama noktasına ulaştı) veya <b>discontent boiled over</b> (hoşnutsuzluk taştı) ifadeleri, metinde bir dönüm noktası, ayaklanma, grev ya da diplomatik kopuş yaşandığının kesin sinyalidir.",
+                "example": "Decades of economic inequality eventually <b>boiled over</b> in 1789, transforming local bread riots into a nationwide revolution.",
+                "example_tr": "Onlarca yıllık ekonomik eşitsizlik 1789'da sonunda <b>taştı (patlak verdi)</b> ve yerel ekmek isyanlarını ülke çapında bir devrime dönüştürdü."
+            },
+            {
+                "title": "YÖKDİL Fen Bilimleri: Basınç ve 'boiling point' İlişkisi",
+                "content": "Fizik, kimya ve jeoloji metinlerinde <b>boiling point</b> (kaynama noktası) sıklıkla <b>atmospheric pressure</b> (atmosfer basıncı), <b>altitude</b> (rakım), <b>vapor pressure</b> (buhar basıncı) ve <b>distillation</b> (damıtma) kavramlarıyla birlikte geçer; basınç düştükçe kaynama noktasının da düştüğünü (inverse/direct relationship sorularında!) hatırlayın.",
+                "example": "Crude oil is separated into distinct fuels by exploiting the different <b>boiling points</b> of its hydrocarbon components.",
+                "example_tr": "Ham petrol, hidrokarbon bileşenlerinin farklı <b>kaynama noktalarından</b> yararlanılarak ayrı yakıtlara ayrıştırılır."
+            }
+        ]
+    },
+    "morphology_tree": {
+        "root": "boillir (Old French) ← bullire (Latin: 'to bubble, boil') ← bulla (Latin: 'bubble')",
+        "family_members": [
+            {
+                "pos": "verb",
+                "word": "boil",
+                "level": "A2",
+                "suffix": "— (kök)",
+                "note": "Kaynamak, kaynatmak, suda haşlamak; mecazen öfkeyle kabarmak (isim olarak: kaynama hâli; tıp: çıban).",
+                "example": "Could you <b>boil</b> some pasta while I prepare the garlic tomato sauce?",
+                "example_tr": "Ben sarımsaklı domates sosunu hazırlarken biraz makarna <b>haşlayabilir</b> misin?"
+            },
+            {
+                "pos": "noun",
+                "word": "boiler",
+                "level": "B1",
+                "suffix": "-er (araç/cihaz eki)",
+                "note": "Kazan, kombi, sıcak su ısıtıcısı, buhar kazanı (Türkçeye 'boyler' olarak geçmiştir).",
+                "example": "We had to call a technician because the central heating <b>boiler</b> stopped working in mid-January.",
+                "example_tr": "Ocak ortasında merkezi ısıtma <b>kazanı (kombisi)</b> çalışmayı durdurduğu için bir teknisyen çağırmak zorunda kaldık."
+            },
+            {
+                "pos": "adjective",
+                "word": "boiling",
+                "level": "A2",
+                "suffix": "-ing (etken ortaç sıfat eki)",
+                "note": "Şu an kaynamakta olan, fokurdayan; aşırı/yakıcı sıcak ('boiling hot', 'boiling point').",
+                "example": "Carefully pour the <b>boiling</b> water over the loose tea leaves and let them steep for five minutes.",
+                "example_tr": "<b>Kaynar (fokurdayan)</b> suyu dökme çay yapraklarının üzerine dikkatlice dökün ve beş dakika demlenmeye bırakın."
+            },
+            {
+                "pos": "adjective",
+                "word": "boiled",
+                "level": "A2",
+                "suffix": "-ed (edilgen ortaç sıfat eki)",
+                "note": "Haşlanmış, kaynatılmış (ör. boiled potatoes, boiled water, boiled sweets).",
+                "example": "The hospital served a light meal of <b>boiled</b> chicken, rice, and steamed carrots.",
+                "example_tr": "Hastane, <b>haşlanmış</b> tavuk, pilav ve buharda pişmiş havuçtan oluşan hafif bir öğün sundu."
+            },
+            {
+                "pos": "adjective",
+                "word": "hard-boiled",
+                "level": "B2",
+                "suffix": "bileşik sıfat (hard + boiled)",
+                "note": "Katı haşlanmış (yumurta); mecazen duygusallıktan uzak, sert mizaçlı, tecrübeli (dedektif, gazeteci).",
+                "example": "Even the most <b>hard-boiled</b> war correspondents were deeply moved by the villagers' generosity.",
+                "example_tr": "En <b>sert mizaçlı (katı yürekli)</b> savaş muhabirleri bile köylülerin cömertliğinden derinden etkilendi."
+            },
+            {
+                "pos": "verb",
+                "word": "parboil",
+                "level": "C1",
+                "prefix": "par- (kısmen/yarı ön eki)",
+                "note": "Yarı haşlamak, ön haşlama yapmak (fırınlamadan veya kızartmadan önce yiyeceği suda kısmen pişirmek).",
+                "example": "Chefs often <b>parboil</b> potatoes for ten minutes before roasting them so the outside becomes extra crispy.",
+                "example_tr": "Şefler, dışının ekstra çıtır olması için patatesleri fırında kızartmadan önce genellikle on dakika <b>yarı haşlarlar</b>."
+            },
+            {
+                "pos": "phrasal verb",
+                "word": "boil down to",
+                "level": "B2",
+                "suffix": "öbek fiil (boil + down + to)",
+                "note": "Özünde şuna dayanmak, son tahlilde şuna indirgenmek (YDS/YÖKDİL/IELTS yüksek frekans).",
+                "example": "Every successful language-learning method ultimately <b>boils down to</b> consistent daily exposure.",
+                "example_tr": "Başarılı her dil öğrenme yöntemi son tahlilde istikrarlı günlük maruz kalmaya <b>dayanır (indirgenir)</b>."
+            }
+        ]
+    },
+    "pedagogy_engine": {
+        "common_errors": [
+            {
+                "error_id": "err_boiling_vs_boiled",
+                "incorrect": "When camping in remote areas, you should drink only boiling water to avoid illness.",
+                "correction": "When camping in remote areas, you should drink only boiled water (after it cools) to avoid illness.",
+                "explanation": "<b>boiling water</b> o anda 100°C'de fokurdayan yakıcı sudur—içilemez! Güvenli hâle getirmek için önceden kaynatılıp soğutulmuş su için mutlaka edilgen ortaç olan <b>boiled water</b> (kaynatılmış su) kullanılmalıdır."
+            },
+            {
+                "error_id": "err_boil_down_to_infinitive",
+                "incorrect": "Winning the championship really boils down to stay calm under pressure.",
+                "correction": "Winning the championship really boils down to staying calm under pressure.",
+                "explanation": "<b>boil down to</b> öbek fiilindeki <b>to</b> mastar belirteci değil edattır (preposition). Bu yüzden ardından fiil geldiğinde yalın hâl (<s>stay</s>) değil, mutlaka <b>-ing</b> alan isim-fiil (<b>staying</b>) kullanılır."
+            },
+            {
+                "error_id": "err_ergative_passive",
+                "incorrect": "According to physics, water is boiled at 100°C at standard atmospheric pressure.",
+                "correction": "According to physics, water boils at 100°C at standard atmospheric pressure.",
+                "explanation": "Türkçedeki 'Su 100 derecede kaynar' ifadesinde özne cansız olduğu için öğrenciler bazen gereksiz yere edilgen yapı (<s>is boiled</s>) kurar. <b>boil</b> ergative bir fiil olduğundan doğal fiziksel süreçlerde etken <b>Present Simple</b> (<b>boils</b>) kullanılır."
+            }
+        ],
+        "exam_prep": {
+            "ielts_tag": "IELTS Academic Writing Task 1 (Thermal/Industrial Processes) & Task 2 (Root-Cause Synthesis)",
+            "tip": "IELTS Academic Writing Task 1 süreç diyagramlarında (ör. elektrik üretimi, damıtma, gıda işleme) <b>The water is heated in an industrial boiler until it reaches its boiling point and turns into steam</b> gibi teknik ifadeler yüksek puan getirir. Writing Task 2 ve Speaking Part 3'te ise karmaşık toplumsal sorunları özetlerken <b>Ultimately, this issue boils down to...</b> ve <b>Public frustration is nearing boiling point</b> kalıpları Band 7.5–8.5 düzeyinde doğal akademik akıcılık sergiler.",
+            "keywords": [
+                "boil down to",
+                "boiling point",
+                "boil over",
+                "boiled water",
+                "industrial boiler"
+            ]
+        },
+        "gamification": {
+            "challenge_type": "multiple_choice",
+            "question": "After three hours of heated debate, the committee realized that the entire disagreement _____ down to how the emergency budget should be allocated.",
+            "answer": "boiled",
+            "distractors": [
+                "simmered",
+                "steamed",
+                "fried"
+            ]
+        }
+    },
+    "word_journey": {
+        "timeline": [
+            {
+                "era": "Klasik Latince (MÖ 1. yy – MS 2. yy)",
+                "word": "bulla",
+                "meaning": "Su kabarcığı, küresel cisim veya yuvarlak mühür (İngilizcedeki 'bulletin' ve Türkçedeki 'bülten' kelimeleri de aynı kökten gelir)."
+            },
+            {
+                "era": "Geç Latince (MS 3.–6. yy)",
+                "word": "bullire",
+                "meaning": "Kabarcıklar çıkararak fokurdamak, kaynamak (doğrudan 'bulla' kökünden türetilmiş fiil)."
+            },
+            {
+                "era": "Eski Fransızca (11.–13. yy)",
+                "word": "boillir",
+                "meaning": "Kaynamak, hararetle kabarmak; 1066 Norman Fethi sonrasında saray ve mutfak sözvarlığıyla İngilizceye girdi."
+            },
+            {
+                "era": "Orta ve Modern İngilizce (13. yy – Günümüz)",
+                "word": "boilen → boil",
+                "meaning": "Eski İngilizcedeki 'sēoþan' (bugünkü 'seethe') fiilinin yerini alarak temel 'kaynamak/haşlamak' sözcüğü oldu; bu arada tamamen farklı bir kök olan Eski İngilizce 'bȳl' (çıban) kelimesiyle yazılışça birleşerek eşsesli (homonym) çift oluşturdu."
+            }
+        ],
+        "turkish_cognate_hint": {
+            "word": "BOYLER (Kazan/Kombi) & BÜLTEN → BOIL (Kaynamak)",
+            "connection_type": "Doğrudan Ödünçleme & Latince Kök Akrabalığı (bulla)",
+            "story": "Türkçede apartmanların kazan dairelerinde ve tesisat dilinde sıkça duyduğumuz <b>boyler</b> (sıcak su kazanı) sözcüğü, doğrudan İngilizce <b>boiler</b> (<b>boil + -er</b>: kaynatıcı/kazan) kelimesinden dilimize geçmiştir! Üstelik şaşırtıcı bir etimolojik bağ daha vardır: Türkçedeki <b>bülten</b> (Fransızca <i>bulletin</i>) ve <b>boil</b>, Latincedeki 'kabarcık/yuvarlak mühür' anlamlı aynı <i>bulla</i> kökünden doğar. Suyu ısıtan <b>boyler</b> kazanını gözünüzde canlandırdığınız an <b>boil</b> fiilini bir daha asla unutmazsınız.",
+            "example": "Kazan dairesindeki <b>boyler</b> suyu ısıtır: The <b>boiler</b> heats and <b>boils</b> the water for the whole apartment."
+        }
+    },
+    "stories": {
+        "A1": {
+            "en": "It is a cold Sunday morning in our house. My father wakes up early and turns on the <strong>boiler</strong> so the rooms stay warm. Then he goes to the kitchen to make breakfast for us. He fills the kettle with fresh water and waits for it to <strong>boil</strong>. While the water is <strong>boiling</strong>, he puts four eggs in a small pot. Ten minutes later, he calls my name with a big smile: 'I've <strong>boiled</strong> some eggs for breakfast, and the tea is ready!' We sit together and enjoy the warm, <strong>boiled</strong> eggs.",
+            "tr": "Evimizde soğuk bir pazar sabahı. Babam erkenden uyanıyor ve odaların sıcak kalması için <strong>kombiyi</strong> açıyor. Sonra bize kahvaltı hazırlamak için mutfağa gidiyor. Çaydanlığı taze suyla dolduruyor ve <strong>kaynamasını</strong> bekliyor. Su <strong>kaynarken</strong> küçük bir tencereye dört yumurta koyuyor. On dakika sonra büyük bir gülümsemeyle adımı sesleniyor: 'Kahvaltı için biraz yumurta <strong>haşladım</strong>, çay da hazır!' Birlikte oturup sıcak, <strong>haşlanmış</strong> yumurtaların tadını çıkarıyoruz."
+        },
+        "A2": {
+            "en": "Last weekend, my cousins came to stay at our cottage in the mountains. The air outside was freezing, and the old <strong>boiler</strong> took almost an hour to heat the radiators. While we waited, my aunt decided to cook a simple, warm dinner. She asked me to <strong>boil</strong> a large pot of salted water for pasta and watch the milk on the next burner. Unfortunately, I checked a message on my phone for just a minute, and the milk suddenly began to <strong>boil over</strong>! My aunt laughed as we cleaned the stove together, reminding me that <strong>boiling</strong> milk never waits for anyone.",
+            "tr": "Geçen hafta sonu kuzenlerim dağdaki kulübemizde kalmaya geldi. Dışarıdaki hava dondurucuydu ve eski <strong>kazan</strong> petekleri ısıtmak için neredeyse bir saat uğraştı. Biz beklerken teyzem sade ve sıcak bir akşam yemeği yapmaya karar verdi. Benden makarna için büyük bir tencere tuzlu su <strong>kaynatmamı</strong> ve yan gözdeki süte göz kulak olmamı istedi. Ne yazık ki telefonumdaki bir mesaja sadece bir dakikalığına baktım ve süt aniden <strong>taşmaya</strong> başladı! Ocağı birlikte temizlerken teyzem gülerek <strong>kaynayan</strong> sütün hiç kimseyi beklemediğini hatırlattı."
+        },
+        "B1": {
+            "en": "During our high-school camping trip in the Kaçkar Mountains, our science teacher turned dinner preparation into an unforgettable outdoor lesson. Because the campsite sat nearly three thousand meters above sea level, he asked us to measure the water's temperature as soon as it started to <strong>boil</strong>. To our surprise, the thermometer showed roughly 90°C instead of 100°C! He explained that lower air pressure reduces the <strong>boiling point</strong>, which is why our <strong>hard-boiled</strong> eggs took much longer to cook than at home. Before we went to sleep, he also reminded us to drink only cooled, <strong>boiled</strong> water from the mountain stream rather than risking an upset stomach.",
+            "tr": "Kaçkar Dağları'ndaki lise kamp gezimizde fen öğretmenimiz akşam yemeği hazırlığını unutulmaz bir açık hava dersine dönüştürdü. Kamp alanı deniz seviyesinden yaklaşık üç bin metre yüksekte olduğundan, su <strong>kaynamaya</strong> başlar başlamaz sıcaklığını ölçmemizi istedi. Şaşkınlıkla gördük ki termometre 100°C yerine yaklaşık 90°C'yi gösteriyordu! Öğretmenimiz daha düşük hava basıncının <strong>kaynama noktasını</strong> düşürdüğünü, bu yüzden <strong>katı haşlanmış</strong> yumurtalarımızın evdekinden çok daha uzun sürede piştiğini açıkladı. Uyumadan önce de mide rahatsızlığı riskine girmemek için dağ deresinden yalnızca soğutulmuş, <strong>kaynatılmış</strong> su içmemiz gerektiğini hatırlattı."
+        },
+        "B2": {
+            "en": "Working in a busy restaurant kitchen taught me far more about self-control than about cooking techniques. On my first Friday night shift, the head chef told me to <strong>parboil</strong> thirty kilograms of potatoes before roasting them, while keeping two huge pots of stock at a gentle simmer. Halfway through dinner service, a broken <strong>boiler</strong> cut off our hot dishwashing water, and tempers among the exhausted staff quickly approached <strong>boiling point</strong>. When a server accidentally spilled a tray of soup, one line cook looked ready to <strong>boil over</strong> with frustration. Yet the head chef stepped in calmly, reminding us that surviving a chaotic night always <strong>boils down to</strong> teamwork rather than shouting.",
+            "tr": "Yoğun bir restoran mutfağında çalışmak bana yemek pişirme tekniklerinden çok daha fazla özdenetim öğretti. İlk cuma akşamı vardiyamda baş aşçı, iki dev tencere et suyunu kısık ateşte tıngırdatmayı sürdürürken otuz kilo patatesi fırınlamadan önce <strong>yarı haşlamamı</strong> söyledi. Akşam servisinin ortasında arızalanan bir <strong>su ısıtıcı kazan</strong> bulaşıkların sıcak suyunu kesti ve bitkin personel arasındaki sinirler hızla <strong>patlama noktasına</strong> yaklaştı. Bir garson yanlışlıkla bir tepsi çorbayı dökünce, ocak başındaki aşçılardan biri öfkeyle <strong>taşmak</strong> üzere gibi göründü. Ancak baş aşçı sakince araya girerek kaotik bir geceyi atlatmanın bağırmaya değil, her zaman ekip çalışmasına <strong>dayandığını</strong> hatırlattı."
+        },
+        "C1": {
+            "en": "For months, residents of the historic district had watched housing costs climb while public transit services quietly deteriorated. Local journalists warned that civic resentment was nearing <strong>boiling point</strong>, yet city hall dismissed the petitions as exaggerated. Predictably, the frustration finally <strong>boiled over</strong> during a packed town-hall hearing when officials proposed replacing a beloved neighborhood park with luxury offices. Watching the committee ignore elderly speakers made even the most patient citizens' blood <strong>boil</strong>. Afterward, a <strong>hard-boiled</strong> veteran reporter summarized the evening in a single editorial line: urban conflicts rarely stem from one building project; they almost always <strong>boil down to</strong> whether citizens feel heard before decisions are locked in.",
+            "tr": "Tarihi semtin sakinleri aylarca toplu taşıma hizmetleri sessizce gerilerken konut maliyetlerinin tırmanışını izlemişti. Yerel gazeteciler toplumsal tepkinin <strong>kaynama noktasına</strong> yaklaştığı konusunda uyarsa da belediye yönetimi dilekçeleri abartılı bularak geçiştirdi. Beklendiği üzere, yetkililer sevilen bir mahalle parkının yerine lüks ofisler yapmayı önerdiğinde, tıklım tıklım dolu halk toplantısında biriken öfke sonunda <strong>taştı</strong>. Komitenin yaşlı konuşmacıları görmezden gelmesini izlemek en sabırlı yurttaşların bile kanını beynine sıçratıp içini öfkeyle <strong>kaynattı</strong>. Ertesi gün <strong>sert mizaçlı</strong> kıdemli bir muhabir geceyi tek bir başyazı cümlesiyle özetledi: Kentsel çatışmalar nadiren tek bir inşaat projesinden kaynaklanır; neredeyse her zaman kararlar kesinleşmeden önce yurttaşların sesinin duyulup duyulmamasına <strong>indirgenir</strong>."
+        },
+        "C2": {
+            "en": "Inside the gleaming turbine hall of the geothermal plant, chief engineer Defne monitored pressure gauges showing subterranean brine well above water's normal <strong>boiling point</strong>. Unlike nineteenth-century coal furnaces whose riveted <strong>boilers</strong> frequently failed under uneven heat, her closed-loop heat exchangers converted volcanic warmth into clean electricity without letting volatile minerals <strong>boil over</strong> into the pipes. Yet during the quarterly board review, the fiercest challenge proved strategic rather than thermodynamic: ambitious executives wanted to expand into four untested provinces simultaneously. Defne cautioned them against trying to <strong>boil</strong> the ocean, noting that scaling renewable infrastructure ultimately <strong>boils down to</strong> disciplined grid integration—just as harnessing <strong>boiling</strong> earth demands precision valves rather than brute force.",
+            "tr": "Jeotermal santralin ışıl ışıl türbin salonunda başmühendis Defne, yeraltı tuzlu suyunun normal suyun <strong>kaynama noktasının</strong> hayli üzerinde olduğunu gösteren basınç göstergelerini takip ediyordu. Dengesiz ısı altında sık sık arızalanan perçinli <strong>kazanlara</strong> sahip on dokuzuncu yüzyıl kömür ocaklarının aksine, onun kapalı devre ısı değiştiricileri uçucu minerallerin borulara <strong>taşmasına</strong> izin vermeden volkanik sıcaklığı temiz elektriğe dönüştürüyordu. Ne var ki çeyreklik yönetim kurulu değerlendirmesinde en çetin sınav termodinamik değil stratejik çıktı: hırslı yöneticiler aynı anda test edilmemiş dört ile birden açılmak istiyordu. Defne, yenilenebilir altyapıyı büyütmenin son tahlilde disiplinli şebeke entegrasyonuna <strong>dayandığını</strong> vurgulayarak onları tek seferde imkânsız büyüklükte bir işe kalkışıp okyanusu <strong>kaynatmaya</strong> çalışmamaları konusunda uyardı; tıpkı <strong>kaynar</strong> yerküreyi dizginlemenin kaba kuvvet değil hassas vanalar gerektirmesi gibi."
+        }
+    }
+}

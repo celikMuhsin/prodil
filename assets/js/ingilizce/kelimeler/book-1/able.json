@@ -17,189 +17,287 @@
     "definitions": [
         {
             "sense_id": "def_1",
-            "core_meaning_en": "having the ability, power, or skill to do something",
-            "core_meaning_tr": "bir şeyi yapabilen, muktedir, gücü yeten",
+            "core_meaning_en": "Having the skill, power, opportunity, or means to do something (used predicatively with 'be' or linking verbs + 'to + V1').",
+            "core_meaning_tr": "Bir şeyi yapabilen, gücü/imkânı yeten, muktedir (yüklem konumunda 'be able to + V1' kalıbıyla).",
             "context_tags": [
                 "general",
-                "capability"
+                "capability",
+                "predicative"
             ],
-            "grammar_pattern": "be able to + infinitive",
+            "grammar_pattern": "be / seem / feel + able + to + V1",
             "example": {
-                "sentence": "Will you be able to come to the meeting?",
-                "translation": "Toplantıya gelebilecek misin?"
+                "sentence": "Will you be <b>able</b> to attend the budget review meeting tomorrow morning?",
+                "translation": "Yarın sabahki bütçe değerlendirme toplantısına katıla<b>bilecek</b> misin?"
             }
         },
         {
             "sense_id": "def_2",
-            "core_meaning_en": "clever, skillful, and capable",
-            "core_meaning_tr": "yetenekli, becerikli, zeki",
+            "core_meaning_en": "Clever, skillful, competent, and intelligent at a particular task or profession (used attributively before a noun).",
+            "core_meaning_tr": "Yetenekli, becerikli, ehil, zeki (isimden hemen önce niteleme sıfatı olarak kullanıldığında).",
             "context_tags": [
                 "formal",
+                "academic",
+                "attributive"
+            ],
+            "grammar_pattern": "an / the most + able + noun",
+            "example": {
+                "sentence": "She is widely regarded as one of the most <b>able</b> diplomats in the ministry.",
+                "translation": "Bakanlıktaki en <b>yetenekli (ehil)</b> diplomatlardan biri olarak yaygın biçimde takdir ediliyor."
+            }
+        },
+        {
+            "sense_id": "def_3",
+            "core_meaning_en": "Possessing the physical, mental, financial, or legal fitness required to perform a duty or qualify for a role.",
+            "core_meaning_tr": "Fiziksel, zihinsel, maddi veya hukuki açıdan elverişli/yeterli durumda olan.",
+            "context_tags": [
+                "medical",
+                "legal",
+                "institutional"
+            ],
+            "grammar_pattern": "physically / financially / legally + able (+ to + V1); able-bodied",
+            "example": {
+                "sentence": "After three months of physiotherapy, the athlete was finally physically <b>able</b> to resume light training.",
+                "translation": "Üç aylık fizyoterapinin ardından sporcu nihayet hafif antrenmanlara dönebilecek fiziksel <b>yeterliliğe ulaştı</b>."
+            }
+        },
+        {
+            "sense_id": "def_4",
+            "core_meaning_en": "Productive adjectival suffix '-able' (associated in meaning with 'able') attached to verbs to form adjectives meaning 'capable of being done' or 'worthy of'.",
+            "core_meaning_tr": "Fiillere eklenerek '-ebilir / -meye uygun / -meye değer' anlamında sıfatlar üreten '-able' yapım eki farkındalığı (doable, affordable, sustainable).",
+            "context_tags": [
+                "morphology",
+                "compound",
                 "academic"
             ],
-            "grammar_pattern": "attributive adjective (before noun)",
+            "grammar_pattern": "Verb + -able → Adjective (e.g., read → readable, afford → affordable)",
             "example": {
-                "sentence": "She is one of the most able students in the class.",
-                "translation": "Sınıftaki en yetenekli öğrencilerden biridir."
+                "sentence": "Although the deadline looked tight at first, the team agreed that the target was completely do<b>able</b>.",
+                "translation": "Teslim tarihi başlangıçta sıkışık görünse de ekip, hedefin tamamen yapıla<b>bilir</b> olduğu konusunda hemfikir oldu."
             }
         }
     ],
     "grammar_profile": {
         "structures": [
             {
-                "pattern": "be able to + V1",
+                "pattern": "be able to + V1 (Tüm Zamanlar & Modallar)",
                 "usage_level": "Core",
-                "notes_tr": "Tüm zamanlarda (Tenses) çekimlenebilir (is able to, was able to, will be able to).",
-                "example": "I will be able to join you later.",
-                "example_tr": "Sana daha sonra katılabileceğim."
+                "notes_tr": "'Can' modal fiilinin çekimlenemediği Future (will be able to), Present/Past Perfect (have/had been able to), Infinitive (want to be able to) ve başka modallarla birleşim (might/should/must be able to) yapılarında zorunlu olarak kullanılır.",
+                "example": "Once the bridge opens, commuters <b>will be able to</b> cross the bay in ten minutes.",
+                "example_tr": "Köprü açıldığında yolcular körfezi on dakikada geçe<b>bilecekler</b>."
             },
             {
-                "pattern": "seem/feel + able to + V1",
+                "pattern": "able + Noun (Attributive) vs. be able to + V1 (Predicative)",
+                "usage_level": "Core",
+                "notes_tr": "Konum anlamı değiştirir! İsimden önce geldiğinde ('an able leader') genel 'becerikli/ehil/zeki' anlamı taşır ve karşılaştırma alabilir (abler / more able, ablest / most able). Yüklemde ('be able to V1') ise belirli bir eylemi yapma gücü veya fırsatını anlatır.",
+                "example": "He is an <b>able</b> surgeon who <b>is able to</b> stay calm during twelve-hour operations.",
+                "example_tr": "On iki saatlik ameliyatlarda sakin kala<b>bilen</b> son derece <b>ehil (yetenekli)</b> bir cerrahtır."
+            },
+            {
+                "pattern": "seem / feel / appear / prove + able to + V1",
                 "usage_level": "Advanced",
-                "notes_tr": "Genellikle his veya görünüş bildiren fiillerle kullanılır.",
-                "example": "He didn't seem able to understand the situation.",
-                "example_tr": "Durumu anlayabilecek gibi görünmüyordu."
+                "notes_tr": "Yalnızca 'be' fiiliyle değil; görünüş, algı veya sonuç bildiren bağ fiilleriyle (linking verbs) birlikte de kullanılır. Özellikle YDS/YÖKDİL metinlerinde 'prove able to' (yapabildiğini kanıtlamak) sık geçer.",
+                "example": "The new battery prototype <b>proved able to</b> hold a charge in sub-zero temperatures.",
+                "example_tr": "Yeni batarya prototipi sıfırın altındaki sıcaklıklarda şarj tuta<b>bildiğini kanıtladı</b>."
+            },
+            {
+                "pattern": "Being able to + V1 (Gerund Özne / Nesne)",
+                "usage_level": "Advanced",
+                "notes_tr": "'Can' kelimesinin gerund (-ing) biçimi yoktur ('*canning' diye bir şey yoktur). Bir eylemi yapabilme durumunu cümlenin öznesi veya edat sonrası nesnesi yapmak için mutlaka 'being able to + V1' kullanılır.",
+                "example": "<b>Being able to</b> evaluate sources critically is essential in the digital age.",
+                "example_tr": "Kaynakları eleştirel biçimde değerlendire<b>bilmek</b> dijital çağda hayati önem taşır."
+            },
+            {
+                "pattern": "be able to + be + V3 (Edilgen Mastar) & unable to + V1",
+                "usage_level": "Advanced",
+                "notes_tr": "Akademik metinlerde 'able to' ardından pasif mastar ('to be V3') gelebilir; ancak üslup açısından çoğu zaman 'can be V3' daha sadedir. Resmi olumsuzlamada 'not able to' yerine tek kelimelik 'unable to' tercih edilir.",
+                "example": "Several remote villages were <b>unable to</b> receive power until the damaged lines were repaired.",
+                "example_tr": "Hasar gören hatlar onarılıncaya kadar birkaç uzak köy elektrik <b>alamadı</b>."
             }
         ],
         "tense_logic": {
-            "why_use_it": "Can modal'ının eksik olduğu zamanlar (Future, Perfect Tenses) için zorunludur.",
+            "why_use_it": "<b>Be able to</b>, İngilizcede 'can' modalının kusurlu çekim yapısını tamamlayan kurtarıcı yarı-modaldır. 'Can' yalnızca şimdiki zaman ('can') ve geçmiş genel yetenek ('could') verir; <b>gelecek zaman ('will be able to')</b>, <b>Perfect zamanlar ('have/has/had been able to')</b>, <b>başka modallar ('might/should/must be able to')</b> ve <b>isim-fiil/mastar konumları ('being able to / to be able to')</b> için mutlaka <b>be able to</b> gerekir. Ayrıca geçmişte zor bir durumu tek seferde başardığımızı vurgularken olumlu cümlede 'could' değil, <b>was/were able to</b> zorunludur.",
             "critical_comparison": {
-                "context": "Past Specific Achievement",
-                "rule": "Geçmişte zor bir durumda 'başarma' anlamı varsa 'could' yerine 'was/were able to' tercih edilir.",
-                "example_wrong": "The fire spread quickly, but everyone could escape.",
-                "example_wrong_tr": "Yangın hızla yayıldı ama herkes kaçabildi. (Hatalı kullanım)",
-                "example_right": "The fire spread quickly, but everyone was able to escape.",
-                "example_right_tr": "Yangın hızla yayıldı ama herkes kaçmayı başardı. (Doğru kullanım)"
+                "context": "Geçmişte Tek Seferlik Başarı: was/were able to vs. could",
+                "rule": "Geçmişteki genel bir yetenek için 'could' kullanılabilir ('When I was young, I could run fast'). Ancak geçmişte belirli, zor bir anda bir işi <b>başarıp sonuçlandırdığınızı</b> anlatan <b>OLUMLU</b> cümlelerde 'could' yerine mutlaka <b>was/were able to</b> (veya managed to) kullanılır. (Not: Olumsuz cümlelerde 'couldn't' ve 'wasn't able to' ikisi de doğrudur!)",
+                "example_wrong": "The fire spread rapidly, yet all the guests could escape safely.",
+                "example_wrong_tr": "Yangın hızla yayıldı ama tüm misafirler güvenle kaçabildi. (YANLIŞ: Tek seferlik zor bir başarıda olumlu 'could' kullanılmaz!)",
+                "example_right": "The fire spread rapidly, yet all the guests <b>were able to</b> escape safely.",
+                "example_right_tr": "Yangın hızla yayıldı ama tüm misafirler güvenle kaçmayı <b>başardı (kaçabildi)</b>."
             }
         }
     },
     "sentence_progression": {
-        "description": "Kelimenin seviyelere göre kullanım karmaşıklığı",
+        "description": "Kelimenin A1'den C1'e kadar seviyelere göre kullanım karmaşıklığı",
         "levels": [
             {
+                "cefr": "A1",
+                "en": "I am <b>able</b> to swim across the small pool.",
+                "tr": "Küçük havuzun bir ucundan diğerine yüze<b>biliyorum</b>.",
+                "grammar_focus": "Present Simple (am/is/are able to + V1) / Basic ability"
+            },
+            {
                 "cefr": "A2",
-                "en": "He is able to read English very well.",
-                "tr": "O, İngilizceyi çok iyi okuyabilir.",
-                "grammar_focus": "Present Tense / General Ability"
+                "en": "She is <b>able</b> to read simple English stories without a dictionary.",
+                "tr": "Sözlük kullanmadan basit İngilizce hikayeleri okuya<b>biliyor</b>.",
+                "grammar_focus": "Present Simple ability + prepositional phrase"
             },
             {
                 "cefr": "B1",
-                "en": "After fixing the engine, we were able to continue our journey.",
-                "tr": "Motoru tamir ettikten sonra yolculuğumuza devam edebildik.",
-                "grammar_focus": "Past Tense / Specific Achievement"
+                "en": "After repairing the broken cable, the technicians were <b>able</b> to restore the internet connection.",
+                "tr": "Kopuk kabloyu onardıktan sonra teknisyenler internet bağlantısını yeniden kura<b>bildiler (başardılar)</b>.",
+                "grammar_focus": "Past Simple specific achievement (were able to vs. could)"
             },
             {
                 "cefr": "B2",
-                "en": "With this new funding, the company will be able to expand into new markets.",
-                "tr": "Bu yeni fonla birlikte şirket yeni pazarlara açılabilecek.",
-                "grammar_focus": "Future Tense / Possibility"
+                "en": "Thanks to the new research grant, the university will be <b>able</b> to expand its renewable energy lab.",
+                "tr": "Yeni araştırma hibesi sayesinde üniversite yenilenebilir enerji laboratuvarını genişlete<b>bilecek</b>.",
+                "grammar_focus": "Future ability (will be able to) + cause structure"
             },
             {
                 "cefr": "C1",
-                "en": "Being able to adapt to changing circumstances is a vital skill.",
-                "tr": "Değişen koşullara uyum sağlayabilmek hayati bir beceridir.",
-                "grammar_focus": "Gerund Form (Subject position)"
+                "en": "Not having been <b>able</b> to secure reliable funding, the council had to postpone the restoration project indefinitely.",
+                "tr": "Güvenilir bir finansman sağlaya<b>mamış olan</b> konsey, restorasyon projesini süresiz olarak ertelemek zorunda kaldı.",
+                "grammar_focus": "Negative Perfect Participle Clause (Not having been able to + V1)"
             }
         ]
     },
     "collocations": {
         "modifiers_adverbs": [
             {
-                "turkish": "tamamen, fazlasıyla",
+                "turkish": "tamamen, pekâlâ, fazlasıyla yapabilecek durumda",
                 "word": "perfectly",
                 "strength": "strong",
-                "example": "I am perfectly able to look after myself.",
-                "example_tr": "Kendime bakabilecek durumdayım."
+                "example": "Don't worry about her; she is <b>perfectly able</b> to handle the negotiation alone.",
+                "example_tr": "Onun için endişelenme; müzakereyi tek başına yürütebilecek <b>durumda (pekâlâ muktedir)</b>."
             },
             {
-                "turkish": "ancak, güçbela",
+                "turkish": "ancak, güçbela, zar zor yapabilen",
                 "word": "barely",
                 "strength": "weak",
-                "example": "He was barely able to stand.",
-                "example_tr": "Ayakta zor durabiliyordu."
+                "example": "After the twelve-hour climb, the hikers were <b>barely able</b> to keep their eyes open.",
+                "example_tr": "On iki saatlik tırmanıştan sonra yürüyüşçüler gözlerini <b>zar zor açık tutabiliyorlardı</b>."
             },
             {
-                "turkish": "fiziksel olarak",
+                "turkish": "fiziksel olarak elverişli / gücü yeten",
                 "word": "physically",
                 "strength": "neutral",
-                "example": "Is he physically able to travel?",
-                "example_tr": "Seyahat edebilecek fiziksel güce sahip mi?"
+                "example": "The doctor will decide next week whether he is <b>physically able</b> to travel by air.",
+                "example_tr": "Doktor, onun uçakla seyahat etmeye <b>fiziksel olarak elverişli</b> olup olmadığına gelecek hafta karar verecek."
             },
             {
-                "turkish": "maddi açıdan",
+                "turkish": "maddi açıdan gücü yeten",
                 "word": "financially",
                 "strength": "neutral",
-                "example": "We are not financially able to buy a house.",
-                "example_tr": "Bir ev alacak maddi gücümüz yok."
+                "example": "Many young graduates are not yet <b>financially able</b> to buy their own apartments.",
+                "example_tr": "Birçok genç mezun henüz kendi dairesini alacak <b>maddi güce sahip</b> değil."
+            },
+            {
+                "turkish": "tam anlamıyla, eksiksiz biçimde yapabilen",
+                "word": "fully",
+                "strength": "strong",
+                "example": "By the end of the training program, every participant will be <b>fully able</b> to operate the system.",
+                "example_tr": "Eğitim programının sonunda her katılımcı sistemi <b>tam anlamıyla</b> kullanabilecek duruma gelecek."
+            },
+            {
+                "turkish": "kolaylıkla, tereddütsüz yapabilen",
+                "word": "readily",
+                "strength": "medium",
+                "example": "Because the archive is indexed digitally, historians are <b>readily able</b> to locate primary documents.",
+                "example_tr": "Arşiv dijital olarak dizinlendiği için tarihçiler birincil belgeleri <b>kolaylıkla bulabiliyorlar</b>."
             }
         ],
         "verbs_preceding": [
             {
-                "turkish": "görünmek",
-                "word": "seem",
-                "example": "They seem able to cope.",
-                "example_tr": "Başa çıkabiliyor gibi görünüyorlar."
+                "turkish": "yapabilmek, muktedir olmak (temel fiil)",
+                "word": "be",
+                "example": "We have not <b>been able</b> to contact the supplier since Monday.",
+                "example_tr": "Pazartesiden beri tedarikçiyle iletişim <b>kuramadık</b>."
             },
             {
-                "turkish": "hissetmek",
+                "turkish": "yapabilecek gibi görünmek",
+                "word": "seem",
+                "example": "Despite his calm tone, he did not <b>seem able</b> to hide his disappointment.",
+                "example_tr": "Sakin ses tonuna rağmen hayal kırıklığını gizleye<b>bilecek gibi görünmüyordu</b>."
+            },
+            {
+                "turkish": "yapabilecek güçte hissetmek",
                 "word": "feel",
-                "example": "I don't feel able to drive right now.",
-                "example_tr": "Şu an araba kullanabilecek gibi hissetmiyorum."
+                "example": "After a sleepless night, I didn't <b>feel able</b> to drive safely on the highway.",
+                "example_tr": "Uykusuz bir gecenin ardından otoyolda güvenle araç kullanabilecek <b>gibi hissetmedim</b>."
+            },
+            {
+                "turkish": "yapabildiğini kanıtlamak / ortaya koymak",
+                "word": "prove",
+                "example": "The compact drone <b>proved able</b> to navigate through dense smoke during the drill.",
+                "example_tr": "Kompakt dron, tatbikat sırasında yoğun dumanın içinden geçe<b>bildiğini kanıtladı</b>."
+            },
+            {
+                "turkish": "yapabilir hale gelmek",
+                "word": "become",
+                "example": "With consistent practice, learners gradually <b>become able</b> to think directly in English.",
+                "example_tr": "Düzenli pratikle öğrenciler zamanla doğrudan İngilizce düşüne<b>bilir hale gelirler</b>."
             }
         ]
     },
     "lexical_nuance": {
         "synonym_scale": {
-            "concept": "Capability Intensity",
-            "turkishConcept": "Yetenek Yoğunluğu",
-            "description": "Yeterlilik bildiren kelimelerin güç sıralaması",
+            "concept": "Capability & Competence Intensity",
+            "turkishConcept": "Yeterlilik ve Yetkinlik Yoğunluğu",
+            "description": "En gündelik yapabilme ifadesinden (can), somut eylem/imkân yeterliliğine (able), yapısal potansiyel ve kapasiteye (capable), mesleki yeterliliğe (competent) ve ileri uzmanlık düzeyine (proficient) uzanan ölçek.",
             "scale": [
                 {
                     "value": 3,
                     "word": "can",
                     "turkish": "yapabilmek",
-                    "note": "En temel, gündelik",
-                    "usage": "Günlük konuşma: 'I can swim.'",
-                    "description_tr": "Günlük konuşma dilinde, en temel yetenek ifadesidir.",
-                    "example_en": "I can swim very fast.",
-                    "example_tr": "Çok hızlı yüzebilirim.",
-                    "example": "I can speak basic English.",
+                    "note": "En temel, gündelik modal",
+                    "usage": "Günlük konuşma / Genel",
+                    "description_tr": "Günlük konuşma dilinde en sık kullanılan temel yetenek ve izin modalıdır; ancak Future ve Perfect zamanlarda kullanılamaz.",
+                    "example_en": "I <b>can</b> speak conversational Spanish and read simple articles.",
+                    "example_tr": "Günlük düzeyde İspanyolca konuşa<b>biliyorum</b> ve basit makaleleri okuya<b>biliyorum</b>.",
                     "strength": "Düşük"
                 },
                 {
-                    "value": 6,
+                    "value": 5,
                     "word": "able",
-                    "turkish": "muktedir, yapabilen",
-                    "note": "Daha resmi, eylem odaklı",
-                    "usage": "İş/akademik: 'She is able to lead the team.'",
-                    "description_tr": "Daha resmi, bir işi yapmaya gücü yetme veya muktedir olma durumudur.",
-                    "example_en": "She is able to lead the team to success.",
-                    "example_tr": "Ekibi başarıya götürebilecek yetkinliktedir.",
-                    "example": "He is able to solve complex problems.",
+                    "turkish": "yapabilen, muktedir, yetenekli",
+                    "note": "Eylem, fırsat ve başarı odaklı",
+                    "usage": "Nötr / Resmi & Akademik",
+                    "description_tr": "Belirli bir işi yapmaya gücü, fırsatı veya becerisi yetmeyi anlatır; tüm zamanlara girer ve geçmişte tek seferlik başarıyı vurgular.",
+                    "example_en": "She was <b>able</b> to complete the complex audit ahead of schedule.",
+                    "example_tr": "Karmaşık denetimi planlanandan önce tamamlamayı <b>başardı (tamamlayabildi)</b>.",
                     "strength": "Orta"
                 },
                 {
-                    "value": 8,
+                    "value": 7,
                     "word": "capable",
-                    "turkish": "yetenekli, kapasiteli",
-                    "note": "Potansiyel ve kapasite vurgusu",
-                    "usage": "Potansiyel: 'He's capable of great things.'",
-                    "description_tr": "Potansiyel, kapasite ve doğal yetenek vurgusu taşır.",
-                    "example_en": "He's capable of achieving great things.",
-                    "example_tr": "Harika şeyler başarabilecek kapasitededir.",
-                    "example": "She is capable of learning quickly.",
+                    "turkish": "kapasiteli, kabiliyetli, elinden gelen",
+                    "note": "İçsel potansiyel ve kapasite vurgusu",
+                    "usage": "Resmi / Değerlendirme ('capable of + V-ing')",
+                    "description_tr": "Anlık fırsattan çok, bir kişi veya sistemin doğasında bulunan kalıcı kapasiteyi ve potansiyeli (olumlu ya da olumsuz) belirtir.",
+                    "example_en": "This server is <b>capable</b> of processing millions of transactions per hour.",
+                    "example_tr": "Bu sunucu saatte milyonlarca işlemi gerçekleştirebilecek <b>kapasitededir</b>.",
+                    "strength": "Yüksek"
+                },
+                {
+                    "value": 8,
+                    "word": "competent",
+                    "turkish": "ehil, yetkin, işinin ehli",
+                    "note": "Mesleki standartlara uygunluk",
+                    "usage": "Profesyonel / Kurumsal",
+                    "description_tr": "Bir görevi kabul edilebilir veya yüksek profesyonel standartlarda yerine getirecek bilgi, deneyim ve donanıma sahip olmayı anlatır.",
+                    "example_en": "The hospital hired a highly <b>competent</b> coordinator to streamline emergency care.",
+                    "example_tr": "Hastane, acil bakımı hızlandırmak için son derece <b>ehil (yetkin)</b> bir koordinatör işe aldı.",
                     "strength": "Yüksek"
                 },
                 {
                     "value": 10,
                     "word": "proficient",
-                    "turkish": "ustalık derecesinde, yetkin",
-                    "note": "Uzmanlık derecesinde yetkinlik",
-                    "usage": "Teknik/uzmanlık: 'She is proficient in Python.'",
-                    "description_tr": "Bir konuda uzmanlık, ustalık ve ileri düzey beceri belirtir.",
-                    "example_en": "She is proficient in three languages.",
-                    "example_tr": "Üç dilde uzmanlık derecesinde yetkindir.",
-                    "example": "He is proficient in three languages.",
+                    "turkish": "ustalık derecesinde yetkin, mahir",
+                    "note": "İleri düzey uzmanlık ve akıcılık",
+                    "usage": "Akademik / Teknik ('proficient in')",
+                    "description_tr": "Uzun eğitim ve deneyim sonucu bir dilde, yazılımda veya sanatta ileri düzey ustalık ve kusursuz beceri kazanmış olmayı vurgular.",
+                    "example_en": "Candidates must be <b>proficient</b> in statistical modeling and Python.",
+                    "example_tr": "Adayların istatistiksel modelleme ve Python konusunda <b>ustalık derecesinde yetkin</b> olması gerekiyor.",
                     "strength": "En Üst"
                 }
             ]
@@ -208,33 +306,39 @@
             {
                 "value": 2,
                 "word": "unable",
-                "turkish": "yapamaz, aciz",
-                "note": "Geçici veya durumsal yapamama",
-                "description_tr": "Genellikle geçici veya o ana özgü yapamama durumunu anlatır.",
-                "example_en": "I am unable to attend the meeting today.",
-                "example_tr": "Bugün toplantıya katılamıyorum.",
-                "example": "I'm unable to attend the meeting."
+                "turkish": "yapamayan, gücü/imkânı yetmeyen",
+                "note": "Durumsal veya geçici yapamama",
+                "description_tr": "Genellikle belirli bir engel, zaman kısıtı veya o ana özgü şartlar nedeniyle bir işi gerçekleştirememeyi kibar ve resmi biçimde anlatır.",
+                "example_en": "Due to heavy fog, the ferry was <b>unable</b> to depart on time.",
+                "example_tr": "Yoğun sis nedeniyle feribot zamanında <b>hareket edemedi</b>."
             },
             {
                 "value": 1,
                 "word": "incapable",
-                "turkish": "yetersiz, yeteneksiz",
-                "note": "Kalıcı veya yapısal yetersizlik",
-                "description_tr": "Kalıcı yetersizlik veya bir şeyi yapacak yapıda (kapasitede) olmama durumudur.",
-                "example_en": "He is incapable of hurting a fly.",
-                "example_tr": "O, bir karıncayı bile incitebilecek yapıda değildir.",
-                "example": "He's incapable of understanding the problem."
+                "turkish": "yetersiz, kapasitesi elvermeyen, aciz",
+                "note": "Kalıcı veya yapısal yetersizlik ('incapable of')",
+                "description_tr": "Geçici bir engelden ziyade temel kapasite eksikliğini veya karakter/yapı gereği bir şeyi asla yapamamayı vurgular.",
+                "example_en": "He is completely <b>incapable</b> of telling a lie without blushing.",
+                "example_tr": "Yüzü kızarmadan yalan söylemeye kesinlikle <b>muktedir değildir (yapısında yoktur)</b>."
+            },
+            {
+                "value": 1,
+                "word": "incompetent",
+                "turkish": "ehliyetsiz, liyakatsiz, yetersiz",
+                "note": "Mesleki görev için beceri eksikliği",
+                "description_tr": "Bir işi veya makamı layıkıyla yürütecek temel mesleki beceri ve donanımdan yoksun olmayı eleştirel biçimde ifade eder.",
+                "example_en": "The report blamed the budget collapse on <b>incompetent</b> financial oversight.",
+                "example_tr": "Rapor, bütçe çöküşünü <b>liyakatsiz (yetersiz)</b> mali denetime bağladı."
             },
             {
                 "value": 0,
                 "word": "inept",
-                "turkish": "beceriksiz, acemi",
-                "note": "Beceriksiz, sakar, tamamen uyumsuz",
-                "description_tr": "Beceriksiz, sakar veya işe yatkın olmayan demektir.",
-                "example_en": "His inept handling of the situation caused problems.",
-                "example_tr": "Durumu beceriksizce yönetmesi sorunlara yol açtı.",
-                "example": "His inept handling made things worse.",
-                "warning": "Hakaret içerebilir, dikkatli kullanın!"
+                "turkish": "beceriksiz, sakar, acemi",
+                "note": "Gözle görülür beceriksizlik ve uyumsuzluk",
+                "description_tr": "Bir işi belirgin biçimde kötü, sakar ve başarısız yönetmeyi anlatır; güçlü bir olumsuz yargı taşır.",
+                "example_en": "His <b>inept</b> handling of the press conference only deepened the public crisis.",
+                "example_tr": "Basın toplantısını <b>beceriksizce</b> yönetmesi kamuoyundaki krizi daha da derinleştirdi.",
+                "warning": "Sert ve kırıcı bir eleştiri tonu taşır; resmi yazışmalarda dikkatli kullanın!"
             }
         ]
     },
@@ -242,165 +346,244 @@
         "idioms_and_phrases": [
             {
                 "phrase": "ready, willing, and able",
-                "meaning_tr": "dünden razı, her şeye hazır ve nazır",
-                "register": "cliché/idiomatic",
-                "example": "I am ready, willing, and able to work.",
-                "example_tr": "Çalışmaya dünden razıyım."
+                "meaning_tr": "Dünden razı, hem hazır hem istekli hem de muktedir",
+                "register": "idiomatic",
+                "example": "Whenever the volunteer clinic needs extra nurses, she is <b>ready, willing, and able</b> to step in.",
+                "example_tr": "Gönüllü klinik ekstra hemşireye ihtiyaç duyduğunda o, devreye girmeye <b>dünden razı (her an hazır ve nazır)</b>."
+            },
+            {
+                "phrase": "as best one is able",
+                "meaning_tr": "Elinden geldiğince, gücü yettiği ölçüde en iyi şekilde",
+                "register": "formal",
+                "example": "During the power outage, the hospital staff cared for every patient <b>as best they were able</b>.",
+                "example_tr": "Elektrik kesintisi sırasında hastane personeli her hastayla <b>ellerinden geldiği en iyi şekilde</b> ilgilendi."
+            },
+            {
+                "phrase": "to the best of one's ability",
+                "meaning_tr": "Elinden gelenin en iyisini yaparak, tüm gücü ve kabiliyetiyle",
+                "register": "formal",
+                "example": "I promise to fulfill my responsibilities as team lead <b>to the best of my ability</b>.",
+                "example_tr": "Ekip lideri olarak sorumluluklarımı <b>elimden gelenin en iyisini yaparak</b> yerine getireceğime söz veriyorum."
             },
             {
                 "phrase": "able-bodied",
-                "meaning_tr": "eli ayağı tutan, fiziksel engeli olmayan",
+                "meaning_tr": "Eli ayağı tutan, sağlıklı ve fiziksel engeli bulunmayan",
                 "register": "neutral",
-                "example": "Every able-bodied man was called to fight.",
-                "example_tr": "Eli ayağı tutan her erkek savaşmaya çağrıldı."
+                "example": "After the earthquake, every <b>able-bodied</b> resident helped clear the road for ambulances.",
+                "example_tr": "Depremden sonra <b>eli ayağı tutan</b> her mahalle sakini ambulanslar için yolu açmaya yardım etti."
+            },
+            {
+                "phrase": "not be able to help (+ V-ing)",
+                "meaning_tr": "Kendini tutamamak, elinde olmadan bir şeyi yapmak",
+                "register": "neutral",
+                "example": "When the toddler started conducting the orchestra, the audience <b>wasn't able to help</b> smiling.",
+                "example_tr": "Küçük çocuk orkestrayı yönetmeye başlayınca seyirciler gülümsemeden <b>edemedi (kendini tutamadı)</b>."
             }
         ],
         "sociolinguistics": {
-            "topic": "Inclusive Language",
-            "note_en": "In modern contexts, be mindful of ableist language. 'Disabled' is generally preferred over euphemisms like 'differently abled' by the community.",
-            "note_tr": "Modern İngilizcede engellilik bağlamında dil kullanımına dikkat edilmelidir."
+            "topic": "Inclusive Disability Terminology & Polite Refusal Softening",
+            "note_en": "Two key sociolinguistic norms surround 'able' in contemporary English. First, in disability discourse, most advocates prefer straightforward terms like 'disabled people' (identity-first, common in the UK) or 'people with disabilities' (person-first, common in the US) rather than euphemisms such as 'differently abled' or 'handi-capable', which are often perceived as patronizing. Second, in professional politeness, saying 'I'm afraid I won't be able to attend' sounds far more courteous and formal than the blunt 'I can't come'.",
+            "note_tr": "Çağdaş İngilizcede <b>able</b> ailesi etrafında iki önemli sosyodilbilimsel kural öne çıkar. Birincisi, engellilik terminolojisinde <b>'disabled people'</b> (İngiltere'de yaygın) veya <b>'people with disabilities'</b> (ABD'de yaygın) ifadeleri saygılı ve standart kabul edilir; buna karşılık 'differently abled' gibi dolaylı örtmeceler (euphemisms) çoğu zaman yapay veya küçümseyici algılanır. İkincisi, iş ve nezaket dilinde sert tınlayan 'I can't come' yerine <b>'I'm afraid I won't be able to attend'</b> (Korkarım katılamayacağım) demek çok daha kibar ve profesyonel bir reddetme stratejisidir."
         }
     },
     "cultural_context": {
         "register": {
-            "level": "formal",
-            "description": "Günlük konuşmada genellikle 'can' tercih edilirken, 'able' daha çok yazılı, resmi veya akademik dilde yetkinliği vurgulamak için kullanılır."
+            "level": "neutral",
+            "description": "Gündelik konuşmada 'can' daha hızlı ve samimi dururken, 'be able to' hem nötr konuşmada hem de yazılı, resmi, diplomatik ve akademik metinlerde netlik ve yetkinlik vurgusu sağlamak için tercih edilir."
         },
         "inclusive_language": {
-            "title": "Kapsayıcı Dil (Inclusive Language)",
-            "content": "Modern İngilizcede 'disabled' (engelli) kelimesi yerine bazen 'differently abled' gibi terimler tartışılsa da, 'able-bodied' (fiziksel engeli olmayan) terimi hukuki ve tıbbi metinlerde hala yaygındır ancak günlük dilde dikkatli kullanılmalıdır."
+            "title": "Kapsayıcı Dil ve 'Ableism' (Sağlamcılık) Bilinci",
+            "content": "İngilizcede <b>ableism</b> (sağlamcılık), engeli olmayan bedenleri 'normal' kabul edip engelli bireylere karşı önyargı üretme tutumunu tanımlar. Hukuki ve tıbbi bağlamlarda <b>able-bodied</b> terimi hâlâ geçse de, kapsayıcı güncel yazında bunun yerine <b>non-disabled</b> (engeli olmayan) ifadesi ve kişinin kimliğini indirgemeyen <b>person with a disability / disabled person</b> kullanımı önerilir."
         },
         "grammar_nuance": {
-            "title": "Able vs Capable Farkı",
-            "content": "'Able' genellikle o anki, geçici bir yapabilme durumunu (örn: toplantıya gelebilmek) anlatırken; 'Capable' daha kalıcı, potansiyel bir yeteneği (örn: cinayet işleyebilecek kapasitede olmak) ifade eder."
+            "title": "Able vs. Capable vs. Can: Üçlü Ayrım Rehberi",
+            "content": "1) <b>Can</b>: Günlük, kısa, yalnızca şimdiki zaman ve genel geçmiş ('could') ile sınırlı.<br>2) <b>Able (to + V1)</b>: Eylem, fırsat ve başarı odaklıdır; tüm zamanlarda çalışır ('will be able to', 'have been able to') ve isimden önce geldiğinde ('an able engineer') 'becerikli/ehil' anlamına geçer.<br>3) <b>Capable (of + V-ing/Noun)</b>: Anlık imkândan çok kalıcı kapasite ve potansiyeli anlatır; ayrıca olumsuz eylemler için de kullanılır ('He is capable of betrayal' denir ama '*He is able to betrayal' denmez!)."
         },
         "business_english": {
-            "title": "İş Dünyası & CV",
-            "content": "İş ilanlarında 'able to work under pressure' (baskı altında çalışabilen) veya 'problem-solving ability' kalıpları çok sık geçer. Bu kelime profesyonel yetkinlik (competence) sinyali verir.",
+            "title": "İş Dünyası, CV ve Yetkinlik Çerçeveleri",
+            "content": "İngilizce özgeçmişlerde, iş ilanlarında ve performans değerlendirmelerinde <b>able</b> ve türevleri doğrudan profesyonel yetkinlik (competence) sinyalidir. 'Demonstrated ability to...', 'able to thrive under pressure' ve 'technology enabler' (dönüşümü mümkün kılan teknoloji) kurumsal İngilizcenin vazgeçilmez kalıplarıdır.",
             "keywords": [
                 "able to work under pressure",
-                "problem-solving ability"
+                "proven ability",
+                "problem-solving ability",
+                "business enabler",
+                "to the best of my ability"
             ]
         },
         "trivia": {
-            "title": "Biliyor muydunuz?",
-            "content": "'Ready, willing, and able' kalıbı Amerikan hukuk dilinden günlük dile yerleşmiş, bir şeyi yapmaya hem hazır hem istekli hem de muktedir olmayı anlatan meşhur bir üçlemedir."
+            "title": "Denizcilikten Hukuka: 'Able-Bodied Seaman' ve 'Ready, Willing, and Able'",
+            "content": "17. yüzyıldan bu yana denizcilikte <b>Able Seaman (AB)</b>, gemideki halatları, yelkenleri ve dümeni tek başına yönetebilecek tam ehliyetli denizci rütbesini ifade eder. Öte yandan günlük dilde sık duyduğumuz <b>'ready, willing, and able'</b> üçlemesi, Amerikan ve İngiliz gayrimenkul hukukunda bir alıcının hem maddi güce (able) hem de sözleşme niyetine (ready & willing) sahip olduğunu kanıtlayan klasik bir hukuk teriminden doğmuştur!"
         }
     },
     "exam_strategies": {
         "frequency": {
-            "yds": 85,
-            "yokdil": 90,
-            "ydt": 70,
-            "description": "ÖSYM havuzunda en sık geçen ilk 500 kelime arasındadır."
+            "yds": 88,
+            "yokdil": 92,
+            "ydt": 85,
+            "description": "ÖSYM sınav havuzunda (YDT, YDS, YÖKDİL) en sık geçen çekirdek kelimelerden biridir; hem kendi kalıplarıyla hem de enable/ability/inability/disability türevleriyle neredeyse her sınavda birden fazla soruda karşınıza çıkar."
         },
         "vocabulary": [
             {
-                "title": "Edat Farkı (Prepositions)",
-                "content": "Sınavlarda 'able <b>TO</b> do' ile 'capable <b>OF</b> doing' ayrımı sıkça sorulur. Boşluktan sonra 'to V1' varsa 'able', 'of Ving' varsa 'capable' seçin.",
-                "example": "He is <b>able to</b> solve the problem.",
-                "example_tr": "Sorunu çözebilecek güçte. (Eylem odaklı)"
+                "title": "1. Altın Ayrım: able TO V1 vs. capable OF V-ing",
+                "content": "Boşluktan hemen sonra <b>to + V1</b> görüyorsanız <b>able / unable</b>; boşluktan sonra <b>of + V-ing / Noun</b> görüyorsanız <b>capable / incapable</b> seçin. Bu ikili YDT ve YDS kelime sorularının en sık kurulan edat çeldiricisidir.",
+                "example": "Unlike older models, this sensor is <b>able to</b> detect microscopic leaks, whereas the previous unit was barely <b>capable of</b> basic monitoring.",
+                "example_tr": "Eski modellerin aksine bu sensör mikroskobik sızıntıları tespit ede<b>biliyor</b>; oysa önceki ünite temel izleme <b>kapasitesine</b> bile zar zor sahipti."
             },
             {
-                "title": "Kelime Türetme",
-                "content": "Şıklarda 'able' (sıfat) ve 'enable' (fiil) birlikte verilebilir. Cümle fiil arıyorsa (örn: 'This law ___ us to...') 'enable' tercih edilmelidir.",
-                "example": "This tool <b>enables</b> us to work faster.",
-                "example_tr": "Bu araç daha hızlı çalışmamızı sağlar (mümkün kılar)."
+                "title": "2. Kelime Türü Tuzağı: able (adj) vs. enable (v) vs. ability / inability (n)",
+                "content": "Şıklarda aynı aileden kelimeler birlikte verilir. Özneden sonra geçişli fiil gerekiyorsa ve kalıp <b>___ + someone/something + to V1</b> ise doğru yanıt kesinlikle <b>enable</b> fiilidir. 'The ___ to V1' yapısında ise isim olan <b>ability / inability</b> aranır.",
+                "example": "High-resolution satellites <b>enable</b> meteorologists to track storms with remarkable accuracy.",
+                "example_tr": "Yüksek çözünürlüklü uydular meteorologların fırtınaları olağanüstü bir doğrulukla takip etmesini <b>mümkün kılar</b>."
             },
             {
-                "title": "Suffix Analizi (-able)",
-                "content": "-able eki eklendiği fiile 'yapılabilir' anlamı katar (readable, doable). Bilmediğiniz kelimelerde bu mantığı kurun.",
-                "example": "Doable (Do + able)",
-                "example_tr": "Yapılabilir, başarılabilir."
+                "title": "3. -able Son Ekiyle Bilinmeyen Kelime Çözme",
+                "content": "YÖKDİL ve YDS okuma parçalarında hiç görmediğiniz bir kelimenin sonunda <b>-able</b> varsa kök fiile '-ebilir / -meye uygun' anlamı verin: <b>viable</b> (yaşayabilir/uygulanabilir), <b>sustainable</b> (sürdürülebilir), <b>negligible</b> (ihmal edilebilir), <b>irreversible</b> (geri döndürülemez).",
+                "example": "Economists warned that the current debt trajectory is no longer <b>sustainable</b>.",
+                "example_tr": "Ekonomistler mevcut borç gidişatının artık <b>sürdürülebilir</b> olmadığı konusunda uyardı."
             },
             {
-                "title": "Eşdizim (Collocations)",
-                "content": "Cloze testlerde 'perfectly able' veya 'barely able' ikilileri yaygındır. 'Able' öncesi boşlukta zarf arayın.",
-                "example": "I am <b>perfectly able</b> to drive.",
-                "example_tr": "Araba kullanabilecek durumdayım (Sorunum yok)."
+                "title": "4. Cloze Test Zarf Eşdizimleri (Adverb + able)",
+                "content": "Cloze testlerde 'able' sıfatından önce bir zarf boşluğu açıldığında <b>perfectly able</b> (pekâlâ yapabilen), <b>barely/hardly able</b> (zar zor yapabilen), <b>financially/physically able</b> ikilileri yüksek olasılıklı doğru yanıtlardır.",
+                "example": "The exhausted rescue team was <b>barely able</b> to reach the shelter before dusk.",
+                "example_tr": "Bitkin düşen kurtarma ekibi hava kararmadan sığınağa <b>zar zor ulaşabildi</b>."
             }
         ],
         "grammar": [
             {
-                "title": "Gramer Tuzağı: Geçmiş Yetenek",
-                "content": "Geçmişte tek seferlik zor bir başarı anlatılıyorsa 'could' yerine 'was able to' veya 'managed to' kullanılır. (e.g. He was able to escape the fire).",
-                "example": "He <b>was able to</b> unlock the door.",
-                "example_tr": "Kapıyı açmayı başardı (Zor bir durumdu, açabildi)."
+                "title": "1. Geçmiş Tek Seferlik Başarı: was/were able to vs. could",
+                "content": "Geçmişte zorlu bir koşulun üstesinden gelip somut bir sonuca ulaşmayı anlatan olumlu cümlede (genellikle 'despite / although / finally / after hours of' eşliğinde) <b>could</b> yerine <b>was/were able to</b> (veya managed to) tercih edilir.",
+                "example": "Despite the severe blizzard, the pilot <b>was able to</b> land the aircraft safely.",
+                "example_tr": "Şiddetli tipiye rağmen pilot uçağı güvenle indirmeyi <b>başardı (indirebildi)</b>."
             },
             {
-                "title": "Pasif Yapı (Passive)",
-                "content": "Modalların pasif hali kafa karıştırabilir. 'It must be able to be done' (Yapılabilmesi gerekir) gibi yapılar YÖKDİL metinlerinde çıkar.",
-                "example": "The problem <b>seems to be able to be solved</b>.",
-                "example_tr": "Sorun çözülebilir gibi görünüyor."
+                "title": "2. Çift Modal Yasağı ve Eksik Zaman Tamamlama",
+                "content": "İngilizcede 'will can', 'might can', 'have can' gibi yapılar kesinlikle yanlıştır! Modal veya yardımcı fiil sonrası yetenek gerektiğinde her zaman <b>be able to</b> gelir: <b>will be able to</b>, <b>should be able to</b>, <b>has been able to</b>.",
+                "example": "Scientists hope they <b>will be able to</b> synthesize the enzyme at a lower cost by 2030.",
+                "example_tr": "Bilim insanları 2030'a kadar enzimi daha düşük maliyetle sentezleye<b>bileceklerini</b> umuyor."
+            },
+            {
+                "title": "3. Kısaltılmış Sıfat Cümlesi (Reduced Relative Clause)",
+                "content": "Akademik metinlerde 'that/which is able to' sadeleştirilerek doğrudan <b>Noun + able to + V1</b> şeklinde yazılır. Cümlede gizli bir sıfat cümlesi olduğunu fark etmek uzun YDS cümlelerini çözmeyi hızlandırır.",
+                "example": "Microorganisms <b>able to</b> survive extreme radiation offer clues about life on Mars.",
+                "example_tr": "Aşırı radyasyonda hayatta kala<b>bilen</b> mikroorganizmalar Mars'taki yaşam hakkında ipuçları sunar."
             }
         ],
         "reading": [
             {
-                "title": "Akademik Çeviri",
-                "content": "'Able to' ifadesini 'muktedir olmak' diye değil, '-ebilmek' veya 'kapasitesine sahip olmak' şeklinde çevirin. Örn: 'Technologies able to reduce emissions'.",
-                "example": "Technologies <b>able to</b> reduce emissions...",
-                "example_tr": "Emisyonları azaltabilen teknolojiler..."
+                "title": "1. Doğal Akademik Çeviri Stratejisi",
+                "content": "'Be able to' kalıbını çevirirken eski tarz 'muktedir olmak' yerine bağlama göre <b>-ebilmek</b>, <b>yapma imkânına/kapasitesine sahip olmak</b> veya geçmiş başarıda <b>başarmak</b> şeklinde çevirin; çeviri sorularında anlamı en doğal karşılayan şık doğru çıkar.",
+                "example": "Policies <b>able to</b> curb urban sprawl require long-term municipal coordination.",
+                "example_tr": "Kentsel yayılmayı dizginleye<b>bilen</b> politikalar uzun vadeli belediye koordinasyonu gerektirir."
             },
             {
-                "title": "Paraphrase (Zıt Anlam)",
-                "content": "Soruda 'unable' görüyorsanız, cevapta 'failed to', 'could not' veya 'lacked the ability' gibi yapılar arayın.",
-                "example": "He was <b>unable</b> to find the keys -> He <b>could not</b> find the keys.",
-                "example_tr": "Anahtarları bulamadı (Unable = Could not)."
+                "title": "2. Paraphrase (Eş Anlamlı Yeniden İfade) İpuçları",
+                "content": "Soru kökünde <b>unable to V1</b> veya <b>inability to V1</b> geçiyorsa doğru seçenekte şu eşdeğer ifadeleri arayın: <b>fail to V1</b>, <b>lack the capacity/means to V1</b>, <b>be incapable of V-ing</b>, <b>cannot / could not</b>.",
+                "example": "The agency was <b>unable to</b> verify the claim → The agency <b>failed to</b> confirm the claim.",
+                "example_tr": "Kurum iddiayı doğrulaya<b>madı</b> → Kurum iddiayı teyit etmekte <b>başarısız oldu</b>."
             },
             {
-                "title": "Alan Bağlamı (YÖKDİL)",
-                "content": "Sağlıkta 'disabled' (engelli), Fende 'viable' (yaşayabilir/able to survive), Sosyalde 'enable' (yetkilendirmek/empower) sık çıkar.",
-                "example": "A <b>viable</b> solution for the environment.",
-                "example_tr": "Çevre için uygulanabilir (yaşayabilir) bir çözüm."
+                "title": "3. YÖKDİL Alanlarına Göre Kelime Ailesi Dağılımı",
+                "content": "<b>YÖKDİL Sağlık</b>'ta <b>disability / disabled / inability</b> (engellilik, işlev kaybı); <b>YÖKDİL Fen</b>'de <b>enable / able to withstand</b> (olanak tanımak, dayanabilmek); <b>YÖKDİL Sosyal</b>'de <b>able leader / enabler / cognitive ability</b> yapıları yüksek frekansla test edilir.",
+                "example": "Early intervention significantly reduces long-term <b>disability</b> following a stroke.",
+                "example_tr": "Erken müdahale, inme sonrasında uzun vadeli <b>engelliliği (işlev kaybını)</b> önemli ölçüde azaltır."
             }
         ]
     },
     "morphology_tree": {
-        "root": "habilis (Latin)",
+        "root": "habilis (Latin: tutmaya elverişli, becerikli) → able",
         "family_members": [
             {
-                "pos": "adj",
+                "pos": "adjective",
                 "word": "able",
                 "level": "A2",
-                "note": "yapabilecek, yetkin, becerikli, yetenekli",
-                "example": "He is <b>able</b> to solve complex problems.",
-                "example_tr": "Karmaşık problemleri çözebilir (yetkindir)."
+                "note": "Yapabilen, muktedir, gücü yeten; (isim önünde) yetenekli, becerikli, ehil",
+                "example": "Only the most <b>able</b> engineers were selected for the deep-sea tunnel project.",
+                "example_tr": "Derin deniz tüneli projesi için yalnızca en <b>yetenekli (ehil)</b> mühendisler seçildi."
             },
             {
-                "pos": "adj",
+                "pos": "adjective",
                 "word": "unable",
                 "level": "B1",
                 "prefix": "un-",
-                "note": "yapamayan, aciz, gücü yetmeyen",
-                "example": "I was <b>unable</b> to attend the meeting.",
-                "example_tr": "Toplantıya katılamadım (imkanım olmadı)."
+                "note": "Yapamayan, gücü/imkânı yetmeyen, aciz (resmi olumsuzlama)",
+                "example": "Due to a sudden storm, the flight was <b>unable</b> to land at the regional airport.",
+                "example_tr": "Ani fırtına nedeniyle uçak bölgesel havalimanına <b>inemedi</b>."
             },
             {
-                "pos": "n",
+                "pos": "noun",
                 "word": "ability",
                 "level": "A2",
                 "suffix": "-ity",
-                "note": "yetenek, kabiliyet, beceri, yapma yeteneği",
-                "example": "Her <b>ability</b> to learn languages is impressive.",
-                "example_tr": "Dil öğrenme yeteneği etkileyici."
+                "note": "Yetenek, kabiliyet, beceri, yapabilme gücü ('ability to V1')",
+                "example": "Her remarkable <b>ability</b> to stay focused under pressure impressed the jury.",
+                "example_tr": "Baskı altında odaklanabilme konusundaki olağanüstü <b>yeteneği</b> jüriyi etkiledi."
             },
             {
-                "pos": "v",
+                "pos": "noun",
+                "word": "inability",
+                "level": "B2",
+                "prefix": "in-",
+                "suffix": "-ity",
+                "note": "Yapamama, yetersizlik, acizlik (sıfat 'un-' alırken ismin 'in-' aldığına dikkat!)",
+                "example": "The company's <b>inability</b> to adapt to online retail led to a sharp decline in sales.",
+                "example_tr": "Şirketin çevrimiçi perakendeye uyum sağlaya<b>maması (yetersizliği)</b> satışlarda sert bir düşüşe yol açtı."
+            },
+            {
+                "pos": "noun",
+                "word": "disability",
+                "level": "B1",
+                "prefix": "dis-",
+                "suffix": "-ity",
+                "note": "Engellilik, fiziksel veya zihinsel yeti yitimi",
+                "example": "Modern public buildings must ensure full accessibility for people with any <b>disability</b>.",
+                "example_tr": "Modern kamu binaları herhangi bir <b>engeli</b> bulunan bireyler için tam erişilebilirlik sağlamalıdır."
+            },
+            {
+                "pos": "adjective",
+                "word": "disabled",
+                "level": "B1",
+                "prefix": "dis-",
+                "suffix": "-ed",
+                "note": "Engelli (birey için); devre dışı bırakılmış, çalışmayan (sistem/cihaz için)",
+                "example": "Reserved seats near the entrance are designated for elderly and <b>disabled</b> passengers.",
+                "example_tr": "Girişe yakın ayrılmış koltuklar yaşlı ve <b>engelli</b> yolcular için tahsis edilmiştir."
+            },
+            {
+                "pos": "verb",
                 "word": "enable",
                 "level": "B2",
                 "prefix": "en-",
-                "note": "mümkün kılmak, yetki vermek",
-                "example": "This tool <b>enables</b> us to work faster.",
-                "example_tr": "Bu araç daha hızlı çalışmamızı mümkün kılar."
+                "note": "Mümkün kılmak, olanak tanımak, etkinleştirmek ('enable sb/sth to V1')",
+                "example": "Cloud computing <b>enables</b> distributed teams to collaborate in real time.",
+                "example_tr": "Bulut bilişim, farklı lokasyonlardaki ekiplerin gerçek zamanlı iş birliği yapmasını <b>mümkün kılar</b>."
             },
             {
-                "pos": "v",
+                "pos": "verb",
                 "word": "disable",
                 "level": "B2",
                 "prefix": "dis-",
-                "note": "engellemek, devre dışı bırakmak, yetki almak",
-                "example": "Please <b>disable</b> the alarm.",
-                "example_tr": "Lütfen alarmı devre dışı bırakın."
+                "note": "Devre dışı bırakmak, etkisiz hale getirmek, işlevsizleştirmek",
+                "example": "You can temporarily <b>disable</b> notifications while studying for your exams.",
+                "example_tr": "Sınavlarına çalışırken bildirimleri geçici olarak <b>devre dışı bırakabilirsin</b>."
+            },
+            {
+                "pos": "adverb",
+                "word": "ably",
+                "level": "C1",
+                "suffix": "-ly",
+                "note": "Ustaca, becerikli ve yetkin bir biçimde ('ably assisted by' kalıbıyla çok sık)",
+                "example": "The chief curator was <b>ably</b> assisted by a team of young art historians.",
+                "example_tr": "Baş küratöre genç sanat tarihçilerinden oluşan bir ekip <b>son derece yetkin biçimde (ustaca)</b> yardımcı oldu."
+            },
+            {
+                "pos": "noun",
+                "word": "enabler",
+                "level": "C1",
+                "prefix": "en-",
+                "suffix": "-er",
+                "note": "1) (İş/Teknoloji) Mümkün kılan unsur, kolaylaştırıcı; 2) (Psikoloji) Birinin zararlı davranışını dolaylı olarak besleyen kişi",
+                "example": "High-speed broadband has become a crucial economic <b>enabler</b> for rural entrepreneurs.",
+                "example_tr": "Yüksek hızlı geniş bant internet, kırsal girişimciler için kritik bir ekonomik <b>kolaylaştırıcı (olanak sağlayıcı)</b> haline geldi."
             }
         ]
     },
@@ -408,86 +591,112 @@
         "common_errors": [
             {
                 "error_id": "err_modal_double",
-                "incorrect": "I can able to do it.",
-                "correction": "I am able to do it.",
-                "explanation": "'Can' ve 'be able to' aynı cümlede yan yana gelmez."
+                "incorrect": "I can able to finish the report tonight.",
+                "correction": "I <b>am able to</b> finish the report tonight. / I <b>can</b> finish the report tonight.",
+                "explanation": "'Can' ve 'be able to' aynı işlevi görür; aynı cümlede yan yana gelmezler. Birini seçip diğerini kaldırmalısınız."
             },
             {
                 "error_id": "err_verb_be",
-                "incorrect": "I able to swim.",
-                "correction": "I am able to swim.",
-                "explanation": "'Be' fiili (am/is/are/was/were) unutulmamalıdır."
+                "incorrect": "She able to speak three languages fluently.",
+                "correction": "She <b>is able to</b> speak three languages fluently.",
+                "explanation": "'Able' bir fiil değil, sıfattır! Bu nedenle cümlede mutlaka zamana göre çekimlenmiş bir 'be' fiili (am/is/are/was/were/will be) veya bağ fiil (seem/feel) gerektirir."
+            },
+            {
+                "error_id": "err_preposition_of",
+                "incorrect": "Are you able of fixing this software bug?",
+                "correction": "Are you <b>able to fix</b> this software bug? / Are you <b>capable of fixing</b> this software bug?",
+                "explanation": "'Able' asla 'of + V-ing' almaz; her zaman <b>able to + V1</b> kullanılır. 'Of + V-ing' yalnızca 'capable' ile kullanılır."
+            },
+            {
+                "error_id": "err_past_could",
+                "incorrect": "The lock was broken, but after twenty minutes we could open the door.",
+                "correction": "The lock was broken, but after twenty minutes we <b>were able to</b> open the door.",
+                "explanation": "Geçmişte belirli bir zorluğu aşıp tek seferlik bir başarı elde ettiğimizi anlatan olumlu cümlede 'could' yerine <b>was/were able to</b> (veya managed to) kullanılmalıdır."
             }
         ],
         "exam_prep": {
-            "ielts_tag": "Grammatical Range",
-            "tip": "Speaking Part 2 veya Writing Task 1'de sürekli 'can' demek yerine 'was able to' veya 'have been able to' yapılarını kullanmak puanınızı artırır.",
+            "ielts_tag": "IELTS Grammatical Range & Lexical Resource (Speaking & Writing)",
+            "tip": "IELTS Speaking Part 2'de geçmişte çözdüğünüz bir sorunu anlatırken 'I could...' yerine <b>'I was finally able to...'</b> kullanmak gramer hassasiyetinizi (Grammatical Range and Accuracy) anında parlatır. Writing Task 2'de ise her yerde 'people can' yazmak yerine <b>'enables citizens to...'</b>, <b>'the inability to...'</b> ve <b>'being able to...'</b> çeşitlendirmeleri Band 7+ için altın değerindedir.",
             "keywords": [
-                "capability",
-                "achievement"
+                "was able to",
+                "have been able to",
+                "being able to",
+                "enable someone to",
+                "inability to"
             ]
         },
         "gamification": {
-            "challenge_type": "gap_fill",
-            "question": "Despite the heavy rain, they ___ able to reach the summit.",
-            "answer": "were",
+            "challenge_type": "multiple_choice",
+            "question": "Despite losing two key players to injury, the coach _______ reorganize the defense and secure a draw.",
+            "answer": "was able to",
             "distractors": [
-                "can",
-                "did",
-                "are"
+                "could",
+                "can able to",
+                "was able of"
             ]
         }
     },
     "word_journey": {
         "timeline": [
             {
-                "era": "Latin",
-                "word": "habilis",
-                "meaning": "handy, manageable"
+                "era": "Proto-Hint-Avrupa (MÖ ~3500)",
+                "word": "*ghabh-",
+                "meaning": "Almak, tutmak, elinde bulundurmak (İngilizce 'give' ve Latince 'habere' fiillerinin uzak atası)."
             },
             {
-                "era": "Old French",
-                "word": "able",
-                "meaning": "capable"
+                "era": "Klasik Latince (MÖ 1. yy - MS 4. yy)",
+                "word": "habere → habilis",
+                "meaning": "Kolay tutulan, ele yatkın, kullanışlı, becerikli ('habere' = sahip olmak/tutmak fiilinden)."
             },
             {
-                "era": "Modern English",
+                "era": "Eski Fransızca (12.-14. yy)",
+                "word": "hable / able",
+                "meaning": "Baştaki 'h' sesi düştü; kelime 'uygun, yetkin, bir görevi üstlenmeye elverişli' anlamını kazandı."
+            },
+            {
+                "era": "Orta İngilizce (14.-15. yy)",
                 "word": "able",
-                "meaning": "having the power to do"
+                "meaning": "Norman Fransızcasından İngilizceye geçti; özellikle hukukta ve günlük dilde 'ehil, yeterli, gücü yeten' anlamında yerleşti."
+            },
+            {
+                "era": "Modern İngilizce (16. yy - Günümüz)",
+                "word": "able (+ -able eki)",
+                "meaning": "Hem 'be able to' kalıbıyla temel yeterlilik sıfatı hem de 'enable/disable/ability/disability' geniş kelime ailesinin çekirdeği oldu."
             }
         ],
         "turkish_cognate_hint": {
+            "word": "Kabiliyet (Benzer Tını & Anlam Köprüsü)",
             "connection_type": "Conceptual",
-            "story": "İngilizce 'capable' ve 'able' kelimeleri ile Türkçedeki 'kabiliyet' (Arapça kökenli olsa da) benzer tını ve anlama sahiptir. Bilimsel (etimolojik) olarak doğrudan akraba değillerdir, ancak anlam mantığı ve ses benzerliği %100 örtüşmektedir.",
-            "example": "Bu iki kelime farklı dil ailelerinden gelir, yani 'kardeş' değil, 'benzer giyinen iki yabancı' gibidirler.",
-            "example2": "Able / Capable (İngilizce): Kökeni Latince \"Capere\" (tutmak, kavramak, içine almak) fiiline dayanır. Hint-Avrupa dil ailesindendir. (Buradan türeyen diğer kelimeler: Capture, Capacity, Capsule).",
-            "example3": "Kabiliyet (Türkçe < Arapça): Kökeni Arapça \"Kabul\" (k-b-l kökü: almak, kabul etmek, önünde olmak) kelimesine dayanır. Hami-Sami dil ailesindendir. (Buradan türeyen kelimeler: Kıble, İkbal, Kabul)."
+            "story": "İngilizce <b>able</b> ve <b>capable</b> kelimeleri ile Türkçedeki <b>kabiliyet</b> (Arapça kökenli) zihinde çarpıcı bir ses ve anlam köprüsü kurar. Bilimsel (etimolojik) olarak farklı dil ailelerinden gelseler de üçünün de derininde aynı fiziksel metafor yatar: <b>'elinde tutabilmek, kavrayabilmek, içine alabilmek'</b>! Bu yüzden hafızanızda <b>able / ability ↔ kabiliyet</b> çağrışımını kurmak öğrenmeyi çok hızlandırır — ancak ince bir etimolojik farkı da bilmek sizi gerçek bir dil ustası yapar:",
+            "example": "Bu kelimeler genetik 'kardeş' değil, farklı dil ailelerinde aynı 'tutabilme / alabilme' mantığıyla gelişmiş 'ikiz ruhlu komşular' gibidir.",
+            "example2": "Able vs. Capable (İngilizce < Latince): İkisi de Hint-Avrupa ailesinden olsa da farklı Latince fiillerden gelir! <b>Able</b>, Latince <b>habilis</b> (< <i>habere</i>: elde tutmak, sahip olmak; akraba kelimeler: <i>habit, inhabit, rehabilitate</i>) kökünden gelirken; <b>Capable</b>, Latince <b>capabilis</b> (< <i>capere</i>: yakalamak, kavramak; akraba kelimeler: <i>capture, capacity, capsule</i>) kökünden türer.",
+            "example3": "Kabiliyet (Türkçe < Arapça): Hami-Sami dil ailesinden, Arapça <b>k-b-l (قبل)</b> 'almak, kabul etmek, karşılamak' köküne dayanır (aynı kökten: <i>kabul, kıble, ikbal</i>). Yani 'bir işi üstüne alabilme gücü' mantığı İngilizce <i>able</i> ve <i>capable</i> ile birebir örtüşür!"
         }
     },
     "stories": {
         "A1": {
-            "tr": "Ben Ela. Birçok şeyi <strong>yapabiliyorum</strong>. Koşabiliyorum ve şarkı söyleyebiliyorum. Ama <strong>uçamıyorum</strong>, bu benim <strong>yetenek</strong>im değil. Öğretmenim bana yardım ediyor. Bu yardım öğrenmemi kolaylaştırıyor. Çok çalışıyorum. Yarın daha iyi <strong>olacağım</strong>.",
-            "en": "I am Ela. I <strong>am able</strong> to do many things. I <strong>am able</strong> to run and sing. But I <strong>am unable</strong> to fly, that is not my <strong>ability</strong>. My teacher helps me. This help <strong>enables</strong> my learning. I work hard. Tomorrow I <strong>will be</strong> better."
+            "tr": "Ben Ela. Henüz yedi yaşındayım ama birçok şeyi <strong>yapabiliyorum</strong>. Hızlı koşabiliyorum, ip atlayabiliyorum ve güzel resimler çizebiliyorum. Ancak henüz iki tekerlekli bisiklet <strong>süremiyorum</strong>; şimdilik dengemi koruma <strong>yeteneğim</strong> biraz zayıf. Babam hafta sonu parkta bana yardım ediyor. Onun sabrı korkmadan denememi <strong>mümkün kılıyor</strong>. Her gün biraz daha pratik yapıyorum. Yakında tek başıma bisiklet <strong>sürebileceğim</strong>!",
+            "en": "I am Ela. I am only seven years old, yet I <strong>am able</strong> to do many things. I <strong>am able</strong> to run fast, jump rope, and draw nice pictures. However, I <strong>am unable</strong> to ride a two-wheel bicycle yet; right now my <strong>ability</strong> to keep balance is still weak. My father helps me at the park on weekends. His patience <strong>enables</strong> me to try without fear. I practice a little more every day. Soon I <strong>will be able</strong> to ride all by myself!"
         },
         "A2": {
-            "tr": "Ahmet İngilizce öğreniyor. Dün sınavda bazı soruları <strong>cevaplayamadı</strong>. Çok üzüldü. Ama öğretmeni ona yardım etti. Bu yardım sayesinde daha iyi oldu. Şimdi Ahmet İngilizce <strong>konuşabiliyor</strong>. Onun <strong>yetenek</strong>i arttı. Öğretmeni ona 'Artık kitap <strong>okuyabilirsin</strong>' dedi. Ahmet çok mutlu. Gelecek sınavda tüm soruları <strong>cevaplayabilecek</strong>.",
-            "en": "Ahmet is learning English. Yesterday in the exam, he <strong>was unable</strong> to answer some questions. He was sad. But his teacher helped him. This help <strong>enabled</strong> him to improve. Now Ahmet <strong>is able</strong> to speak English. His <strong>ability</strong> increased. His teacher said, 'You <strong>are able</strong> to read a book now.' Ahmet is very happy. In the next exam, he <strong>will be able</strong> to answer all questions."
+            "tr": "Ahmet yeni bir şehirde lise okumaya başladığında İngilizce derslerinde zorlanıyordu. İlk sınavda zaman yetmediği için son iki soruyu <strong>cevaplayamadı</strong> ve eve çok üzgün döndü. Ertesi gün öğretmeni onunla kısa bir çalışma planı hazırladı. Bu düzenli plan, Ahmet'in yeni kelimeleri çok daha kolay hatırlamasını <strong>sağladı</strong>. İki ay içinde İngilizce okuma <strong>yeteneği</strong> gözle görülür biçimde gelişti. Şimdi sınıf arkadaşlarıyla rahatça <strong>konuşabiliyor</strong> ve kısa hikayeleri sözlüksüz <strong>anlayabiliyor</strong>. Gelecek dönemdeki sözlü sunumda da tüm soruları güvenle <strong>yanıtlayabilecek</strong>.",
+            "en": "When Ahmet started high school in a new city, he struggled in his English classes. During the first exam, he <strong>was unable</strong> to answer the last two questions because he ran out of time, and he went home feeling very upset. The next day, his teacher created a short study plan with him. This clear routine <strong>enabled</strong> Ahmet to remember new words much more easily. Within two months, his reading <strong>ability</strong> improved noticeably. Now he <strong>is able</strong> to speak comfortably with his classmates and understand short stories without a dictionary. In next term's oral presentation, he <strong>will be able</strong> to answer every question with confidence."
         },
         "B1": {
-            "tr": "Mühendis Can, önemli bir sunum hazırlıyordu. Ancak sunum programı aniden <strong>bozuldu</strong>. Bu sorun onun sunum yapmasını <strong>engelledi</strong>. Can bu sorunu hemen <strong>çözebildi</strong> mi? Evet! Onun hızlı düşünme <strong>yetenek</strong>leri işe yaradı. Teknik bilgisi sorunu çözmesini <strong>mümkün kıldı</strong>. Sunumu zamanında yapmayı <strong>başardı</strong>. Patronu, 'Bu sorunun üstesinden <strong>gelebildiğin</strong> için tebrikler' dedi. Can'ın bu <strong>becerisi</strong> tüm ekibi güçlendirdi.",
-            "en": "Engineer Can was preparing an important presentation. However, the presentation software suddenly <strong>became disabled</strong>. This problem <strong>disabled</strong> his presentation. <strong>Was</strong> Can <strong>able</strong> to fix it immediately? Yes! His quick-thinking <strong>abilities</strong> worked. His technical knowledge <strong>enabled</strong> him to solve the problem. He <strong>was able</strong> to present on time. His boss said, 'Congratulations for <strong>being able</strong> to overcome this problem.' Can's <strong>ability</strong> strengthened the whole team."
+            "tr": "Genç yazılım mühendisi Can, büyük bir müşteri toplantısından on dakika önce sunum dosyalarını açmaya çalıştı. Ancak beklenmedik bir güncelleme yüzünden projeksiyon sistemi aniden <strong>devre dışı kaldı</strong> ve ekran tamamen karardı. Bu teknik arıza, ekibin canlı demoyu göstermesini neredeyse <strong>engelliyordu</strong>. Can paniğe kapılmadan sorunu hızla <strong>çözebildi</strong> mi? Evet! Soğukkanlılığı ve problem çözme <strong>yeteneği</strong> hemen devreye girdi. Yedek kabloları ve çevrimdışı sürümü önceden hazırlamış olması, sunumu sadece üç dakika içinde kurtarmasını <strong>mümkün kıldı</strong>. Sunumu zamanında ve eksiksiz biçimde tamamlamayı <strong>başardı</strong>. Toplantı sonunda yöneticisi onu tebrik ederek, 'Böylesine stresli bir anda ayakta <strong>kalabildiğin</strong> için teşekkürler; gerçekten çok <strong>yetenekli</strong> bir ekip arkadaşısın' dedi.",
+            "en": "Ten minutes before a major client meeting, young software engineer Can tried to open his presentation files. However, an unexpected update suddenly <strong>disabled</strong> the projection system, and the screen went completely dark. This technical glitch left the team temporarily <strong>unable</strong> to run their live demo. <strong>Was</strong> Can <strong>able</strong> to fix the crisis in time? Yes! His composure and troubleshooting <strong>ability</strong> kicked in immediately. Having prepared backup cables and an offline version in advance <strong>enabled</strong> him to rescue the presentation in just three minutes. He <strong>was able</strong> to deliver the entire talk smoothly and on schedule. Afterward, his manager congratulated him, saying, 'Thank you for <strong>being able</strong> to stay calm under such pressure; you are truly an <strong>able</strong> colleague.'"
         },
         "B2": {
-            "tr": "Girişimci Deniz, projesi için finansal destek arıyordu. Başlangıçta yatırımcıları <strong>ikna edemedi</strong>. Bu durum projesini <strong>durdurma</strong> tehlikesi yarattı. Ancak pes etmedi ve yeni bir strateji <strong>geliştirmeyi başardı</strong>. Detaylı planı yatırımcıların potansiyeli görmesini <strong>sağladı</strong>. Sonunda gerekli fonu <strong>temin edebildi</strong>. Bu başarı hem kişisel <strong>yetkinliğ</strong>inden hem de azminden kaynaklandı. Şimdi ekibinin yenilik yapmasına <strong>imkan tanıyor</strong>. Gelecekte daha büyük zorlukların üstesinden <strong>gelebilecekler</strong>ine inanıyor.",
-            "en": "Entrepreneur Deniz needed financial support for his project. Initially, he <strong>was unable</strong> to persuade investors. This situation created a <strong>disabling</strong> threat to his project. However, he didn't give up and <strong>was able</strong> to develop a new strategy. His detailed plan <strong>enabled</strong> investors to see the potential. Finally, he <strong>was able</strong> to secure the necessary funds. This success came from both his personal <strong>ability</strong> and determination. Now he <strong>is enabling</strong> his team to innovate. He believes they <strong>will be able</strong> to overcome greater challenges in the future."
+            "tr": "Girişimci Deniz, görme <strong>engelli</strong> kullanıcıların şehir içi ulaşımda bağımsız hareket etmesini kolaylaştıran bir mobil uygulama geliştiriyordu. Başlangıçta birçok yatırımcı projenin ölçeklenebilirliğinden şüphe duyduğu için ilk turda yeterli fon <strong>bulamadı</strong>. Bu geçici finansman <strong>yetersizliği</strong>, prototipin saha testlerini durdurma noktasına getirdi. Ancak Deniz pes etmek yerine, yerel bir erişilebilirlik derneğiyle iş birliği yaparak gerçek kullanıcı verileri toplamayı <strong>başardı</strong>. Sahadan gelen somut geri bildirimler, uygulamanın sesli yönlendirme modülünü çok daha keskin hale getirmesini <strong>sağladı</strong>. İkinci sunumda ekibin teknik <strong>yetkinliği</strong> ve toplumsal etki vizyonu yatırımcıları ikna etti. Şimdi elde ettikleri destek, yalnızca kendi girişimlerini büyütmelerine değil, binlerce <strong>engelli</strong> bireyin günlük yaşamda daha özgür hareket etmesine de <strong>olanak tanıyor</strong>.",
+            "en": "Entrepreneur Deniz was developing a mobile app designed to help visually <strong>disabled</strong> commuters navigate public transit independently. Initially, several investors doubted the project's scalability, so he <strong>was unable</strong> to raise sufficient funding in the first round. This temporary <strong>inability</strong> to secure capital nearly halted field testing of the prototype. Rather than giving up, however, Deniz partnered with a local accessibility association and <strong>was able</strong> to gather compelling real-world user data. Concrete feedback from people living with a visual <strong>disability</strong> <strong>enabled</strong> his engineers to refine the audio guidance module dramatically. At the second pitch, both the team's technical <strong>ability</strong> and social vision won the investors over. Today, that backing not only grows their startup but also <strong>enables</strong> thousands of users to move through the city far more freely."
         },
         "C1": {
-            "tr": "Dilbilimci Profesör İdil, yetişkin dil edinimindeki sınırlamaları inceliyordu. Geleneksel görüş, yetişkin beyninin dil inceliklerini öğrenmekten <strong>yoksun</strong> olduğunu savunuyordu. İdil bu <strong>sınırlayıcı</strong> bakış açısını yetersiz buluyordu. Araştırması, bilişsel esnekliği artıran yöntemlerin bu görünürdeki <strong>yetersizliği</strong> nasıl <strong>ortadan kaldırabileceğini</strong> gösterdi. Doğru yaklaşımlar yetişkin öğrencilerin akıcılığa ulaşmalarını <strong>mümkün kılıyor</strong>du. '<strong>Yetenek</strong> statik değil, geliştirilebilir bir kapasitedir' diye savundu. Bir konferansta, 'Eski bir sistemi <strong>devre dışı bırakmak</strong>, daha kapsayıcı yeni sistemler inşa etmemizi <strong>sağlar</strong>' açıklamasını yaptı. Çalışması eğitim yöntemlerini yeniden şekillendirme <strong>potansiyeli</strong> taşıyordu.",
-            "en": "Linguist Professor İdil was researching limitations in adult language acquisition. The traditional view claimed the adult brain was inherently <strong>unable</strong> to acquire linguistic subtleties. Idil found this <strong>disabling</strong> perspective inadequate. Her research showed how methods increasing cognitive flexibility could <strong>disable</strong> this apparent <strong>inability</strong>. Correct approaches <strong>enabled</strong> adult learners to achieve fluency. She argued, '<strong>Ability</strong> is not static but an expandable capacity.' At a conference, she stated, '<strong>Disabling</strong> an old system <strong>enables</strong> us to build more inclusive ones.' Her work <strong>had the ability</strong> to reshape educational methodologies."
+            "tr": "Dilbilimci Profesör İdil, yetişkinlik döneminde ikinci dil ediniminin sınırlarını inceleyen kapsamlı bir araştırma yürütüyordu. Uzun yıllar boyunca hakim olan geleneksel kuram, olgunlaşmış insan beyninin belirli yaşlardan sonra doğal ses inceliklerini yakalamaktan <strong>aciz (yoksun)</strong> olduğunu ileri sürüyordu. İdil, çoğu öğrencide özgüven kaybı yaratan bu kısıtlayıcı yaklaşımı bilimsel olarak yetersiz buluyordu. Genç araştırmacıların da <strong>ustaca (yetkin biçimde)</strong> desteklediği beş yıllık saha çalışması, aslında dil başarısızlığının biyolojik bir <strong>yetersizlikten</strong> çok, yanlış eğitim yöntemlerinden kaynaklandığını ortaya koydu. Bağlam odaklı ve etkileşimli öğrenme modelleri, yetişkin katılımcıların şaşırtıcı bir akıcılığa ulaşmasını <strong>mümkün kıldı</strong>. Uluslararası bir sempozyumda İdil şu vurguyu yaptı: '<strong>Yetenek</strong>, doğuştan sabitlenen bir tavan değil; doğru araçlarla sürekli genişletilebilen bir kapasitedir. Eski ve katı kalıpları <strong>devre dışı bırakmak</strong>, herkes için erişilebilir öğrenme ekosistemleri kurmamızı <strong>sağlar</strong>.'",
+            "en": "Linguist Professor İdil was leading a comprehensive study on the boundaries of adult second-language acquisition. For decades, conventional theory had claimed that the mature brain was inherently <strong>unable</strong> to master subtle phonetic nuances past a certain age. İdil considered this restrictive assumption scientifically flawed. <strong>Ably</strong> assisted by a cohort of junior researchers, her five-year longitudinal study demonstrated that adult struggles stemmed less from biological <strong>inability</strong> than from rigid teaching methods. Context-rich, interactive models <strong>enabled</strong> adult learners to achieve remarkable fluency. Speaking at an international symposium, İdil remarked: '<strong>Ability</strong> is not a fixed ceiling assigned at birth, but an expandable capacity. <strong>Disabling</strong> outdated pedagogical myths <strong>enables</strong> us to build truly inclusive learning environments where every adult is <strong>able</strong> to thrive.'"
         },
         "C2": {
-            "tr": "Nörobilimci Dr. Alp, travma sonrası rehabilitasyonun sinirsel mekanizmalarını araştırıyordu. Hastası Efe, bir kaza sonrası yürüme <strong>yetisini</strong> kaybetmişti. Alp'ın ekibi, geliştirdikleri nöro-arayüzün beynin hasarlı bölgelerini atlatmasını <strong>sağlayabileceğini</strong> düşünüyordu. Ancak eski sinir yollarını tamamen <strong>devre dışı bırakmak</strong> riskliydi. Temel soru şuydu: Beynin uyum kapasitesi yeni bağlantılar oluşturmasına ne derece <strong>imkan tanıyacaktı</strong>? Terapi ilerledikçe, Efe bacaklarına minimal sinyaller <strong>gönderebildi</strong>. Bu küçük başarı, sistemin işlevselliğini kaybetmeden uyum <strong>sağlayabildiğinin</strong> kanıtıydı. Nihai hedef Efe'nin bağımsız yürüyebilmesini tamamen <strong>mümkün kılmaktı</strong>. Alp şöyle özetledi: '<strong>Yapabilmenin</strong> özü biyolojik bir lütuf değil, nöral plastisitenin ürünüdür. Bir <strong>yetersizliği etkisiz hale getirmek</strong>, mevcut potansiyeli <strong>kullanılabilir kılmaktır</strong>.' Bu çalışma, <strong>yetenek</strong> ve <strong>imkan tanıma</strong> kavramlarının sınırlarını yeniden tanımlıyordu.",
-            "en": "Neuroscientist Dr. Alp was studying the neural mechanisms of post-trauma rehabilitation. His patient Efe had lost the <strong>ability</strong> to walk after an accident. Alp's team theorized their neuro-interface <strong>might be able to enable</strong> the brain to bypass damaged areas. However, <strong>to completely disable</strong> the old neural pathways was risky. The fundamental question was: To what extent would the brain's adaptive capacity <strong>enable</strong> it to form new connections? As therapy progressed, Efe <strong>was able</strong> to send minimal signals to his legs. This minor success proved the system <strong>was able</strong> to adapt without <strong>disabling</strong> its functionality. The ultimate goal was <strong>to fully enable</strong> Efe to walk independently. Alp concluded: 'The essence of <strong>being able</strong> is not biological grace but a product of neural plasticity. <strong>To disable a disability is to enable</strong> the existing potential.' This work was redefining the boundaries of <strong>ability</strong> and <strong>enabling</strong>."
+            "tr": "Nörobilimci Dr. Alp, ağır omurilik yaralanmalarının ardından sinirsel rehabilitasyonu hızlandıran yeni nesil beyin-bilgisayar arayüzleri üzerine çalışıyordu. Hastası Efe, geçirdiği trafik kazası sonrası yürüme <strong>yetisini</strong> kaybetmiş ve uzun süre ağır bir fiziksel <strong>engellilikle</strong> mücadele etmişti. Alp'ın ekibi, geliştirdikleri kablosuz implantın beynin sağlam motor korteksinden gelen komutları doğrudan omurilikteki alıcı sinirlere aktararak hasarlı bölgeyi aşmayı <strong>mümkün kılabileceğini</strong> öngörüyordu. Ancak mevcut refleks devrelerini yanlışlıkla <strong>devre dışı bırakma</strong> riski nedeniyle her aşama büyük bir hassasiyetle kalibre edildi. Aylar süren yoğun terapinin ardından Efe, yalnızca zihinsel odaklanmayla bacak kaslarına dengeli sinyaller göndermeyi <strong>başardı</strong> ve destekle ilk adımlarını attı. Teknoloji burada mucizevi bir ikame değil, insan bedeninin gizli nöral plastisitesini harekete geçiren güçlü bir <strong>olanak sağlayıcı (kolaylaştırıcı)</strong> rolü üstlenmişti. Alp konferans kapanışında ekibinin başarısını şöyle özetledi: 'Bilimin en zarif zaferi, geçici bir <strong>yetersizliği</strong> kalıcı bir kader olmaktan çıkarıp insanın kendi iyileşme <strong>kabiliyetini</strong> yeniden <strong>etkinleştirmektir</strong>.'",
+            "en": "Neuroscientist Dr. Alp was pioneering next-generation brain-computer interfaces to accelerate neural rehabilitation after severe spinal cord injuries. His patient Efe had lost the <strong>ability</strong> to walk following a traffic accident and had long lived with a profound physical <strong>disability</strong>. Alp's team hypothesized that their wireless implant could serve as a digital bridge, <strong>enabling</strong> motor commands from the intact cortex to bypass damaged tissue and reach lower spinal nerves. Yet every calibration demanded extreme precision to avoid accidentally <strong>disabling</strong> remaining involuntary reflexes. After months of rigorous therapy, Efe was finally <strong>able</strong> to transmit steady signals to his leg muscles through focused thought alone, taking his first assisted steps. Far from replacing human agency, the device acted as a remarkable clinical <strong>enabler</strong>, unlocking the brain's latent plasticity. Concluding his keynote address—<strong>ably</strong> supported by live clinical data—Alp observed: 'Science achieves its finest purpose when it transforms an apparent <strong>inability</strong> into opportunity, <strong>enabling</strong> the human nervous system to reclaim what it was always <strong>able</strong> to learn.'"
         }
     }
 }

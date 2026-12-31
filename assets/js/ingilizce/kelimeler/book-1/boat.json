@@ -1,0 +1,622 @@
+{
+    "id": "boat",
+    "meta": {
+        "cefr_level": "A1",
+        "frequency_band": "High Frequency",
+        "part_of_speech": [
+            "noun",
+            "verb"
+        ]
+    },
+    "phonetics": {
+        "ipa": "/boʊt/",
+        "syllabification": [
+            "boat"
+        ]
+    },
+    "definitions": [
+        {
+            "sense_id": "def_1",
+            "core_meaning_en": "A relatively small watercraft propelled by oars, sails, or an engine, used for traveling across rivers, lakes, or coastal waters.",
+            "core_meaning_tr": "Nehir, göl veya kıyı sularında kürek, yelken ya da motorla hareket eden görece küçük deniz aracı; tekne, sandal, bot.",
+            "context_tags": [
+                "transport",
+                "maritime",
+                "everyday"
+            ],
+            "grammar_pattern": "a + [modifier] + boat (countable) | by boat | in/on a boat",
+            "example": {
+                "sentence": "Would you like to travel by <b>boat</b> or by train?",
+                "translation": "<b>Tekneyle</b> mi yoksa trenle mi seyahat etmek istersiniz?"
+            }
+        },
+        {
+            "sense_id": "def_2",
+            "core_meaning_en": "In everyday speech, a larger passenger vessel such as a ferry or coastal liner that carries travelers across a strait, channel, or sea.",
+            "core_meaning_tr": "Günlük konuşmada boğaz, kanal veya deniz aşırı yolcu taşıyan vapur, feribot ya da daha büyük yolcu teknesi.",
+            "context_tags": [
+                "travel",
+                "commuting",
+                "informal"
+            ],
+            "grammar_pattern": "catch / miss / take + the boat (to + place)",
+            "example": {
+                "sentence": "We hurried down to the pier so we wouldn't miss the last <b>boat</b> back to the mainland.",
+                "translation": "Anakara'ya dönen son <b>feribotu</b> kaçırmamak için iskeleye doğru aceleyle koştuk."
+            }
+        },
+        {
+            "sense_id": "def_3",
+            "core_meaning_en": "A long, narrow, open serving dish shaped like a boat, used at the dining table for pouring sauces or gravy.",
+            "core_meaning_tr": "Yemek masasında sos dökmek için kullanılan, tekne biçiminde uzun ve dar servis kabı; sosluk.",
+            "context_tags": [
+                "dining",
+                "culinary",
+                "household"
+            ],
+            "grammar_pattern": "gravy / sauce + boat",
+            "example": {
+                "sentence": "Could you please pass the silver gravy <b>boat</b> to your grandmother?",
+                "translation": "Gümüş et suyu <b>sosluğunu</b> büyükannene uzatabilir misin lütfen?"
+            }
+        },
+        {
+            "sense_id": "def_4",
+            "core_meaning_en": "(Verb) To travel on water in a small craft for leisure, recreation, or sport, especially in the pattern 'go boating'.",
+            "core_meaning_tr": "(Fiil) Dinlenme, keyif veya spor amacıyla tekne ya da sandalla suda gezintiye çıkmak.",
+            "context_tags": [
+                "leisure",
+                "sport",
+                "outdoors"
+            ],
+            "grammar_pattern": "go boating | boat + across / down / along + [waterway]",
+            "example": {
+                "sentence": "Every August, the twins love to go <b>boating</b> on the calm mountain lake near their village.",
+                "translation": "İkizler her ağustos, köylerinin yakınındaki sakin dağ gölünde <b>sandalla gezmeye</b> bayılır."
+            }
+        },
+        {
+            "sense_id": "def_5",
+            "core_meaning_en": "Used figuratively in high-frequency idioms to represent a shared predicament, a fleeting opportunity, or an established balance.",
+            "core_meaning_tr": "Sık kullanılan deyimlerde ortak bir zor durumu, kaçırılan bir fırsatı veya hassas bir dengeyi simgeleyen mecazi kullanım.",
+            "context_tags": [
+                "idiomatic",
+                "business",
+                "conversation"
+            ],
+            "grammar_pattern": "in the same boat | miss the boat | rock the boat | burn one's boats",
+            "example": {
+                "sentence": "If you hesitate too long on this scholarship offer, you might completely miss the <b>boat</b>.",
+                "translation": "Bu burs teklifi konusunda fazla tereddüt edersen <b>fırsatı</b> tamamen <b>kaçırabilirsin</b>."
+            }
+        }
+    ],
+    "grammar_profile": {
+        "structures": [
+            {
+                "pattern": "by boat (Zero Article)",
+                "usage_level": "Core",
+                "notes_tr": "YDT, YDS ve IELTS'in en klasik tanımlık (artikel) tuzaklarından biridir. Ulaşım yöntemi bildiren <b>by</b> edatından sonra asla <b>a, an, the</b> veya iyelik sıfatı gelmez: <b>by boat</b> doğrudur; <i>by a boat</i> veya Türkçeden aktarılan <i>with boat</i> kesinlikle yanlıştır.",
+                "example": "Would you like to travel <b>by boat</b> or by train when we cross to the Greek islands?",
+                "example_tr": "Yunan adalarına geçerken <b>tekneyle</b> mi yoksa trenle mi seyahat etmek istersiniz?"
+            },
+            {
+                "pattern": "in a boat vs. on a boat",
+                "usage_level": "Core",
+                "notes_tr": "Araya <b>a, the, my</b> veya bir sıfat girdiğinde <b>by</b> kullanılamaz; edat aracın boyutuna göre <b>in</b> veya <b>on</b> olur. Küçük, içine oturulan açık sandallar için <b>in a boat</b> (<i>in a small rowing boat</i>); güvertesinde ayakta durulabilen ya da yürünebilen daha büyük tekneler için <b>on a boat</b> (<i>on a tour boat</i>) tercih edilir.",
+                "example": "We floated quietly <b>in a small wooden boat</b>, while tourists took photos <b>on the tour boat</b> nearby.",
+                "example_tr": "Biz <b>küçük ahşap bir sandalın içinde</b> sessizce süzülürken turistler yakındaki <b>gezi teknesinde</b> fotoğraf çekiyordu."
+            },
+            {
+                "pattern": "go boating (go + V-ing Leisure Pattern)",
+                "usage_level": "Core",
+                "notes_tr": "İngilizcede doğa ve eğlence etkinlikleri <b>go + V-ing</b> kalıbıyla kurulur (<i>go swimming, go fishing, go sailing, go boating</i>). Türkçedeki 'tekne gezisi yapmak' mantığıyla <i>make boating</i>, <i>do boating</i> veya araya edat koyarak <i>go to boating</i> demek hatadır.",
+                "example": "Because the wind was gentle and the sky was clear, we decided to <b>go boating</b> along the coast.",
+                "example_tr": "Rüzgâr hafif ve gökyüzü açık olduğu için kıyı boyunca <b>tekne gezintisine çıkmaya</b> karar verdik."
+            },
+            {
+                "pattern": "boat vs. ship (Countable Size Rule)",
+                "usage_level": "Intermediate",
+                "notes_tr": "Denizcilikte temel ayrım nettir: <b>Bir gemi (ship) bir tekneyi (boat) taşıyabilir ama bir tekne bir gemiyi taşıyamaz.</b> Örneğin dev bir yolcu gemisi (<i>cruise ship</i>) acil durumlar için yanlarında cankurtaran tekneleri (<i>lifeboats</i>) taşır. Ancak günlük konuşmada feribotlar için <i>catch the boat</i>, denizcilik geleneğinde ise denizaltılar için de <i>boat</i> dendiği unutulmamalıdır.",
+                "example": "Every large passenger <b>ship</b> must carry enough <b>lifeboats</b> to evacuate all travelers safely.",
+                "example_tr": "Her büyük yolcu <b>gemisi</b>, tüm yolcuları güvenle tahliye edecek kadar <b>cankurtaran teknesi</b> taşımak zorundadır."
+            },
+            {
+                "pattern": "boat + [noun] (Singular Attributive Modifier)",
+                "usage_level": "Advanced",
+                "notes_tr": "<b>Boat</b> sözcüğü başka bir ismin önünde niteleyici olarak kullanıldığında çoğul bağlamlarda bile daima tekil kalır: <b>boat trip</b> (tekne turu), <b>boat owner</b> (tekne sahibi), <b>boat race</b> (kürek/tekne yarışı), <b>boat ticket</b> (tekne bileti). Asla <i>boats owners</i> denmez, <b>boat owners</b> denir.",
+                "example": "Local <b>boat owners</b> organized a peaceful harbor protest against rising docking fees.",
+                "example_tr": "Yerel <b>tekne sahipleri</b>, artan bağlama ücretlerine karşı limanda barışçıl bir protesto düzenledi."
+            }
+        ],
+        "tense_logic": {
+            "why_use_it": "Türkçedeki '-la/-le' vasıta eki ('tekneyle') İngilizcede üç ayrı gramer kuralını tetikler: artikelsiz genel ulaşım (<b>by boat</b>), artikelli fiziksel konum (<b>in a boat / on a boat</b>) ve eğlence eylemi (<b>go boating</b>). Öğrenciler en çok <b>by</b> ile <b>a</b>'yı yan yana getirerek ya da Türkçedeki 'ile' yüzünden <b>with</b> seçerek puan kaybeder.",
+            "critical_comparison": {
+                "context": "Edat & Artikel Üçgeni: 'by boat' vs. 'in/on a boat' ve 'go boating' Kalıbı",
+                "rule": "Genel ulaşım aracı söylerken <b>by boat</b> sıfır artikelle kullanılır (asla <i>by a boat</i> veya <i>with boat</i> olmaz). Bir belirleyici (<i>a/the/our</i>) veya sıfat eklediğiniz anda edat <b>in</b> (küçük sandal) ya da <b>on</b> (büyük tekne) olur. Etkinlik olarak gezinti yapmaktan söz ederken ise <b>go boating</b> kullanılır.",
+                "example_wrong": "Last weekend we traveled to the bay by a small boat and did boating until sunset.",
+                "example_wrong_tr": "Geçen hafta sonu koya küçük bir tekneyle seyahat ettik ve gün batımına kadar tekne gezisi yaptık. (Hatalı: 'by' + 'a' kullanılmaz ve 'do boating' yanlıştır)",
+                "example_right": "Last weekend we traveled to the bay in a small boat—and we plan to go boating again by ourselves next Sunday.",
+                "example_right_tr": "Geçen hafta sonu koya küçük bir tekneyle gittik; önümüzdeki pazar da kendi başımıza yeniden tekne gezintisine çıkmayı planlıyoruz."
+            }
+        }
+    },
+    "sentence_progression": {
+        "description": "Kelimenin seviyelere göre kullanım karmaşıklığı",
+        "levels": [
+            {
+                "cefr": "A1",
+                "en": "There is a little blue boat on the river near our house.",
+                "tr": "Evimizin yakınındaki nehirde küçük mavi bir tekne var.",
+                "grammar_focus": "There is + indefinite article (a) + prepositional phrase"
+            },
+            {
+                "cefr": "A2",
+                "en": "Would you like to go to the island by boat or stay on the beach and go boating later?",
+                "tr": "Adaya tekneyle gitmek mi istersin, yoksa sahilde kalıp daha sonra sandalla gezintiye mi çıkalım?",
+                "grammar_focus": "Zero article (by boat) + leisure pattern (go boating)"
+            },
+            {
+                "cefr": "B1",
+                "en": "Although the morning ferry was delayed by fog, all the commuters were in the same boat and waited patiently.",
+                "tr": "Sabah feribotu sis yüzünden gecikse de tüm işe gidenler aynı gemideydi ve sabırla bekledi.",
+                "grammar_focus": "Concessive clause (Although) + high-frequency idiom (in the same boat)"
+            },
+            {
+                "cefr": "B2",
+                "en": "Several investors missed the boat on renewable maritime fuels because they were reluctant to rock the boat in a traditional industry.",
+                "tr": "Birkaç yatırımcı, geleneksel bir sektörde kurulu düzeni bozmaya isteksiz oldukları için yenilenebilir denizcilik yakıtlarında fırsatı kaçırdı.",
+                "grammar_focus": "Figurative idioms (miss the boat, rock the boat) + reason clause"
+            },
+            {
+                "cefr": "C1",
+                "en": "Having burned their boats by selling their city apartment to renovate an aging houseboat, the architects discovered a quieter rhythm of life along the canal.",
+                "tr": "Eski bir yüzen evi yenilemek için şehirdeki dairelerini satarak gemileri yakan mimarlar, kanal boyunca çok daha dingin bir yaşam ritmi keşfetti.",
+                "grammar_focus": "Perfect participle clause + idiom (burn one's boats) + compound noun (houseboat)"
+            }
+        ]
+    },
+    "collocations": {
+        "modifiers_adverbs": [
+            {
+                "turkish": "balıkçı teknesi",
+                "word": "fishing",
+                "strength": "strong",
+                "example": "Dozens of colorful <b>fishing boats</b> returned to the Aegean harbor just after dawn.",
+                "example_tr": "Düzinelerce renkli <b>balıkçı teknesi</b> şafaktan hemen sonra Ege limanına döndü."
+            },
+            {
+                "turkish": "kürekli sandal / kayık",
+                "word": "rowing",
+                "strength": "strong",
+                "example": "We rented a wooden <b>rowing boat</b> for an hour to explore the reed-lined lake.",
+                "example_tr": "Sazlıklarla çevrili gölü keşfetmek için bir saatliğine ahşap bir <b>kürekli sandal</b> kiraladık."
+            },
+            {
+                "turkish": "şişme bot",
+                "word": "inflatable",
+                "strength": "strong",
+                "example": "Coast guard officers launched an <b>inflatable boat</b> to reach the swimmers stranded near the rocks.",
+                "example_tr": "Sahil güvenlik ekipleri, kayalıkların yakınında mahsur kalan yüzücülere ulaşmak için bir <b>şişme bot</b> indirdi."
+            },
+            {
+                "turkish": "gezi / tur teknesi",
+                "word": "tour",
+                "strength": "strong",
+                "example": "The two-hour <b>tour boat</b> glides past historic waterfront mansions along the Bosphorus.",
+                "example_tr": "İki saatlik <b>gezi teknesi</b>, Boğaz boyunca tarihi yalıların önünden süzülerek geçer."
+            },
+            {
+                "turkish": "alabora olmuş / devrilmiş",
+                "word": "capsized",
+                "strength": "medium",
+                "example": "Rescuers spotted the <b>capsized boat</b> from the helicopter and guided the lifeboat directly toward it.",
+                "example_tr": "Kurtarma ekipleri helikopterden <b>alabora olmuş tekneyi</b> fark etti ve cankurtaran teknesini doğrudan ona yönlendirdi."
+            }
+        ],
+        "verbs_preceding": [
+            {
+                "turkish": "kürek çekmek / kürekle götürmek",
+                "word": "row",
+                "example": "My grandfather taught me how to <b>row</b> a boat smoothly without splashing water everywhere.",
+                "example_tr": "Büyükbabam bana her yere su sıçratmadan bir sandalda nasıl akıcı biçimde <b>kürek çekileceğini</b> öğretti."
+            },
+            {
+                "turkish": "binmek (resmi / ulaşım)",
+                "word": "board",
+                "example": "Passengers were asked to <b>board</b> the boat fifteen minutes prior to departure.",
+                "example_tr": "Yolculardan kalkıştan on beş dakika önce tekneye <b>binmeleri</b> istendi."
+            },
+            {
+                "turkish": "yetişmek / yakalamak",
+                "word": "catch",
+                "example": "If we leave the hotel by seven, we can easily <b>catch</b> the early boat to Bozcaada.",
+                "example_tr": "Otelden yediye kadar çıkarsak Bozcaada'ya giden erken tekneye kolayca <b>yetişebiliriz</b>."
+            },
+            {
+                "turkish": "özel olarak kiralamak (mürettebatlı)",
+                "word": "charter",
+                "example": "The marine biologists <b>chartered</b> a research boat to monitor dolphin populations in the gulf.",
+                "example_tr": "Deniz biyologları körfezdeki yunus popülasyonlarını izlemek için bir araştırma teknesi <b>kiraladı</b>."
+            }
+        ]
+    },
+    "lexical_nuance": {
+        "synonym_scale": {
+            "concept": "Watercraft by Size, Prestige & Formality",
+            "turkishConcept": "Boyut, Prestij ve Resmiyet Düzeyine Göre Deniz Araçları",
+            "description": "Teknik ve genel küçük deniz aracından (craft) günlük tekneye (boat), lüks eğlence yatından (yacht) okyanus aşan dev gemiye (ship) ve uluslararası hukuk/akademi dilindeki en resmi şemsiye terime (vessel) uzanan skala.",
+            "scale": [
+                {
+                    "value": 2,
+                    "word": "craft",
+                    "turkish": "deniz aracı / tekne (teknik)",
+                    "note": "Küçük ve orta boy deniz (veya hava) araçlarını tanımlar; en kritik gramer özelliği çoğulda '-s' almamasıdır (two small craft).",
+                    "usage": "Sahil güvenlik bültenleri, havacılık-denizcilik raporları ve YDS/YÖKDİL metinlerinde kullanılır.",
+                    "description_tr": "Tasarım ve mühendislik odağıyla tekne, bot veya benzeri su taşıtlarını anlatan, çoğulu değişmeyen teknik sözcüktür.",
+                    "example_en": "Small pleasure <b>craft</b> are advised to remain in port until the gale warning is lifted.",
+                    "example_tr": "Fırtına uyarısı kaldırılana kadar küçük gezi <b>deniz araçlarının</b> limanda kalması tavsiye edilir.",
+                    "strength": "Hafif / Teknik"
+                },
+                {
+                    "value": 4,
+                    "word": "boat",
+                    "turkish": "tekne / bot / sandal",
+                    "note": "Nehir, göl ve kıyı sularında kullanılan küçük ve orta ölçekli araçların en yaygın, en doğal günlük adıdır.",
+                    "usage": "Günlük konuşma, gezi yazıları, spor (go boating) ve çok sayıda yerleşik deyimde standarttır.",
+                    "description_tr": "Kürek, yelken veya motorla ilerleyen, genellikle gemiden daha küçük olan her türlü temel su taşıtıdır.",
+                    "example_en": "We hired a small wooden <b>boat</b> to explore the hidden coves along the coastline.",
+                    "example_tr": "Kıyı şeridindeki gizli koyları keşfetmek için küçük ahşap bir <b>tekne</b> kiraladık.",
+                    "strength": "Orta / Temel"
+                },
+                {
+                    "value": 6,
+                    "word": "yacht",
+                    "turkish": "yat",
+                    "note": "Ticari taşımacılık için değil, yalnızca lüks gezi, tatil veya yelken yarışı için tasarlanmış özel teknedir.",
+                    "usage": "Turizm, denizcilik sporları, yaşam tarzı ve lüks tüketim bağlamlarında kullanılır.",
+                    "description_tr": "Yelkenli veya motorlu olabilen, konforlu kamaralara sahip özel gezi ya da yarış teknesidir.",
+                    "example_en": "Dozens of gleaming white <b>yachts</b> were moored side by side in the Bodrum marina.",
+                    "example_tr": "Düzinelerce pırıl pırıl beyaz <b>yat</b>, Bodrum marinasında yan yana demirlemişti.",
+                    "strength": "Özel / Lüks"
+                },
+                {
+                    "value": 8,
+                    "word": "ship",
+                    "turkish": "gemi",
+                    "note": "Okyanus aşırı sefer yapabilen, geniş mürettebatlı ve kendi üzerinde cankurtaran tekneleri (boats) taşıyabilen büyük taşıttır.",
+                    "usage": "Uluslararası ticaret (cargo ship), kruvaziyer turizmi (cruise ship) ve askeri denizcilikte (warship) kullanılır.",
+                    "description_tr": "Yüksek tonajlı yük veya yüzlerce yolcu taşıyarak açık denizleri aşan büyük deniz taşıtıdır.",
+                    "example_en": "A massive container <b>ship</b> passed slowly through the narrow strait at sunrise.",
+                    "example_tr": "Devasa bir konteyner <b>gemisi</b> gün doğumunda dar boğazdan ağır ağır geçti.",
+                    "strength": "Büyük / Açık Deniz"
+                },
+                {
+                    "value": 10,
+                    "word": "vessel",
+                    "turkish": "deniz taşıtı / gemi (resmi)",
+                    "note": "Büyüklükten bağımsız olarak tüm su taşıtlarını kapsayan en resmi ve akademik üst terimdir; YDS ve YÖKDİL'de sık çıkar.",
+                    "usage": "Deniz hukuku, bilimsel araştırma (research vessel), tarih ve resmi haber ajansı metinlerinde tercih edilir.",
+                    "description_tr": "Günlük 'boat' ve 'ship' sözcüklerinin yerine hukuki, akademik ve resmi bağlamlarda kullanılan üst düzey denizcilik terimidir.",
+                    "example_en": "The oceanographic research <b>vessel</b> mapped previously uncharted trenches on the ocean floor.",
+                    "example_tr": "Oşinografi araştırma <b>gemisi</b>, okyanus tabanında daha önce haritalanmamış çukurları çıkardı.",
+                    "strength": "En Üst / Resmi"
+                }
+            ]
+        },
+        "antonyms": []
+    },
+    "pragmatics": {
+        "idioms_and_phrases": [
+            {
+                "phrase": "in the same boat",
+                "meaning_tr": "aynı gemide olmak, aynı zor veya belirsiz durumu paylaşmak",
+                "register": "neutral",
+                "example": "None of us had time to finish the reading list, so we are all <b>in the same boat</b> before tomorrow's seminar.",
+                "example_tr": "Hiçbirimizin okuma listesini bitirecek vakti olmadı, bu yüzden yarınki seminer öncesi hepimiz <b>aynı gemideyiz</b>."
+            },
+            {
+                "phrase": "miss the boat",
+                "meaning_tr": "fırsatı kaçırmak, geç kalıp şansını yitirmek (treni kaçırmak)",
+                "register": "informal",
+                "example": "She waited for ticket prices to drop even further and ended up <b>missing the boat</b> completely.",
+                "example_tr": "Bilet fiyatlarının biraz daha düşmesini bekledi ve sonunda <b>fırsatı tamamen kaçırdı</b>."
+            },
+            {
+                "phrase": "rock the boat",
+                "meaning_tr": "kurulu düzeni bozmak, hassas bir dengede sorun çıkarıp ortalığı karıştırmak",
+                "register": "neutral",
+                "example": "Everyone on the committee has finally agreed on the budget—please don't <b>rock the boat</b> now.",
+                "example_tr": "Komitedeki herkes bütçe üzerinde nihayet anlaştı—lütfen şimdi <b>ortalığı karıştırma</b>."
+            },
+            {
+                "phrase": "burn one's boats (also: burn one's bridges)",
+                "meaning_tr": "gemileri yakmak, geri dönüş yolunu tamamen kapatıp kesin karar vermek",
+                "register": "neutral",
+                "example": "By resigning from his tenured post before launching the startup, he deliberately <b>burned his boats</b>.",
+                "example_tr": "Girişimini kurmadan önce kadrolu görevinden istifa ederek bilinçli biçimde <b>gemileri yaktı</b>."
+            },
+            {
+                "phrase": "push the boat out",
+                "meaning_tr": "masraftan kaçınmamak, kesenin ağzını açıp görkemli bir kutlama yapmak (İngiliz İngilizcesi)",
+                "register": "informal",
+                "example": "For their parents' fiftieth wedding anniversary, the family really <b>pushed the boat out</b> and booked a historic waterfront hall.",
+                "example_tr": "Anne babalarının ellinci evlilik yıl dönümü için aile gerçekten <b>masraftan kaçınmadı</b> ve tarihi bir yalı salonu kiraladı."
+            },
+            {
+                "phrase": "whatever floats your boat",
+                "meaning_tr": "seni ne mutlu ediyorsa, keyfin bilir, nasıl hoşuna gidiyorsa",
+                "register": "informal",
+                "example": "I wouldn't personally put pineapple on pizza, but hey—<b>whatever floats your boat</b>!",
+                "example_tr": "Ben şahsen pizzaya ananas koymazdım ama ne diyeyim—<b>seni ne mutlu ediyorsa</b>!"
+            }
+        ],
+        "sociolinguistics": {
+            "topic": "Ada Ulusunun Dili: İngilizcede 'Boat' Deyimlerinin Sosyal Gücü",
+            "note_en": "Because Britain developed as a seafaring island nation, maritime imagery saturated everyday English long before modern offices existed. Phrases like 'in the same boat', 'rock the boat', 'miss the boat', and the British favorite 'push the boat out' allow speakers to discuss solidarity, missed deadlines, workplace tension, and generosity without sounding overly blunt. Notice also how 'rock the boat' reflects a cultural preference for consensus and smooth teamwork—yet in innovation-driven discussions, speakers deliberately invert it ('Sometimes you have to rock the boat to drive change').",
+            "note_tr": "Britanya denizci bir ada ulusu olarak geliştiği için denizcilik imgeleri modern ofis hayatı doğmadan çok önce günlük İngilizcenin dokusuna işlemiştir. <b>In the same boat</b> (dayanışma), <b>miss the boat</b> (zamanlama kaybı), <b>rock the boat</b> (kurulu düzeni sarsma) ve İngiliz İngilizcesine özgü <b>push the boat out</b> (cömert kutlama) gibi deyimler, konuşmacıların hassas sosyal konuları doğrudan sertleşmeden ifade etmesini sağlar. Özellikle <b>rock the boat</b> ifadesi kurumsal kültürde uzlaşı arzusunu yansıtır; ancak yenilikçi liderlik söylemlerinde bilinçli olarak tersine çevrilip <i>'Değişim için bazen düzeni sarsmak gerekir'</i> anlamında olumlu bir tonla da kullanılır."
+        }
+    },
+    "cultural_context": {
+        "register": {
+            "level": "neutral",
+            "description": "<b>Boat</b> günlük konuşmadan gazete haberlerine kadar her seviyede rahatlıkla kullanılan nötr ve temel bir sözcüktür. Ancak <b>whatever floats your boat</b> ve <b>push the boat out</b> gibi deyimler samimi/günlük (<i>informal</i>) ton taşırken, akademik ve hukuki metinlerde <b>boat</b> yerine çoğunlukla daha resmi olan <b>vessel</b> veya <b>craft</b> tercih edilir."
+        },
+        "inclusive_language": {
+            "title": "Teknelere 'She' Yerine 'It' Demek ve 'Boatman' Yerine 'Boater / Skipper'",
+            "content": "Geleneksel İngiliz denizciliğinde gemiler ve tekneler yüzyıllar boyunca dişil zamir <b>she/her</b> ile anılırdı (<i>'She is a fast boat'</i>). Ancak 2002'den bu yana <i>Lloyd's List</i>, <i>AP Stylebook</i> ve <i>The Guardian</i> gibi önde gelen yayınlar cinsiyetten arındırılmış modern kullanım olan <b>it/its</b> zamirini standart kabul etmiştir. Benzer şekilde meslek ve hobi dilinde yalnızca erkeği çağrıştıran <b>boatman</b> yerine kapsayıcı olan <b>boater</b>, <b>skipper</b> veya <b>crew member</b> kullanmak çağdaş İngilizcede daha doğrudur."
+        },
+        "grammar_nuance": {
+            "title": "Tekne mi, Gemi mi? 'Boat' ve 'Ship' Sınırındaki İki İlginç İstisna",
+            "content": "Standart kurala göre büyük okyanus araçları <b>ship</b>, küçük araçlar <b>boat</b>'tur. Ancak iki ünlü istisna vardır: Birincisi, denizaltılar (<i>submarines</i>) devasa boyutlu nükleer araçlar olsalar bile denizcilik geleneğinde hâlâ <b>boat</b> olarak adlandırılır (çünkü ilk denizaltılar ana gemilerden suya indirilen küçük 'su altı botları' olarak doğmuştu). İkincisi, Britanya'da Manş Denizi'ni geçen büyük feribotlara günlük konuşmada sıkça <b>the boat to France</b> denir ve limana yolcu taşıyan trenler <b>boat train</b> adını alır."
+        },
+        "business_english": {
+            "title": "Strateji, Risk Yönetimi ve Toplantı Dilinde 'Boat' Metaforları",
+            "content": "Kurumsal İngilizcede <b>boat</b> kelimesi denizcilik sektörünün çok ötesine taşarak yönetim ve finans toplantılarının vazgeçilmez mecazlarına dönüşür. Bir pazara geç girildiğinde <b>miss the boat</b>, ekip içi hassas bir anlaşmayı bozacak çıkışlara karşı <b>don't rock the boat</b>, sektörel krizde tüm rakiplerin ortak sorununu vurgularken <b>we're all in the same boat</b> ve geri dönüşü olmayan cesur bir stratejik kararda <b>burn our boats</b> kalıpları doğrudan kullanılır. Lojistik ve sigorta sözleşmelerinde ise özel kiralama için <b>charter a boat / vessel</b> ifadesi öne çıkar.",
+            "keywords": [
+                "miss the boat",
+                "rock the boat",
+                "in the same boat",
+                "burn one's boats",
+                "charter a vessel"
+            ]
+        },
+        "trivia": {
+            "title": "Thames Nehri'nin Efsanesi 'The Boat Race' ve 'Gemi Tekneyi Taşır' Kuralı",
+            "content": "İngiltere'de baş harfleri büyük yazılan <b>The Boat Race</b> dendiğinde herkesin aklına tek bir etkinlik gelir: 1829'dan beri her bahar Londra'daki Thames Nehri'nde Oxford ve Cambridge üniversitelerinin kürek takımları arasında yapılan efsanevi yarış! Öte yandan İngilizce öğrenenlerin <b>boat</b> ile <b>ship</b> farkını ömür boyu unutmamasını sağlayan ünlü denizci bilmecesi şöyledir: <i>'You can put a boat on a ship, but you can never put a ship on a boat.'</i> (Bir geminin güvertesine tekne koyabilirsiniz ama bir teknenin üstüne asla gemi koyamazsınız.)"
+        }
+    },
+    "exam_strategies": {
+        "frequency": {
+            "yds": 52,
+            "yokdil": 48,
+            "ydt": 74,
+            "description": "<b>YDT</b>'de ulaşım edatları (<b>by boat</b> vs. <b>in a boat</b>), <b>go + V-ing</b> kalıbı (<b>go boating</b>) ve özellikle deyim/diyalog tamamlama soruları (<b>in the same boat, miss the boat, rock the boat</b>) üzerinden çok yüksek sıklıkla test edilir. <b>YDS</b> ve <b>YÖKDİL</b>'de ise hem deyimsel çeldiricilerde hem de denizcilik tarihi, göç, ticaret ve kıyı kurtarma metinlerinde <b>vessel</b> ve <b>craft</b> eş anlamlılarıyla birlikte karşınıza çıkar."
+        },
+        "vocabulary": [
+            {
+                "title": "YDT & YDS Deyim Altın Madeni: Gerçek Anlam Tuzağına Düşmeyin!",
+                "content": "Sınavda bir diyalog veya paragraf tamamlama sorusunda <b>miss the boat</b>, <b>in the same boat</b> veya <b>rock the boat</b> geçtiğinde, şıklarda mutlaka 'liman, bilet, deniz yolculuğu' gibi sözcüğün düz anlamıyla tuzak kuran çeldiriciler bulunur. Bağlam iş, sınav, ekonomi veya aile tartışmasıysa bu ifadelerin sırasıyla <i>fırsatı kaçırmak</i>, <i>aynı zor durumda olmak</i> ve <i>düzeni bozmak</i> anlamına geldiğini hemen tanımalısınız.",
+                "example": "Because the company delayed launching its mobile app for two years, analysts agreed it had completely <b>missed the boat</b>.",
+                "example_tr": "Şirket mobil uygulamasını piyasaya sürmeyi iki yıl ertelediği için analistler onun <b>fırsatı tamamen kaçırdığı</b> konusunda hemfikirdi."
+            },
+            {
+                "title": "Eş Anlamlılar ve 'Craft' Kelimesinin Çoğul Sırrı",
+                "content": "YDS ve YÖKDİL metinlerinde <b>boat</b> yerine sıkça <b>vessel</b> (resmi deniz taşıtı) veya <b>craft</b> (küçük deniz aracı) kullanılır. Dikkat: 'El sanatı' anlamındaki <i>crafts</i> çoğul eki alabilir ama 'tekne/deniz aracı' anlamındaki <b>craft</b> tekil ve çoğulda aynı kalır (<i>several small craft</i> — asla <i>crafts</i> değil!).",
+                "example": "Modern radar systems can track both massive cargo <b>vessels</b> and tiny wooden fishing <b>craft</b> in dense fog.",
+                "example_tr": "Modern radar sistemleri yoğun siste hem dev yük <b>gemilerini</b> hem de küçük ahşap balıkçı <b>teknelerini</b> takip edebilir."
+            },
+            {
+                "title": "Bileşik Kelimeleri Anında Çözme: 'Lifeboat, Houseboat, Steamboat'",
+                "content": "Okuma parçalarında bileşik <b>-boat</b> kelimeleri hızla anlam çıkarmanızı sağlar: <b>lifeboat</b> (hayat kurtaran tekne = cankurtaran filikası), <b>houseboat</b> (içinde yaşanılan yüzen ev), <b>steamboat</b> (19. yüzyıl Sanayi Devrimi'nin simgesi buharlı nehir gemisi). Özellikle <b>steamboat</b>, YÖKDİL Sosyal tarih metinlerinde ulaşım devrimi bağlamında sık geçer.",
+                "example": "The invention of the commercial <b>steamboat</b> transformed nineteenth-century river trade across North America.",
+                "example_tr": "Ticari <b>buharlı geminin</b> icadı, on dokuzuncu yüzyılda Kuzey Amerika genelindeki nehir ticaretini dönüştürdü."
+            }
+        ],
+        "grammar": [
+            {
+                "title": "Cloze Test Klasiği: 'by boat' (Zero Article) vs. 'in / on a boat'",
+                "content": "Boşluğun önünde <b>by</b> varsa ve ardından ulaşım aracı geliyorsa asla artikel seçmeyin (<b>by boat</b>). Boşluğun hemen ardından <b>a / an / the / their / a small</b> geliyorsa <b>by</b> şıkkını derhal eleyin ve küçük açık tekne için <b>in</b>, büyük güverteli tekne için <b>on</b> edatını seçin.",
+                "example": "Although most islanders commute <b>by boat</b>, our guide took us across the lagoon <b>in a traditional wooden boat</b>.",
+                "example_tr": "Adalıların çoğu işe <b>tekneyle</b> gidip gelse de rehberimiz bizi lagünün karşısına <b>geleneksel ahşap bir sandalla</b> geçirdi."
+            },
+            {
+                "title": "Fiil + Gerund Kuralı: 'go boating' Yapısında Edat Yoktur",
+                "content": "YDT gramer sorularında <b>go</b> fiilinden sonra eğlence veya spor etkinliği geldiğinde araya <i>to</i> konmaz ve fiil <b>-ing</b> alır: <b>go boating</b>, <b>go sailing</b>, <b>go rowing</b>. <i>Go to boat</i> veya <i>make boating</i> şıkları her zaman çeldiricidir.",
+                "example": "Whenever the weather clears up in spring, local families head to the reservoir to <b>go boating</b>.",
+                "example_tr": "İlkbaharda hava ne zaman açılsa yerel aileler <b>sandal gezintisine çıkmak</b> için baraj gölüne gider."
+            }
+        ],
+        "reading": [
+            {
+                "title": "Yorum ve Köşe Yazılarında Mecazi 'Boat' İfadelerini Çözümleme",
+                "content": "IELTS Academic Reading ve YDS paragraf sorularında yazarın tutumunu (<i>author's attitude</i>) soran maddeler sıkça deyimsel bir cümleye yaslanır. Örneğin bir yönetici için <i>'unwilling to rock the boat'</i> deniyorsa, doğru şıkta <b>cautious, conservative, avoiding conflict</b> (temkinli, çatışmadan kaçınan) gibi eş anlamlı ifadeler aranmalıdır.",
+                "example": "Critics argued that the cautious minister refused to <b>rock the boat</b> even when urgent reforms were overdue.",
+                "example_tr": "Eleştirmenler, temkinli bakanın acil reformların vakti çoktan geçtiği anlarda bile <b>kurulu düzeni bozmaktan kaçındığını</b> savundu."
+            },
+            {
+                "title": "Tarih, Arkeoloji ve İklim Parçalarında 'Boat' Bağlamı",
+                "content": "YÖKDİL Sosyal ve Fen metinlerinde <b>boat</b> sözcüğü sıklıkla antik çağ deniz ticareti (<i>dugout boats, reed boats</i>), okyanus göçleri veya kutup/kıyı kurtarma operasyonları (<i>lifeboat crews</i>) içinde geçer. Metinde <i>propulsion, hull, oar, mast</i> gibi kelimelerle karşılaştığınızda metnin odak noktasının denizcilik mühendisliği olduğunu hızla yakalayabilirsiniz.",
+                "example": "Archaeologists uncovered a four-thousand-year-old cedar <b>boat</b> buried intact beside the ancient royal tomb.",
+                "example_tr": "Arkeologlar antik kraliyet mezarının yanına bozulmadan gömülmüş dört bin yıllık bir sedir <b>tekne</b> ortaya çıkardı."
+            }
+        ]
+    },
+    "morphology_tree": {
+        "root": "bāt (Eski İngilizce 'tekne, sandal' < Proto-Germen *baitaz 'oyulmuş ağaç gövdesi')",
+        "family_members": [
+            {
+                "pos": "noun / verb",
+                "word": "boat",
+                "level": "A1",
+                "suffix": "root",
+                "note": "Küçük veya orta boy deniz aracı (tekne, bot, sandal); fiil olarak tekneyle gezmek.",
+                "example": "We crossed the calm bay in a small wooden <b>boat</b> just before dusk.",
+                "example_tr": "Alacakaranlıktan hemen önce küçük ahşap bir <b>tekneyle</b> sakin koyu geçtik."
+            },
+            {
+                "pos": "noun",
+                "word": "boating",
+                "level": "A2",
+                "suffix": "-ing",
+                "note": "Keyif veya spor amaçlı tekne/sandal gezintisi; en çok 'go boating' kalıbıyla kullanılır.",
+                "example": "Lake Sapanca is a peaceful weekend destination for families who enjoy <b>boating</b>.",
+                "example_tr": "Sapanca Gölü, <b>sandal gezintisinden</b> hoşlanan aileler için huzurlu bir hafta sonu durağıdır."
+            },
+            {
+                "pos": "noun",
+                "word": "sailboat",
+                "level": "A2",
+                "prefix": "sail- (yelken)",
+                "note": "Rüzgâr gücüyle hareket eden yelkenli tekne (İngiliz İngilizcesinde 'sailing boat' da yaygındır).",
+                "example": "A sleek white <b>sailboat</b> caught the afternoon breeze and glided effortlessly across the gulf.",
+                "example_tr": "Zarif beyaz bir <b>yelkenli tekne</b> öğleden sonra esintisini yakalayıp körfez boyunca zahmetsizce süzüldü."
+            },
+            {
+                "pos": "noun",
+                "word": "lifeboat",
+                "level": "B1",
+                "prefix": "life- (can / yaşam)",
+                "note": "Batan bir gemiden yolcuları tahliye eden filika veya kıyıdan deniz kazazedelerini kurtaran cankurtaran teknesi.",
+                "example": "During the mandatory safety drill, the crew showed every passenger how to reach their assigned <b>lifeboat</b>.",
+                "example_tr": "Zorunlu güvenlik tatbikatı sırasında mürettebat her yolcuya kendilerine ayrılan <b>cankurtaran filikasına</b> nasıl ulaşacağını gösterdi."
+            },
+            {
+                "pos": "noun",
+                "word": "speedboat",
+                "level": "B1",
+                "prefix": "speed- (hız)",
+                "note": "Güçlü motoruyla çok yüksek hıza ulaşabilen sürat teknesi.",
+                "example": "A noisy <b>speedboat</b> zipped past the quiet anchorage, leaving tall white waves in its wake.",
+                "example_tr": "Gürültülü bir <b>sürat teknesi</b> sakin demirleme yerinin önünden vızırdayarak geçti ve ardında yüksek beyaz dalgalar bıraktı."
+            },
+            {
+                "pos": "noun",
+                "word": "houseboat",
+                "level": "B1",
+                "prefix": "house- (ev)",
+                "note": "Sürekli konut olarak tasarlanmış veya dönüştürülmüş, genellikle nehir ya da kanallara bağlı yüzen ev.",
+                "example": "In Amsterdam, hundreds of residents live year-round on cozy, flower-lined <b>houseboats</b> along the canals.",
+                "example_tr": "Amsterdam'da yüzlerce kent sakini yıl boyunca kanallar boyunca sıralanan çiçekli ve sıcak <b>yüzen evlerde</b> yaşar."
+            },
+            {
+                "pos": "noun",
+                "word": "steamboat",
+                "level": "B2",
+                "prefix": "steam- (buhar)",
+                "note": "Buhar makinesiyle çalışan tarihi çarklı nehir gemisi; 19. yüzyıl ulaşım devriminin simgesidir.",
+                "example": "Mark Twain drew rich inspiration for his novels from his years piloting a <b>steamboat</b> down the Mississippi.",
+                "example_tr": "Mark Twain romanları için zengin ilhamını Mississippi Nehri'nde <b>buharlı gemi</b> kaptanlığı yaptığı yıllardan aldı."
+            },
+            {
+                "pos": "noun",
+                "word": "boatman / boater",
+                "level": "B2",
+                "suffix": "-man / -er",
+                "note": "Boatman geleneksel olarak kayıkçı/tekneci; boater ise günümüzde tekne kullanan kişi (cinsiyetten bağımsız) ve ayrıca hasır kayıkçı şapkası anlamına gelir.",
+                "example": "Every experienced <b>boater</b> checks the marine forecast before untying the mooring lines.",
+                "example_tr": "Deneyimli her <b>tekne kullanıcısı</b>, bağlama halatlarını çözmeden önce deniz hava tahminini kontrol eder."
+            }
+        ]
+    },
+    "pedagogy_engine": {
+        "common_errors": [
+            {
+                "error_id": "err_by_a_boat",
+                "incorrect": "We crossed the strait to the island by a boat because the weather was sunny.",
+                "correction": "We crossed the strait to the island by boat because the weather was sunny.",
+                "explanation": "Ulaşım yöntemi bildiren <b>by</b> edatından sonra asla <b>a / an / the</b> gelmez: doğru kalıp <b>by boat</b>'tur. Eğer <i>a boat</i> veya <i>a small boat</i> demek isterseniz edatı mutlaka <b>in</b> ya da <b>on</b> yapmalısınız (<b>in a small boat</b> / <b>on a boat</b>)."
+            },
+            {
+                "error_id": "err_do_boating",
+                "incorrect": "Every summer in Marmaris, my cousins love to make boating and swimming.",
+                "correction": "Every summer in Marmaris, my cousins love to go boating and swimming.",
+                "explanation": "Türkçedeki 'tekne gezisi yapmak' ifadesinden yapılan birebir aktarım hatasıdır. İngilizcede açık hava eğlence etkinlikleri <i>make</i> veya <i>do</i> ile değil <b>go + V-ing</b> kalıbıyla kurulur: <b>go boating</b>, <b>go sailing</b>, <b>go swimming</b>."
+            },
+            {
+                "error_id": "err_shake_the_boat",
+                "incorrect": "Our team finally reached an agreement, so please don't shake the boat with new demands.",
+                "correction": "Our team finally reached an agreement, so please don't rock the boat with new demands.",
+                "explanation": "Deyimler kalıplaşmış sözcük gruplarıdır ve içindeki fiiller eş anlamlılarıyla değiştirilemez. 'Ortalığı karıştırmak, kurulu düzeni bozmak' deyimi İngilizcede daima <b>rock the boat</b> şeklinde kullanılır; <i>shake the boat</i> veya <i>move the boat</i> doğal değildir."
+            }
+        ],
+        "exam_prep": {
+            "ielts_tag": "IELTS Speaking Part 2 (Travel / Memorable Journey) & Academic Writing (Transport / Idiomatic Tone)",
+            "tip": "IELTS Speaking'de deniz yolculuğu veya tatil anlatırken tekdüze <i>'I went with a boat'</i> demek yerine <b>'we traveled by boat'</b>, <b>'we went boating along the cove'</b>, <b>'chartered a wooden sailboat'</b> gibi doğal eşdizimler kullanın. Speaking'de <b>in the same boat</b> veya <b>miss the boat</b> deyimleri Band 7+ akıcılık göstergesidir; ancak Academic Writing Task 2'de bu tür günlük deyimlerden kaçınıp daha resmi olan <b>maritime vessel</b> veya <b>missed economic opportunity</b> ifadelerini tercih edin.",
+            "keywords": [
+                "travel by boat",
+                "go boating",
+                "charter a sailboat",
+                "in the same boat",
+                "maritime vessel"
+            ]
+        },
+        "gamification": {
+            "challenge_type": "multiple_choice",
+            "question": "Everyone in the startup had finally agreed on the launch date, so the project manager warned the new intern not to ______ by proposing major last-minute changes.",
+            "answer": "rock the boat",
+            "distractors": [
+                "miss the boat",
+                "burn the boat",
+                "shake the boat"
+            ],
+            "explanation": "Kurulu ve hassas bir dengeyi veya uzlaşıyı bozmak anlamındaki doğru deyim 'rock the boat'tur. 'Miss the boat' fırsatı kaçırmak, 'burn one's boats' geri dönüş yolunu kapatmak anlamına gelir; 'shake the boat' ise geçerli bir İngilizce deyim değildir."
+        }
+    },
+    "word_journey": {
+        "timeline": [
+            {
+                "era": "Proto-Indo-European (M.Ö. 3500 civarı)",
+                "word": "*bheid-",
+                "meaning": "Yarmak, ikiye ayırmak, oymak (insanlığın ilk teknelerinin büyük bir ağaç gövdesinin yarılıp oyulmasıyla yapılmasına işaret eder; İngilizce 'bite' fiili de aynı köktendir)."
+            },
+            {
+                "era": "Proto-Germanic (M.Ö. 500 – M.S. 300)",
+                "word": "*baitaz",
+                "meaning": "Oyulmuş kütük sandal, küçük tekne (Eski Nors dilindeki 'bátr' ile doğrudan akrabadır ve Viking denizcilik mirasıyla Kuzey Avrupa'ya yayılmıştır)."
+            },
+            {
+                "era": "Old English (M.S. 8. – 11. yy)",
+                "word": "bāt",
+                "meaning": "Nehir ve kıyı sularında kullanılan küçük kürekli veya yelkenli tekne; yazılı İngilizcede en eski denizcilik terimlerinden biri olarak kayda geçmiştir."
+            },
+            {
+                "era": "Middle to Modern English (14. yy – Günümüz)",
+                "word": "bot / boot → boat",
+                "meaning": "Büyük Ünlü Kayması (Great Vowel Shift) sonrası modern /boʊt/ telaffuzuna ulaştı; 'lifeboat, steamboat, houseboat' gibi zengin bileşikler ile 'miss the boat' gibi dünyaca ünlü deyimler doğurdu ve Türkçeye 'bot' olarak ödünçlendi."
+            }
+        ],
+        "turkish_cognate_hint": {
+            "word": "Bot = Şişme Bot & Hücumbot (İng. Boat)",
+            "connection_type": "Direct Loanword",
+            "story": "İngilizce <b>boat</b> kelimesi Türkçeye doğrudan <b>bot</b> olarak geçmiştir: <i>şişme bot, cankurtaran botu, hücumbot, sahil güvenlik botu</i> hep bu kelimenin mirasıdır! Ancak burada Türk öğrencilerin bayıldığı harika bir ayırım vardır: Türkçede hem ayağa giyilen çizmeye hem de deniz aracına <i>bot</i> deriz, oysa İngilizcede bunlar iki farklı kelimedir—ayakkabı olan <b>boot</b> (/buːt/, Fransızca <i>botte</i>'tan), deniz aracı olan ise <b>boat</b> (/boʊt/)'tur. Tek bir harf ve ses farkıyla iki kelimeyi ömür boyu ayırt edebilirsiniz: <b>oa</b> harfleri suyun üzerindeki bir teknenin oval gövdesini andırır!",
+            "example": "İng. <b>boat</b> (/boʊt/) → Türk. <b>bot</b> (şişme bot, hücumbot) | Dikkat: Ayakkabı <b>boot</b> (/buːt/), deniz aracı <b>boat</b> (/boʊt/)!"
+        }
+    },
+    "stories": {
+        "A1": {
+            "tr": "Bugün güneş çok parlak ve deniz masmavi. Ailemle birlikte küçük bir adaya gitmek istiyoruz. Babam gülümseyerek sordu: 'Otobüsle mi gidelim yoksa <strong>tekneyle</strong> mi?' Kardeşimle aynı anda '<strong>Tekneyle</strong>!' diye bağırdık. İskelede bizi beyaz ve mavi boyalı sevimli bir <strong>tekne</strong> bekliyordu. <strong>Tekneye</strong> bindik, rüzgâr yüzümüze serin serin esti ve martılar yanımızdan uçtu. Yarım saat sonra adaya ulaştık; <strong>tekne</strong> yolculuğu günün en güzel anıydı.",
+            "en": "Today the sun is very bright and the sea is deep blue. My family and I want to visit a small island. My dad smiled and asked, 'Should we go by bus or by <strong>boat</strong>?' My sister and I shouted 'By <strong>boat</strong>!' at the same time. At the pier, a lovely white and blue <strong>boat</strong> was waiting for us. We got on the <strong>boat</strong>, a cool breeze touched our faces, and seagulls flew right beside us. Half an hour later we reached the island; the <strong>boat</strong> ride was the best part of the day."
+        },
+        "A2": {
+            "tr": "Geçen pazar sabahı hava çok sakindi, bu yüzden arkadaşlarımla göle gidip <strong>sandalla gezmeye</strong> karar verdik. Küçük bir iskeleden ahşap bir <strong>sandal</strong> kiraladık ve sırayla kürek çektik. Gölün ortasına ulaştığımızda uzakta rüzgârla süzülen üç beyaz <strong>yelkenli tekne</strong> gördük. Su o kadar berraktı ki küçük balıkları bile seçebiliyorduk. Öğleden sonra <strong>tekneyi</strong> kıyıya güvenle bağladık ve çay içerken önümüzdeki ay yeniden <strong>sandal gezintisine çıkmak</strong> için sözleştik.",
+            "en": "Last Sunday morning the weather was very calm, so my friends and I decided to go <strong>boating</strong> on the lake. We rented a wooden <strong>boat</strong> from a small pier and took turns rowing. When we reached the middle of the lake, we saw three white <strong>sailboats</strong> gliding gracefully in the breeze. The water was so clear that we could even spot little fish swimming below. In the afternoon, we tied the <strong>boat</strong> safely to the shore and promised over hot tea to go <strong>boating</strong> again next month."
+        },
+        "B1": {
+            "tr": "Fethiye'den hareket eden gezi <strong>teknesi</strong> koydan açılırken gökyüzü aniden koyu gri bulutlarla kaplandı. Yanımızdan hızla geçen bir <strong>sürat teknesi</strong> sert dalgalar bırakınca bazı yolcular telaşlandı. Kaptan sakin bir sesle mikrofonu aldı, herkesin can yeleğini kontrol etmesini istedi ve güvertenin yanındaki turuncu <strong>cankurtaran teknesini</strong> işaret ederek her önlemin hazır olduğunu söyledi. O yağmurlu yarım saat boyunca tanımadığımız onca insanla birbirimize sıcak çay ikram edip şakalaştık; fırtına dinip limana döndüğümüzde hepimiz <strong>aynı gemide</strong> olmanın insanları nasıl yakınlaştırdığını gülümseyerek konuştuk.",
+            "en": "As the tour <strong>boat</strong> departed from the bay in Fethiye, the sky suddenly filled with dark gray clouds. When a loud <strong>speedboat</strong> raced past us and sent tall waves rolling across the deck, several passengers grew anxious. The captain calmly picked up the microphone, asked everyone to check their life jackets, and pointed to the bright orange <strong>lifeboat</strong> mounted beside the deck to reassure us that every safety measure was ready. Throughout that rainy half hour, we shared hot tea and jokes with complete strangers; by the time the squall cleared and we returned to port, we were smiling about how being <strong>in the same boat</strong> brings people together."
+        },
+        "B2": {
+            "tr": "Yıllarca büyük bir şehirde sıkışık bir apartman dairesinde yaşadıktan sonra Deniz, eski bir kanala demirli sıcak bir <strong>yüzen ev</strong> ilanı gördü. Emlakçı, bu fiyata böyle bir yerin uzun süre kalmayacağını ve fazla düşünürse <strong>fırsatı kaçıracağını</strong> söyledi. Deniz deneyimli bir <strong>tekne kullanıcısı</strong> değildi ama gövde bakımından halat bağlamaya kadar her ayrıntıyı öğrenmeye kararlıydı. Başta kanalın eski sakinleri yeni bir komşunun sessiz topluluklarında <strong>kurulu düzeni bozacağından</strong> çekiniyordu; fakat Deniz komşularına taze kahve ikram edip onların kurallarına saygı gösterince, çok geçmeden küçük ahşap <strong>yüzen evi</strong> kanalın en sevilen durağı oldu.",
+            "en": "After living for years in a cramped city apartment, Deniz spotted a listing for a cozy <strong>houseboat</strong> moored along a quiet canal. The agent warned that a place at this price would not stay on the market long and that hesitating could mean <strong>missing the boat</strong> altogether. Deniz was not yet a seasoned <strong>boater</strong>, yet she was determined to learn every detail from hull maintenance to tying proper knots. At first, longtime canal residents worried that a newcomer might <strong>rock the boat</strong> in their peaceful community; however, once Deniz invited neighbors aboard for fresh coffee and respected their rhythms, her timber <strong>houseboat</strong> quickly became the warmest corner of the waterway."
+        },
+        "C1": {
+            "tr": "On dokuzuncu yüzyılın ortalarında yaşlı bir <strong>kayıkçı</strong>, yıllardır kürek çekerek yolcu taşıdığı geniş nehrin sisli kıyısında durmuş, tarihî bir ana tanıklık ediyordu: Kara dumanlar savurarak akıntıya karşı ilerleyen dev bir <strong>buharlı gemi</strong>, çarklarıyla suları yara yara rıhtıma yaklaşıyordu. İskeledeki pek çok kayıkçı bu yeniliğe öfkeyle sırt çevirirken, yaşlı adam akıntının yönünü sezdi; eski ahşap <strong>sandalına</strong> saplanıp kalırsa çağın <strong>fırsatını kaçıracağını</strong> biliyordu. Ertesi bahar bütün birikimiyle yeni buharlı filoya ortak olup adeta <strong>gemileri yaktı</strong>; fakat o görkemli güvertenin yanına, kendi elleriyle oyduğu ilk küçük sandalını da bir <strong>cankurtaran filikası</strong> olarak astırmayı ihmal etmedi.",
+            "en": "In the mid-nineteenth century, an aging <strong>boatman</strong> stood on the misty bank of the wide river where he had ferried passengers by oar for decades, witnessing a turning point in history: puffing plumes of dark smoke against the current, an immense <strong>steamboat</strong> churned steadily toward the wharf. While many oarsmen along the pier angrily dismissed the novelty, the old man sensed the shift in the tide; he knew that clinging stubbornly to his wooden <strong>boat</strong> would mean <strong>missing the boat</strong> on a new era. The following spring, he invested his entire savings in a share of the new steam line—deliberately <strong>burning his boats</strong> behind him—yet he still insisted on hoisting his first hand-carved skiff onto the grand deck as its backup <strong>lifeboat</strong>."
+        },
+        "C2": {
+            "tr": "Kıyı kasabasının mütevazı limanını dev bir lüks marinaya dönüştürmeyi hedefleyen şirket, belediye meclisi toplantısı öncesinde <strong>masraftan kaçınmayıp</strong> gösterişli bir tanıtım yemeği düzenlemişti. Projeyi destekleyenler, ekonomik canlılık uğruna kimsenin <strong>ortalığı karıştırmaması</strong> gerektiğini savunuyordu. Ancak yıllardır koyda <strong>yelkenli tekneleri</strong> onaran ustalar, balıkçılar ve eski <strong>yüzen evlerde</strong> yaşayan ressamlar o akşam sessiz kalmadı; çünkü kıyı ekosistemi zarar gördüğünde zengin yat sahiplerinden küçük <strong>tekne</strong> balıkçılarına kadar herkesin nihayetinde <strong>aynı gemide</strong> olacağını biliyorlardı. Söz alan yaşlı bir deniz biyoloğu, körfezin akıntı haritasını masaya serdiğinde salon derin bir sessizliğe gömüldü—bazen bir topluluğu ayakta tutan en bilgece hareket, tam da zamanında o <strong>düzeni sarsmaya</strong> cesaret etmektir.",
+            "en": "Ahead of the town council vote, the corporation hoping to convert the modest harbor into an exclusive mega-marina <strong>pushed the boat out</strong> with a lavish promotional banquet. Supporters of the redevelopment insisted that no one should <strong>rock the boat</strong> when new capital was finally flowing into the bay. Yet the shipwrights who had repaired wooden <strong>sailboats</strong> for generations, the local fishermen, and the painters living aboard weathered <strong>houseboats</strong> refused to stay silent that evening; they understood that once a coastal ecosystem collapses, everyone—from luxury yacht owners to humble <strong>boat</strong> crews—ends up <strong>in the same boat</strong>. When a veteran marine biologist unrolled the bay's current charts across the council table, a sober hush fell over the room—proving that sometimes the wisest way to preserve a community is to have the courage to <strong>rock the boat</strong> before it is too late."
+        }
+    }
+}

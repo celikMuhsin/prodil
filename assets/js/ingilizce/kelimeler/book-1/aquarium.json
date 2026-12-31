@@ -2,7 +2,7 @@
     "id": "aquarium",
     "meta": {
         "cefr_level": "A2",
-        "frequency_band": "Low Frequency",
+        "frequency_band": "Medium Frequency",
         "part_of_speech": [
             "noun"
         ]
@@ -19,57 +19,90 @@
     "definitions": [
         {
             "sense_id": "def_1",
-            "core_meaning_en": "a glass container for keeping fish and water animals",
-            "core_meaning_tr": "akvaryum (ev tipi)",
+            "core_meaning_en": "A transparent glass or acrylic tank filled with water in which fish, aquatic plants, and other water organisms are kept at home, in an office, or as a hobby.",
+            "core_meaning_tr": "Evde, ofiste veya hobi amacıyla balık, su bitkisi ve diğer su canlılarının beslendiği cam ya da akrilik akvaryum.",
             "context_tags": [
                 "hobby",
-                "home"
+                "home",
+                "daily_life"
             ],
+            "grammar_pattern": "a/the + [modifier] + aquarium | keep fish in an aquarium",
             "example": {
-                "sentence": "I have a goldfish in my aquarium.",
-                "translation": "Akvaryumumda bir japon balığım var."
+                "sentence": "She installed a quiet filter and a digital heater to keep the tropical fish healthy in her home <b>aquarium</b>.",
+                "translation": "Evindeki <b>akvaryumda</b> tropikal balıkları sağlıklı tutmak için sessiz bir filtre ve dijital bir ısıtıcı taktı."
             }
         },
         {
             "sense_id": "def_2",
-            "core_meaning_en": "a building where people go to see sea animals",
-            "core_meaning_tr": "dev akvaryum binası / su canlıları müzesi",
+            "core_meaning_en": "A large public building or marine institution containing extensive water tanks and underwater viewing tunnels where visitors observe aquatic life and learn about marine ecosystems.",
+            "core_meaning_tr": "Ziyaretçilerin deniz ve tatlı su canlılarını gözlemlediği, dev su tankları ve cam tüneller barındıran halka açık akvaryum binası veya su canlıları müzesi.",
             "context_tags": [
                 "tourism",
-                "education"
+                "education",
+                "conservation"
             ],
+            "grammar_pattern": "visit / go to the aquarium | at the aquarium",
             "example": {
-                "sentence": "We visited the Antalya Aquarium yesterday.",
-                "translation": "Dün Antalya Akvaryumu'nu ziyaret ettik."
+                "sentence": "During our summer holiday, we spent an unforgettable afternoon walking through the shark tunnel at the Antalya <b>Aquarium</b>.",
+                "translation": "Yaz tatilimizde Antalya <b>Akvaryumu</b>'ndaki köpekbalığı tünelinde yürüyerek unutulmaz bir öğleden sonra geçirdik."
+            }
+        },
+        {
+            "sense_id": "def_3",
+            "core_meaning_en": "A controlled miniature aquatic habitat maintained in a scientific laboratory or research facility to study water chemistry, marine biology, or endangered aquatic species (often pluralized as 'aquaria').",
+            "core_meaning_tr": "Su kimyası, deniz biyolojisi veya nesli tehlike altındaki türleri incelemek amacıyla bilimsel laboratuvarlarda kurulan kontrollü sucul yaşam ortamı.",
+            "context_tags": [
+                "science",
+                "biology",
+                "academic"
+            ],
+            "grammar_pattern": "experimental / laboratory aquaria | maintain an aquarium under controlled conditions",
+            "example": {
+                "sentence": "Marine biologists use temperature-controlled laboratory <b>aquaria</b> to measure how rising ocean acidity affects coral growth.",
+                "translation": "Deniz biyologları, artan okyanus asitliliğinin mercan büyümesini nasıl etkilediğini ölçmek için sıcaklık kontrollü laboratuvar <b>akvaryumları</b> kullanır."
             }
         }
     ],
     "grammar_profile": {
         "structures": [
             {
-                "pattern": "visit the aquarium",
+                "pattern": "at the aquarium vs. in the aquarium",
                 "usage_level": "Core",
-                "notes_tr": "Müze/bina anlamında kullanıldığında genellikle 'the' alır.",
-                "example": "We are going to visit the aquarium this weekend.",
-                "example_tr": "Bu hafta sonu akvaryumu ziyaret edeceğiz."
+                "notes_tr": "Türkçede her ikisi de 'akvaryumda' şeklinde çevrilir ama İngilizcede kritik bir anlam farkı vardır. Halka açık büyük akvaryum tesisini ziyaret ederken <b>at the aquarium</b> (mekân/bina olarak) kullanılır; su dolu cam tankın fiziksel içindeki balık, bitki veya su için ise <b>in the aquarium</b> kullanılır.",
+                "example": "We saw giant manta rays <b>at the aquarium</b>, while tiny seahorses hid among the plants <b>in the aquarium</b>.",
+                "example_tr": "Dev akvaryum tesisinde (<b>at the aquarium</b>) dev vatozlar gördük; minik denizatı ise tankın içindeki (<b>in the aquarium</b>) bitkilerin arasına saklanmıştı."
             },
             {
-                "pattern": "setup an aquarium",
-                "usage_level": "Intermediate",
-                "notes_tr": "Akvaryum kurmak için 'set up' fiili kullanılır.",
-                "example": "He wants to set up a saltwater aquarium.",
-                "example_tr": "Tuzlu su akvaryumu kurmak istiyor."
+                "pattern": "set up / maintain / clean / stock an aquarium",
+                "usage_level": "Core",
+                "notes_tr": "Akvaryum kurmak için <b>set up</b> öbek fiili ayrı yazılır (bitişik yazılan <b>setup</b> isimdir, fiil olarak kullanılmaz!). Düzenli bakım için <b>maintain</b>, cam/su temizliği için <b>clean</b>, içine balık eklemek için <b>stock</b> fiili tercih edilir.",
+                "example": "Before you <b>stock an aquarium</b> with delicate reef fish, you must <b>set up</b> the filtration cycle properly.",
+                "example_tr": "Bir <b>akvaryumu</b> hassas resif balıklarıyla doldurmadan önce filtreleme döngüsünü düzgünce <b>kurmalısınız</b>."
+            },
+            {
+                "pattern": "aquarium + [noun] (Compound Noun Adjunct)",
+                "usage_level": "Core",
+                "notes_tr": "<b>Aquarium</b> sözcüğü başka isimlerin önüne gelerek sıfat görevi (noun adjunct) üstlenebilir: <b>aquarium filter</b> (akvaryum filtresi), <b>aquarium heater</b> (akvaryum ısıtıcısı), <b>aquarium pump</b> (hava motoru), <b>aquarium lighting</b> (aydınlatma). Bu durumda daima tekil kalır.",
+                "example": "A reliable <b>aquarium filter</b> and a thermostat-controlled <b>aquarium heater</b> are essential for tropical species.",
+                "example_tr": "Güvenilir bir <b>akvaryum filtresi</b> ve termostatlı bir <b>akvaryum ısıtıcısı</b> tropikal türler için şarttır."
+            },
+            {
+                "pattern": "Dual Plural: aquariums vs. aquaria (Latin -um → -a)",
+                "usage_level": "Advanced",
+                "notes_tr": "Latince kökenli olduğu için iki geçerli çoğulu vardır: Gündelik İngilizcede düzenli <b>aquariums</b> yaygındır; akademik, bilimsel ve biyoloji metinlerinde ise Latince çoğul <b>aquaria</b> sıkça görülür (aynı kural: <i>datum/data, medium/media, bacterium/bacteria, stratum/strata</i>). <b>Aquaria</b> çoğul olduğu için daima çoğul fiil alır (<b>aquaria are / were / have</b>).",
+                "example": "Public <b>aquariums</b> attract millions of tourists, whereas university <b>aquaria</b> are reserved strictly for ecological research.",
+                "example_tr": "Halka açık <b>akvaryumlar</b> milyonlarca turisti çekerken, üniversite <b>akvaryumları</b> yalnızca ekolojik araştırmalar için ayrılmıştır."
             }
         ],
         "tense_logic": {
-            "why_use_it": "Latince kökenli kelime.",
+            "why_use_it": "Türkçe konuşan öğrenciler <b>aquarium</b> kelimesini cümle içinde kullanırken iki temel dilbilgisi tuzağına düşer: Birincisi, Türkçedeki tek '-da/-de' bulunma ekinin İngilizcede <b>at the aquarium</b> (ziyaret edilen halka açık bina) ile <b>in the aquarium</b> (su dolu cam tankın içi) olarak ayrılmasıdır. İkincisi ise YDS ve YÖKDİL Fen metinlerinde geçen Latince çoğul <b>aquaria</b> biçiminin sonundaki '-a' harfi yüzünden tekil sanılıp yanlışlıkla tekil fiille (<i>*aquaria is</i>) çekimlenmesidir.",
             "critical_comparison": {
-                "context": "Plural: Aquariums vs Aquaria",
-                "rule": "İngilizcede her ikisi de doğrudur. 'Aquariums' günlük dilde daha yaygındır. 'Aquaria' ise daha bilimsel/teknik metinlerde geçer.",
-                "example_wrong": "The museum has two big aquaria.",
-                "example_wrong_tr": "Müzenin iki büyük akvaryumu var. (Doğru ama çok resmi/eski)",
-                "example_right": "The museum has two big aquariums.",
-                "example_right_tr": "Müzenin iki büyük akvaryumu var. (Daha yaygın ve doğal)"
+                "context": "Edat Tuzağı: 'at the aquarium' (Tesis) vs. 'in the aquarium' (Tankın İçi)",
+                "rule": "Bir ziyaretçi olarak dev akvaryum binasında bulunduğunuzu anlatırken <b>at the aquarium</b> kullanın. İnsanlar için <b>in the aquarium</b> demek, dinleyicide cam tankın içine girip balıklarla yüzdüğünüz gibi komik bir imge oluşturur. Tankın içindeki canlılar ve ekipmanlar için <b>in the aquarium</b> doğrudur.",
+                "example_wrong": "We spent three wonderful hours in the aquarium watching sharks and penguins.",
+                "example_wrong_tr": "Köpekbalıklarını ve penguenleri izleyerek akvaryumun (tankın!) içinde üç harika saat geçirdik. (Hatalı edat: ziyaret edilen tesis için 'at' gerekir)",
+                "example_right": "We spent three wonderful hours <b>at the aquarium</b> watching sharks in the main tank.",
+                "example_right_tr": "Ana tanktaki köpekbalıklarını izleyerek <b>akvaryumda</b> (tesiste) üç harika saat geçirdik."
             }
         }
     },
@@ -78,124 +111,166 @@
         "levels": [
             {
                 "cefr": "A1",
-                "en": "The fish in the aquarium are orange.",
-                "tr": "Akvaryumdaki balıklar turuncudur.",
-                "grammar_focus": "Preposition Phrase (in the...)"
+                "en": "There are five colorful fish swimming in my small <b>aquarium</b>.",
+                "tr": "Küçük <b>akvaryumumda</b> yüzen beş renkli balık var.",
+                "grammar_focus": "There are + prepositional phrase (in my aquarium)"
             },
             {
                 "cefr": "A2",
-                "en": "We saw a shark at the aquarium.",
-                "tr": "Akvaryumda (dev akvaryum binası) bir köpekbalığı gördük.",
-                "grammar_focus": "Past Simple"
+                "en": "Last Sunday, our class visited the city <b>aquarium</b> and watched a diver feed the rays.",
+                "tr": "Geçen pazar sınıfımız şehir <b>akvaryumunu</b> ziyaret etti ve bir dalgıcın vatozları beslemesini izledi.",
+                "grammar_focus": "Past Simple + perception verb (watch sb do sth)"
             },
             {
                 "cefr": "B1",
-                "en": "Keeping an aquarium requires patience and regular cleaning.",
-                "tr": "Akvaryum beslemek (bakmak), sabır ve düzenli temizlik gerektirir.",
-                "grammar_focus": "Gerund Subject"
+                "en": "Maintaining a saltwater <b>aquarium</b> requires checking the water salinity and cleaning the filter every week.",
+                "tr": "Tuzlu su <b>akvaryumunun</b> bakımını yapmak, her hafta suyun tuzluluğunu kontrol etmeyi ve filtreyi temizlemeyi gerektirir.",
+                "grammar_focus": "Gerund subject (Maintaining...) + parallel gerund objects"
             },
             {
                 "cefr": "B2",
-                "en": "The marine biologist works at the city aquarium.",
-                "tr": "Deniz biyoloğu şehir akvaryumunda çalışıyor.",
-                "grammar_focus": "Professional Vocabulary"
+                "en": "Although many visitors come to the public <b>aquarium</b> purely for entertainment, its primary mission is marine conservation.",
+                "tr": "Pek çok ziyaretçi halka açık <b>akvaryuma</b> yalnızca eğlence için gelse de tesisin asıl misyonu denizleri korumaktır.",
+                "grammar_focus": "Concessive clause (Although...) + contrast structure"
             },
             {
                 "cefr": "C1",
-                "en": "Public aquariums play a vital role in the conservation of endangered species.",
-                "tr": "Halka açık akvaryumlar, nesli tükenmekte olan türlerin korunmasında hayati bir rol oynar.",
-                "grammar_focus": "Academic (conservation, endangered)"
+                "en": "Because closed-system laboratory <b>aquaria</b> replicate natural reef conditions with remarkable precision, scientists can observe coral bleaching without disturbing wild ecosystems.",
+                "tr": "Kapalı sistem laboratuvar <b>akvaryumları</b> doğal resif koşullarını dikkate değer bir hassasiyetle taklit ettiği için, bilim insanları vahşi ekosistemleri bozmadan mercan beyazlamasını gözlemleyebilir.",
+                "grammar_focus": "Academic Latin plural (aquaria + plural verb) + causal clause"
             }
         ]
     },
     "collocations": {
         "modifiers_adverbs": [
             {
-                "turkish": "tuzlu su",
-                "word": "saltwater",
-                "strength": "specific",
-                "example": "Saltwater aquariums are harder to maintain.",
-                "example_tr": "Tuzlu su akvaryumlarının bakımı daha zordur."
-            },
-            {
-                "turkish": "tatlı su",
-                "word": "freshwater",
-                "strength": "specific",
-                "example": "Goldfish live in freshwater aquariums.",
-                "example_tr": "Japon balıkları tatlı su akvaryumlarında yaşar."
-            },
-            {
-                "turkish": "halka açık (dev)",
+                "turkish": "halka açık (dev) akvaryum",
                 "word": "public",
-                "strength": "standard",
-                "example": "We visited the public aquarium downtown.",
-                "example_tr": "Şehir merkezindeki halka açık akvaryumu ziyaret ettik."
+                "strength": "strong",
+                "example": "The newly renovated <b>public aquarium</b> features a 130-meter glass underwater tunnel.",
+                "example_tr": "Yeni yenilenen <b>halka açık akvaryum</b> 130 metrelik cam bir su altı tüneline sahip."
+            },
+            {
+                "turkish": "tuzlu su akvaryumu",
+                "word": "saltwater",
+                "strength": "strong",
+                "example": "A <b>saltwater aquarium</b> can house vibrant clownfish and living coral colonies.",
+                "example_tr": "Bir <b>tuzlu su akvaryumu</b> canlı renkli palyaço balıklarına ve yaşayan mercan kolonilerine ev sahipliği yapabilir."
+            },
+            {
+                "turkish": "tatlı su akvaryumu",
+                "word": "freshwater",
+                "strength": "strong",
+                "example": "Beginners are usually advised to start with a low-maintenance <b>freshwater aquarium</b>.",
+                "example_tr": "Yeni başlayanlara genellikle bakımı kolay bir <b>tatlı su akvaryumu</b> ile başlamaları tavsiye edilir."
+            },
+            {
+                "turkish": "deniz akvaryumu (deniz canlıları)",
+                "word": "marine",
+                "strength": "strong",
+                "example": "Running a <b>marine aquarium</b> demands careful control of pH levels, lighting, and calcium.",
+                "example_tr": "Bir <b>deniz akvaryumu</b> işletmek; pH değerlerinin, aydınlatmanın ve kalsiyumun dikkatle kontrol edilmesini gerektirir."
+            },
+            {
+                "turkish": "ev tipi akvaryum",
+                "word": "home",
+                "strength": "medium",
+                "example": "Even a modest <b>home aquarium</b> needs a reliable filter and heater to stay balanced.",
+                "example_tr": "Mütevazı bir <b>ev tipi akvaryum</b> bile dengede kalmak için güvenilir bir filtreye ve ısıtıcıya ihtiyaç duyar."
             }
         ],
         "verbs_preceding": [
             {
-                "turkish": "bakımını yapmak",
+                "turkish": "bakımını yapmak / dengede tutmak",
                 "word": "maintain",
-                "example": "It takes time to maintain a large aquarium.",
-                "example_tr": "Büyük bir akvaryumun bakımını yapmak zaman alır."
+                "example": "It takes patience and weekly water tests to <b>maintain an aquarium</b> properly.",
+                "example_tr": "Bir <b>akvaryumun bakımını</b> düzgün yapmak sabır ve haftalık su testleri gerektirir."
             },
             {
-                "turkish": "kurmak",
+                "turkish": "temizlemek",
+                "word": "clean",
+                "example": "We <b>clean the aquarium</b> glass and replace twenty percent of the water every Sunday.",
+                "example_tr": "Her pazar <b>akvaryumun</b> camını <b>temizliyor</b> ve suyun yüzde yirmisini değiştiriyoruz."
+            },
+            {
+                "turkish": "kurmak / hazırlamak",
                 "word": "set up",
-                "example": "I want to set up a tropical aquarium.",
-                "example_tr": "Tropikal bir akvaryum kurmak istiyorum."
+                "example": "Before buying any fish, read a guide on how to <b>set up an aquarium</b> safely.",
+                "example_tr": "Herhangi bir balık satın almadan önce güvenli bir şekilde <b>akvaryum kurma</b> rehberi okuyun."
             },
             {
-                "turkish": "balıkla doldurmak",
+                "turkish": "canlı/balık yerleştirmek (doldurmak)",
                 "word": "stock",
-                "example": "He stocked the aquarium with neon tetras.",
-                "example_tr": "Akvaryumu neon tetra balıklarıyla doldurdu."
+                "example": "Avoid overfeeding or trying to <b>stock the aquarium</b> with incompatible fish species.",
+                "example_tr": "Aşırı yem vermekten veya <b>akvaryumu</b> birbiriyle uyumsuz balık türleriyle <b>doldurmaktan</b> kaçının."
+            },
+            {
+                "turkish": "ziyaret etmek / gezmek",
+                "word": "visit",
+                "example": "Thousands of families <b>visit the aquarium</b> each weekend to see the rescued sea turtles.",
+                "example_tr": "Her hafta sonu binlerce aile kurtarılan deniz kaplumbağalarını görmek için <b>akvaryumu ziyaret ediyor</b>."
             }
         ]
     },
     "lexical_nuance": {
         "synonym_scale": {
-            "concept": "Enclosures for Aquatic Life",
-            "turkishConcept": "Su Canlıları Alanları",
+            "concept": "Enclosed Habitats & Exhibition Spaces for Aquatic and Natural Life",
+            "turkishConcept": "Su ve Doğa Canlıları İçin Cam Yaşam Alanları ve Sergi Tesisleri",
+            "description": "Tek bir balık için kullanılan basit ve filtresiz cam fanustan (fishbowl), standart ev tipi balık tankına (fish tank), kara ve bitki karşılığı olan teraryuma (terrarium), kapsamlı ev veya şehir akvaryumuna (aquarium) ve açık deniz memelilerini barındıran devasa okyanus parklarına (oceanarium) uzanan ölçek.",
             "scale": [
                 {
                     "value": 2,
                     "word": "fishbowl",
-                    "turkish": "fanus",
-                    "note": "Küçük, yuvarlak, filtresiz cam kap (genellikle Japon balığı için)",
-                    "description_tr": "Genellikle tek bir balık için kullanılan küçük, yuvarlak cam kap.",
-                    "example_en": "You shouldn't keep a goldfish in a small bowl.",
-                    "example_tr": "Bir japon balığını küçük bir fanusta beslememelisin.",
+                    "turkish": "cam fanus",
+                    "note": "Küçük, küresel ve genellikle filtresiz kap",
+                    "usage": "Everyday / Informal (modern veterinerlerce önerilmez)",
+                    "description_tr": "Genellikle tek bir Japon balığı için kullanılan küçük, yuvarlak cam kaptır. Oksijen ve filtrasyon yetersizliği nedeniyle günümüzde hayvan refahı açısından eleştirilir; mecazen 'göz önünde yaşama' deyiminde geçer.",
+                    "example_en": "Experts warn that keeping a goldfish in a tiny <b>fishbowl</b> without a filter harms its health.",
+                    "example_tr": "Uzmanlar bir Japon balığını filtresiz küçük bir <b>fanusta</b> beslemenin sağlığına zarar verdiği konusunda uyarıyor.",
                     "strength": "Basit"
                 },
                 {
-                    "value": 5,
+                    "value": 4,
                     "word": "fish tank",
-                    "turkish": "balık tankı",
-                    "note": "Ev tipi, genellikle dikdörtgen cam sistem",
-                    "description_tr": "Evde balık beslemek için kullanılan standart dikdörtgen cam prizmadır.",
-                    "example_en": "He cleaned the algae off the fish tank.",
-                    "example_tr": "Balık tankındaki yosunları temizledi.",
+                    "turkish": "balık tankı / ev akvaryumu",
+                    "note": "Günlük dilde ev tipi dikdörtgen cam tank",
+                    "usage": "Everyday / Informal-Neutral",
+                    "description_tr": "Ev veya ofiste kullanılan standart cam tankı anlatmak için gündelik konuşmada 'aquarium' yerine en sık tercih edilen samimi ifadedir; halka açık büyük binalar için kullanılmaz.",
+                    "example_en": "Could you help me scrub the algae off the back wall of the <b>fish tank</b>?",
+                    "example_tr": "<b>Balık tankının</b> arka duvarındaki yosunları kazımama yardım edebilir misin?",
                     "strength": "Standart"
+                },
+                {
+                    "value": 6,
+                    "word": "terrarium",
+                    "turkish": "teraryum (kara/bitki cam ekosistemi)",
+                    "note": "Aqua (su) yerine Terra (toprak) karşılığı",
+                    "usage": "Neutral / Hobby & Botany",
+                    "description_tr": "Akvaryumun su yerine toprak, yosun, bitki veya sürüngen barındıran kara karşılığıdır. Aynı Latince '-arium' (yer/kap) ekini taşır ve kelime ailelerini kıyaslamak için harika bir eşleştirme sunar.",
+                    "example_en": "Unlike a water-filled aquarium, a sealed glass <b>terrarium</b> sustains ferns and moss with minimal watering.",
+                    "example_tr": "Su dolu bir akvaryumun aksine, kapalı cam bir <b>teraryum</b> eğrelti otlarını ve yosunları çok az sulamayla yaşatır.",
+                    "strength": "Karşıt Ortam"
                 },
                 {
                     "value": 8,
                     "word": "aquarium",
-                    "turkish": "akvaryum",
-                    "note": "Hem evdeki tank hem de devasa turistik tesis",
-                    "description_tr": "Hem ev tipi tankı hem de içinde gezilebilen büyük su canlıları müzesini ifade eder.",
-                    "example_en": "The city aquarium has a shark tunnel.",
-                    "example_tr": "Şehir akvaryumunda bir köpekbalığı tüneli var.",
+                    "turkish": "akvaryum (ev tipi sistem veya şehir müzesi)",
+                    "note": "Hem donanımlı ev tankı hem halka açık tesis",
+                    "usage": "Core / Neutral & Academic",
+                    "description_tr": "Hem filtreli, ısıtıcılı gelişmiş ev/laboratuvar tanklarını hem de içinde su altı tünelleri bulunan büyük şehir akvaryumlarını kapsayan en yetkin ve çok yönlü terimdir.",
+                    "example_en": "The city <b>aquarium</b> runs a rehabilitation program for injured Mediterranean loggerhead turtles.",
+                    "example_tr": "Şehir <b>akvaryumu</b> yaralı Akdeniz caretta caretta kaplumbağaları için bir rehabilitasyon programı yürütüyor.",
                     "strength": "Kapsamlı"
                 },
                 {
                     "value": 10,
                     "word": "oceanarium",
-                    "turkish": "okyanus akvaryumu",
-                    "note": "Açık denize bağlı veya devasa deniz parkı (SeaWorld vb.)",
-                    "description_tr": "Okyanus canlılarını büyük ölçekte barındıran devasa tesistir.",
-                    "example_en": "The oceanarium houses whales and dolphins.",
-                    "example_tr": "Okyanus akvaryumu balinalara ve yunuslara ev sahipliği yapıyor.",
+                    "turkish": "okyanus akvaryumu / dev deniz parkı",
+                    "note": "Büyük deniz memelilerini barındıran dev tesis",
+                    "usage": "Formal / Tourism & Marine Science",
+                    "description_tr": "Sıradan bir akvaryumdan çok daha büyük ölçekli, çoğu zaman deniz kenarında kurulu ve büyük köpekbalıkları, yunuslar veya beluga balinaları gibi okyanus canlılarını barındıran dev tesistir.",
+                    "example_en": "The Lisbon <b>Oceanarium</b> features a five-million-liter central tank simulating an open ocean habitat.",
+                    "example_tr": "Lizbon <b>Okyanus Akvaryumu</b>, açık okyanus yaşam alanını canlandıran beş milyon litrelik merkezi bir tanka sahiptir.",
                     "strength": "Devasa"
                 }
             ]
@@ -205,195 +280,301 @@
     "pragmatics": {
         "idioms_and_phrases": [
             {
-                "phrase": "living in a fishbowl",
-                "meaning_tr": "kendi halinde/göz önünde yaşamak (gizlisi saklısı olmamak)",
+                "phrase": "live in a fishbowl / the aquarium effect",
+                "meaning_tr": "Sürekli göz önünde yaşamak, mahremiyeti olmadan her hareketi izlenmek",
                 "register": "idiomatic",
-                "example": "Celebrities often feel like they are living in a fishbowl.",
-                "example_tr": "Ünlüler genellikle fanusta yaşıyormuş gibi hissederler (her an izleniyorlar)."
+                "example": "Politicians and celebrities often complain that social media forces their families to <b>live in a fishbowl</b>.",
+                "example_tr": "Siyasetçiler ve ünlüler, sosyal medyanın ailelerini adeta <b>cam bir fanusta (sürekli göz önünde) yaşamaya</b> zorladığından sıkça yakınır."
+            },
+            {
+                "phrase": "home aquarist",
+                "meaning_tr": "Ev akvaristi / evde bilinçli biçimde akvaryum ekosistemi kuran hobi sahibi",
+                "register": "neutral",
+                "example": "Even an experienced <b>home aquarist</b> checks ammonia and nitrate levels before adding new shrimp.",
+                "example_tr": "Deneyimli bir <b>ev akvaristi</b> bile yeni karides eklemeden önce amonyak ve nitrat seviyelerini kontrol eder."
+            },
+            {
+                "phrase": "go to / visit the aquarium",
+                "meaning_tr": "Şehir akvaryumunu gezmek (yaygın hafta sonu/aile etkinliği kalıbı)",
+                "register": "neutral",
+                "example": "Whenever it rains during the school holidays, families love to <b>go to the aquarium</b>.",
+                "example_tr": "Okul tatillerinde ne zaman yağmur yağsa aileler <b>akvaryuma gitmeye</b> bayılır."
+            },
+            {
+                "phrase": "aquarium keeping / the aquarium hobby",
+                "meaning_tr": "Akvaryumculuk / su canlısı besleme ve su altı ekosistemi kurma hobisi",
+                "register": "neutral",
+                "example": "Modern <b>aquarium keeping</b> blends biology, water chemistry, and Japanese landscape art.",
+                "example_tr": "Modern <b>akvaryumculuk</b>; biyoloji, su kimyası ve Japon peyzaj sanatını bir araya getirir."
             }
         ],
         "sociolinguistics": {
-            "topic": "Conservation",
-            "note_en": "Modern aquariumsbrand themselves as 'conservation centers' rather than zoos to emphasize their role in saving endangered species.",
-            "note_tr": "Modern akvaryumlar kendilerini hayvanat bahçesi olarak değil, 'koruma merkezi' olarak tanıtır."
+            "topic": "From Victorian Spectacle to Marine Conservation Discourse",
+            "note_en": "Modern public aquariums deliberately brand themselves as 'marine conservation and education centers' rather than mere tourist attractions or zoos. In contemporary English discourse, discussions about aquariums frequently reflect a tension between public education, species rescue, and ethical debates over keeping intelligent marine mammals in captivity.",
+            "note_tr": "Modern halka açık akvaryumlar kendilerini artık yalnızca turistik bir eğlence alanı olarak değil, bilinçli olarak <b>'deniz koruma, araştırma ve eğitim merkezi'</b> (marine conservation center) kimliğiyle konumlandırır. Çağdaş İngilizce basında ve akademik tartışmalarda akvaryumlar; deniz okuryazarlığı kazandırma ve nesli tükenen türleri kurtarma faydası ile zeki deniz canlılarını esaret (<b>captivity</b>) altında tutmanın etiği arasındaki gerilim ekseninde ele alınır."
         }
     },
     "cultural_context": {
         "register": {
             "level": "neutral",
-            "description": "Bilimsel ve günlük dilde kullanılır."
+            "description": "Gündelik aile sohbetlerinden ('trip to the aquarium') profesyonel hobici yayınlarına ve yüksek düzeyli deniz biyolojisi makalelerine ('experimental aquaria') kadar her bağlamda rahatlıkla kullanılan nötr ve saygın bir sözcüktür."
         },
         "inclusive_language": null,
         "grammar_nuance": {
-            "title": "Plural: Aquariums vs Aquaria",
-            "content": "Latince kökenli olduğu için çoğulu 'Aquaria' olabilir ama modern İngilizcede %95 oranında 'Aquariums' kullanılır. 'Aquaria' aşırı teknik kaçar."
+            "title": "Aquariums vs. Aquaria: Latince Çoğul Kuralı (-um → -a)",
+            "content": "İngilizceye Latinceden geçmiş pek çok <b>-um</b> son ekli bilim kelimesi gibi <b>aquarium</b> da iki çoğul biçime sahiptir:<br>1) <b>aquariums</b>: Günlük konuşma, haberler ve turizm metinlerinde %90'ın üzerinde tercih edilen düzenli çoğul (<i>'We visited two aquariums in Istanbul.'</i>).<br>2) <b>aquaria</b>: Deniz biyolojisi, ekoloji dergileri ve YÖKDİL Fen metinlerinde sık rastlanan resmi Latince çoğul (<i>'The aquaria were illuminated for twelve hours daily.'</i>).<br>Aynı kalıbı şu yüksek frekanslı sınav kelimelerinde de görürsünüz: <b>bacterium → bacteria</b>, <b>datum → data</b>, <b>medium → media</b>, <b>curriculum → curricula</b>, <b>stratum → strata</b>."
         },
         "business_english": {
-            "title": "Aquascape",
-            "content": "Akvaryum peyzajı mimarlığına 'Aquascaping' denir. Bu, niş bir iş koludur ve sanat dalı olarak kabul edilir.",
+            "title": "Eko-Turizm, Biyofilik Ofis Tasarımı ve 'Aquascaping' Endüstrisi",
+            "content": "Akvaryum sektörü günümüzde milyarlarca dolarlık çok katmanlı bir küresel ekonomidir. Şehir akvaryumları kent markalaşması ve <b>ekoturizm (ecotourism)</b> gelirlerinin lokomotifi olurken; kurumsal dünyada stres azaltıcı <b>biyofilik tasarım (biophilic design)</b> kapsamında otel lobileri, hastaneler ve teknoloji ofisleri özel tasarımlı su altı peyzajlarına (<b>aquascaping</b>) yatırım yapmaktadır. Sürdürülebilir süs balığı ticareti ve mercan çiftçiliği (coral aquaculture) de hızla büyüyen niş iş alanlarıdır.",
             "keywords": [
-                "hardscape",
-                "substrate",
-                "flora"
+                "ecotourism",
+                "aquascaping",
+                "biophilic design",
+                "ornamental fish trade",
+                "marine conservation"
             ]
         },
         "trivia": {
-            "title": "Feng Shui",
-            "content": "Asya kültüründe ve Feng Shui felsefesinde akvaryumlar zenginlik ve bereket getirdiğine inanıldığı için iş yerlerinde çok yaygındır."
+            "title": "1850'lerin Viktorya Dönemi 'Akvaryum Çılgınlığı' ve Feng Shui",
+            "content": "Dünyanın ilk halka açık akvaryumu 1853 yılında Londra Hayvanat Bahçesi'nde ('The Fish House') açıldı ve İngiliz doğa bilimci <b>Philip Henry Gosse</b> aynı yıl <i>aquarium</i> sözcüğünü bugünkü biyolojik anlamıyla literatüre kazandırdı. O dönemde İngiltere'de öylesine büyük bir <b>Viktorya akvaryum çılgınlığı</b> yaşandı ki, orta sınıf salonlarında deniz anemonlu cam tank bulundurmak statü sembolüne dönüştü. Doğu Asya kültüründe ve <b>Feng Shui</b> geleneğinde ise akan su ve canlı balıkların bolluk, uyum ve bereket getirdiğine inanıldığı için ofis girişlerinde akvaryum bulundurmak bugün hâlâ çok yaygındır."
         }
     },
     "exam_strategies": {
         "frequency": {
-            "yds": 20,
-            "yokdil": 30,
-            "ydt": 25,
-            "description": "Çevre ve Biyoloji metinlerinde (Environment/Biology) nadiren çıkar."
+            "yds": 28,
+            "yokdil": 42,
+            "ydt": 30,
+            "description": "Özellikle YÖKDİL Fen Bilimleri (biyoloji, ekoloji, deniz bilimleri) metinlerinde hem doğrudan ('aquarium / aquaria') hem de 'aqua-' köklü akrabaları ('aquatic', 'aquaculture', 'aquifer', 'aqueduct') üzerinden sıkça karşımıza çıkar; YDS ve YDT'de ise çevre, hayvan hakları ve edat/çoğul tuzaklarıyla test edilir."
         },
         "vocabulary": [
             {
-                "title": "Tank",
-                "content": "Sınavda 'aquarium' yerine 'tank' veya 'vessel' kelimeleri eş anlamlı olarak kullanılabilir.",
-                "example": "Always clean the fish <b>tank</b> regularly.",
-                "example_tr": "Balık tankını (akvaryumu) her zaman düzenli temizleyin."
+                "title": "Latince 'aqua-' Köküyle Tek Hamlede 6 Sınav Kelimesi Çözme",
+                "content": "YÖKDİL Fen ve YDS'de bilmediğiniz bir kelime <b>aqua-</b> veya <b>aqui-</b> ile başlıyorsa anlamı mutlaka <b>SU</b> ile ilgilidir: <b>aquatic</b> (sucul), <b>aquaculture</b> (su ürünleri yetiştiriciliği), <b>aqueduct</b> (su kemeri), <b>aquifer</b> (yer altı su tabakası), <b>subaquatic</b> (su altı), <b>semi-aquatic</b> (yarı sucul). Bu kök farkındalığı paragraf anlama hızınızı ciddi biçimde artırır.",
+                "example": "Sustainable <b>aquaculture</b> helps meet global protein demand without depleting wild <b>aquatic</b> stocks.",
+                "example_tr": "Sürdürülebilir <b>su ürünleri yetiştiriciliği</b>, vahşi <b>sucul</b> stokları tüketmeden küresel protein talebini karşılamaya yardımcı olur."
             },
             {
-                "title": "Marine vs Aquatic",
-                "content": "'Marine' (deniz/tuzlu su) ve 'Aquatic' (sucul/genel) ayrımına dikkat edin. Akvaryumlar her ikisini de barındırabilir.",
-                "example": "This aquarium houses both <b>marine</b> and freshwater species.",
-                "example_tr": "Bu akvaryum hem deniz hem de tatlı su türlerini barındırır."
+                "title": "Marine vs. Aquatic vs. Freshwater Ayrımı",
+                "content": "Biyoloji ve çevre paragraflarında <b>marine</b> yalnızca <i>deniz / tuzlu su</i> canlılarını, <b>freshwater</b> <i>tatlı su</i> (nehir/göl) canlılarını, <b>aquatic</b> ise <i>hem tatlı hem tuzlu tüm su ortamlarını</i> kapsar. Şıklarda 'marine species' yerine 'freshwater species' konarak yapılan ince anlam çeldiricilerine dikkat edin.",
+                "example": "The research center operates separate filtration loops for its <b>marine</b> and <b>freshwater</b> aquaria.",
+                "example_tr": "Araştırma merkezi, <b>deniz</b> ve <b>tatlı su</b> akvaryumları için ayrı filtrasyon devreleri çalıştırıyor."
+            },
+            {
+                "title": "Okuma Parçalarında Paraphrase (Yeniden İfade) Eşleşmeleri",
+                "content": "Soru kökünde <b>aquarium</b> geçerken paragrafta <b>glass tank, artificial aquatic habitat, marine exhibition facility</b> veya <b>enclosed water system</b> ifadeleri kullanılabilir. Bu kavramsal eşleşmeleri hızlıca yakalamak doğru şıkka götürür.",
+                "example": "Replicating ocean currents inside an <b>enclosed artificial habitat</b> requires advanced engineering.",
+                "example_tr": "<b>Kapalı yapay bir yaşam alanı</b> içinde okyanus akıntılarını taklit etmek ileri mühendislik gerektirir."
             }
         ],
-        "grammar": [],
+        "grammar": [
+            {
+                "title": "Latince '-um / -a' Çoğul Tuzağı (aquarium → aquaria)",
+                "content": "YDS ve YÖKDİL özne-fiil uyumu (subject-verb agreement) ve zamir referansı sorularında <b>aquaria</b>, <b>bacteria</b>, <b>data</b>, <b>media</b>, <b>criteria</b>, <b>phenomena</b> gibi '-a' ile biten kelimeler öğrencilere tekil gibi görünür. Oysa bunlar <b>çoğuldur</b> ve <b>are / were / have / they / these</b> ile kullanılır!",
+                "example": "Several laboratory <b>aquaria were</b> (NOT was) contaminated after a power outage disabled the filters.",
+                "example_tr": "Elektrik kesintisi filtreleri devre dışı bıraktıktan sonra birkaç laboratuvar <b>akvaryumu</b> kirlendi."
+            },
+            {
+                "title": "'at the aquarium' vs. 'in the aquarium' Edat Sorusu",
+                "content": "Edat (preposition) sorularında özne bir ziyaretçi veya çalışan ise tesis/kurum için <b>at the aquarium</b>; özne balık, yosun, mercan veya su parametresi ise tankın içi için <b>in the aquarium</b> seçilir.",
+                "example": "Dr. Demir works as a curator <b>at the aquarium</b> and monitors the coral colonies growing <b>in the aquarium</b>.",
+                "example_tr": "Dr. Demir <b>akvaryumda</b> (tesiste) küratör olarak çalışıyor ve <b>akvaryumun içinde</b> büyüyen mercan kolonilerini izliyor."
+            }
+        ],
         "reading": [
             {
-                "title": "Esaret Tartışması",
-                "content": "Parçada 'captivity' (esaret) ve 'conservation' (koruma) zıtlığı varsa, konu hayvanat bahçeleri veya akvaryumların etiğidir.",
-                "example": "Some argue that keeping whales in <b>captivity</b> is cruel.",
-                "example_tr": "Bazıları balinaları esaret altında tutmanın zalimce olduğunu savunur."
+                "title": "Captivity vs. Conservation (Esaret ve Koruma Tartışması)",
+                "content": "YDS, YÖKDİL ve IELTS parçalarında <b>aquariums</b> ve <b>zoos</b> geçiyorsa metin çok büyük olasılıkla iki görüşü karşılaştırır: Bir yanda hayvan refahı savunucuları (<i>captivity, confinement, stress, unnatural space</i>), diğer yanda koruma programlarını savunanlar (<i>conservation, captive breeding, marine literacy, rescue</i>). Yazarın tutumunu (author's attitude) bu iki kelime grubunun ağırlığından çıkarabilirsiniz.",
+                "example": "Critics condemn keeping cetaceans in <b>captivity</b>, whereas supporters emphasize the role of public <b>aquariums</b> in marine <b>conservation</b>.",
+                "example_tr": "Eleştirmenler deniz memelilerinin <b>esaret</b> altında tutulmasını kınarken, destekçiler halka açık <b>akvaryumların</b> deniz <b>korumacılığındaki</b> rolünü vurgular."
+            },
+            {
+                "title": "Kapalı Ekosistem ve İklim Değişikliği Deneyleri (YÖKDİL Fen)",
+                "content": "Fen metinlerinde <b>experimental aquaria</b> genellikle okyanus asitlenmesi (ocean acidification), sıcaklık artışı veya mikroplastik kirliliği gibi değişkenlerin kontrollü biçimde test edildiği düzenekler olarak geçer. Parçada <b>controlled conditions, salinity, pH, thermal stress</b> terimleriyle birlikte görünür.",
+                "example": "Researchers exposed juvenile fish in controlled <b>aquaria</b> to elevated carbon dioxide levels.",
+                "example_tr": "Araştırmacılar, kontrollü <b>akvaryumlardaki</b> yavru balıkları artırılmış karbondioksit seviyelerine maruz bıraktı."
             }
         ]
     },
     "morphology_tree": {
-        "root": "Aqua (Water) + -arium (Place)",
+        "root": "aqua (Latince: su) + -arium (yer / kap son eki)",
         "family_members": [
             {
-                "pos": "n",
+                "pos": "noun",
                 "word": "aquarium",
                 "level": "A2",
-                "note": "su yeri -> akvaryum",
-                "example": "The <b>aquarium</b> has many exotic fish.",
-                "example_tr": "Akvaryumda birçok egzotik balık var."
+                "suffix": "-arium (yer/kap)",
+                "note": "Su canlılarının barındırıldığı cam tank veya halka açık dev su canlıları tesisi (çoğulu: aquariums / aquaria)",
+                "example": "The marine <b>aquarium</b> uses chilled water to replicate an Arctic seabed.",
+                "example_tr": "Deniz <b>akvaryumu</b>, Arktik deniz tabanını taklit etmek için soğutulmuş su kullanıyor."
             },
             {
-                "pos": "adj",
+                "pos": "noun",
+                "word": "aquarist",
+                "level": "C1",
+                "suffix": "-ist (uzman / uğraşan kişi)",
+                "note": "Akvarist; hem profesyonel akvaryum bakıcısı/küratörü hem de ileri düzey akvaryum hobisi sahibi",
+                "example": "The lead <b>aquarist</b> inspects the reef tanks every morning before the doors open.",
+                "example_tr": "Baş <b>akvarist</b>, kapılar açılmadan önce her sabah resif tanklarını kontrol eder."
+            },
+            {
+                "pos": "adjective",
                 "word": "aquatic",
                 "level": "B2",
-                "note": "suda yaşayan, suyla ilgili",
-                "example": "<b>Aquatic</b> plants grow in water.",
-                "example_tr": "Sucul bitkiler suda büyür."
+                "suffix": "-atic (ile ilgili)",
+                "note": "Sucul; suda yaşayan, suda büyüyen veya suda yapılan (YDS/YÖKDİL yüksek frekanslı kelime)",
+                "example": "Agricultural runoff poses a serious threat to fragile <b>aquatic</b> ecosystems.",
+                "example_tr": "Tarımsal atık suları, kırılgan <b>sucul</b> ekosistemler için ciddi bir tehdit oluşturur."
             },
             {
-                "pos": "n",
-                "word": "Aquarius",
+                "pos": "noun",
+                "word": "aquaculture",
                 "level": "C1",
-                "note": "kova burcu (su taşıyıcı)",
-                "example": "She was born under the sign of <b>Aquarius</b>.",
-                "example_tr": "Kova burcunda doğdu."
+                "suffix": "aqua + culture (yetiştirme)",
+                "note": "Su ürünleri yetiştiriciliği; balık, kabuklu deniz canlısı ve alglerin kontrollü çiftliklerde üretimi",
+                "example": "Responsible <b>aquaculture</b> can relieve pressure on overfished ocean populations.",
+                "example_tr": "Sorumlu <b>su ürünleri yetiştiriciliği</b>, aşırı avlanan okyanus popülasyonları üzerindeki baskıyı azaltabilir."
             },
             {
-                "pos": "n",
+                "pos": "noun",
+                "word": "aqueduct",
+                "level": "C1",
+                "suffix": "aqua + duct (taşıma / kanal)",
+                "note": "Su kemeri; uzak kaynaklardan şehirlere su taşımak için inşa edilen antik veya modern köprü/kanal yapısı",
+                "example": "The Roman <b>aqueduct</b> of Valens still stands dramatically across central Istanbul.",
+                "example_tr": "Roma dönemine ait Bozdoğan (Valens) <b>su kemeri</b>, İstanbul'un merkezinde hâlâ görkemle ayakta duruyor."
+            },
+            {
+                "pos": "adjective",
+                "word": "subaquatic",
+                "level": "C2",
+                "suffix": "sub- (alt) + aquatic",
+                "note": "Su altı; su yüzeyinin altında bulunan veya gerçekleşen (underwater kelimesinin akademik eşdeğeri)",
+                "example": "Geologists mapped a chain of active <b>subaquatic</b> volcanoes along the ocean ridge.",
+                "example_tr": "Jeologlar okyanus sırtı boyunca uzanan bir dizi aktif <b>su altı</b> yanardağını haritaladı."
+            },
+            {
+                "pos": "noun",
+                "word": "aquifer",
+                "level": "C1",
+                "suffix": "aqua + -fer (taşıyan)",
+                "note": "Akifer; yer altında su tutan ve kuyularla çekilebilen geçirgen kayaç/toprak tabakası (YÖKDİL Fen klasiği)",
+                "example": "Decades of excessive pumping have severely depleted the region's underground <b>aquifer</b>.",
+                "example_tr": "On yıllar süren aşırı su çekimi, bölgenin yer altı <b>su tabakasını (akiferini)</b> ciddi biçimde tüketti."
+            },
+            {
+                "pos": "noun",
                 "word": "terrarium",
                 "level": "C1",
-                "note": "kara canlıları için cam kafes (terra: toprak)",
-                "example": "He keeps a lizard in a <b>terrarium</b>.",
-                "example_tr": "Bir kertenkeleyi teraryumda besliyor."
-            },
-            {
-                "pos": "n",
-                "word": "vivarium",
-                "level": "C2",
-                "note": "canlılar için yaşam alanı (genel terim)"
-            },
-            {
-                "pos": "n",
-                "word": "planetarium",
-                "level": "B2",
-                "note": "gökevi (gezegen yeri)"
+                "suffix": "terra (toprak) + -arium (yer)",
+                "note": "Teraryum; akvaryumun kara/bitki/sürüngen eşdeğeri olan kapalı cam ekosistem",
+                "example": "She built a miniature moss <b>terrarium</b> beside her desk to bring greenery indoors.",
+                "example_tr": "İç mekâna yeşillik katmak için çalışma masasının yanına minyatür bir yosun <b>teraryumu</b> kurdu."
             }
         ]
     },
     "pedagogy_engine": {
         "common_errors": [
             {
-                "error_id": "err_spelling_agua",
-                "incorrect": "aguarium",
-                "correction": "aquarium",
-                "explanation": "İspanyolcadaki 'agua' ile karıştırılıp 'g' ile yazılmamalıdır. Latince 'aqua' (q) köküdür."
+                "error_id": "err_preposition_in_vs_at",
+                "incorrect": "We visited Izmir last summer and spent four hours in the aquarium.",
+                "correction": "We visited Izmir last summer and spent four hours <b>at the aquarium</b>.",
+                "explanation": "Türkçedeki '-da' eki yüzünden yapılan klasik edat hatasıdır. Ziyaret edilen halka açık dev tesis için <b>at the aquarium</b> kullanılır; insanlar için <b>in the aquarium</b> demek cam tankın içinde yüzdüğünüz anlamını doğurur."
+            },
+            {
+                "error_id": "err_plural_agreement_aquaria",
+                "incorrect": "Twelve temperature-controlled aquaria was monitored during the marine biology experiment.",
+                "correction": "Twelve temperature-controlled <b>aquaria were</b> monitored during the marine biology experiment.",
+                "explanation": "<b>Aquaria</b>, Latince kökenli çoğul bir isimdir (tekili: <b>aquarium</b>). Sonu '-a' ile bittiği için tekil sanılmamalı, mutlaka çoğul fiille (<b>were / are / have</b>) kullanılmalıdır."
+            },
+            {
+                "error_id": "err_spelling_agua_and_setup",
+                "incorrect": "I want to setup a freshwater aguarium with a quiet filter.",
+                "correction": "I want to <b>set up</b> a freshwater <b>aquarium</b> with a quiet filter.",
+                "explanation": "İki yaygın yazım hatası bir arada: 1) İspanyolca 'agua' etkisiyle 'g' değil, Latince 'aqua' köküne uygun olarak <b>q</b> ile (<b>aquarium</b>) yazılır. 2) Fiil olan <b>set up</b> ayrı yazılır; bitişik <b>setup</b> ise yalnızca isimdir ('an impressive aquarium setup')."
             }
         ],
         "exam_prep": {
-            "ielts_tag": "Environment",
-            "tip": "Speaking sınavında hobilerinizden bahsederken 'aquascaping' (su altı peyzajı) terimini kullanmak çok etkileyici ve ileri seviye bir kelimedir.",
+            "ielts_tag": "IELTS Academic Writing Task 2, Speaking Part 2 & YÖKDİL Fen",
+            "tip": "IELTS Writing Task 2'de sık çıkan 'Should zoos and aquariums be banned?' (Hayvanat bahçeleri ve akvaryumlar yasaklanmalı mı?) konusunda yüksek Band puanı almak için yalnızca 'fish' ve 'water' demek yerine <b>public aquariums / aquaria</b>, <b>marine conservation</b>, <b>captive breeding programs</b>, <b>aquatic biodiversity</b> ve <b>artificial habitats</b> kalıplarını dengeli bir argüman içinde kullanın.",
             "keywords": [
-                "ecosystem",
-                "marine life",
-                "coral reef"
+                "marine conservation",
+                "aquatic biodiversity",
+                "captive breeding",
+                "public aquaria",
+                "sustainable aquaculture"
             ]
         },
         "gamification": {
-            "challenge_type": "analogy",
-            "question": "Bird is to Cage as Fish is to _____",
-            "answer": "Aquarium (or Tank)",
+            "challenge_type": "multiple_choice",
+            "question": "In the university's marine biology lab, eight temperature-controlled _______ currently being monitored to study coral bleaching.",
+            "answer": "aquaria are",
             "distractors": [
-                "Pool",
-                "Sea",
-                "Net"
+                "aquaria is",
+                "aquarium are",
+                "aquariums is"
             ]
         }
     },
     "word_journey": {
         "timeline": [
             {
-                "era": "Latin",
-                "word": "aquarium",
-                "meaning": "watering place for cattle"
+                "era": "Proto-Hint-Avrupa (MÖ ~3500)",
+                "word": "*akʷā-",
+                "meaning": "Su, akarsu (Latince 'aqua' ve suyla ilgili onlarca bilimsel terimin en eski atası)."
             },
             {
-                "era": "19th Century",
-                "word": "aquarium",
-                "meaning": "vessel for aquatic plants/animals (vivarium derivative)"
+                "era": "Klasik Latince (MÖ 1. yy - MS 2. yy)",
+                "word": "aqua + -arium → aquarium",
+                "meaning": "Sığırlar için su içme yeri, su deposu veya su haznesi ('aqua': su + '-arium': yer/kap eki)."
+            },
+            {
+                "era": "Viktorya İngilteresi (1853)",
+                "word": "aquarium (Philip Henry Gosse)",
+                "meaning": "İngiliz doğa bilimci P. H. Gosse 'aquatic vivarium' ifadesini kısaltarak kelimeye modern 'su canlıları cam tankı' anlamını verdi; aynı yıl Londra'da dünyanın ilk halka açık akvaryumu açıldı."
+            },
+            {
+                "era": "19. yy Sonu - 20. yy Başı (Fransızca → Türkçe)",
+                "word": "aquarium → akvaryum",
+                "meaning": "Fransızca telaffuz ve yazım yoluyla Türkçeye doğrudan 'akvaryum' olarak yerleşti; aynı dönem 'solaryum', 'teraryum' ve 'planetaryum' da aileye katıldı."
+            },
+            {
+                "era": "Modern Küresel İngilizce (Günümüz)",
+                "word": "aquarium / aquaria",
+                "meaning": "Hem ev tipi kapalı ekosistemleri hem de deniz koruma odaklı dev su canlıları tesislerini ve akademik araştırma tanklarını karşılar."
             }
         ],
         "turkish_cognate_hint": {
-            "connection_type": "Suffix Pattern",
-            "story": "İngilizcede ve Türkçede sonu '-arium' veya '-aryum' ile biten kelimeler hep 'bir şeyin yapıldığı YER' anlamına gelir. \n- Aquarium: Aqua (Su) + Arium (Yer) = Su yeri.\n- Solarium: Solar (Güneş) + Arium (Yer) = Güneşlenme yeri.\n- Terrarium: Terra (Toprak) + Arium (Yer) = Toprak yeri (sürüngenler için).\n- Planetarium: Planet (Gezegen) + Arium (Yer) = Gezegen evi.",
-            "example": "Aqua -> Akvaryum."
+            "word": "Aqua (Su) + -arium (Yer) = Akvaryum (Birebir Ortak Kök!)",
+            "connection_type": "Direct Loanword & Root Family",
+            "story": "İngilizce <b>aquarium</b> ve Türkçe <b>akvaryum</b> aynı Latince yapı taşlarının birebir ürünüdür: <b>aqua</b> (su) + <b>-arium</b> (bir şeyin barındırıldığı yer/kap) = <b>su yeri</b>! Bu iki parçayı öğrendiğinizde hem <b>aqua-</b> kök ailesini (<b>aquatic</b>: sucul, <b>aqueduct</b>: su kemeri, <b>aquaculture</b>: su ürünleri yetiştiriciliği, <b>aquifer</b>: yer altı su katmanı) hem de <b>-arium/-aryum</b> yer ekini (<b>terrarium</b>: toprak/bitki yeri, <b>solarium</b>: güneşlenme yeri, <b>planetarium</b>: gökevi) tek seferde çözersiniz.",
+            "example": "aqua (su) + -arium (yer) → aquarium / akvaryum | aqua + duct → aqueduct (su kemeri) | aqua + culture → aquaculture (su ürünleri yetiştiriciliği)"
         }
     },
     "stories": {
         "A1": {
-            "tr": "Odamda küçük bir <strong>akvaryum</strong> var. İçinde üç balık var. İsimleri Mavi, Kırmızı ve Sarı. Onları izlemeyi seviyorum. Suda yüzüyorlar. Ben onlara her sabah yem veriyorum. <strong>Akvaryum</strong> benim için televizyondan daha güzel.",
-            "en": "There is a small <strong>aquarium</strong> in my room. There are three fish inside. Their names are Blue, Red, and Yellow. I like watching them. They swim in the water. I give them food every morning. The <strong>aquarium</strong> is better than television for me."
+            "tr": "Odamın köşesinde parlak ve temiz bir <strong>akvaryum</strong> var. İçinde üç turuncu balık ve yeşil su bitkileri yüzüyor. Her sabah okula gitmeden önce <strong>akvaryumdaki</strong> balıklara biraz yem veriyorum. Küçük bir filtre suyu her zaman berrak tutuyor. Akşamları ödevimi bitirdikten sonra <strong>akvaryumu</strong> izlemek beni çok sakinleştiriyor.",
+            "en": "There is a bright and clean <strong>aquarium</strong> in the corner of my room. Three orange fish and green water plants live inside it. Every morning before school, I give a little food to the fish in the <strong>aquarium</strong>. A small filter keeps the water clear all day. In the evenings, watching my <strong>aquarium</strong> after homework makes me feel very calm."
         },
         "A2": {
-            "tr": "Sınıf gezisinde büyük bir <strong>akvaryum</strong>a gittik. Dev bir tünel vardı. Başımızın üstünde köpekbalıkları yüzüyordu. Çok heyecan vericiydi. Rehber bize deniz kaplumbağalarını gösterdi. <strong>Akvaryum</strong>da flaşlı fotoğraf çekmek yasaktı çünkü balıklar korkabilir.",
-            "en": "On a class trip, we went to a big <strong>aquarium</strong>. There was a giant tunnel. Sharks were swimming above our heads. It was very exciting. The guide showed us the sea turtles. Taking photos with flash was forbidden in the <strong>aquarium</strong> because fish can get scared."
+            "tr": "Geçen cumartesi sınıfça şehrin en büyük <strong>akvaryumunu</strong> ziyaret ettik. İçerideki uzun cam tünelde yürürken başımızın üstünden dev köpekbalıkları ve vatozlar geçti. Rehberimiz bize parlak flaşların <strong>sucul</strong> canlıları korkutabileceğini söyledi, bu yüzden fotoğraf çekerken flaşlarımızı kapattık. Gezinin sonunda bir <strong>akvarist</strong> dev tanktaki deniz kaplumbağalarını besledi. O gün <strong>akvaryumda</strong> hem çok eğlendik hem de denizler hakkında yeni şeyler öğrendik.",
+            "en": "Last Saturday, our class visited the largest public <strong>aquarium</strong> in the city. While we walked through the long glass tunnel, giant sharks and rays glided right above our heads. Our guide told us that bright flashes can frighten <strong>aquatic</strong> animals, so we turned our camera flashes off. At the end of the tour, an <strong>aquarist</strong> fed the sea turtles in the main tank. We had a wonderful time at the <strong>aquarium</strong> and learned so much about ocean life."
         },
         "B1": {
-            "tr": "Ağabeyim geçen hafta eve tuzlu su <strong>akvaryum</strong>u kurmaya karar verdi. Bu, normal bir akvaryumdan çok daha zor. Suyun tuz oranını ve sıcaklığını sürekli kontrol etmesi gerekiyor. Ayrıca özel ışıklar ve mercanlar (corals) satın aldı. <strong>Akvaryum</strong> hobisi (aquarium keeping) pahalı ama rahatlatıcı bir uğraş.",
-            "en": "My brother decided to set up a saltwater <strong>aquarium</strong> at home last week. This is much harder than a normal aquarium. He needs to check the water salinity and temperature constantly. He also bought special lights and corals. <strong>Aquarium</strong> keeping is an expensive but relaxing hobby."
+            "tr": "Ağabeyim Kerem, geçen ay oturma odasına bir tuzlu su <strong>akvaryumu</strong> kurmaya karar verdi. Başta bunun basit bir tatlı su tankı kadar kolay olacağını sanıyordu ama deneyimli bir <strong>akvarist</strong> ona sabırlı olması gerektiğini hatırlattı. Önce sessiz bir filtre, güvenilir bir ısıtıcı ve mercanlar için özel aydınlatma yerleştirdi. Balıkları eklemeden önce suyun tuz oranını ve sıcaklığını üç hafta boyunca test etti. Bugün küçük <strong>akvaryumundaki</strong> <strong>sucul</strong> bitkiler ve palyaço balıkları öylesine dengeli yaşıyor ki, akşamları tüm aile televizyon yerine bu canlı tabloyu izliyor.",
+            "en": "Last month, my older brother Kerem decided to set up a saltwater <strong>aquarium</strong> in our living room. At first, he thought it would be as easy as a simple freshwater tank, but an experienced <strong>aquarist</strong> reminded him to be patient. First, he installed a quiet filter, a reliable heater, and special lighting for the corals. Before adding any fish, he tested the salinity and temperature for three full weeks. Today, the <strong>aquatic</strong> plants and clownfish in his <strong>aquarium</strong> live in such harmony that every evening our whole family watches this living artwork instead of television."
         },
         "B2": {
-            "tr": "Bir <strong>akvaryum</strong> sadece su dolu bir cam kutu değildir; o kapalı bir ekosistemdir. Balıkların atıkları suyu kirletir, ancak yararlı bakteriler bu atığı temizler. Eğer bu denge bozulursa, balıklar ölür. Başarılı bir <strong>akvaryum</strong> sahibi olmak için biraz kimya, biraz biyoloji bilmek gerekir. Doğanın döngüsünü taklit etmek büyüleyicidir.",
-            "en": "An <strong>aquarium</strong> is not just a glass box full of water; it is a closed ecosystem. Fish waste pollutes the water, but beneficial bacteria clean this waste. If this balance is disturbed, the fish die. To be a successful <strong>aquarium</strong> owner, one needs to know a little chemistry and biology. Mimicking nature's cycle is fascinating."
+            "tr": "İstanbul'un tarihî Bozdoğan <strong>su kemerinin</strong> gölgesindeki mütevazı bir atölyede çalışan Leyla, sadece bir hobi sahibi değil, aynı zamanda tutkulu bir <strong>akvarist</strong>. Ona göre iyi tasarlanmış bir <strong>akvaryum</strong> sıradan bir cam kutu değil, kimya ve biyolojinin kusursuz bir dengede buluştuğu kapalı bir ekosistemdir. Balıkların ürettiği atıklar yararlı bakteriler tarafından dönüştürülmezse <strong>sucul</strong> denge birkaç gün içinde çökebilir. Leyla, üniversitede <strong>su ürünleri yetiştiriciliği</strong> okuduktan sonra sürdürülebilir tatlı su <strong>akvaryumları</strong> tasarlamaya başladı. Müşterilerine her zaman aynı ilkeyi hatırlatır: \"Önce suyu sağlıklı tutun; balıklar zaten kendi başlarına parlayacaktır.\"",
+            "en": "Working in a modest studio near Istanbul's historic Valens <strong>aqueduct</strong>, Leyla is not merely a hobbyist but a dedicated <strong>aquarist</strong>. In her view, a well-designed <strong>aquarium</strong> is never just a glass box; it is a closed ecosystem where chemistry and biology meet in delicate balance. If beneficial bacteria fail to break down fish waste, the <strong>aquatic</strong> environment can collapse within days. After studying <strong>aquaculture</strong> at university, Leyla began designing sustainable freshwater <strong>aquariums</strong> for schools and offices. She always shares the same rule with her clients: \"Take care of the water first, and the fish will thrive on their own.\""
         },
         "C1": {
-            "tr": "Modern şehir <strong>akvaryum</strong>ları artık sadece eğlence merkezi değil, aynı zamanda araştırma enstitüleridir. Birçok deniz canlısı, okyanus kirliliği ve iklim değişikliği nedeniyle tehdit altındadır. <strong>Akvaryum</strong>lar, bu türler için güvenli üreme programları yürütür. Eleştirmenler hayvanların hapsedilmesine karşı çıksa da, destekçiler bu tesislerin eğitim ve farkındalık yarattığını savunuyor.",
-            "en": "Modern city <strong>aquariums</strong> are no longer just entertainment centers, but also research institutes. Many marine creatures are threatened by ocean pollution and climate change. <strong>Aquariums</strong> conduct safe breeding programs for these species. While critics oppose the confinement of animals, supporters argue that these facilities create education and awareness."
+            "tr": "Çağdaş deniz bilimciler, iklim değişikliğinin kırılgan resifler üzerindeki etkisini anlamak için artık yalnızca açık okyanus dalışlarına güvenmiyor. Birçok üniversite laboratuvarında, sıcaklık ve asitlik derecesi milimetrik olarak ayarlanan kapalı <strong>akvaryumlar</strong> sayesinde <strong>su altı</strong> ekosistemlerinin gelecek elli yılda nasıl tepki vereceği modelleniyor. Bu deneysel <strong>akvaryumlarda</strong> çalışan uzman <strong>akvaristler</strong>, yaralı mercan kolonilerini çoğaltarak hasar görmüş kıyı şeritlerine yeniden kazandırıyor. Öte yandan, halka açık büyük <strong>akvaryumların</strong> etik boyutu hâlâ hararetle tartışılıyor. Eleştirmenler büyük deniz memelilerinin sınırlı tanklarda tutulmasına karşı çıkarken, koruma odaklı kurumlar sürdürülebilir <strong>su ürünleri yetiştiriciliği</strong> ve <strong>sucul</strong> biyoçeşitlilik eğitiminin toplumda kalıcı bir deniz bilinci oluşturduğunu savunuyor.",
+            "en": "Contemporary marine scientists no longer rely solely on open-ocean dives to understand how climate change threatens fragile reefs. Inside university laboratories, closed <strong>aquaria</strong> calibrated to exact temperatures and acidity levels allow researchers to model how <strong>subaquatic</strong> ecosystems may respond over the next fifty years. Skilled <strong>aquarists</strong> working with these experimental <strong>aquaria</strong> propagate damaged coral colonies and restore them to degraded coastlines. Meanwhile, the ethics of large public <strong>aquariums</strong> remain fiercely debated. While critics object to housing large marine mammals in confined enclosures, conservation-focused institutions argue that sustainable <strong>aquaculture</strong> research and education about <strong>aquatic</strong> biodiversity foster lasting public stewardship of the oceans."
         },
         "C2": {
-            "tr": "Filozoflar bazen insanlık durumunu bir <strong>akvaryum</strong>a benzetir. Görünmez cam duvarlarla (kültürel normlar, dil, algı sınırları) çevriliyizdir ve içinde yüzdüğümüz suyun farkında değilizdir. Platon'un mağarası gibi, <strong>akvaryum</strong>daki balık da dış dünyayı sadece camdaki yansımalardan ibaret sanır. Özgürlük, belki de o camı kırmak değil, suyun (içinde yaşadığımız gerçekliğin) doğasını anlamaktır.",
-            "en": "Philosophers sometimes compare the human condition to an <strong>aquarium</strong>. We are surrounded by invisible glass walls (cultural norms, language, perceptual limits) and are unaware of the water we swim in. Like Plato's cave, the fish in the <strong>aquarium</strong> thinks the outside world consists only of reflections on the glass. Freedom is perhaps not breaking that glass, but understanding the nature of the water (the reality we live in)."
+            "tr": "Antik Roma'nın şehirleri besleyen görkemli <strong>su kemerlerinden</strong> 1853'te Londra'da açılan ilk cam <strong>akvaryuma</strong> kadar insanlık, suyu yalnızca yaşamsal bir kaynak değil, aynı zamanda seyredilecek bir mucize olarak biçimlendirmeye çalıştı. Oysa felsefede <strong>akvaryum</strong> imgesi bambaşka, sarsıcı bir anlam taşır: Tıpkı görünmez cam duvarların ardında yüzen bir <strong>sucul</strong> canlı gibi, insan zihni de içine doğduğu dilin, kültürel kabullerin ve dijital algoritmaların sınırlarını çoğu zaman fark etmeden yaşar. Modern sosyal medya çağı, bireyleri bir yandan kendi kurgulanmış fanuslarına hapsederken öte yandan herkesin herkesi izlediği küresel bir <strong>akvaryum</strong> etkisi yarattı. Belki de gerçek entelektüel olgunluk, dışarıdan bakan soğukkanlı bir <strong>akvarist</strong> gibi kendi algı tankımızın berraklığını sorgulayabilmekte ve yüzeyin altındaki <strong>su altı</strong> akıntılarını görebilmekte saklıdır.",
+            "en": "From the monumental Roman <strong>aqueducts</strong> that sustained ancient cities to the first public glass <strong>aquarium</strong> opened in London in 1853, humanity has continually sought to shape water not merely as a vital resource, but as a living spectacle. In philosophy, however, the metaphor of the <strong>aquarium</strong> carries a far more unsettling resonance: much like an <strong>aquatic</strong> creature gliding behind transparent glass, the human mind often moves through inherited language, cultural norms, and digital algorithms without ever noticing the walls containing it. The age of social media has intensified this paradox, enclosing individuals in curated bubbles while subjecting public life to an unrelenting <strong>aquarium</strong> effect of constant observation. Genuine intellectual maturity may therefore lie in stepping back like an attentive <strong>aquarist</strong>—testing the clarity of our own assumptions and learning to read the quiet <strong>subaquatic</strong> currents moving beneath the surface."
         }
     }
 }

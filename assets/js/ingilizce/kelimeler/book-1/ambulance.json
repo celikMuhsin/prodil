@@ -18,44 +18,97 @@
     "definitions": [
         {
             "sense_id": "def_1",
-            "core_meaning_en": "a special vehicle used to take sick or injured people to hospital",
-            "core_meaning_tr": "ambulans, cankurtaran",
+            "core_meaning_en": "A specially equipped motor vehicle used for providing urgent medical care and transporting sick or injured people to a hospital.",
+            "core_meaning_tr": "Hasta veya yaralılara acil tıbbi müdahale yapmak ve onları hastaneye ulaştırmak için özel olarak donatılmış araç; ambulans, cankurtaran.",
             "context_tags": [
                 "medical",
-                "emergency"
+                "emergency",
+                "transport"
             ],
+            "grammar_pattern": "a/an + [modifier] + ambulance (countable) | call an ambulance | by ambulance",
             "example": {
-                "sentence": "The ambulance arrived within ten minutes.",
-                "translation": "Ambulans on dakika içinde geldi."
+                "sentence": "The <b>ambulance</b> arrived at the scene within six minutes and stabilized the injured cyclist.",
+                "translation": "<b>Ambulans</b> altı dakika içinde olay yerine ulaştı ve yaralı bisikletçinin durumunu sabitledi."
+            }
+        },
+        {
+            "sense_id": "def_2",
+            "core_meaning_en": "An aircraft, helicopter, or boat fitted with emergency medical equipment to evacuate patients rapidly from remote, congested, or offshore areas.",
+            "core_meaning_tr": "Ulaşılması zor, trafikli veya deniz aşırı bölgelerden hastaları hızla tahliye etmek için tıbbi donanımla hazırlanmış hava veya deniz ambulansı.",
+            "context_tags": [
+                "medical",
+                "aviation",
+                "rescue"
+            ],
+            "grammar_pattern": "air / water / boat + ambulance",
+            "example": {
+                "sentence": "Because snow blocked the mountain pass, the climber had to be evacuated by <b>air ambulance</b>.",
+                "translation": "Kar dağ geçidini kapattığı için dağcı <b>hava ambulansı</b> ile tahliye edilmek zorunda kaldı."
+            }
+        },
+        {
+            "sense_id": "def_3",
+            "core_meaning_en": "Historically or in military contexts, a mobile field hospital or portable medical unit that moves with an army to treat wounded soldiers near the battlefield.",
+            "core_meaning_tr": "Tarihsel ve askeri bağlamlarda, orduyla birlikte hareket ederek cephe yakınında yaralı askerlere müdahale eden seyyar sahra hastanesi.",
+            "context_tags": [
+                "history",
+                "military",
+                "medical"
+            ],
+            "grammar_pattern": "field / military + ambulance",
+            "example": {
+                "sentence": "During the Napoleonic Wars, mobile field <b>ambulances</b> dramatically increased survival rates on the battlefield.",
+                "translation": "Napolyon Savaşları sırasında seyyar sahra <b>ambulansları</b> savaş meydanındaki hayatta kalma oranlarını çarpıcı biçimde artırdı."
             }
         }
     ],
     "grammar_profile": {
         "structures": [
             {
-                "pattern": "call an ambulance",
+                "pattern": "call / summon an ambulance",
                 "usage_level": "Core",
-                "notes_tr": "En hayati kalıptır. 'Phone' veya 'ring' yerine genellikle 'call' kullanılır.",
-                "example": "Please call an ambulance immediately!",
-                "example_tr": "Lütfen hemen bir ambulans çağırın!"
+                "notes_tr": "Acil yardım çağırmanın en doğal ve standart kalıbıdır. Günlük konuşmada <b>call an ambulance</b> kullanılır; haber metinlerinde, edebiyatta ve YDS/YÖKDİL parçalarında daha resmi olan <b>summon an ambulance</b> yapısı sıkça görülür.",
+                "example": "Someone fainted near the metro entrance—please <b>call an ambulance</b> immediately!",
+                "example_tr": "Metro girişinin yanında biri bayıldı—lütfen derhal <b>bir ambulans çağırın</b>!"
             },
             {
-                "pattern": "go by ambulance / in an ambulance",
+                "pattern": "by ambulance (Zero Article)",
+                "usage_level": "Core",
+                "notes_tr": "YDT ve YDS'nin en meşhur artikel (tanımlık) tuzaklarından biridir. Ulaşım yöntemi bildiren <b>by</b> edatından sonra asla <b>a, an, the</b> veya iyelik sıfatı gelmez: <b>by ambulance</b> doğrudur, <i>by an ambulance</i> kesinlikle yanlıştır.",
+                "example": "Two passengers injured in the collision were taken to hospital <b>by ambulance</b>.",
+                "example_tr": "Çarpışmada yaralanan iki yolcu hastaneye <b>ambulansla</b> götürüldü."
+            },
+            {
+                "pattern": "in an ambulance / in the ambulance",
+                "usage_level": "Core",
+                "notes_tr": "Eğer <b>a/an, the</b> veya bir sıfat kullanmanız gerekiyorsa ya da fiziksel olarak aracın <i>içinde</i> bulunmayı vurguluyorsanız <b>by</b> yerine mutlaka <b>in</b> edatı seçilir (<i>in an ambulance</i>, <i>in the back of an ambulance</i>).",
+                "example": "The paramedics administered oxygen while the patient was <b>in the ambulance</b>.",
+                "example_tr": "Sağlık görevlileri, hasta <b>ambulansın içindeyken</b> oksijen verdi."
+            },
+            {
+                "pattern": "be rushed / airlifted to hospital by ambulance",
                 "usage_level": "Intermediate",
-                "notes_tr": "Ulaşım aracı olarak: 'He was taken to hospital by ambulance.'",
-                "example": "She had to go to the hospital by ambulance.",
-                "example_tr": "Hastaneye ambulansla gitmek zorunda kaldı."
+                "notes_tr": "Kaza ve sağlık haberlerinde edilgen çatı (Passive Voice) neredeyse standarttır. <b>Rush someone to hospital</b> kalıbı aciliyet ve hız vurgusu taşır; İngiliz İngilizcesinde <i>to hospital</i>, Amerikan İngilizcesinde <i>to the hospital</i> yaygındır.",
+                "example": "Following the cardiac arrest, he <b>was rushed to the hospital</b> in an ambulance.",
+                "example_tr": "Kalp durmasının ardından <b>ambulansla aceleyle hastaneye yetiştirildi</b>."
+            },
+            {
+                "pattern": "ambulance + [noun] (Compound Modifier)",
+                "usage_level": "Advanced",
+                "notes_tr": "<b>Ambulance</b> sözcüğü başka bir ismin önünde niteleyici olarak kullanıldığında daima tekil kalır: <b>ambulance crew</b> (ambulans ekibi), <b>ambulance siren</b> (ambulans sireni), <b>ambulance service</b> (ambulans hizmeti). Çoğul olsa bile <i>ambulances crews</i> denmez, <b>ambulance crews</b> denir.",
+                "example": "Dedicated <b>ambulance crews</b> worked around the clock throughout the winter storm.",
+                "example_tr": "Özverili <b>ambulans ekipleri</b> kış fırtınası boyunca aralıksız çalıştı."
             }
         ],
         "tense_logic": {
-            "why_use_it": "Acil durum aracı olarak.",
+            "why_use_it": "Türkçedeki '-la/-le' vasıta eki ('ambulansla') İngilizcede iki farklı edat-artikel dengesine ayrılır: tanımlıksız <b>by ambulance</b> ve tanımlıklı <b>in an ambulance</b>. Ayrıca öğrenciler sık sık 'ile' ekini <b>with</b> olarak çevirir veya tıbbi müdahale eylemlerinde insan özne (<b>paramedics</b>) yerine aracı (<b>ambulance</b>) özne yaparak anlam kayması oluşturur.",
             "critical_comparison": {
-                "context": "Ambulance vs Paramedic",
-                "rule": "'Ambulance' araçtır. 'Paramedic' veya 'EMT' ise o aracın içindeki sağlık personelidir.",
-                "example_wrong": "The ambulance treated me.",
-                "example_wrong_tr": "Ambulans beni tedavi etti. (Hatalı - Araç tedavi etmez)",
-                "example_right": "The paramedics in the ambulance treated me.",
-                "example_right_tr": "Ambulanstaki sağlık görevlileri beni tedavi etti. (Doğru)"
+                "context": "Artikel Tuzağı: 'by ambulance' vs. 'in an ambulance' ve 'with ambulance' Hatası",
+                "rule": "Genel ulaşım biçimi olarak <b>by ambulance</b> sıfır artikelle kullanılır (asla <i>by an ambulance</i> veya <i>with ambulance</i> denmez). Araya <b>an / the / a private</b> gibi bir belirleyici girdiğinde edat derhal <b>in</b> olur (<i>in an ambulance</i>). Tedavi eden özne ise araç değil <b>paramedics / ambulance crew</b>'dur.",
+                "example_wrong": "The injured worker was rushed to hospital by an ambulance and the ambulance treated his wounds.",
+                "example_wrong_tr": "Yaralı işçi hastaneye bir ambulansla yetiştirildi ve ambulans yaralarını tedavi etti. (Hatalı: 'by' + 'an' kullanılmaz ve araç tedavi etmez)",
+                "example_right": "The injured worker was rushed to hospital by ambulance, and the paramedics treated his wounds inside the ambulance.",
+                "example_right_tr": "Yaralı işçi hastaneye ambulansla yetiştirildi ve sağlık görevlileri ambulansın içinde yaralarına müdahale etti."
             }
         }
     },
@@ -64,125 +117,167 @@
         "levels": [
             {
                 "cefr": "A1",
-                "en": "Look, an ambulance!",
-                "tr": "Bak, bir ambulans!",
-                "grammar_focus": "Exclamation / Noun"
+                "en": "Listen! An ambulance is coming down the street with bright flashing lights.",
+                "tr": "Dinle! Parlak yanıp sönen ışıklarıyla caddeden bir ambulans geliyor.",
+                "grammar_focus": "Indefinite article (an) + Present Continuous"
             },
             {
                 "cefr": "A2",
-                "en": "We need to call an ambulance immediately.",
-                "tr": "Hemen bir ambulans çağırmalıyız.",
-                "grammar_focus": "Modal (need to) + Adverb"
+                "en": "My grandfather slipped on the ice, so we had to call an ambulance right away.",
+                "tr": "Büyükbabam buzda kaydı, bu yüzden hemen bir ambulans çağırmak zorunda kaldık.",
+                "grammar_focus": "Past Simple + modal of necessity (had to) + core collocation"
             },
             {
                 "cefr": "B1",
-                "en": "The ambulance siren was very loud.",
-                "tr": "Ambulans sireni çok gürültülüydü.",
-                "grammar_focus": "Past Tense Description"
+                "en": "After the traffic accident, two passengers were taken to hospital by ambulance for a thorough check-up.",
+                "tr": "Trafik kazasından sonra iki yolcu ayrıntılı bir kontrol için hastaneye ambulansla götürüldü.",
+                "grammar_focus": "Passive Voice (Past Simple) + zero article (by ambulance)"
             },
             {
                 "cefr": "B2",
-                "en": "Drivers must pull over to let the ambulance pass.",
-                "tr": "Sürücüler ambulansın geçmesi için kenara çekilmelidir.",
-                "grammar_focus": "Phrasal Verb (pull over) + Purpose Clause"
+                "en": "Drivers must pull over immediately whenever they hear an ambulance siren so that the crew can reach the emergency without delay.",
+                "tr": "Sürücüler, ekibin acil duruma gecikmeden ulaşabilmesi için ambulans sireni duyduklarında derhal kenara çekilmelidir.",
+                "grammar_focus": "Phrasal verb (pull over) + purpose clause (so that) + compound noun"
             },
             {
                 "cefr": "C1",
-                "en": "He was rushed to the hospital in an ambulance.",
-                "tr": "Hastaneye ambulansla aceleyle yetiştirildi.",
-                "grammar_focus": "Passive Voice + Idiomatic Verb (rush)"
+                "en": "Having been stabilized on the mountainside by rescue medics, the critically injured hiker was evacuated by air ambulance within the golden hour.",
+                "tr": "Dağ yamacında kurtarma sağlıkçıları tarafından durumu sabitlendikten sonra, ağır yaralı yürüyüşçü altın saat içinde hava ambulansıyla tahliye edildi.",
+                "grammar_focus": "Perfect passive participle clause + technical compound (air ambulance)"
             }
         ]
     },
     "collocations": {
         "modifiers_adverbs": [
             {
-                "turkish": "hava ambulansı (helikopter)",
+                "turkish": "hava ambulansı (helikopter / uçak)",
                 "word": "air",
-                "strength": "specific",
-                "example": "The injured hiker was evacuated by air ambulance.",
-                "example_tr": "Yaralı yürüyüşçü hava ambulansı ile tahliye edildi."
+                "strength": "strong",
+                "example": "An <b>air ambulance</b> landed on the highway to airlift the trauma patient.",
+                "example_tr": "Travma hastasını hava yoluyla nakletmek için otoyola bir <b>hava ambulansı</b> indi."
             },
             {
-                "turkish": "özel",
+                "turkish": "özel ambulans",
                 "word": "private",
-                "strength": "standard",
-                "example": "Private ambulance services charge a fee.",
-                "example_tr": "Özel ambulans servisleri ücret talep eder."
+                "strength": "strong",
+                "example": "The family hired a <b>private ambulance</b> to transfer their father to a specialized clinic in Ankara.",
+                "example_tr": "Aile, babalarını Ankara'daki uzman bir kliniğe nakletmek için <b>özel bir ambulans</b> kiraladı."
             },
             {
-                "turkish": "tepe lambalı (acil giden)",
+                "turkish": "ambulans ekibi / sağlık personeli",
+                "word": "ambulance crew",
+                "strength": "strong",
+                "example": "The <b>ambulance crew</b> performed CPR for twelve minutes until the patient's pulse returned.",
+                "example_tr": "<b>Ambulans ekibi</b>, hastanın nabzı geri gelene kadar on iki dakika boyunca kalp masajı yaptı."
+            },
+            {
+                "turkish": "ambulans sireni",
+                "word": "ambulance siren",
+                "strength": "strong",
+                "example": "The piercing wail of an <b>ambulance siren</b> cut through the evening rush-hour noise.",
+                "example_tr": "Bir <b>ambulans sireninin</b> keskin çığlığı akşam trafiğinin gürültüsünü yardı."
+            },
+            {
+                "turkish": "tepe lambalı / yüksek öncelikli acil",
                 "word": "blue-light",
-                "strength": "idiomatic",
-                "example": "It was a blue-light run to the hospital.",
-                "example_tr": "Hastaneye (sirenler açık) acil bir sürüş yapıldı."
+                "strength": "medium",
+                "example": "Paramedics received a <b>blue-light</b> emergency call from a crowded shopping center.",
+                "example_tr": "Paramedikler kalabalık bir alışveriş merkezinden <b>tepe lambalı acil</b> bir çağrı aldı."
             }
         ],
         "verbs_preceding": [
             {
                 "turkish": "çağırmak (telefonda)",
                 "word": "call",
-                "example": "Call an ambulance immediately!",
-                "example_tr": "Derhal bir ambulans çağırın!"
+                "example": "Do not move the injured motorcyclist—just <b>call</b> an ambulance and keep him calm.",
+                "example_tr": "Yaralı motosikletçiyi hareket ettirmeyin—sadece bir ambulans <b>çağırın</b> ve onu sakin tutun."
             },
             {
-                "turkish": "sevk etmek (merkezden)",
+                "turkish": "resmi olarak çağırmak / olay yerine istemek",
+                "word": "summon",
+                "example": "The stadium security chief immediately <b>summoned</b> an ambulance when the player collapsed.",
+                "example_tr": "Oyuncu yere yığılınca stadyum güvenlik şefi derhal bir ambulans <b>çağırdı</b>."
+            },
+            {
+                "turkish": "merkezden sevk etmek",
                 "word": "dispatch",
-                "example": "The operator dispatched two ambulances to the scene.",
-                "example_tr": "Operatör olay yerine iki ambulans sevk etti."
+                "example": "The 112 control center <b>dispatched</b> three ambulances to the multi-vehicle pile-up.",
+                "example_tr": "112 komuta merkezi zincirleme kazaya üç ambulans <b>sevk etti</b>."
             },
             {
                 "turkish": "aceleyle yetiştirmek",
                 "word": "rush",
-                "example": "He was rushed to hospital by ambulance.",
-                "example_tr": "Ambulansla hastaneye yetiştirildi."
+                "example": "Doctors <b>rushed</b> the premature newborn to a neonatal unit in a specialized ambulance.",
+                "example_tr": "Doktorlar erken doğan bebeği özel donanımlı bir ambulansla yenidoğan ünitesine <b>aceleyle yetiştirdi</b>."
+            },
+            {
+                "turkish": "kenara çekilip yol vermek",
+                "word": "pull over for",
+                "example": "Every responsible motorist knows to <b>pull over for</b> an ambulance with flashing lights.",
+                "example_tr": "Her sorumlu sürücü, ışıkları yanıp sönen bir ambulansa <b>kenara çekilip yol vermeyi</b> bilir."
             }
         ]
     },
     "lexical_nuance": {
         "synonym_scale": {
-            "concept": "Emergency Transport",
-            "turkishConcept": "Acil Taşıtlar",
+            "concept": "Emergency Medical Vehicles & Evacuation",
+            "turkishConcept": "Acil Tıbbi Araçlar ve Tahliye Seviyeleri",
+            "description": "Genel acil durum araçları şemsiye kavramından standart kara ambulansına, ileri yaşam desteği birimlerinden kritik hava tahliyesi (medevac) operasyonlarına kadar uzmanlaşma ve aciliyet skalası.",
             "scale": [
+                {
+                    "value": 3,
+                    "word": "emergency vehicle",
+                    "turkish": "acil durum aracı",
+                    "note": "Ambulans, itfaiye ve polis araçlarının tamamını kapsayan genel üst terimdir.",
+                    "usage": "Trafik yasaları, yol önceliği uyarıları ve şehir planlama metinlerinde kullanılır.",
+                    "description_tr": "Yalnızca sağlık araçlarını değil, geçiş üstünlüğüne sahip tüm resmi acil müdahale taşıtlarını ifade eder.",
+                    "example_en": "Motorists are legally required to yield the right of way to any approaching <b>emergency vehicle</b>.",
+                    "example_tr": "Sürücüler yaklaşan her <b>acil durum aracına</b> yasal olarak geçiş önceliği vermek zorundadır.",
+                    "strength": "Genel"
+                },
                 {
                     "value": 5,
                     "word": "ambulance",
-                    "turkish": "ambulans",
-                    "note": "Standart acil durum aracı",
-                    "description_tr": "Hasta ve yaralı taşımak için donatılmış standart araçtır.",
-                    "example_en": "The ambulance rushed to the scene.",
-                    "example_tr": "Ambulans olay yerine hızla gitti.",
-                    "strength": "Genel"
+                    "turkish": "ambulans / cankurtaran",
+                    "note": "Hasta ve yaralı nakli için kullanılan en temel ve evrensel kelimedir.",
+                    "usage": "Günlük konuşma, haberler ve acil sağlık hizmetlerinde standart terimdir.",
+                    "description_tr": "Hem hastanın taşınmasını hem de temel/ileri ilk yardım ekipmanıyla acil müdahaleyi kapsayan standart araçtır.",
+                    "example_en": "An <b>ambulance</b> arrived at the school gates less than seven minutes after the call.",
+                    "example_tr": "Çağrıdan yedi dakikadan kısa bir süre sonra okul kapısına bir <b>ambulans</b> ulaştı.",
+                    "strength": "Orta"
                 },
                 {
                     "value": 7,
                     "word": "paramedic unit",
-                    "turkish": "ilk yardım birimi",
-                    "note": "Daha teknik, personeli ve tıbbi müdahaleyi vurgular",
-                    "description_tr": "İçinde ileri yaşam desteği sunabilen uzman personelin bulunduğu birimdir.",
-                    "example_en": "A paramedic unit was dispatched immediately.",
-                    "example_tr": "Derhal bir ilk yardım birimi sevk edildi.",
-                    "strength": "Teknik"
+                    "turkish": "paramedik / ileri yaşam desteği birimi",
+                    "note": "Aracın kendisinden çok içindeki ileri düzey sağlık personelini ve tıbbi donanımı vurgular.",
+                    "usage": "Tıbbi raporlar, kriz yönetimi ve resmi acil müdahale brifinglerinde tercih edilir.",
+                    "description_tr": "Entübasyon, defibrilasyon ve ilaç uygulaması yapabilen uzman acil tıp teknikerlerinin oluşturduğu mobil müdahale birimidir.",
+                    "example_en": "A specialized <b>paramedic unit</b> reached the patient before the main transport ambulance arrived.",
+                    "example_tr": "Ana nakil ambulansı gelmeden önce hastaya uzman bir <b>paramedik birimi</b> ulaştı.",
+                    "strength": "Yüksek"
                 },
                 {
-                    "value": 9,
+                    "value": 8,
+                    "word": "airlift",
+                    "turkish": "hava yoluyla acil tahliye",
+                    "note": "Kara yolunun yetersiz veya kapalı olduğu durumlarda hava araçlarıyla yapılan acil nakli anlatır.",
+                    "usage": "Dağ kazaları, ada hastaneleri ve doğal afet haberlerinde hem isim hem fiil olarak sık geçer.",
+                    "description_tr": "Helikopter veya uçak kullanılarak yaralıların ya da yardım malzemelerinin hızla kritik noktalardan taşınması operasyonudur.",
+                    "example_en": "Bad weather briefly delayed the helicopter <b>airlift</b> from the remote coastal village.",
+                    "example_tr": "Kötü hava koşulları uzak kıyı köyünden yapılacak helikopterli <b>hava tahliyesini</b> kısa süreliğine geciktirdi.",
+                    "strength": "Yüksek"
+                },
+                {
+                    "value": 10,
                     "word": "medevac",
-                    "turkish": "tıbbi tahliye aracı",
-                    "note": "Genellikle askeri veya helikopterle tahliye (Medical Evacuation)",
-                    "description_tr": "Genellikle helikopter veya uçakla yapılan acil tıbbi tahliyedir.",
-                    "example_en": "The soldier was airlifted by medevac.",
-                    "example_tr": "Asker, tıbbi tahliye aracıyla (helikopterle) hava yoluyla taşındı.",
-                    "strength": "Askeri/Kritik"
-                },
-                {
-                    "value": 4,
-                    "word": "first responder",
-                    "turkish": "ilk müdahale aracı",
-                    "note": "Olay yerine ambulansdan önce varan polis/itfaiye aracı",
-                    "description_tr": "Olay yerine ilk varan polis, itfaiye veya gönüllü sağlık ekibi aracıdır.",
-                    "example_en": "First responder vehicles are smaller and faster.",
-                    "example_tr": "İlk müdahale araçları daha küçük ve daha hızlıdır.",
-                    "strength": "Hızlı"
+                    "turkish": "kritik tıbbi tahliye (askeri / afet)",
+                    "note": "'Medical Evacuation' kısaltmasıdır; en üst düzey hayati risk ve savaş/afet tahliyelerini ifade eder.",
+                    "usage": "Askeri tıp, uluslararası insani yardım ve ağır travma tahliye protokollerinde kullanılır.",
+                    "description_tr": "Savaş alanı, açık deniz veya afet bölgelerinden tam donanımlı hava/kara aracıyla yapılan hızlı tıbbi tahliye operasyonudur.",
+                    "example_en": "The seriously wounded peacekeeper was flown to a regional trauma hospital by <b>medevac</b>.",
+                    "example_tr": "Ağır yaralı barış gücü askeri <b>tıbbi tahliye aracıyla</b> bölgesel bir travma hastanesine uçuruldu.",
+                    "strength": "En Üst"
                 }
             ]
         },
@@ -192,202 +287,293 @@
         "idioms_and_phrases": [
             {
                 "phrase": "ambulance chaser",
-                "meaning_tr": "kazaları kovalayan çıkarcı avukat",
+                "meaning_tr": "kazaları ve mağdurları kovalayıp tazminat davası açmaya çalışan çıkarcı/fırsatçı avukat",
                 "register": "derogatory",
-                "example": "He's just an ambulance chaser looking for a lawsuit.",
-                "example_tr": "O sadece dava açmak için fırsat kollayan çıkarcı bir avukat."
+                "example": "Reputable law firms refuse to work with <b>ambulance chasers</b> who harass accident victims in hospital corridors.",
+                "example_tr": "Saygın hukuk büroları, hastane koridorlarında kaza mağdurlarını bunaltan <b>fırsatçı tazminat avukatlarıyla</b> çalışmayı reddeder."
             },
             {
-                "phrase": "monitor situation",
-                "meaning_tr": "durumu izlemek (sirenler kapalı)",
-                "register": "police/medical",
-                "example": "We are monitoring the patient in the ambulance.",
-                "example_tr": "Ambulansın içinde hastayı izliyoruz (takip ediyoruz)."
+                "phrase": "call 911 / 999 / 112",
+                "meaning_tr": "acil yardım hattını aramak (ABD: 911, Birleşik Krallık: 999, Türkiye ve AB: 112)",
+                "register": "neutral",
+                "example": "If someone shows signs of a stroke, <b>call 112</b> immediately and ask for an ambulance.",
+                "example_tr": "Birinde inme belirtileri görülürse derhal <b>112'yi arayın</b> ve ambulans isteyin."
+            },
+            {
+                "phrase": "pull over for an ambulance",
+                "meaning_tr": "siren çalan ambulansa yol vermek için sağa/kenara çekilmek",
+                "register": "neutral",
+                "example": "Drivers on the congested ring road smoothly <b>pulled over for an ambulance</b> to pass.",
+                "example_tr": "Tıkalı çevre yolundaki sürücüler <b>bir ambulansın geçmesi için</b> düzen içinde <b>kenara çekildi</b>."
+            },
+            {
+                "phrase": "rushed to hospital by ambulance",
+                "meaning_tr": "ambulansla apar topar / hızla hastaneye yetiştirilmek",
+                "register": "formal",
+                "example": "Three firefighters suffering from smoke inhalation were <b>rushed to hospital by ambulance</b>.",
+                "example_tr": "Dumandan etkilenen üç itfaiyeci <b>ambulansla hızla hastaneye yetiştirildi</b>."
+            },
+            {
+                "phrase": "blue-light emergency",
+                "meaning_tr": "siren ve mavi tepe lambaları açık şekilde gidilen yüksek öncelikli acil vaka (İngiliz İngilizcesi)",
+                "register": "informal",
+                "example": "The trainee doctor experienced her first <b>blue-light emergency</b> during a Friday night shift.",
+                "example_tr": "Asistan doktor, ilk <b>sirenli yüksek öncelikli acil vakasını</b> bir cuma gecesi nöbetinde yaşadı."
             }
         ],
         "sociolinguistics": {
-            "topic": "Siren Etiquette",
-            "note_en": "In Western countries, 'pulling over' (moving to the side) for an ambulance is a strict legal and moral duty. Drivers create an 'emergency corridor'.",
-            "note_tr": "Batı ülkelerinde siren çalan ambulansa yol vermek (kenara çekilmek) katı bir yasal ve ahlaki görevdir."
+            "topic": "Acil Sağlık Kültürü, Fermuar Sistemi ve Ambulans Maliyeti Algısı",
+            "note_en": "Attitudes toward calling an ambulance vary sharply across English-speaking countries. While emergency ambulances are publicly funded and free at the point of care in the UK (NHS) and Turkey (112), an ambulance ride in the United States can cost thousands of dollars without comprehensive insurance—making 'Don't call an ambulance, I'll take a cab!' a tragically recognizable remark in American pop culture. Meanwhile, across Europe and North America, pulling over immediately to form an emergency corridor is treated as both a strict legal mandate and an essential marker of civic responsibility.",
+            "note_tr": "Ambulans çağırma refleksi İngilizce konuşulan ülkeler arasında çarpıcı kültürel farklar gösterir. Birleşik Krallık'ta (NHS) ve Türkiye'de (112) acil ambulans hizmeti kamusal ve ücretsizken, ABD'de sigortasız bir ambulans yolculuğu binlerce dolara mal olabildiğinden Amerikan popüler kültüründe <i>'Ambulans çağırma, taksiyle giderim!'</i> cümlesi sıkça kara mizah konusu olur. Öte yandan hem Avrupa'da hem Kuzey Amerika'da siren sesi duyulduğunda kenara çekilip acil geçiş koridoru (fermuar sistemi) açmak yalnızca yasal bir zorunluluk değil, temel bir yurttaşlık bilinci göstergesi sayılır."
         }
     },
     "cultural_context": {
         "register": {
             "level": "neutral",
-            "description": "Her seviyede kullanılır."
+            "description": "<b>Ambulance</b> günlük konuşmadan gazete haberlerine, hukuk metinlerinden tıp makalelerine kadar her düzeyde doğal biçimde kullanılan nötr bir isimdir. Ancak hukuk ve medya dünyasındaki <b>ambulance chaser</b> deyimi ağır biçimde küçümseyici (<i>derogatory</i>) bir ton taşır."
         },
-        "inclusive_language": null,
+        "inclusive_language": {
+            "title": "Sağlık Çalışanlarına Saygılı Unvan: 'Ambulance Driver' Yerine 'Paramedic / EMT'",
+            "content": "Günlük konuşmada ambulansı kullanan personel için hâlâ <b>ambulance driver</b> (ambulans şoförü) ifadesi duyulsa da modern sağlık kültüründe bu kalıp, ileri düzey acil tıp eğitimi almış uzmanların rolünü yalnızca şoförlüğe indirgediği için eskimiş ve kırıcı bulunabilir. Profesyonel İngilizcede ve IELTS/akademik metinlerde aracın içindeki ekip için <b>paramedic</b>, <b>EMT (Emergency Medical Technician)</b> veya <b>ambulance crew</b> ifadelerini kullanmak çok daha doğru ve saygılıdır."
+        },
         "grammar_nuance": {
-            "title": "Vehicle Prepositions",
-            "content": "Ambulansın 'içinde' tedavi oluyorsanız 'in the ambulance', ulaşım aracı olarak bahsediyorsanız 'by ambulance' kullanılır."
+            "title": "İngiliz ve Amerikan İngilizcesinde 'Hospital' & 'Ambulance' Uyumu",
+            "content": "<b>By ambulance</b> yapısında iki lehçede de artikel kullanılmaz; ancak devamındaki hastane ifadesi farklılaşır. Bir kişi hasta veya yaralı olarak götürülüyorsa İngiliz İngilizcesi artikelsiz <b>taken to hospital by ambulance</b> yapısını tercih ederken, Amerikan İngilizcesi neredeyse her zaman <b>taken to the hospital by ambulance</b> der. Aracın içindeyken ise her iki lehçede <b>in an ambulance / in the ambulance</b> zorunludur."
         },
         "business_english": {
-            "title": "Private Medical Transport",
-            "content": "Sigorta şirketleri 'Patient Transport Service' (PTS) terimini kullanır. Bu, acil olmayan (non-emergency) hasta nakil ambulansıdır.",
+            "title": "Sağlık Sigortası, Hasta Nakli ve Uluslararası Tıbbi Tahliye",
+            "content": "Kurumsal sağlık ve sigorta sektöründe <b>ambulance</b> dört ana kavram etrafında döner: (1) Acil olmayan planlı nakilleri tanımlayan <b>Patient Transport Service (PTS)</b>; (2) Yurt dışında hastalanan çalışanların veya turistlerin özel uçak ambulansla ülkelerine getirilmesini kapsayan <b>medical repatriation</b>; (3) Acil çağrı merkezlerinin performans ölçütü olan <b>response time</b> (müdahale süresi); (4) Yönlendirme birimi olan <b>emergency medical dispatch (EMD)</b>.",
             "keywords": [
-                "PTS",
-                "medical repatriation"
+                "Patient Transport Service (PTS)",
+                "medical repatriation",
+                "air ambulance",
+                "response time",
+                "emergency dispatch"
             ]
         },
         "trivia": {
-            "title": "Star of Life",
-            "content": "Ambulansların üzerindeki mavi, altı uçlu yıldız ve yılanlı asa sembolüne 'Star of Life' denir. Yılanlı asa, tıbbın sembolü 'Asclepius'un asası'dır."
+            "title": "Kaputtaki Ters 'ECNALUBMA' Yazısı ve Yaşam Yıldızı (Star of Life)",
+            "content": "Bir ambulansın ön kaputuna dikkatle baktığınızda <b>AMBULANCE</b> kelimesinin ayna görüntüsü gibi tersten <b>ECNALUBMA</b> şeklinde yazıldığını görürsünüz. Bunun nedeni dahiyane bir tasarım ayrıntısıdır: Öndeki sürücü dikiz aynasından arkaya baktığında harfler düzleşir ve göz açıp kapayıncaya kadar <b>AMBULANCE</b> yazısını okuyup kenara çekilir! Ayrıca araçların yanındaki altı uçlu mavi <b>Star of Life</b> (Yaşam Yıldızı) sembolü acil bakımın altı aşamasını, ortasındaki yılanlı asa ise tıbbın sembolü Asklepios'un asasını simgeler."
         }
     },
     "exam_strategies": {
         "frequency": {
-            "yds": 55,
-            "yokdil": 75,
-            "ydt": 50,
-            "description": "Sağlık bilimleri (YÖKDİL) ve trafik kazası haberlerinde (YDS) sık geçer."
+            "yds": 58,
+            "yokdil": 78,
+            "ydt": 55,
+            "description": "Özellikle <b>YÖKDİL Sağlık Bilimleri</b> metinlerinde acil tıp, travma ve afet yönetimi bağlamında çok sık karşınıza çıkar. <b>YDT</b> ve <b>YDS</b>'de ise en çok edat/artikel soruları (<b>by ambulance</b> vs. <b>in an ambulance</b>), edilgen çatı yapıları ve akraba akademik sözcük <b>ambulatory</b> üzerinden test edilir."
         },
         "vocabulary": [
             {
-                "title": "İlgili Terimler",
-                "content": "'Stretcher' (sedye), 'Siren' (siren), 'Resuscitate' (hayata döndürmek/kalp masajı) kelimeleri ambulans bağlamında sık sorulur.",
-                "example": "They lifted the patient onto the <b>stretcher</b> before putting him in the ambulance.",
-                "example_tr": "Onu ambulansa koymadan önce sedyeye kaldırdılar."
+                "title": "YÖKDİL Sağlık Altın Kümesi: 'Ambulatory' ve Acil Müdahale Terimleri",
+                "content": "Aynı Latince kökten gelen <b>ambulatory</b> (ayakta tedavi edilen / yürüyebilen) sözcüğü YÖKDİL Sağlık'ın vazgeçilmez akademik terimlerindendir ve sıkça <b>inpatient</b> (yatan hasta) kavramının karşıtı olarak geçer. Ayrıca ambulans bağlamlı parçalar genellikle <b>stretcher</b> (sedye), <b>resuscitate</b> (hayata döndürmek), <b>stabilize</b> (durumunu sabitlemek) ve <b>paramedic</b> kelimeleriyle birlikte örülür.",
+                "example": "Unlike <b>ambulatory</b> patients who can walk into a clinic, severe trauma victims require immediate transport by <b>ambulance</b>.",
+                "example_tr": "Kliniğe yürüyerek girebilen <b>ayakta tedavi</b> hastalarının aksine, ağır travma vakaları <b>ambulansla</b> acil nakil gerektirir."
             },
             {
-                "title": "Passive Voice",
-                "content": "'He was taken to hospital' cümlesinde 'by ambulance' gizli özne gibidir, çoğu zaman yazılmaz ama ima edilir.",
-                "example": "The victims <b>were taken to hospital</b> immediately.",
-                "example_tr": "Kurbanlar derhal (ambulansla) hastaneye götürüldü."
+                "title": "Deyim Çeldiricisi: 'Ambulance Chaser' Sağlık Çalışanı Değildir!",
+                "content": "YDS Sosyal Bilimler veya YDT paragraf sorularında <b>ambulance chaser</b> ifadesi göründüğünde çeldiriciler bunu bir sağlık görevlisi veya ambulans şoförü gibi sunabilir. Bu terim kesinlikle tazminat davası koparmak için kaza mağdurlarının peşine düşen etik dışı avukatları anlatır.",
+                "example": "The bar association tightened its advertising rules to curb the unethical practices of <b>ambulance chasers</b>.",
+                "example_tr": "Baro, <b>fırsatçı tazminat avukatlarının</b> etik dışı uygulamalarını dizginlemek için reklam kurallarını sıkılaştırdı."
             }
         ],
-        "grammar": [],
+        "grammar": [
+            {
+                "title": "YDT & YDS Klasik Edat-Artikel Tuzağı: 'by ambulance' vs. 'in an ambulance'",
+                "content": "Cloze test ve gramer sorularında boşluğun hemen önünde <b>by</b> varsa ardından asla <b>a / an / the</b> gelmez (<b>by ambulance</b>). Eğer seçeneklerde tanımlık varsa (<i>an ambulance</i> / <i>the ambulance</i>) doğru edat mutlaka <b>in</b> olmalıdır. Türkçeden kaynaklanan <i>with ambulance</i> şıkkı ise her zaman elenmelidir.",
+                "example": "The unconscious hiker was transported down the valley <b>by ambulance</b>, whereas his companion rode <b>in an ambulance</b> behind him.",
+                "example_tr": "Bilinci kapalı yürüyüşçü vadiden aşağı <b>ambulansla</b> taşınırken arkadaşı hemen arkasındaki <b>bir ambulansın içinde</b> yolculuk etti."
+            },
+            {
+                "title": "Kaza Raporlarında Edilgen Çatı (Passive Voice) ve Kısaltmalar",
+                "content": "Haber ve sağlık metinlerinde <b>be rushed / be taken / be airlifted to hospital</b> yapılarıyla sık sık kısaltılmış sıfat cümlecikleri (<i>Participle Clauses</i>) birleşir: <i>'patients transported by air ambulance...'</i> gibi yapılarda öznenin etkilenen konumunda olduğunu fark etmek zaman kazandırır.",
+                "example": "Victims <b>rushed</b> to trauma centers by air ambulance showed a significantly higher survival rate.",
+                "example_tr": "Hava ambulansıyla travma merkezlerine <b>aceleyle yetiştirilen</b> yaralılar belirgin biçimde daha yüksek bir hayatta kalma oranı gösterdi."
+            }
+        ],
         "reading": [
             {
-                "title": "Afet Yönetimi (Triage)",
-                "content": "Parçada 'triage' (seçme/ayırma) geçiyorsa, ambulansların hastaları aciliyet sırasına göre taşıdığı bir afet senaryosu anlatılıyordur.",
-                "example": "Ambulances waited at the <b>triage</b> area.",
-                "example_tr": "Ambulanslar triyaj (seçme/ayırma) alanında bekledi."
+                "title": "Acil Tıp Parçalarında Anahtar Kavramlar: 'Triage' & 'Golden Hour'",
+                "content": "YÖKDİL Sağlık veya IELTS okuma parçalarında <b>triage</b> (yaralıları aciliyet derecesine göre ayırma) ve <b>golden hour</b> (travma sonrası ilk kritik saat) ifadeleri geçiyorsa, metin büyük olasılıkla ambulans sevk hızı, kaynak önceliklendirmesi veya afet tıbbı üzerine kuruludur.",
+                "example": "Rapid <b>triage</b> at the disaster zone ensures that the first available <b>ambulances</b> carry the most time-critical casualties.",
+                "example_tr": "Afet bölgesindeki hızlı <b>triyaj</b>, ilk hazır olan <b>ambulansların</b> zaman açısından en kritik yaralıları taşımasını güvence altına alır."
+            },
+            {
+                "title": "Tarihsel Metinlerde Anlam Kaymasına Dikkat",
+                "content": "18. ve 19. yüzyıl savaş tarihini anlatan YDS okuma parçalarında <b>ambulance</b> kelimesi motorlu bir aracı değil, Napolyon döneminin atlı seyyar sahra hastanelerini ifade eder. Bağlamı yanlış yorumlamamak için dönem ipuçlarına dikkat edilmelidir.",
+                "example": "Before motorized transport existed, horse-drawn field <b>ambulances</b> revolutionized battlefield surgery.",
+                "example_tr": "Motorlu ulaşım var olmadan önce, atlı sahra <b>ambulansları</b> savaş meydanı cerrahisinde devrim yarattı."
             }
         ]
     },
     "morphology_tree": {
-        "root": "ambulare (Latin 'to walk')",
+        "root": "ambulare (Latince 'yürümek, hareket etmek')",
         "family_members": [
             {
-                "pos": "n",
+                "pos": "noun",
                 "word": "ambulance",
                 "level": "A2",
-                "note": "yürüyen hastane -> ambulans",
-                "example": "Call an <b>ambulance</b> immediately!",
-                "example_tr": "Derhal bir ambulans çağırın!"
+                "suffix": "-ance (Fransızca kökenli)",
+                "note": "Başlangıçta 'yürüyen/seyyar hastane' anlamından türeyen acil tıbbi nakil aracı; ambulans, cankurtaran.",
+                "example": "Please call an <b>ambulance</b>—this man is having severe chest pain.",
+                "example_tr": "Lütfen bir <b>ambulans</b> çağırın—bu adam şiddetli göğüs ağrısı çekiyor."
             },
             {
-                "pos": "v",
+                "pos": "noun",
+                "word": "air ambulance",
+                "level": "B1",
+                "suffix": "air + ambulance (compound)",
+                "note": "Ulaşılması zor bölgelerden veya hayati riskli vakalardan hasta nakleden helikopter ya da uçak ambulans.",
+                "example": "The island clinic relies on an <b>air ambulance</b> for critical surgical transfers.",
+                "example_tr": "Ada kliniği kritik cerrahi nakiller için bir <b>hava ambulansına</b> güveniyor."
+            },
+            {
+                "pos": "adjective",
+                "word": "ambulatory",
+                "level": "C1",
+                "suffix": "-ory",
+                "note": "Yürüyebilen, yatağa bağımlı olmayan; tıpta 'ayakta tedavi' (ambulatory care) anlamıyla YÖKDİL Sağlık'ta çok sık çıkar.",
+                "example": "Modern laser techniques allow most cataract surgeries to be performed as <b>ambulatory</b> procedures.",
+                "example_tr": "Modern lazer teknikleri çoğu katarakt ameliyatının <b>ayakta tedavi</b> işlemi olarak yapılmasına olanak tanır."
+            },
+            {
+                "pos": "verb",
+                "word": "amble",
+                "level": "C1",
+                "suffix": "root evolution",
+                "note": "Acele etmeden, salınarak ve keyifle yürümek; Latince 'ambulare' kökünün doğrudan fiil mirasıdır.",
+                "example": "After dinner, we <b>ambled</b> along the harbor watching the fishing boats return.",
+                "example_tr": "Akşam yemeğinden sonra balıkçı teknelerinin dönüşünü izleyerek liman boyunca <b>ağır ağır yürüdük</b>."
+            },
+            {
+                "pos": "verb",
                 "word": "ambulate",
                 "level": "C2",
-                "note": "gezinmek, yürümek (tıbbi)",
-                "example": "The patient began to <b>ambulate</b>.",
-                "example_tr": "Hasta yürümeye (gezinmeye) başladı."
+                "suffix": "-ate",
+                "note": "Klinik ve rehabilitasyon dilinde hastanın kendi başına yürümeye başlaması veya yürütülmesi.",
+                "example": "Nurses encourage hip-replacement patients to <b>ambulate</b> within twenty-four hours of surgery.",
+                "example_tr": "Hemşireler, kalça protezi hastalarını ameliyattan sonraki yirmi dört saat içinde <b>yürümeye</b> teşvik eder."
             },
             {
-                "pos": "adj",
-                "word": "ambulatory",
-                "level": "C2",
-                "note": "ayakta tedavi edilen, yürüyebilen",
-                "example": "She is an <b>ambulatory</b> patient.",
-                "example_tr": "O ayakta tedavi gören (yürüyebilen) bir hasta."
-            },
-            {
-                "pos": "n",
+                "pos": "noun",
                 "word": "somnambulist",
                 "level": "C2",
-                "prefix": "somn-",
-                "note": "uyurgezer",
-                "example": "A <b>somnambulist</b> walks while sleeping.",
-                "example_tr": "Bir uyurgezer uyurken yürür."
+                "prefix": "somn- (uyku)",
+                "suffix": "-ist",
+                "note": "Uyurgezer; Latince 'somnus' (uyku) ve 'ambulare' (yürümek) köklerinin birleşiminden doğar.",
+                "example": "A <b>somnambulist</b> may walk through the house and even unlock doors without remembering anything in the morning.",
+                "example_tr": "Bir <b>uyurgezer</b> sabah hiçbir şey hatırlamadan evin içinde dolaşabilir, hatta kapı kilitlerini bile açabilir."
             },
             {
-                "pos": "n",
-                "word": "pram",
+                "pos": "noun",
+                "word": "perambulator (pram)",
                 "level": "B2",
-                "note": "perambulator kısaltması (bebek arabası)",
-                "example": "The baby is sleeping in the <b>pram</b>.",
-                "example_tr": "Bebek pusetinde (bebek arabasında) uyuyor."
+                "prefix": "per- (boyunca)",
+                "suffix": "-ator",
+                "note": "Bebek arabası (İngiliz İngilizcesinde kısaca 'pram'); bebekle etrafta gezmek/yürümek fikrinden türemiştir.",
+                "example": "The young father pushed the <b>pram</b> gently along the shaded park pathway.",
+                "example_tr": "Genç baba, gölgeli park patikası boyunca <b>bebek arabasını</b> usulca itti."
             }
         ]
     },
     "pedagogy_engine": {
         "common_errors": [
             {
-                "error_id": "err_wrong_prep",
-                "incorrect": "She went to hospital with ambulance.",
-                "correction": "She went to hospital by ambulance.",
-                "explanation": "Taşıt araçlarıyla ulaşım belirtirken 'by' kullanılır. 'With' (ile) birliktelik bildirir, araç bildirmez."
+                "error_id": "err_by_article",
+                "incorrect": "The injured football player was taken to hospital by an ambulance.",
+                "correction": "The injured football player was taken to hospital by ambulance.",
+                "explanation": "Ulaşım aracı bildiren <b>by</b> edatından sonra asla <b>a, an</b> veya <b>the</b> kullanılmaz (<b>by ambulance</b>, <i>by bus</i>, <i>by train</i>). Eğer artikel veya sıfat kullanmak isterseniz edatı <b>in</b> yapmalısınız: <b>in an ambulance</b>."
+            },
+            {
+                "error_id": "err_with_prep",
+                "incorrect": "She had to go to the emergency room with ambulance last night.",
+                "correction": "She had to go to the emergency room by ambulance last night.",
+                "explanation": "Türkçedeki '-la/-le' vasıta eki yüzünden yapılan çok yaygın bir hatadır. <b>With</b> birliktelik veya alet bildirir; ulaşım araçlarında doğru edat <b>by</b> (artikelsiz) veya <b>in</b> (artikelli) olur."
+            },
+            {
+                "error_id": "err_vehicle_vs_staff",
+                "incorrect": "The ambulance checked my blood pressure before we reached the clinic.",
+                "correction": "The paramedics in the ambulance checked my blood pressure before we reached the clinic.",
+                "explanation": "<b>Ambulance</b> yalnızca araçtır; tıbbi müdahale, muayene veya tedavi eylemlerinin öznesi araç değil <b>paramedics</b> ya da <b>ambulance crew</b> olmalıdır."
             }
         ],
         "exam_prep": {
-            "ielts_tag": "Health / Emergencies",
-            "tip": "Acil durum senaryosu anlatılırken 'The ambulance arrived' yerine 'Paramedics arrived promptly via ambulance' demek kelime çeşitliliğini gösterir.",
+            "ielts_tag": "IELTS Speaking & Academic Writing (Health / Infrastructure / Public Services)",
+            "tip": "IELTS Writing Task 2'de trafik yoğunluğu veya kamu sağlığı bütçeleri üzerine yazarken sıradan <i>'ambulances come late'</i> ifadesi yerine <b>'severe urban congestion can critically delay ambulance response times'</b> veya <b>'investing in air ambulances and ambulatory care centers relieves pressure on emergency wards'</b> gibi üst düzey eşdizimler kullanmak Lexical Resource puanınızı belirgin biçimde yükseltir.",
             "keywords": [
-                "critical condition",
-                "stabilize",
-                "paramedics"
+                "ambulance response time",
+                "paramedics",
+                "air ambulance",
+                "ambulatory care",
+                "stabilize patients in transit"
             ]
         },
         "gamification": {
-            "challenge_type": "sequence",
-            "question": "Order the emergency response stages:",
-            "answer": "Call -> Dispatch -> Arrival -> Transport",
+            "challenge_type": "multiple_choice",
+            "question": "After collapsing near the finish line of the marathon, the exhausted runner was immediately rushed to the nearest trauma center ______.",
+            "answer": "by ambulance",
             "distractors": [
-                "Transport -> Call -> Dispatch",
-                "Arrival -> Dispatch -> Call"
+                "by an ambulance",
+                "with ambulance",
+                "with an ambulance"
             ],
-            "explanation": "Önce aranır (Call), merkez aracı yollar (Dispatch), araç varır (Arrival), hasta taşınır (Transport)."
+            "explanation": "Ulaşım aracı bildiren 'by' edatından sonra tanımlık (a/an/the) gelmez: doğru kullanım 'by ambulance' şeklindedir. 'With' ulaşım aracı bildirmez; tanımlık kullanılacaksa 'in an ambulance' seçilmelidir."
         }
     },
     "word_journey": {
         "timeline": [
             {
-                "era": "Latin",
+                "era": "Classical Latin (M.Ö. 1. yy – M.S. 4. yy)",
                 "word": "ambulare",
-                "meaning": "to walk"
+                "meaning": "Yürümek, dolaşmak, bir yerden bir yere hareket etmek (modern 'amble', 'ambulatory' ve 'somnambulist' kelimelerinin de kökü)."
             },
             {
-                "era": "French",
-                "word": "ambulance",
-                "meaning": "walking (mobile) hospital (Napoleon Era)"
+                "era": "French — Napoleonic Era (1792–1809)",
+                "word": "hôpital ambulant / ambulance volante",
+                "meaning": "Napolyon'un baş cerrahı Dominique Jean Larrey'nin savaş meydanlarındaki yaralılara hızla ulaşmak için tasarladığı atlı 'yürüyen / seyyar hastane' birlikleri."
             },
             {
-                "era": "Modern English",
+                "era": "19th-Century English (1809–1865)",
                 "word": "ambulance",
-                "meaning": "vehicle for transporting sick"
+                "meaning": "Fransızcadan İngilizceye geçerek önce cephedeki seyyar sahra hastanesini, Kırım Savaşı ve Amerikan İç Savaşı ile birlikte yaralı taşıyan özel arabayı ifade etmeye başladı."
+            },
+            {
+                "era": "Modern English & Turkish (20. yy – Günümüz)",
+                "word": "ambulance / ambulans",
+                "meaning": "İleri yaşam desteği sunan motorlu kara, hava (air ambulance) ve deniz cankurtaran araçları; Türkçeye de doğrudan Fransızca üzerinden 'ambulans' olarak yerleşti."
             }
         ],
         "turkish_cognate_hint": {
-            "connection_type": "Loanword",
-            "story": "Ambulans kelimesi 'Ambul-' (yürümek) kökünden gelir. Napolyon zamanında savaşta yaralanan askerlere giden seyyar hastanelere 'Hôpital Ambulant' (Yürüyen Hastane) denirdi. Zamanla sadece sondaki 'Ambulant/Ambulance' kaldı. Ayrıca 'Somnambulist' (Uyurgezer) kelimesinde de aynı 'ambul' (yürüme) kökü vardır.",
-            "example": "Som (Uyku) + Ambul (Yürü) = Uyurgezer."
+            "word": "Ambulans = Yürüyen Hastane (Lat. Ambulare)",
+            "connection_type": "Cognate / Loanword",
+            "story": "Türkçedeki <b>ambulans</b> ile İngilizcedeki <b>ambulance</b> aynı Fransızca kaynaktan gelir ve şaşırtıcı bir geçmiş taşır: Latince <b>ambulare</b> 'yürümek, hareket etmek' demektir. Napolyon döneminde savaş alanındaki yaralıları beklemek yerine onların ayağına giden seyyar birimlere Fransızcada <b>hôpital ambulant</b> ('yürüyen hastane') adı verildi; zamanla baştaki <i>hôpital</i> düştü ve geriye sadece <b>ambulance</b> kaldı! Üstelik bu tek kökü bildiğinizde C1–C2 sınav kelimelerini de zahmetsizce çözersiniz: <b>ambulatory</b> (yürüyebilen / ayakta tedavi), <b>amble</b> (ağır ağır yürümek) ve <b>somnambulist</b> (uyurgezer) hep aynı 'yürüme' kökünden doğar.",
+            "example": "Hôpital <b>ambulant</b> (Yürüyen Hastane) → <b>Ambulance / Ambulans</b> | Somn (Uyku) + <b>Ambul</b> (Yürü) = <b>Somnambulist</b> (Uyurgezer)."
         }
     },
     "stories": {
         "A1": {
-            "tr": "Caddede yüksek bir ses var. 'Vi-vu, vi-vu!' Bu bir <strong>ambulans</strong>. Kırmızı ışıkları yanıp sönüyor. Arabalar duruyor. <strong>Ambulans</strong> hızlı gidiyor. İçinde hasta bir insan var. Doktorlar ona yardım edecek.",
-            "en": "There is a loud noise on the street. 'Wee-woo, wee-woo!' It is an <strong>ambulance</strong>. Its red lights are flashing. Cars stop. The <strong>ambulance</strong> is going fast. There is a sick person inside. Doctors will help him."
+            "tr": "Caddede birden yüksek bir siren sesi duyuldu. Kırmızı ve mavi ışıklar hızla yanıp sönüyordu. Gelen şey büyük beyaz bir <strong>ambulans</strong>tı. Yolun kenarındaki arabalar hemen durdu ve geniş bir yol açtı. <strong>Ambulans</strong> trafikte çok hızlı ilerliyordu çünkü içinde acil yardıma ihtiyacı olan hasta bir adam vardı. Hastanedeki doktorlar kapıda bekliyordu. Beş dakika sonra <strong>ambulans</strong> hastaneye ulaştı ve herkes derin bir nefes aldı.",
+            "en": "Suddenly, a loud siren sounded on the street. Red and blue lights were flashing rapidly. It was a big white <strong>ambulance</strong>. The cars along the road stopped immediately and opened a wide lane. The <strong>ambulance</strong> was moving very fast through traffic because there was a sick man inside who needed urgent help. Doctors at the hospital were waiting by the entrance. Five minutes later, the <strong>ambulance</strong> reached the hospital, and everyone breathed a sigh of relief."
         },
         "A2": {
-            "tr": "Dün okulda Ali merdivenlerden düştü. Bacağı çok acıyordu. Öğretmenimiz '112'yi arayın!' dedi. Bir <strong>ambulans</strong> çağırdık. Beş dakika sonra geldiler. Sağlık görevlileri (paramedics) çok nazikti. Ali'yi <strong>ambulans</strong>a koyup hastaneye götürdüler.",
-            "en": "Yesterday at school, Ali fell down the stairs. His leg hurt a lot. Our teacher said, 'Call 112!' We called an <strong>ambulance</strong>. They arrived after five minutes. The paramedics were very kind. They put Ali in the <strong>ambulance</strong> and took him to the hospital."
+            "tr": "Dün öğleden sonra okul bahçesinde koşan Ali ıslak merdivenlerde kayıp düştü. Bileği çok şişmişti ve ayağa kalkamıyordu. Beden eğitimi öğretmenimiz hemen 112'yi arayıp bir <strong>ambulans</strong> çağırdı. Sadece altı dakika sonra <strong>ambulans</strong> okulun kapısına geldi. Güler yüzlü sağlık görevlileri Ali'yi sakinleştirdi, bileğini dikkatlice sardı ve onu sedyeyle <strong>ambulansın</strong> içine aldı. Ali hastaneye <strong>ambulansla</strong> götürüldü; neyse ki kemiği kırılmamıştı ve akşam gülümseyerek eve döndü.",
+            "en": "Yesterday afternoon, Ali was running in the schoolyard when he slipped and fell on the wet stairs. His ankle was very swollen, and he could not stand up. Our gym teacher immediately dialed 112 and called an <strong>ambulance</strong>. Just six minutes later, the <strong>ambulance</strong> arrived at the school gate. The friendly paramedics calmed Ali down, wrapped his ankle carefully, and lifted him onto a stretcher inside the <strong>ambulance</strong>. Ali was taken to hospital by <strong>ambulance</strong>; fortunately, no bone was broken, and he returned home smiling that evening."
         },
         "B1": {
-            "tr": "Trafik çok sıkışıktı ama arkadan bir siren sesi duyduk. Herkes sağa çekildi ve bir koridor (şerit) açtı. <strong>Ambulans</strong> bu güvenlik şeridinden hızla geçti. Bir hayat kurtarmak için saniyeler önemlidir. Sürücülerin <strong>ambulans</strong>a yol vermesi hayati bir kuraldır.",
-            "en": "The traffic was very heavy but we heard a siren from behind. Everyone pulled over to the right and opened a corridor (lane). The <strong>ambulance</strong> passed quickly through this emergency lane. Seconds are important to save a life. It is a vital rule for drivers to yield to the <strong>ambulance</strong>."
+            "tr": "Cuma akşamı çevre yolunda trafik neredeyse tamamen kilitlenmişti. Kerem direksiyonun başında sabırsızlanırken uzaktan keskin bir <strong>ambulans sireni</strong> duydu. Dikiz aynasına baktığında kaputundaki harfleri aynada düzgünce okudu: arkalarından hızla bir <strong>ambulans</strong> yaklaşıyordu. Kerem vakit kaybetmeden sağ şeride yanaştı ve diğer sürücüler de aynı anda kenara çekilerek ortada kusursuz bir geçiş koridoru açtı. <strong>Ambulans ekibi</strong> saniyeler içinde yanlarından süzülüp geçti. O akşam Kerem, bir <strong>ambulansa</strong> yol vermenin sadece bir trafik kuralı değil, tanımadığı birinin hayatına dokunmak olduğunu bir kez daha hissetti.",
+            "en": "On Friday evening, traffic on the ring road was almost completely gridlocked. While Kerem was growing impatient behind the wheel, he heard a sharp <strong>ambulance siren</strong> in the distance. Glancing into his rearview mirror, he read the letters on the hood clearly: an <strong>ambulance</strong> was approaching fast from behind. Without hesitating, Kerem pulled over to the right, and the other drivers moved aside in unison to form a clean emergency corridor down the middle. The <strong>ambulance crew</strong> glided past them in seconds. That evening, Kerem felt once again that yielding to an <strong>ambulance</strong> is not merely a traffic rule—it is a way of protecting a stranger's life."
         },
         "B2": {
-            "tr": "Paramedikler sadece şoför değildir; onlar hareket halindeki bir acil servistir. <strong>Ambulans</strong>ın içinde, hastayı stabilize etmek için gelişmiş ekipmanlar bulunur. Kalp krizi geçiren bir hastaya hastaneye varmadan önce müdahale edebilirler. Modern tıpta <strong>ambulans</strong>, tedavinin başladığı yerdir, sadece bir taksi değildir.",
-            "en": "Paramedics are not just drivers; they are an emergency room in motion. Inside the <strong>ambulance</strong>, there is advanced equipment to stabilize the patient. They can intervene with a patient having a heart attack before reaching the hospital. In modern medicine, the <strong>ambulance</strong> is where treatment begins, it is not just a taxi."
+            "tr": "Deneyimli paramedik Zeynep, çoğu insanın bir <strong>ambulansı</strong> yalnızca hızlı bir nakil aracı sandığını ama gerçeğin bundan çok farklı olduğunu söyler. Geçen kış yoğun kar yağışı altında kalp krizi geçiren bir hastayı <strong>ambulansın</strong> içinde stabilize ederken zamanla yarışmışlardı; oksijen, monitörler ve ilaçlarla o dar kabin adeta tekerlekli bir yoğun bakım odasına dönüşmüştü. İki hafta sonra aynı hastayı kontrol için kliniğe yürüyerek gelen, tamamen iyileşmiş ve <strong>ayakta tedavi gören</strong> bir hasta olarak karşısında görünce gözleri doldu. Tek can sıkıcı ayrıntı, acil servisin kapısında kartvizit dağıtmaya çalışan çıkarcı bir <strong>tazminat avukatıyla</strong> karşılaşmalarıydı; ama Zeynep gülümseyip yoluna devam etti.",
+            "en": "Experienced paramedic Zeynep often explains that most people view an <strong>ambulance</strong> as merely a fast transport vehicle, though the reality is far more demanding. Last winter, during a heavy snowstorm, her crew raced against time to stabilize a heart-attack patient inside the <strong>ambulance</strong>; filled with oxygen lines, monitors, and emergency drugs, that narrow cabin became an intensive care unit on wheels. Two weeks later, tears welled up in her eyes when she saw the very same man arrive at the clinic on his own two feet as a fully recovered <strong>ambulatory</strong> patient. The only irritating moment was spotting a pushy <strong>ambulance chaser</strong> trying to hand out business cards outside the emergency room doors, yet Zeynep simply smiled and walked on."
         },
         "C1": {
-            "tr": "Acil tıpta 'Altın Saat' (Golden Hour) kavramı vardır. Travma sonrası ilk bir saat hayatta kalma şansı için kritiktir. Hava <strong>ambulans</strong>ları (helikopterler) bu yüzden çok önemlidir. Trafiğin olmadığı gökyüzünde, uzak bölgelerdeki hastaları dakikalar içinde travma merkezine ulaştırabilirler. Bu hızlı tahliye (medevac) yeteneği, ölüm oranlarını ciddi şekilde düşürür.",
-            "en": "In emergency medicine, there is the concept of the 'Golden Hour'. The first hour after trauma is critical for survival chances. That is why air <strong>ambulances</strong> (helicopters) are so important. In the sky where there is no traffic, they can transport patients in remote areas to a trauma center within minutes. This rapid evacuation (medevac) capability significantly reduces mortality rates."
+            "tr": "Kaçkar Dağları'nın sarp bir sırtında düşüp ağır yaralanan yürüyüşçü için kara yolundan ulaşım tamamen imkânsızdı. Acil tıpta hayatta kalma şansını belirleyen ilk kritik saat daralırken komuta merkezi tereddüt etmeden bir <strong>hava ambulansı</strong> sevk etti. Helikopter sisli vadinin üzerinden alçalıp dar bir düzlüğe indiğinde, ekip yaralıyı dakikalar içinde sabitleyip bölgesel travma merkezine ulaştırdı. Uçuş dönüşünde uçuş doktoru, bir zamanlar Napolyon ordularında tasarlanan ilk seyyar <strong>ambulansları</strong> düşündü: Aradan iki yüzyıl geçmiş, atlı arabaların yerini helikopterler almıştı ama temel ilke hiç değişmemişti—yaralının tehlikeden <strong>ağır ağır yürüyerek</strong> çıkmasını beklemek yerine, tıbbı onun ayağına götürmek.",
+            "en": "When a hiker fell and suffered severe trauma on a steep ridge of the Kaçkar Mountains, road access was completely impossible. As the critical golden hour that determines survival narrowed, dispatch wasted no time sending an <strong>air ambulance</strong>. Descending through the misty valley onto a narrow ledge, the flight crew stabilized the injured climber within minutes and evacuated him to a regional trauma center. On the return flight, the flight physician reflected on the earliest mobile field <strong>ambulances</strong> devised for Napoleon's armies: two centuries had passed and helicopters had replaced horse-drawn wagons, yet the core principle remained unchanged—rather than waiting for the wounded to <strong>amble</strong> back from danger, medicine must travel directly to them."
         },
         "C2": {
-            "tr": "Afet yönetiminde, kaynakların tahsisi etik bir ikilem yaratır: Sınırlı sayıdaki <strong>ambulans</strong> kime gönderilecek? Triyaj (seçme/ayırma) sistemi bu noktada devreye girer. En ağır yaralılar değil, kurtarılma şansı en yüksek olanlar önceliklendirilebilir. Bu soğukkanlı rasyonellik, kaos anında duygusal tepkilerin önüne geçmelidir. Bir <strong>ambulans</strong>ın rotası sadece bir harita sorunu değil, aynı zamanda bir ahlak felsefesi sorunudur.",
-            "en": "In disaster management, resource allocation creates an ethical dilemma: To whom will the limited number of <strong>ambulances</strong> be sent? The triage system comes into play at this point. Not the most severely injured, but those with the highest chance of survival might be prioritized. This cold-blooded rationality must override emotional reactions during chaos. The route of an <strong>ambulance</strong> is not just a map problem, but also a problem of moral philosophy."
+            "tr": "Büyük bir depremin ardından kurulan kriz merkezinde, acil tıp koordinatörleri soğukkanlı bir etik ikilemle yüzleşiyordu: Sınırlı sayıdaki kara <strong>ambulansı</strong> ve <strong>hava ambulansı</strong> hangi mahallelere öncelikli olarak yönlendirilmeliydi? Triyaj protokolü devreye girdiğinde, kliniğe kendi imkânlarıyla ulaşabilen <strong>ayakta</strong> yaralılar bekletilirken kurtarılma olasılığı yüksek kritik vakalar öne alındı. Uykusuz geçen kırk sekiz saatin sonunda bitkin gönüllüler koridorlarda adeta birer <strong>uyurgezer</strong> gibi dolaşırken, kriz direktörü ekrandaki yanıp sönen rotalara baktı ve derin bir gerçeği kavradı: Afet anında bir <strong>ambulansın</strong> güzergâhı yalnızca bir lojistik algoritma değil, insan hayatının kırılganlığı üzerine verilmiş ağır bir ahlaki karardır.",
+            "en": "Inside the crisis center set up after a major earthquake, emergency medical coordinators confronted a stark ethical dilemma: to which neighborhoods should the finite fleet of ground <strong>ambulances</strong> and <strong>air ambulances</strong> be prioritized? Once triage protocols took effect, <strong>ambulatory</strong> casualties capable of reaching clinics unaided were asked to wait, while critically injured survivors with the highest probability of rescue received immediate dispatch. After forty-eight sleepless hours, as exhausted volunteers drifted down the corridors almost like <strong>somnambulists</strong>, the operations director studied the glowing routes on the monitor and recognized a sobering truth: in the midst of catastrophe, the path of an <strong>ambulance</strong> is never merely a logistical algorithm, but a profound moral decision weighed against human fragility."
         }
     }
 }

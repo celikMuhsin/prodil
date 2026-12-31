@@ -148,6 +148,66 @@
         word: "belong",
         path: "assets/js/ingilizce/kelimeler/book-1/belong.json",
         definitions: [{ core_meaning_tr: "ait olmak, üyesi olmak" }]
+    },
+    {
+        id: "bicycle",
+        word: "bicycle",
+        path: "assets/js/ingilizce/kelimeler/book-1/bicycle.json",
+        definitions: [{ core_meaning_tr: "bisiklet" }]
+    },
+    {
+        id: "big",
+        word: "big",
+        path: "assets/js/ingilizce/kelimeler/book-1/big.json",
+        definitions: [{ core_meaning_tr: "büyük, iri, önemli" }]
+    },
+    {
+        id: "birthday",
+        word: "birthday",
+        path: "assets/js/ingilizce/kelimeler/book-1/birthday.json",
+        definitions: [{ core_meaning_tr: "doğum günü" }]
+    },
+    {
+        id: "biscuit",
+        word: "biscuit",
+        path: "assets/js/ingilizce/kelimeler/book-1/biscuit.json",
+        definitions: [{ core_meaning_tr: "bisküvi, kurabiye" }]
+    },
+    {
+        id: "blend",
+        word: "blend",
+        path: "assets/js/ingilizce/kelimeler/book-1/blend.json",
+        definitions: [{ core_meaning_tr: "karıştırmak, harmanlamak" }]
+    },
+    {
+        id: "boat",
+        word: "boat",
+        path: "assets/js/ingilizce/kelimeler/book-1/boat.json",
+        definitions: [{ core_meaning_tr: "tekne, bot, sandal" }]
+    },
+    {
+        id: "boil",
+        word: "boil",
+        path: "assets/js/ingilizce/kelimeler/book-1/boil.json",
+        definitions: [{ core_meaning_tr: "kaynamak, kaynatmak, haşlamak" }]
+    },
+    {
+        id: "booklet",
+        word: "booklet",
+        path: "assets/js/ingilizce/kelimeler/book-1/booklet.json",
+        definitions: [{ core_meaning_tr: "kitapçık, broşür" }]
+    },
+    {
+        id: "bookstore",
+        word: "bookstore",
+        path: "assets/js/ingilizce/kelimeler/book-1/bookstore.json",
+        definitions: [{ core_meaning_tr: "kitapçı, kitabevi" }]
+    },
+    {
+        id: "box",
+        word: "box",
+        path: "assets/js/ingilizce/kelimeler/book-1/box.json",
+        definitions: [{ core_meaning_tr: "kutu; boks yapmak" }]
     }
 ];
 

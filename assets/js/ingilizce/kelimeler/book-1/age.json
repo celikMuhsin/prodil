@@ -18,75 +18,126 @@
         {
             "sense_id": "def_1",
             "core_meaning_en": "the length of time that a person has lived or a thing has existed",
-            "core_meaning_tr": "yaş, var olma süresi",
+            "core_meaning_tr": "yaş, ömür, var olma süresi",
             "context_tags": [
-                "general"
+                "general",
+                "core",
+                "demographics"
             ],
-            "grammar_pattern": "at the age of [number]",
+            "grammar_pattern": "at the age of [number] / under age / of age",
             "example": {
-                "sentence": "He left home at the age of 18.",
-                "translation": "18 yaşında evden ayrıldı."
+                "sentence": "He left home at the age of 18 to study architecture in another city.",
+                "translation": "Başka bir şehirde mimarlık okumak için 18 yaşında evden ayrıldı."
             }
         },
         {
             "sense_id": "def_2",
-            "core_meaning_en": "a particular period of history",
+            "core_meaning_en": "a particular period of history characterized by a distinctive technology, culture, or social condition",
             "core_meaning_tr": "çağ, devir, dönem",
             "context_tags": [
                 "history",
-                "academic"
+                "academic",
+                "formal"
             ],
+            "grammar_pattern": "the [modifier] Age / in an age of + noun",
             "example": {
-                "sentence": "We live in the digital age.",
-                "translation": "Dijital çağda yaşıyoruz."
+                "sentence": "Human civilization has evolved rapidly from the Bronze Age to the Information Age.",
+                "translation": "İnsan uygarlığı Tunç Çağı'ndan Bilgi Çağı'na hızla evrildi."
             }
         },
         {
             "sense_id": "def_3",
-            "core_meaning_en": "to become older",
-            "core_meaning_tr": "yaşlanmak, yıllanmak",
+            "core_meaning_en": "to become older, or to cause someone to look older; to mature and develop flavor or quality over time",
+            "core_meaning_tr": "yaşlanmak, yaşlandırmak; yıllanmak, olgunlaşmak",
             "context_tags": [
-                "verb"
+                "verb",
+                "biology",
+                "culinary"
             ],
+            "grammar_pattern": "age + adverb / age + object",
             "example": {
-                "sentence": "Stress ages you faster.",
-                "translation": "Stres seni daha hızlı yaşlandırır."
+                "sentence": "Chronic stress can age you prematurely, whereas fine cheese and wine improve as they age.",
+                "translation": "Kronik stres sizi erken yaşlandırabilir; oysa kaliteli peynir ve şarap yıllandıkça güzelleşir."
+            }
+        },
+        {
+            "sense_id": "def_4",
+            "core_meaning_en": "the state of being old; the later stage of a person's life",
+            "core_meaning_tr": "yaşlılık, ihtiyarlık, ileri yaş",
+            "context_tags": [
+                "general",
+                "literary",
+                "demographics"
+            ],
+            "grammar_pattern": "with age / in old age",
+            "example": {
+                "sentence": "Patience and perspective often deepen with age, even as physical energy gradually declines.",
+                "translation": "Fiziksel enerji yavaş yavaş azalsa da sabır ve bakış açısı çoğu zaman yaşla (yaşlılıkla) birlikte derinleşir."
+            }
+        },
+        {
+            "sense_id": "def_5",
+            "core_meaning_en": "a very long period of time (used informally in the plural form 'ages')",
+            "core_meaning_tr": "çok uzun zaman, yıllar, asırlar (günlük dilde çoğul: ages)",
+            "context_tags": [
+                "informal",
+                "spoken",
+                "colloquial"
+            ],
+            "grammar_pattern": "for ages / it takes ages (to do something)",
+            "example": {
+                "sentence": "I haven't seen my university friends for ages, and it took us ages just to agree on a date.",
+                "translation": "Üniversite arkadaşlarımı çok uzun zamandır görmedim ve sırf bir tarihte anlaşmamız bile saatler (asırlar) sürdü."
             }
         }
     ],
     "grammar_profile": {
         "structures": [
             {
-                "pattern": "at the age of X",
+                "pattern": "at the age of + [number]",
                 "usage_level": "Core",
-                "notes_tr": "Kesin bir yaştan bahsederken kullanılır. Sık yapılan hata: 'in the age of' (yanlış).",
-                "example": "Einstein published his theory at the age of 26.",
-                "example_tr": "Einstein teorisini 26 yaşında yayınladı."
+                "notes_tr": "Bir eylemin kesin olarak kaç yaşında yapıldığını belirtirken daima <b>at</b> edatı kullanılır. Kişi yaşı için 'in the age of 18' YANLIŞTIR. Ancak tarihsel dönem anlatırken <b>in the age of</b> ('... çağında', örn. 'in the age of artificial intelligence') DOĞRUDUR.",
+                "example": "Einstein published his theory of special relativity <b>at the age of</b> 26.",
+                "example_tr": "Einstein özel görelilik kuramını 26 <b>yaşında</b> yayımladı."
             },
             {
-                "pattern": "act your age",
-                "usage_level": "Intermediate",
-                "notes_tr": "Emir kipi olarak: 'Yaşına göre davran (çocuklaşma)' anlamında.",
-                "example": "Stop complaining and act your age!",
-                "example_tr": "Şikayet etmeyi bırak ve yaşına göre davran!"
+                "pattern": "of age / under age / over age",
+                "usage_level": "Core",
+                "notes_tr": "Yasal yaş sınırını ve reşit olmayı ifade eder. <b>of age</b> (reşit), <b>under age</b> (reşit olmayan / yaş sınırının altında) anlamındadır. Bir isimden önce sıfat olarak kullanıldığında bitişik yazılır: <b>underage</b> drivers.",
+                "example": "You must be <b>of age</b> to sign a binding contract; anyone <b>under age</b> needs a parent's consent.",
+                "example_tr": "Bağlayıcı bir sözleşme imzalamak için <b>reşit</b> olmalısınız; <b>yaş sınırının altındaki</b> herkesin veli onayına ihtiyacı vardır."
             },
             {
-                "pattern": "age gracefully",
+                "pattern": "aged + [number] (/eɪdʒd/) vs. the aged (/ˈeɪ.dʒɪd/)",
                 "usage_level": "Advanced",
-                "notes_tr": "Genelde 'iyi yaşlanmak', 'zamanla güzelleşmek' için kullanılan kalıptır.",
-                "example": "She is aging gracefully.",
-                "example_tr": "O, zarafetle yaşlanıyor."
+                "notes_tr": "Hem dilbilgisi hem de telaffuz açısından sınavların gözde tuzağıdır! <b>aged + sayı</b> '... yaşındaki' anlamında tek heceli (/eɪdʒd/) okunur: 'children aged 6 to 12'. Buna karşılık <b>the aged</b> 'yaşlılar' anlamında topluluk adıdır, iki heceli (/ˈeɪ.dʒɪd/) okunur ve daima ÇOĞUL fiil alır!",
+                "example": "The charity supports both orphans <b>aged</b> under ten and <b>the aged</b> who live alone.",
+                "example_tr": "Yardım kuruluşu hem on <b>yaşın altındaki</b> yetimlere hem de yalnız yaşayan <b>yaşlılara</b> destek veriyor."
+            },
+            {
+                "pattern": "for ages + Present Perfect (have/has + V3)",
+                "usage_level": "Core",
+                "notes_tr": "Günlük İngilizcede 'uzun zamandır / yıllardır' anlamındaki <b>for ages</b> ifadesi geçmişten bugüne uzanan süreyi vurguladığı için en sık Present Perfect veya Present Perfect Continuous zamanıyla kullanılır. Ayrıca <b>It takes ages to...</b> ('... yapmak çok uzun sürüyor') kalıbı çok yaygındır.",
+                "example": "We haven't had a proper family dinner <b>for ages</b> because everyone has been so busy.",
+                "example_tr": "Herkes çok meşgul olduğu için <b>uzun zamandır</b> doğru düzgün bir aile yemeği yemedik."
+            },
+            {
+                "pattern": "age + adverb (gracefully / rapidly) & age + object",
+                "usage_level": "Advanced",
+                "notes_tr": "Fiil olarak hem geçişsiz ('yaşlanmak, yıllanmak') hem de geçişli ('birini/bir şeyi yaşlandırmak') kullanılabilir. Toplumsal değişimlerde genellikle Continuous ('is aging'), gözle görülür sonuçlarda Present/Past Perfect ('has aged') tercih edilir.",
+                "example": "Years of relentless pressure had <b>aged</b> the prime minister visibly, yet his wife seemed to <b>age gracefully</b>.",
+                "example_tr": "Yıllar süren amansız baskı başbakanı gözle görülür biçimde <b>yaşlandırmıştı</b>; buna karşın eşi <b>zarafetle yaşlanıyor</b> gibi görünüyordu."
             }
         ],
         "tense_logic": {
-            "why_use_it": "Hem durum (noun) hem de süreç (verb) bildirebilir.",
+            "why_use_it": "'Age' isim olarak durağan bir durumu (yaş) veya tarihsel bir dönemi (çağ) ifade ederken, fiil olarak zaman içinde gerçekleşen biyolojik ya da kimyasal bir süreci (yaşlanma / yıllanma) anlatır. Bu nedenle fiil kullanımı özellikle süregelen demografik eğilimlerde Continuous ('The workforce is aging') ve birikmiş etkilerde Perfect ('He has aged rapidly') zamanlarla güçlü bir uyum gösterir. Ayrıca 'for ages' zarf öbeği doğrudan Present Perfect zamanının işaretçisidir.",
             "critical_comparison": {
-                "context": "Age vs Grow up",
-                "rule": "'Age' biyolojik yaşlanmayı (hücresel) veya nesnelerin eskimini/yıllanmasını anlatır. 'Grow up' ise çocukluktan yetişkinliğe geçiş (büyümek) anlamındadır.",
-                "example_wrong": "My son is aging fast.",
-                "example_wrong_tr": "Oğlum hızla yaşlanıyor. (Hatalı kullanım - çocuk için)",
-                "example_right": "My son is growing up fast.",
-                "example_right_tr": "Oğlum hızla büyüyor. (Doğru kullanım)"
+                "context": "age (verb) vs. grow up (phrasal verb) — Yaşlanmak mı, Büyümek mi?",
+                "rule": "'Age' fiili biyolojik yaşlanmayı, yıpranmayı veya şarap/peynir gibi ürünlerin yıllanarak olgunlaşmasını anlatır; çocuklar için 'büyümek' anlamında KULLANILMAZ. Çocukluktan yetişkinliğe geçişi anlatmak için mutlaka 'grow up' kullanılır. Benzer şekilde 'at the age of 20' (kişinin yaşı) ile 'in the age of technology' (tarihsel çağ) arasındaki edat farkı karıştırılmamalıdır.",
+                "example_wrong": "My little son is aging so fast, and he started school in the age of six.",
+                "example_wrong_tr": "Küçük oğlum çok hızlı yaşlanıyor (çocuk için hatalı fiil!) ve altı yaşında okula başladı ('in the age of' kişi yaşı için hatalı edat!).",
+                "example_right": "My little son is growing up so fast, and he started school at the age of six.",
+                "example_right_tr": "Küçük oğlum çok hızlı büyüyor ve altı yaşında okula başladı."
             }
         }
     },
@@ -95,33 +146,33 @@
         "levels": [
             {
                 "cefr": "A1",
-                "en": "What is your age?",
-                "tr": "Yaşınız kaç?",
-                "grammar_focus": "Basic Question"
+                "en": "My brother and I are the same age, because we are twins.",
+                "tr": "Erkek kardeşimle ben aynı yaştayız, çünkü ikiziz.",
+                "grammar_focus": "Basic Noun Phrase (the same age)"
             },
             {
                 "cefr": "A2",
-                "en": "People usually retire at the age of 65.",
-                "tr": "İnsanlar genellikle 65 yaşında emekli olur.",
-                "grammar_focus": "Preposition Phrase (at the age of)"
+                "en": "People in many countries retire at the age of 65, and I haven't seen my retired uncle for ages.",
+                "tr": "Birçok ülkede insanlar 65 yaşında emekli olur ve ben emekli amcamı çok uzun zamandır görmedim.",
+                "grammar_focus": "Prepositional Phrase (at the age of) & Present Perfect (for ages)"
             },
             {
                 "cefr": "B1",
-                "en": "Wine usually improves as it ages.",
-                "tr": "Şarap genellikle yaşlandıkça (yıllandıkça) güzelleşir.",
-                "grammar_focus": "Verb Usage (aging)"
+                "en": "Many women are afraid of aging because of social pressure, yet fine friendships actually grow richer as they age.",
+                "tr": "Birçok kadın toplumsal baskı nedeniyle yaşlanmaktan korkuyor; oysa gerçek dostluklar yaşlandıkça (yıllandıkça) daha da zenginleşir.",
+                "grammar_focus": "Gerund (aging) & Verb Usage (as they age)"
             },
             {
                 "cefr": "B2",
-                "en": "We are living in an age of rapid technological change.",
-                "tr": "Hızlı bir teknolojik değişim çağında yaşıyoruz.",
-                "grammar_focus": "Abstract Noun Usage (Era/Period)"
+                "en": "We are living in an age of rapid artificial intelligence, where workers of all ages must continuously update their skills.",
+                "tr": "Her yaştan çalışanın becerilerini sürekli güncellemesi gereken hızlı bir yapay zekâ çağında yaşıyoruz.",
+                "grammar_focus": "Abstract Historical Sense (in an age of) & Relative Clause"
             },
             {
                 "cefr": "C1",
-                "en": "His face had aged visibly since the accident.",
-                "tr": "Kazadan beri yüzü gözle görülür şekilde yaşlanmıştı.",
-                "grammar_focus": "Past Perfect + Adverb"
+                "en": "Not only has the demographic shift toward an aging population strained pension systems, but it has also forced policymakers to rethink how the aged are integrated into civic life.",
+                "tr": "Yaşlanan nüfusa doğru gerçekleşen demografik kayma yalnızca emeklilik sistemlerini zorlamakla kalmadı, aynı zamanda politika yapıcıları yaşlıların toplumsal hayata nasıl dâhil edildiğini yeniden düşünmeye mecbur bıraktı.",
+                "grammar_focus": "Negative Inversion (Not only...) + 'aging' vs. 'the aged'"
             }
         ]
     },
@@ -131,269 +182,373 @@
                 "turkish": "ileri",
                 "word": "advanced",
                 "strength": "strong",
-                "example": "He died at an advanced age.",
-                "example_tr": "İleri bir yaşta vefat etti."
+                "example": "Despite his <b>advanced</b> age, the 88-year-old historian still lectures twice a week.",
+                "example_tr": "<b>İleri</b> yaşına rağmen 88 yaşındaki tarihçi hâlâ haftada iki kez ders veriyor."
             },
             {
                 "turkish": "erken",
                 "word": "early",
-                "strength": "neutral",
-                "example": "She started reading at an early age.",
-                "example_tr": "Erken yaşta okumaya başladı."
+                "strength": "strong",
+                "example": "She displayed an extraordinary talent for mathematics at an <b>early</b> age.",
+                "example_tr": "<b>Erken</b> yaşta matematiğe karşı olağanüstü bir yetenek sergiledi."
             },
             {
-                "turkish": "henüz çok genç",
+                "turkish": "henüz çok genç, körpe",
                 "word": "tender",
                 "strength": "literary",
-                "example": "He left home at the tender age of 14.",
-                "example_tr": "14 gibi henüz çok genç (körpe) bir yaşta evden ayrıldı."
+                "example": "Mozart composed his first symphony at the <b>tender</b> age of eight.",
+                "example_tr": "Mozart ilk senfonisini henüz sekiz gibi <b>çok genç (körpe)</b> bir yaşta besteledi."
             },
             {
                 "turkish": "orta",
                 "word": "middle",
-                "strength": "neutral",
-                "example": "Men in middle age often buy sports cars.",
-                "example_tr": "Orta yaştaki erkekler genelde spor araba alır."
+                "strength": "strong",
+                "example": "Many professionals choose to switch careers in <b>middle</b> age in search of deeper meaning.",
+                "example_tr": "Birçok profesyonel, daha derin bir anlam arayışıyla <b>orta</b> yaşta kariyer değiştirmeyi seçiyor."
+            },
+            {
+                "turkish": "altın",
+                "word": "golden",
+                "strength": "strong",
+                "example": "The 1950s are often remembered as the <b>golden</b> age of classic cinema.",
+                "example_tr": "1950'ler sık sık klasik sinemanın <b>altın</b> çağı olarak anılır."
             }
         ],
         "verbs_preceding": [
             {
                 "turkish": "ulaşmak, basmak",
                 "word": "reach",
-                "example": "When you reach the age of 18, you can vote.",
-                "example_tr": "18 yaşına bastığında oy kullanabilirsin."
+                "example": "Once citizens <b>reach</b> the age of 18, they gain the legal right to vote.",
+                "example_tr": "Vatandaşlar 18 yaşına <b>bastıklarında (ulaştıklarında)</b> yasal oy kullanma hakkını kazanırlar."
             },
             {
-                "turkish": "göstermek",
+                "turkish": "göstermek (yaşını)",
                 "word": "look",
-                "example": "She doesn't look her age at all.",
-                "example_tr": "Hiç yaşını göstermiyor."
+                "example": "Thanks to regular swimming and good sleep, she doesn't <b>look</b> her age at all.",
+                "example_tr": "Düzenli yüzme ve iyi uyku sayesinde hiç yaşını <b>göstermiyor</b>."
             },
             {
-                "turkish": "hissetmek",
+                "turkish": "hissetmek (yaşını)",
                 "word": "feel",
-                "example": "I'm starting to feel my age.",
-                "example_tr": "Yaşlandığımı (yaşımı) hissetmeye başlıyorum."
+                "example": "After climbing five flights of stairs without an elevator, I really started to <b>feel</b> my age.",
+                "example_tr": "Asansörsüz beş kat merdiven çıktıktan sonra yaşımı gerçekten <b>hissetmeye</b> başladım."
+            },
+            {
+                "turkish": "reşit olmak, rüştünü ispatlamak",
+                "word": "come",
+                "example": "Electric vehicles have finally <b>come</b> of age as a mainstream mode of transport.",
+                "example_tr": "Elektrikli araçlar nihayet ana akım bir ulaşım biçimi olarak <b>rüştünü ispatladı (olgunluğa erişti)</b>."
+            },
+            {
+                "turkish": "davranmak (yaşına göre)",
+                "word": "act",
+                "example": "You are thirty years old now—it is time to stop sulking and <b>act</b> your age.",
+                "example_tr": "Artık otuz yaşındasın; somurtmayı bırakıp yaşına göre <b>davranma</b> zamanı."
             }
         ]
     },
     "lexical_nuance": {
         "synonym_scale": {
-            "concept": "Time Period / Era",
-            "turkishConcept": "Zaman Dilimi / Çağ",
-            "description": "Zaman dilimlerini ifade eden kelimelerin kapsam sıralaması",
+            "concept": "Time Span, Generation & Historical Era",
+            "turkishConcept": "Zaman Dilimi, Kuşak ve Tarihsel Çağ",
+            "description": "Zaman dilimlerini ve tarihsel evreleri anlatan kelimeler; genel ve sınırlı bir süreden (period) kuşak ölçeğine (generation), oradan kültürel çağ (age), tarihsel devir (era) ve jeolojik/evrensel çığıra (epoch) doğru genişler.",
             "scale": [
                 {
-                    "value": 3,
+                    "value": 2,
                     "word": "period",
-                    "turkish": "dönem",
-                    "note": "Belirli bir süre",
-                    "usage": "General: 'a difficult period'",
-                    "description_tr": "Kısa veya uzun, başlangıcı ve sonu olan herhangi bir zaman dilimi.",
-                    "example_en": "The post-war period was difficult.",
-                    "example_tr": "Savaş sonrası dönem zordu.",
-                    "example": "a short period of time",
-                    "strength": "Genel"
+                    "turkish": "dönem, süre",
+                    "note": "Başlangıcı ve bitişi olan herhangi bir kısa veya uzun zaman aralığı.",
+                    "usage": "neutral / general",
+                    "description_tr": "En genel ve tarafsız kelimedir; birkaç haftalık bir hastalık döneminden yüzyıllık bir sanat dönemine kadar her ölçekte kullanılabilir.",
+                    "example_en": "The city underwent rapid reconstruction during the post-war <b>period</b>.",
+                    "example_tr": "Şehir, savaş sonrası <b>dönemde</b> hızlı bir yeniden yapılanma sürecinden geçti.",
+                    "strength": "Düşük"
+                },
+                {
+                    "value": 4,
+                    "word": "generation",
+                    "turkish": "kuşak, nesil",
+                    "note": "Yaklaşık aynı yıllarda doğup büyümüş insan topluluğu ve onların ortalama 25-30 yıllık dönemi.",
+                    "usage": "neutral / sociological",
+                    "description_tr": "Zamanı insan ömrü ve aile/toplum halkaları üzerinden ölçer; 'generation gap' (kuşak çatışması) kalıbıyla çok sık kullanılır.",
+                    "example_en": "Each <b>generation</b> interprets classic literature through the lens of its own challenges.",
+                    "example_tr": "Her <b>kuşak</b>, klasik edebiyatı kendi döneminin sorunları merceğinden yorumlar.",
+                    "strength": "Orta-Düşük"
                 },
                 {
                     "value": 6,
                     "word": "age",
-                    "turkish": "çağ",
-                    "note": "Kültürel/Tarihi bütünlük",
-                    "usage": "Historical: 'The Iron Age'",
-                    "description_tr": "Belirgin karakteristik özellikleri (teknoloji, kültür vb.) olan uzun tarihsel dönem.",
-                    "example_en": "We live in the information age.",
-                    "example_tr": "Bilgi çağında yaşıyoruz.",
-                    "example": "The Bronze Age",
+                    "turkish": "çağ, devir",
+                    "note": "Baskın bir teknoloji, kültür, sanat veya düşünce biçimiyle tanımlanan uzun tarihsel dönem.",
+                    "usage": "general / historical",
+                    "description_tr": "İnsanlık tarihini belirleyici özelliklerine göre sınıflandırır: 'the Stone Age' (Taş Çağı), 'the Middle Ages' (Orta Çağ), 'the Digital Age' (Dijital Çağ).",
+                    "example_en": "We live in the information <b>age</b>, where verifying facts matters more than ever.",
+                    "example_tr": "Bilgiyi doğrulamanın her zamankinden önemli olduğu bir bilgi <b>çağında</b> yaşıyoruz.",
                     "strength": "Orta"
                 },
                 {
                     "value": 8,
                     "word": "era",
-                    "turkish": "devir",
-                    "note": "Köklü değişimle başlayan dönem",
-                    "usage": "Grand: 'A new era of exploration'",
-                    "description_tr": "Genellikle önemli bir olay, kişi veya değişimle başlayan yeni ve farklı bir düzen.",
-                    "example_en": "The fall of the wall marked the end of an era.",
-                    "example_tr": "Duvarın yıkılışı bir devrin sonunu işaret ediyordu.",
-                    "example": "The Victorian Era",
-                    "strength": "Güçlü"
+                    "turkish": "devir, çığır",
+                    "note": "Belirgin bir liderlik, siyasi kırılma veya köklü dönüşümle başlayan yeni düzen.",
+                    "usage": "formal / historical",
+                    "description_tr": "Çoğunlukla büyük bir dönüm noktasıyla açılan veya kapanan belirgin tarihsel ve siyasi evreleri vurgular: 'the Victorian Era', 'the Cold War era'.",
+                    "example_en": "The signing of the peace treaty ushered in a new <b>era</b> of regional cooperation.",
+                    "example_tr": "Barış antlaşmasının imzalanması, bölgesel iş birliğinde yeni bir <b>devir</b> başlattı.",
+                    "strength": "Yüksek"
                 },
                 {
                     "value": 10,
                     "word": "epoch",
-                    "turkish": "epok",
-                    "note": "Jeolojik/Evrensel dönem",
-                    "usage": "Scientific: 'The Holocene Epoch'",
-                    "description_tr": "Jeolojide veya tarihte çok köklü, geri döndürülemez değişimlerin olduğu çok uzun dönem.",
-                    "example_en": "This discovery marked a new epoch in medicine.",
-                    "example_tr": "Bu keşif tıpta yeni bir çığır (epok) açtı.",
-                    "example": "A new epoch in history",
-                    "strength": "Akademik"
+                    "turkish": "epok, devir, çığır",
+                    "note": "Jeolojide veya insanlık tarihinde geri döndürülemez dönüşümleri simgeleyen en köklü dönem.",
+                    "usage": "academic / scientific",
+                    "description_tr": "Hem jeolojik zaman çizelgesinde ('the Holocene Epoch') hem de tarihte çığır açan büyük kırılmalarda ('an epoch-making discovery') kullanılan en üst düzey akademik sözcüktür.",
+                    "example_en": "Geologists debate whether human activity has launched a new geological <b>epoch</b> called the Anthropocene.",
+                    "example_tr": "Jeologlar, insan faaliyetlerinin Antroposen adı verilen yeni bir jeolojik <b>epok</b> başlatıp başlatmadığını tartışıyor.",
+                    "strength": "En Üst"
                 }
             ]
         },
         "antonyms": [
             {
-                "value": 8,
+                "value": 1,
                 "word": "youth",
                 "turkish": "gençlik",
-                "note": "Yaşlılığın karşıtı",
-                "description_tr": "Gençlik dönemi, tazelik.",
-                "example_en": "She wants to recapture her youth.",
-                "example_tr": "Gençliğini yeniden yakalamak istiyor."
+                "note": "Yaşlılık ('old age') anlamının en doğrudan karşıtı.",
+                "description_tr": "Genç olma evresini, dinçliği ve yaşamın erken baharını ifade eder; edebi ve akademik metinlerde sık sık 'age' ile zıtlık içinde kullanılır.",
+                "example_en": "The novel explores the quiet tension between the ambition of <b>youth</b> and the caution of age.",
+                "example_tr": "Roman, <b>gençliğin</b> hırsı ile yaşlılığın temkinliliği arasındaki sessiz gerilimi işliyor."
             },
             {
-                "value": 6,
+                "value": 2,
+                "word": "infancy",
+                "turkish": "bebeklik, emekleme dönemi",
+                "note": "Hem biyolojik ileri yaşın hem de 'come of age' (olgunlaşma) kavramının zıddı.",
+                "description_tr": "Yaşamın ya da bir bilim dalının/teknolojinin henüz en başındaki, olgunlaşmamış evresini anlatır ('in its infancy').",
+                "example_en": "While printing has come of age over centuries, quantum computing is still in its <b>infancy</b>.",
+                "example_tr": "Matbaacılık yüzyıllar içinde rüştünü ispatlamışken, kuantum bilişim hâlâ <b>emekleme döneminde</b>."
+            },
+            {
+                "value": 3,
                 "word": "childhood",
                 "turkish": "çocukluk",
-                "note": "Yetişkinliğin karşıtı",
-                "description_tr": "Çocuk olma evresi.",
-                "example_en": "He had a happy childhood.",
-                "example_tr": "Mutlu bir çocukluğu vardı."
+                "note": "Yetişkinlik ve ileri yaş evrelerinin karşıtı.",
+                "description_tr": "İnsanın büyüme sürecindeki ilk bilinçli yıllarını, okul ve oyun çağını ifade eder.",
+                "example_en": "He spent his entire <b>childhood</b> in a small coastal village before moving abroad.",
+                "example_tr": "Yurt dışına taşınmadan önce bütün <b>çocukluğunu</b> küçük bir sahil kasabasında geçirdi."
             }
         ]
     },
     "pragmatics": {
         "idioms_and_phrases": [
             {
+                "phrase": "come of age",
+                "meaning_tr": "reşit olmak; bir teknoloji, sanat veya kurumun rüştünü ispatlayıp olgunluğa erişmesi",
+                "register": "neutral",
+                "example": "Streaming platforms <b>came of age</b> during the 2010s, reshaping the entire film industry.",
+                "example_tr": "Dijital yayın platformları 2010'larda <b>rüştünü ispatlayarak</b> tüm film endüstrisini yeniden şekillendirdi."
+            },
+            {
                 "phrase": "act your age",
                 "meaning_tr": "yaşına göre davran, çocuklaşma",
-                "register": "informal/command",
-                "example": "Stop crying and act your age!",
-                "example_tr": "Ağlamayı kes ve yaşına göre davran!"
+                "register": "informal",
+                "example": "Stop arguing over who gets the front seat and <b>act your age</b>!",
+                "example_tr": "Ön koltuğa kimin oturacağı konusunda tartışmayı bırak da <b>yaşına göre davran</b>!"
             },
             {
-                "phrase": "come of age",
-                "meaning_tr": "reşit olmak, rüştünü ispatlamak",
+                "phrase": "for ages",
+                "meaning_tr": "çok uzun zamandır, yıllardır, asırlardır",
+                "register": "informal",
+                "example": "I have been waiting for your reply <b>for ages</b>—where have you been?",
+                "example_tr": "<b>Çok uzun zamandır</b> cevabını bekliyorum; nerelerdeydin?"
+            },
+            {
+                "phrase": "the golden age",
+                "meaning_tr": "altın çağ (bir toplumun, sanatın veya alanın en parlak dönemi)",
                 "register": "neutral",
-                "example": "The movie is a coming-of-age story.",
-                "translation": "Film, bir olgunlaşma (büyüme) hikayesidir."
+                "example": "Many historians view the 10th century as <b>the golden age</b> of science and medicine in the region.",
+                "example_tr": "Birçok tarihçi 10. yüzyılı bölgede bilim ve tıbbın <b>altın çağı</b> olarak görür."
             },
             {
-                "phrase": "age is just a number",
-                "meaning_tr": "yaş sadece bir sayıdır",
-                "register": "cliché",
-                "example": "She started running at 70; age is just a number.",
-                "example_tr": "70'inde koşmaya başladı; yaş sadece bir sayıdır."
+                "phrase": "age before beauty",
+                "meaning_tr": "önce büyükler (kapıdan geçerken yaşça büyük olana şakacı biçimde öncelik verme ifadesi)",
+                "register": "humorous / informal",
+                "example": "He stepped aside at the elevator door with a grin and joked, '<b>Age before beauty</b>!'",
+                "example_tr": "Asansör kapısında sırıtarak kenara çekildi ve şakayla '<b>Önce büyükler</b>!' dedi."
             }
         ],
-        "sociolinguistics": null
+        "sociolinguistics": {
+            "topic": "Yaş Sorma Tabusu, Yaş Ayrımcılığı (Ageism) ve Nazik Örtmeceler",
+            "note_en": "In many English-speaking cultures, directly asking an adult 'How old are you?'—especially in professional settings or toward women—is widely regarded as intrusive or impolite, unlike in Turkish where age naturally guides respectful address forms like 'abi' or 'abla'. Likewise, blunt labels such as 'old people' are often avoided in public and academic discourse in favor of respectful euphemisms like 'senior citizens', 'older adults', 'retirees', or gentle idioms such as 'getting on in years' and 'young at heart'. Because media beauty standards and workplace ageism often make people anxious about aging, neutral, age-inclusive wording is strongly preferred.",
+            "note_tr": "İngilizce konuşulan pek çok kültürde bir yetişkine doğrudan 'How old are you?' diye sormak —özellikle iş ortamında veya kadınlara yöneltildiğinde— Türkçedeki 'abi/abla' hitabını belirleyen sıcak merakın aksine çoğu zaman özel hayata müdahale ve kabalık sayılır. Benzer biçimde, kamusal ve akademik dilde kaba tınlayan 'old people' yerine 'senior citizens' (kıdemli vatandaşlar), 'older adults' (ileri yaştaki yetişkinler) veya 'retirees' (emekliler) gibi nazik örtmeceler; günlük sohbette ise 'getting on in years' (yaşı ilerlemiş) ve 'young at heart' (ruhu genç) ifadeleri tercih edilir. Medya ve iş dünyasındaki yaş ayrımcılığı (ageism) birçok insanda yaşlanma kaygısı yarattığından, yaş konusunda kapsayıcı ve saygılı bir dil kullanmak kültürel yetkinliğin önemli bir göstergesidir."
+        }
     },
     "cultural_context": {
         "register": {
             "level": "neutral",
-            "description": "'Age' kelimesi nötrdür. Ancak insanlardan bahsederken 'old' demek yerine 'elderly' veya 'senior' demek nezaket gereğidir."
+            "description": "'Age' kelimesi temel düzeyde tamamen nötrdür ve A1'den C2'ye kadar her metin türünde yer alır. Ancak kalıba göre tonu keskin biçimde değişir: 'for ages' ve 'act your age' samimi konuşma diline aittir; 'the aged', 'of advanced age' ve 'the Bronze Age' ise resmî ve akademik üslup taşır."
         },
         "inclusive_language": {
-            "title": "Yaş Ayrımcılığı (Ageism)",
-            "content": "Batı kültüründe, özellikle kadınlara 'How old are you?' diye sormak kabalık (rude) sayılabilir. Bunun yerine dolaylı yollar tercih edilir veya konu açılmaz."
+            "title": "Yaş Ayrımcılığı (Ageism) ve Kapsayıcı Dil",
+            "content": "Modern İngilizce stil kılavuzları (APA, BBC, Guardian), yaşlı bireylerden bahsederken damgalayıcı tınlayabilen 'the old' veya 'old folks' ifadeleri yerine <b>older adults</b>, <b>older people</b> ya da <b>senior citizens</b> kullanmayı önerir. Ayrıca 'Women are afraid of aging' gibi genellemeleri akademik metinlerde kalıp yargı gibi sunmak yerine, toplumsal baskı ve medya standartlarına bağlayarak ('due to societal pressure around aging') çerçevelemek çok daha kapsayıcı ve ikna edicidir."
         },
         "grammar_nuance": {
-            "title": "Age vs Grow",
-            "content": "'Aging' biyolojik yıpranmayı veya şarap gibi olgunlaşmayı ifade eder. 'Growing up' ise çocukluktan yetişkinliğe geçişi (büyümeyi) anlatır."
+            "title": "İki Büyük İnce Ayar: 'aging' vs. 'ageing' & 'aged' Telaffuzu",
+            "content": "Birinci nüans yazımdadır: Amerikan İngilizcesinde <b>aging</b> (e harfi düşer), İngiliz İngilizcesinde ise geleneksel olarak <b>ageing</b> (e harfi korunabilir, ancak 'aging' de kabul görür) kullanılır. İkinci nüans telaffuz ve gramerdedir: 'a child <b>aged</b> five' yapısında 'aged' tek heceli <b>/eɪdʒd/</b> okunur; 'an <b>aged</b> professor' (yaşlı bir profesör) veya '<b>the aged</b>' (yaşlılar) ifadelerinde ise iki heceli <b>/ˈeɪ.dʒɪd/</b> şeklinde telaffuz edilir."
         },
         "business_english": {
-            "title": "İş Dünyası Terimleri",
-            "content": "'Retirement age' (emeklilik yaşı) ve 'working-age population' (çalışma çağındaki nüfus) ekonomi haberlerinin vazgeçilmez terimleridir.",
+            "title": "Demografi, Emeklilik ve 'Gümüş Ekonomi' Terimleri",
+            "content": "Küresel iş dünyasında ve ekonomi raporlarında yaşla ilgili terimler stratejik öneme sahiptir. Özellikle Avrupa ve Japonya'daki <b>aging population</b> (yaşlanan nüfus) olgusu; <b>retirement age</b> (emeklilik yaşı), <b>working-age population</b> (çalışma çağındaki nüfus), <b>silver economy</b> (ileri yaş grubuna yönelik ekonomi) ve <b>age-friendly workplace</b> (yaş dostu iş yeri) kavramlarını yönetim gündeminin merkezine taşımıştır.",
             "keywords": [
                 "retirement age",
-                "working-age"
+                "working-age population",
+                "aging population",
+                "silver economy",
+                "age-friendly workplace"
             ]
         },
         "trivia": {
-            "title": "Middle Age Değişimi",
-            "content": "Eskiden 40 yaş 'middle age' (orta yaş) kabul edilirken, insan ömrü uzadığı için artık 50'ler hatta 60'lar 'new middle age' olarak anılmaktadır."
+            "title": "'Orta Çağ' (Middle Ages) ve 'Orta Yaş' (Middle Age) Nasıl Değişti?",
+            "content": "Tarihteki <b>the Middle Ages</b> (Orta Çağ) adı, o dönemde yaşayan insanlar tarafından konulmamıştı! 15. yüzyıl Rönesans düşünürleri, Antik Yunan-Roma uygarlığı ile kendi yeniden doğuşları arasındaki bin yıllık süreyi bir 'ara dönem' olarak gördükleri için ona Latince 'orta çağ' adını taktılar. İlginç bir paralellik biyolojik yaşamda da yaşanıyor: 19. yüzyılda ortalama ömür kısa olduğu için 35-40 yaş <b>middle age</b> (orta yaş) sayılırken, günümüzde tıbbın gelişmesiyle birlikte 50'ler hatta 60'ların başı 'yeni orta yaş' olarak tanımlanıyor."
         }
     },
     "exam_strategies": {
         "frequency": {
-            "yds": 90,
+            "yds": 92,
             "yokdil": 95,
-            "ydt": 85,
-            "description": "ÖSYM sınavlarında hem okuma parçalarında (tarihsel çağlar) hem kelime sorularında (insan yaşı) çok sık çıkar."
+            "ydt": 88,
+            "description": "ÖSYM sınavlarında hem demografi, sağlık ve tarih okuma parçalarında (aging population, Bronze Age, life expectancy) hem de edat, zaman ve kelime sorularında en yüksek sıklıkla karşılaşılan çekirdek kelimelerden biridir."
         },
         "vocabulary": [
             {
-                "title": "Edat (Preposition): AT",
-                "content": "Bir eylemin kaç yaşında yapıldığını anlatırken '<b>AT</b> the age of...' kalıbı kullanılır. 'In the age' bu bağlamda hatalıdır.",
-                "example": "He left school <b>at the age of</b> 16.",
-                "example_tr": "16 yaşında okulu bıraktı."
+                "title": "Altın Edat Tuzağı: 'at the age of' vs. 'in the age of'",
+                "content": "Sınavda boşluktan sonra bir <b>kişinin yaşı (sayı)</b> varsa kesinlikle <b>AT</b> ('at the age of 24'), boşluktan sonra bir <b>tarihsel dönem veya kavram</b> varsa <b>IN</b> ('in the age of smartphones / in the digital age') seçilir. Bu iki kalıbı karıştırmak en yaygın YDS/YDT hatasıdır.",
+                "example": "She launched her own laboratory <b>at the age of</b> 29, thriving <b>in the age of</b> biotechnology.",
+                "example_tr": "Biyoteknoloji <b>çağında</b> parlayarak 29 <b>yaşında</b> kendi laboratuvarını kurdu."
             },
             {
-                "title": "Kelime Ayrımı: Era vs Age",
-                "content": "Soruda jeolojik veya çok uzun bir dönemden (Buzul çağı gibi) bahsediyorsa 'Age' veya 'Epoch' uygundur. Politik veya kültürel bir dönemse 'Era' (Reagan Era) seçilebilir.",
-                "example": "Dinosaurs lived in the Mesozoic <b>Era</b>, long before the Ice <b>Age</b>.",
-                "example_tr": "Dinozorlar, Buzul Çağı'ndan çok önce, Mezozoik Dönem'de yaşadılar."
+                "title": "'aged' İkili Anlam ve Telaffuz Ayrımı",
+                "content": "Parçada <b>children aged 7 to 12</b> görürseniz '... yaş aralığındaki' anlamındadır (/eɪdʒd/). Ancak <b>the aged</b> ifadesi 'yaşlı insanlar' (the elderly) anlamına gelir (/ˈeɪ.dʒɪd/) ve özne olduğunda daima <b>çoğul fiil</b> (are, need, face) gerektirir.",
+                "example": "Accessible public transport is essential so that <b>the aged</b> <b>are</b> not isolated from society.",
+                "example_tr": "<b>Yaşlıların</b> toplumdan soyutlanmaması için erişilebilir toplu taşıma şarttır."
+            },
+            {
+                "title": "Akademik Kelime Ayrımı: Age vs. Era vs. Epoch",
+                "content": "Kelime sorularında teknoloji/medeniyet temelli bir çağ (Stone Age, Information Age) için <b>age</b>, siyasi veya kültürel bir dönüm noktasıyla başlayan yeni düzen (post-Cold War era) için <b>era</b>, jeolojik katman veya çığır açıcı bilimsel kırılma için <b>epoch</b> öne çıkar.",
+                "example": "While geologists study the Holocene <b>Epoch</b>, historians often debate the impact of the Industrial <b>Age</b>.",
+                "example_tr": "Jeologlar Holosen <b>Epokunu</b> incelerken tarihçiler sık sık Sanayi <b>Çağı'nın</b> etkisini tartışır."
             }
         ],
         "grammar": [
             {
-                "title": "Fiil Olarak Age",
-                "content": "Parçada 'The population is aging' (Nüfus yaşlanıyor) cümlesindeki 'aging' fiildir. Genellikle continuous tense ile kullanılır.",
-                "example": "The country's population is <b>aging</b> rapidly.",
-                "example_tr": "Ülke nüfusu hızla yaşlanıyor."
+                "title": "'for ages' Gördüğünde Present Perfect'e Bak!",
+                "content": "YDT ve YDS tense (zaman) sorularında cümle sonunda <b>for ages</b> ('uzun zamandır') ipucu varsa ve eylemin bugünle bağı sürüyorsa ilk adayınız <b>have/has + V3</b> veya <b>have/has been + V-ing</b> olmalıdır.",
+                "example": "Archaeologists <b>have been excavating</b> this Bronze Age settlement <b>for ages</b>.",
+                "example_tr": "Arkeologlar bu Tunç Çağı yerleşimini <b>uzun zamandır kazıyorlar</b>."
             },
             {
-                "title": "Sıfat Tamlaması Kuralı",
-                "content": "'A five-year-old child' yapısında 'years' kelimesi çoğul eki (-s) ALMAZ. Bu klasik bir gramer tuzağıdır.",
-                "example": "They have a <b>two-year-old</b> daughter.",
-                "example_tr": "İki yaşında bir kızları var. (Not: 'Years' değil 'Year')"
+                "title": "Tireli Yaş Sıfatında Çoğul (-s) Yasağı",
+                "content": "Bir ismin önüne tireyle bağlanan yaş sıfatında 'year' kelimesi ASLA çoğul eki almaz: <b>a ten-year-old boy</b> (DOĞRU), 'a ten-years-old boy' (YANLIŞ). Çoğul eki yalnızca yüklemde tire yokken gelir: 'The boy is ten <b>years</b> old.'",
+                "example": "The study followed a group of <b>sixty-year-old</b> volunteers over a decade.",
+                "example_tr": "Çalışma, bir grup <b>altmış yaşındaki</b> gönüllüyü on yıl boyunca takip etti."
+            },
+            {
+                "title": "Fiil, Sıfat ve İsim Olarak 'aging'",
+                "content": "YÖKDİL cümlelerinde <b>aging</b> üç rolde karşınıza çıkabilir: şimdiki zaman fiili ('The population is <b>aging</b>'), isim niteleyen sıfat ('an <b>aging</b> workforce') veya soyut isim ('the biology of <b>aging</b>'). Cümledeki konumuna göre sözcük türünü hızla belirlemek çeviri sorularında hata payını sıfırlar.",
+                "example": "Cellular <b>aging</b> accelerates when tissues are exposed to prolonged oxidative stress.",
+                "example_tr": "Hücresel <b>yaşlanma</b>, dokular uzun süreli oksidatif strese maruz kaldığında hızlanır."
             }
         ],
         "reading": [
             {
-                "title": "Demografi Metinleri",
-                "content": "YÖKDİL Sosyal ve Sağlık metinlerinde 'Aging population' (Yaşlanan nüfus) konusu çok popülerdir. 'Silver economy' (Gümüş/Yaşlı ekonomisi) terimine aşina olun.",
-                "example": "The <b>silver economy</b> focuses on the needs of older people.",
-                "example_tr": "Gümüş ekonomi, yaşlı insanların ihtiyaçlarına odaklanır."
+                "title": "YÖKDİL Sağlık ve Sosyal'in Gözdesi: Demografi Metinleri",
+                "content": "YÖKDİL okuma parçalarında <b>aging population</b> (yaşlanan nüfus), <b>declining birth rates</b> (düşen doğum oranları), <b>life expectancy</b> (yaşam beklentisi) ve <b>healthcare burden</b> (sağlık sistemi yükü) kavramları neredeyse her dönem bir arada işlenir. Bu kelime kümesini bir paket hâlinde tanımak paragrafı saniyeler içinde özetlemenizi sağlar.",
+                "example": "As life expectancy rises, governments must adapt healthcare infrastructure to serve a rapidly <b>aging</b> society.",
+                "example_tr": "Yaşam beklentisi arttıkça hükümetler, hızla <b>yaşlanan</b> bir topluma hizmet verecek şekilde sağlık altyapısını uyarlamak zorundadır."
+            },
+            {
+                "title": "Bilim ve Kültür Parçalarında 'Come of Age' Mecazı",
+                "content": "Okuma parçalarında bir teknolojinin, sanat dalının veya bilimsel alanın 'has <b>come of age</b>' şeklinde tanımlanması, o alanın artık deneysel aşamayı geride bırakıp <b>olgunluk ve yaygın kabul aşamasına ulaştığını</b> bildirir. Paraphrase sorularında 'matured' veya 'reached full development' ile eşleşir.",
+                "example": "Renewable energy technology has finally <b>come of age</b>, competing directly with fossil fuels on cost.",
+                "example_tr": "Yenilenebilir enerji teknolojisi nihayet <b>olgunluğa erişerek</b> maliyet açısından fosil yakıtlarla doğrudan rekabet etmeye başladı."
             }
         ]
     },
     "morphology_tree": {
-        "root": "aetatem (Latin)",
+        "root": "aetas / aetatem (Latin: lifetime, age) < aevum (Latin: eternity, age) < *h₂eyu- (PIE: vital force, long life)",
         "family_members": [
             {
-                "pos": "n/v",
+                "pos": "noun / verb",
                 "word": "age",
                 "level": "A1",
-                "note": "yaş, çağ; yaşlanmak",
-                "example": "Her <b>age</b> is a secret.",
-                "example_tr": "Yaşı bir sır."
+                "suffix": "-",
+                "note": "yaş, çağ, devir; yaşlanmak, yıllanmak",
+                "example": "Curiosity keeps the mind lively at any <b>age</b>.",
+                "example_tr": "Merak, her <b>yaşta</b> zihni canlı tutar."
             },
             {
-                "pos": "adj",
+                "pos": "adjective",
                 "word": "aged",
                 "level": "B1",
-                "note": "yaşlı, ... yaşındaki (middle-aged)",
-                "example": "A middle-<b>aged</b> man.",
-                "example_tr": "Orta yaşlı bir adam."
+                "suffix": "-ed",
+                "note": "... yaşındaki (/eɪdʒd/); yaşlı, yıllanmış (/ˈeɪ.dʒɪd/)",
+                "example": "The competition is open to young musicians <b>aged</b> between 12 and 18.",
+                "example_tr": "Yarışma, 12 ile 18 <b>yaş arasındaki</b> genç müzisyenlere açıktır."
             },
             {
-                "pos": "n/adj",
-                "word": "aging",
+                "pos": "noun / adjective",
+                "word": "aging (UK: ageing)",
                 "level": "B2",
-                "note": "yaşlanma, yaşlanan nüfus",
-                "example": "The <b>aging</b> population is a concern.",
-                "example_tr": "Yaşlanan nüfus bir endişe kaynağı."
+                "suffix": "-ing",
+                "note": "yaşlanma süreci; yaşlanan (nüfus, altyapı)",
+                "example": "Many women are afraid of <b>aging</b> because of unrealistic beauty standards in modern media.",
+                "example_tr": "Birçok kadın, modern medyadaki gerçekçi olmayan güzellik standartları yüzünden <b>yaşlanmaktan</b> korkuyor."
             },
             {
-                "pos": "adj",
+                "pos": "noun",
+                "word": "teenager",
+                "level": "A2",
+                "suffix": "teen- + -er",
+                "note": "ergen, 13-19 yaş arası genç ('thirteen'den 'nineteen'e kadar '-teen' eki alan yaş grubu)",
+                "example": "Even as a <b>teenager</b>, she dreamed of becoming an aerospace engineer.",
+                "example_tr": "Henüz bir <b>ergenken</b> bile havacılık ve uzay mühendisi olmayı hayal ediyordu."
+            },
+            {
+                "pos": "adjective",
+                "word": "middle-aged",
+                "level": "B1",
+                "suffix": "middle- + -ed",
+                "note": "orta yaşlı (yaklaşık 45-65 yaş arası)",
+                "example": "A growing number of <b>middle-aged</b> adults are returning to university to learn coding.",
+                "example_tr": "Giderek daha fazla <b>orta yaşlı</b> yetişkin kodlama öğrenmek için üniversiteye geri dönüyor."
+            },
+            {
+                "pos": "adjective",
+                "word": "underage",
+                "level": "B2",
+                "prefix": "under-",
+                "note": "reşit olmayan, yasal yaş sınırının altında",
+                "example": "Strict ID checks were introduced to prevent <b>underage</b> customers from entering the venue.",
+                "example_tr": "<b>Reşit olmayan</b> müşterilerin mekâna girmesini önlemek için sıkı kimlik kontrolleri getirildi."
+            },
+            {
+                "pos": "adjective",
                 "word": "ageless",
                 "level": "C1",
                 "suffix": "-less",
-                "note": "yaşsız, ebedi, hiç yaşlanmayan",
-                "example": "Her beauty is <b>ageless</b>.",
-                "example_tr": "Güzelliği zamansız (hiç yaşlanmayan)."
+                "note": "yaşlanmayan, zamansız, ebedi",
+                "example": "The composer's melodies possess an <b>ageless</b> charm that still captivates listeners today.",
+                "example_tr": "Bestecinin ezgileri, bugün bile dinleyicileri büyüleyen <b>zamansız</b> bir çekiciliğe sahip."
             },
             {
-                "pos": "n",
+                "pos": "noun",
                 "word": "ageism",
                 "level": "C2",
                 "suffix": "-ism",
-                "note": "yaş ayrımcılığı",
-                "example": "<b>Ageism</b> is a serious issue in workplaces.",
-                "example_tr": "Yaş ayrımcılığı iş yerlerinde ciddi bir sorundur."
+                "note": "yaş ayrımcılığı (bir kişiye yaşı nedeniyle önyargılı veya adaletsiz davranma)",
+                "example": "Organizations are adopting blind hiring policies to combat workplace <b>ageism</b>.",
+                "example_tr": "Kurumlar, iş yerindeki <b>yaş ayrımcılığıyla</b> mücadele etmek için anonim işe alım politikaları benimsiyor."
             }
         ]
     },
@@ -403,74 +558,104 @@
                 "error_id": "err_have_age",
                 "incorrect": "I have 25 years.",
                 "correction": "I am 25 years old.",
-                "explanation": "Türkçe mantığıyla 'sahip olmak' (have) kullanılmaz, 'olmak' (be) kullanılır."
+                "explanation": "Türkçedeki ya da Fransızca/İspanyolcadaki 'sahip olmak' (have) mantığı İngilizcede kullanılmaz; yaş söylerken mutlaka 'to be' (am/is/are) fiili kullanılır."
+            },
+            {
+                "error_id": "err_in_the_age_of",
+                "incorrect": "She learned to play the piano in the age of five.",
+                "correction": "She learned to play the piano at the age of five.",
+                "explanation": "Bir kişinin kaç yaşında olduğunu söylerken edat 'at' olur ('at the age of 5'). 'In the age of' yalnızca tarihsel dönemler için ('in the age of AI') kullanılır."
             },
             {
                 "error_id": "err_noun_adj",
-                "incorrect": "a twenty-years-old man",
-                "correction": "a twenty-year-old man",
-                "explanation": "Sıfat tamlaması yaparken araya tire girince 'year' -s eki almaz."
+                "incorrect": "They adopted a three-years-old rescue dog.",
+                "correction": "They adopted a three-year-old rescue dog.",
+                "explanation": "Tirelerle birleştirilip bir ismin önüne gelen sıfat tamlamasında 'year' kelimesi çoğul eki (-s) almaz."
+            },
+            {
+                "error_id": "err_the_aged_verb",
+                "incorrect": "The aged deserves better social support.",
+                "correction": "The aged deserve better social support.",
+                "explanation": "'the + sıfat' yapısı ('the aged', 'the elderly', 'the young') bir grubun tamamını ifade ettiği için daima çoğul kabul edilir ve çoğul fiil ('deserve', 'are', 'need') alır."
             }
         ],
         "exam_prep": {
-            "ielts_tag": "Vocabulary",
-            "tip": "Writing Task 2'de 'old people' yerine 'people of advanced age' veya 'the elderly' kullanmak daha akademik görünür.",
+            "ielts_tag": "Lexical Resource & Task 2 Demographics",
+            "tip": "IELTS Writing Task 2'de 'aging population' (yaşlanan nüfus) en sık çıkan kompozisyon başlıklarından biridir. Tekrar tekrar 'old people' yazmak yerine 'older adults', 'people of advanced age', 'senior citizens' ve 'the aged' gibi ifadeleri çeşitlendirmek Lexical Resource puanınızı hızla Band 7+ düzeyine taşır. Speaking bölümünde ise 'I haven't been there for ages' ve 'coming-of-age film' gibi doğal kalıplar akıcılık ve deyimsel zenginlik kazandırır.",
             "keywords": [
-                "elderly",
+                "aging population",
+                "people of advanced age",
                 "senior citizens",
-                "adolescent"
+                "retirement age",
+                "intergenerational gap"
+            ]
+        },
+        "gamification": {
+            "challenge_type": "multiple_choice",
+            "question": "Growing up ___ the age of social media, she launched her own design brand ___ the age of 19.",
+            "answer": "in / at",
+            "distractors": [
+                "at / in",
+                "on / at",
+                "in / on"
             ]
         }
     },
     "word_journey": {
         "timeline": [
             {
-                "era": "Latin",
-                "word": "aetatem",
-                "meaning": "period of life, age"
+                "era": "Proto-Indo-European (~3500 BC)",
+                "word": "*h₂eyu-",
+                "meaning": "vital force, life, long life, eternity (yaşam gücü, uzun ömür, sonsuzluk)"
             },
             {
-                "era": "Old French",
-                "word": "eage",
-                "meaning": "age, life"
+                "era": "Classical Latin (c. 100 BC)",
+                "word": "aevum → aetas (aetatem)",
+                "meaning": "eternity, age, period of life (çağ, ömür, yaşam dönemi; 'medieval' ve 'eternal' ile aynı kök)"
             },
             {
-                "era": "Middle English",
+                "era": "Old French (c. 1100)",
+                "word": "eage / aage",
+                "meaning": "age, lifetime, maturity (yaş, ömür, olgunluk)"
+            },
+            {
+                "era": "Middle & Modern English (1300s–Present)",
                 "word": "age",
-                "meaning": "time of life"
+                "meaning": "length of life, historical era, and the verb 'to grow older / mature' (yaş, çağ; yaşlanmak, yıllanmak)"
             }
         ],
         "turkish_cognate_hint": {
-            "connection_type": "Distant Conceptual",
-            "story": "İngilizce 'Age' (Çağ/Yaş) kelimesinin kökü Latince 'aevum' (çağ) kelimesine dayanır. 'Age of Empires' oyunundaki çağ atlama mantığını düşünebilirsiniz. Ayrıca 'Ağaç' kelimesindeki **A-G-Ç** sesleri ile 'Age' kelimesi arasında kodlama yapabilirsiniz: Ağaçların yaşı halkalarla sayılır.",
-            "example": "Ağaç -> Age (Yaş/Çağ)",
-            "example2": "Age of Empires -> Çağlar"
+            "word": "Ağaç Halkaları → Age (Yaş / Çağ)",
+            "connection_type": "Mnemonic & Cultural Bridge",
+            "story": "İngilizce 'age' (yaş/çağ) kelimesi Latince 'aevum' (çağ, ömür) kökünden gelir; bu kök aynı zamanda 'medieval' (orta çağ), 'longevity' (uzun ömür) ve 'eternal' (ebedi) kelimelerinin de atasıdır. Zihninizde kalıcı bir köprü kurmak için Türkçedeki 'Ağaç' sözcüğündeki <b>A-G-Ç</b> sesleri ile <b>Age</b> arasında görsel bir bağ kurabilirsiniz: ağaçların <b>yaşı</b> gövdelerindeki halkalarla sayılır ve asırlık ağaçlar koca bir <b>çağa</b> tanıklık eder. Ünlü strateji oyunu 'Age of Empires' (İmparatorluklar Çağı) da kelimenin 'çağ' anlamını anında hatırlatır.",
+            "example": "Ağaç halkaları → Age (Yaş) | Age of Empires → Çağlar",
+            "example2": "Latince aevum (çağ) → medieval (orta çağ) & age (yaş/çağ)"
         }
     },
     "stories": {
         "A1": {
-            "tr": "Benim adım Ali. Ben 10 <strong>yaşındayım</strong>. Babam 40 <strong>yaşında</strong>. O çok <strong>yaşlı</strong> değil. Bizim evimiz eski. Onun <strong>yaş</strong>ı 100. Ben okulu seviyorum. Okulda benimle aynı <strong>yaş</strong>ta çok arkadaşım var.",
-            "en": "My name is Ali. I am 10 years of <strong>age</strong> (old). My father is 40 years of <strong>age</strong>. He is not very <strong>old</strong>. Our house is old. Its <strong>age</strong> is 100. I love school. I have many friends of the same <strong>age</strong> at school."
+            "tr": "Benim adım Ali ve on <strong>yaşındayım</strong>. İkiz kız kardeşim Zeynep de benimle aynı <strong>yaşta</strong>. Babam kırk <strong>yaşında</strong>, dedem ise yetmiş iki <strong>yaşında</strong> ama her sabah parkta yürüyor. Okulumuzun bahçesinde çok eski bir çınar ağacı var. Öğretmenimiz, 'Bu ağacın <strong>yaşı</strong> yüz yıldan fazla' diyor. Her <strong>yaştan</strong> insan yazın onun gölgesinde oturuyor.",
+            "en": "My name is Ali, and I am ten years old. My twin sister Zeynep is the same <strong>age</strong> as me. My father is forty, and my grandfather is seventy-two, yet he walks in the park every morning. There is a very old plane tree in our school garden. Our teacher says, 'This tree's <strong>age</strong> is more than one hundred years.' People of every <strong>age</strong> sit in its shade in the summer."
         },
         "A2": {
-            "tr": "Dedemlerin köyünde büyük bir ağaç var. Kimse onun tam <strong>yaşını</strong> bilmiyor. Babam, 'Bu ağaç benimle aynı <strong>yaşta</strong>' diyor. Ama ağaç çok daha büyük görünüyor. Köydeki insanlar uzun zaman önce bu ağacın altında toplanırmış. O zamanlar farklı bir <strong>çağ</strong>dı. Teknoloji yoktu ama insanlar mutluydu.",
-            "en": "There is a big tree in my grandfather's village. Nobody knows its exact <strong>age</strong>. My father says, 'This tree is the same <strong>age</strong> as me.' But the tree looks much bigger. People in the village used to gather under this tree long ago. That was a different <strong>age</strong>. There was no technology, but people were happy."
+            "tr": "Dedemin köyünde tepenin üstünde dev bir zeytin ağacı durur. Kimse onun tam <strong>yaşını</strong> bilmez. Geçen yaz köye gittiğimizde dedem güldü ve 'Seni <strong>uzun zamandır</strong> görmedim, ama bu ağaç hâlâ genç görünüyor' dedi. On iki <strong>yaşındaki</strong> kuzenim Emre gövdesine dokundu ve 'Ben küçükken burası farklı bir <strong>çağ</strong> gibiydi, internet bile yoktu' diyen babamı dinledi. O akşam her <strong>yaştan</strong> akrabamız ağacın altında çay içip hikâyeler anlattı.",
+            "en": "A giant olive tree stands on a hill in my grandfather's village. Nobody knows its exact <strong>age</strong>. When we visited the village last summer, my grandfather laughed and said, 'I haven't seen you <strong>for ages</strong>, yet this tree still looks young.' My cousin Emre, <strong>aged</strong> twelve, touched its trunk and listened to my father say, 'When I was small, that felt like a different <strong>age</strong>—we didn't even have the internet.' That evening, relatives of all <strong>ages</strong> drank tea under the tree and shared stories."
         },
         "B1": {
-            "tr": "Orta <strong>yaşa</strong> gelmek ilginç bir deneyim. Annem her zaman '<strong>Yaş</strong> sadece bir sayıdır' der. Ama geçen yıl cildinin <strong>yaşlandığını</strong> fark etmeye başladı. Aynaya baktı ve 'Sanırım yaşlanıyorum' dedi. Ben ona 'Harika görünüyorsun, <strong>yaşlanmak</strong> doğal bir süreç' dedim. Önemli olan kaç yaşında olduğun değil, nasıl hissettiğindir.",
-            "en": "Reaching middle <strong>age</strong> is an interesting experience. My mother always says, '<strong>Age</strong> is just a number.' But last year, she started to notice her skin <strong>aging</strong>. She looked in the mirror and said, 'I think I am getting old.' I told her, 'You look great, <strong>aging</strong> is a natural process.' What matters is not what <strong>age</strong> you are, but how you feel."
+            "tr": "<strong>Orta yaşlı</strong> bir mimar olan annem kırk dokuzuna girdiğinde, aynanın karşısında küçük bir tereddüt yaşadı. 'Bazı günler neden bu kadar çok kadın <strong>yaşlanmaktan</strong> korkuyor, anlıyorum' diye itiraf etti. O sırada mutfakta ders çalışan <strong>ergen</strong> kız kardeşim başını kaldırdı ve 'Anne, hiç <strong>yaşını</strong> göstermiyorsun, ayrıca <strong>yaş</strong> sadece bir sayı!' dedi. Annem gülümsedi; yıllardır ertelediği seramik kursuna tam o hafta yazıldı. Bir yıl sonra, yeni bir beceri öğrenmenin insanı zamanın yıpratıcı etkisinden koruduğunu ve insanın meraktan vazgeçmediği sürece zarafetle <strong>yaşlanabileceğini</strong> keşfetti.",
+            "en": "When my mother, a <strong>middle-aged</strong> architect, turned forty-nine, she paused for a moment in front of the mirror. 'Some days I understand why so many women are afraid of <strong>aging</strong>,' she admitted. My <strong>teenager</strong> sister, who was studying at the kitchen table, looked up and said, 'Mom, you don't look your <strong>age</strong> at all—besides, <strong>age</strong> is just a number!' My mother smiled and enrolled that very week in the ceramics class she had postponed <strong>for ages</strong>. A year later, she discovered that learning a new craft protects the spirit and that anyone can <strong>age</strong> gracefully as long as they never lose their curiosity."
         },
         "B2": {
-            "tr": "Modern tıp sayesinde ortalama yaşam süresi artıyor. Artık insanlar çok ileri bir <strong>yaşa</strong> kadar aktif kalabiliyorlar. Ancak, toplumumuzda hala <strong>yaş ayrımcılığı</strong> var. Bazı şirketler belirli bir <strong>yaşın</strong> üzerindeki insanları işe almak istemiyor. Bu adil değil. Deneyim <strong>yaşla</strong> gelir. <strong>Bilgi çağı</strong>nda, deneyimli insanların bilgeliğine her zamankinden daha çok ihtiyacımız var.",
-            "en": "Thanks to modern medicine, life expectancy is increasing. Now people can remain active until a very advanced <strong>age</strong>. However, there is still <strong>ageism</strong> in our society. Some companies do not want to hire people over a certain <strong>age</strong>. This is not fair. Experience comes with <strong>age</strong>. In the <strong>information age</strong>, we need the wisdom of experienced people more than ever."
+            "tr": "Modern tıp sayesinde ortalama yaşam süresi hızla uzuyor ve insanlar çok ileri bir <strong>yaşa</strong> kadar üretken kalabiliyor. Ne var ki iş dünyasında <strong>yaş ayrımcılığı</strong> hâlâ sessiz ama yaygın bir engel oluşturuyor. Elli sekiz <strong>yaşındaki</strong> deneyimli yazılım mühendisi Kerem, aylarca başvurduğu şirketlerden yalnızca <strong>yaşı</strong> nedeniyle reddedildiğini fark etti. Pes etmek yerine, her <strong>yaştan</strong> profesyoneli bir araya getiren bir danışmanlık ekibi kurdu. <strong>Bilgi çağında</strong> teknik becerilerin hızla eskidiğini, ancak kriz anlarında soğukkanlılık sağlayan bilgeliğin <strong>yaşla</strong> ve deneyimle kazanıldığını kısa sürede tüm sektöre kanıtladı.",
+            "en": "Thanks to modern medicine, average life expectancy is rising rapidly, allowing people to remain productive into advanced <strong>age</strong>. Nevertheless, workplace <strong>ageism</strong> remains a quiet yet widespread barrier. Kerem, an experienced software engineer <strong>aged</strong> fifty-eight, realized that several firms had rejected his applications simply because of his <strong>age</strong>. Rather than giving up, he launched a consulting studio uniting professionals of every <strong>age</strong>. In the <strong>Information Age</strong>, he soon proved to the entire industry that while software tools change overnight, the calm judgment needed in a crisis comes only with <strong>age</strong> and experience."
         },
         "C1": {
-            "tr": "Şarap uzmanı, mahzeni gezdirirken yıllanma sürecini anlattı. 'Bu şarap,' dedi, 'meşe fıçılarda zarafetle <strong>yaşlandı</strong>.' Şarabın <strong>yaşlanma</strong> potansiyeli, üzümün kalitesine bağlıdır. Bazı şaraplar gençken içilmelidir, bazıları ise olgunlaşmak için zamana ihtiyaç duyar. Tıpkı insanlar gibi, bazı karakterler zamanla, yani <strong>yaşla</strong> birlikte derinleşir ve karmaşıklaşır. Bu <strong>zamansız</strong> (ageless) bir gerçektir.",
-            "en": "The wine expert explained the maturation process while touring the cellar. 'This wine,' he said, 'has <strong>aged</strong> gracefully in oak barrels.' The <strong>aging</strong> potential of a wine depends on the quality of the grape. Some wines should be drunk young, while others need time to mature. Just like people, some characters deepen and become complex with time, that is, with <strong>age</strong>. This is an <strong>ageless</strong> truth."
+            "tr": "Anadolu'nun eski taş mahzenlerinden birinde, usta peynir üreticisi Defne, olgunlaşma raflarının önünde durup sabrın kimyasını anlattı. 'İyi bir peynir tıpkı köklü bir zanaat gibi <strong>yıllandıkça</strong> karakter kazanır,' dedi. Gençliğinde bu mesleğe yirmi bir <strong>yaşında</strong> başladığında, seri üretimin geleneksel tatları yok ettiği bir <strong>çağda</strong> kimsenin beklemeye tahammülü kalmadığını düşünmüştü. Ancak yavaş gıda hareketi son on yılda <strong>rüştünü ispatlayınca</strong>, meşe raflarda iki yıl boyunca <strong>olgunlaşan</strong> peynirleri uluslararası gastronomi dergilerinin kapağına taşındı. Defne için bu başarı, modası geçmeyen <strong>zamansız</strong> bir ilkenin zaferiydi: gerçek kalite aceleye gelmez.",
+            "en": "Standing beside the maturation racks inside a historic stone cellar in Anatolia, master cheesemaker Defne explained the quiet chemistry of patience. 'Fine cheese, much like a true craft, develops depth as it <strong>ages</strong>,' she remarked. When she first entered the trade <strong>at the age of</strong> twenty-one, she feared that in an <strong>age</strong> of mass production nobody would wait for traditional flavors. Yet once the slow-food movement finally <strong>came of age</strong> over the past decade, the wheels she had <strong>aged</strong> on oak shelves for two years earned covers in international culinary journals. For Defne, that recognition confirmed an <strong>ageless</strong> principle: authentic quality cannot be rushed."
         },
         "C2": {
-            "tr": "Antropoloji profesörü, insanlık tarihini 'Masumiyet <strong>Çağı</strong>' ve 'Deneyim <strong>Çağı</strong>' olarak ikiye ayırdı. Medeniyetimizin teknolojik olarak <strong>reşit olduğunu</strong> (came of age), ancak ahlaki olarak hala emekleme döneminde olduğunu savundu. 'Nükleer <strong>çağ</strong>,' diye uyardı, 'çocukça dürtülerle yönetilemeyecek kadar tehlikeli.' Ona göre, türümüzün hayatta kalması, bilgeliğimizin teknolojimizle aynı hızda <strong>olgunlaşması</strong>na (maturing/aging) bağlıydı. Aksi takdirde, kendi yarattığımız bu <strong>çağın</strong> kurbanı olabiliriz.",
-            "en": "The anthropology professor divided human history into the '<strong>Age</strong> of Innocence' and the '<strong>Age</strong> of Experience.' He argued that our civilization technically <strong>came of age</strong>, but morally remains in infancy. 'The nuclear <strong>age</strong>,' he warned, 'is too dangerous to be governed by childish impulses.' According to him, the survival of our species depends on our wisdom <strong>aging</strong> (maturing) at the same pace as our technology. Otherwise, we might become victims of this very <strong>age</strong> we created."
+            "tr": "Tarihçi Prof. Dr. Leyla Arslan, açılış konferansında dinleyicileri insanlık tarihinin en keskin paradoksuyla yüzleştirdi. Dijital teknolojilerin <strong>altın çağını</strong> yaşadığımızı, yapay zekânın şaşırtıcı bir hızla <strong>olgunluğa eriştiğini</strong>, buna karşın <strong>yaşlanan</strong> nüfusların yalnızlığına ve kurumsal <strong>yaş ayrımcılığına</strong> hâlâ insani çözümler üretemediğimizi vurguladı. 'Bir uygarlığın gerçek ölçütü,' diye devam etti, 'yalnızca genç dehalarının kaç <strong>yaşında</strong> çığır açtığı değil, <strong>yaşlılarına</strong> nasıl bir haysiyet ve yer sunduğudur.' Konuşmasının sonunda salon derin bir sessizliğe büründü; dinleyiciler, teknolojik <strong>çağımızın</strong> ancak kuşaklar arası <strong>zamansız</strong> bir dayanışmayla anlam kazanacağını derinden hissetti.",
+            "en": "In her keynote address, historian Professor Leyla Arslan confronted the auditorium with the defining paradox of our time. She noted that while we celebrate a <strong>golden age</strong> of digital innovation and watch artificial intelligence <strong>come of age</strong> at breathtaking speed, we have yet to solve the loneliness of rapidly <strong>aging</strong> populations or dismantle institutional <strong>ageism</strong>. 'The true measure of a civilization,' she argued, 'lies not merely in how young its prodigies are when they transform science, but in the dignity and civic voice it accords to <strong>the aged</strong>.' As a thoughtful silence settled over the hall, the audience felt an unmistakable truth: our technological <strong>age</strong> will endure only if anchored in an <strong>ageless</strong> solidarity across generations."
         }
     }
 }

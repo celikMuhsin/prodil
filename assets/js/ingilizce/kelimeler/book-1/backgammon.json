@@ -18,80 +18,125 @@
     "definitions": [
         {
             "sense_id": "def_1",
-            "core_meaning_en": "a board game for two players played with dice and counters",
-            "core_meaning_tr": "tavla (iki kişilik, zar ve pullarla oynanan tahta oyunu)",
+            "core_meaning_en": "A classic board game for two players played on a hinged board divided into twenty-four triangular points, in which each player moves fifteen checkers according to the roll of two dice in order to bear them off first.",
+            "core_meaning_tr": "İki oyuncunun yirmi dört üçgen haneli açılır kapanır bir tahta üzerinde iki zar ve on beşer pulla oynadığı, tüm pulları rakibinden önce toplamaya dayalı geleneksel tavla oyunu.",
             "context_tags": [
                 "games",
-                "hobbies"
+                "hobbies",
+                "culture"
             ],
-            "grammar_pattern": "uncountable noun",
+            "grammar_pattern": "uncountable noun | play backgammon | a game/match of backgammon",
             "example": {
-                "sentence": "Old men love playing backgammon in the teahouse.",
-                "translation": "Yaşlı adamlar çay ocağında tavla oynamayı severler."
+                "sentence": "Every warm evening, retired neighbors gather under the plane trees at the teahouse to sip tea and play <b>backgammon</b>.",
+                "translation": "Her ılık akşamda emekli komşular, çay içip <b>tavla</b> oynamak için çay bahçesindeki çınar ağaçlarının altında toplanır."
+            }
+        },
+        {
+            "sense_id": "def_2",
+            "core_meaning_en": "The modern competitive or tournament form of the game, played with a numbered doubling cube (2 to 64) that allows players to raise the stakes mid-game based on probability and strategic equity.",
+            "core_meaning_tr": "Oyuncuların olasılık ve stratejik avantajlarına göre oyun ortasında puanı veya bahsi katlayabildiği katlama küplü (vidolu) modern turnuva tavlası.",
+            "context_tags": [
+                "competition",
+                "strategy",
+                "probability"
+            ],
+            "grammar_pattern": "competitive / tournament backgammon | play backgammon for stakes",
+            "example": {
+                "sentence": "Unlike traditional Turkish tavla, international tournament <b>backgammon</b> relies heavily on the doubling cube to reward precise probability calculations.",
+                "translation": "Geleneksel Türk tavlasının aksine, uluslararası turnuva <b>tavlası</b> kesin olasılık hesaplarını ödüllendirmek için büyük ölçüde katlama küpüne dayanır."
+            }
+        },
+        {
+            "sense_id": "def_3",
+            "core_meaning_en": "In competitive scoring, a triple-value victory achieved when a player bears off all fifteen checkers before the opponent has borne off a single checker and while the opponent still has at least one checker on the bar or in the winner's home board.",
+            "core_meaning_tr": "Turnuva tavlasında, kazanan oyuncu tüm pullarını topladığında rakibin hiç pul toplayamamış olması ve hâlâ kırık ya da kazananın evinde en az bir pulunun kalmasıyla elde edilen üç kat puanlı galibiyet (katmerli mars).",
+            "context_tags": [
+                "scoring",
+                "tournament",
+                "specialized"
+            ],
+            "grammar_pattern": "countable noun | win / suffer / avoid a backgammon",
+            "example": {
+                "sentence": "By trapping two of his rival's checkers on the bar until the final roll, he scored a rare <b>backgammon</b> worth triple points.",
+                "translation": "Rakibinin iki pulunu son zara kadar kırık hâlde tutarak üç kat puan değerinde nadir bir <b>katmerli mars</b> kazandı."
             }
         }
     ],
     "grammar_profile": {
         "structures": [
             {
-                "pattern": "play backgammon",
+                "pattern": "play backgammon (Zero Article with Games)",
                 "usage_level": "Core",
-                "notes_tr": "Spor ve oyunlarda 'play' fiili doğrudan oyunun adıyla kullanılır (Play football, Play chess). 'Play game of backgammon' demek yaygın değildir, direkt 'play backgammon' denir.",
-                "example": "Do you know how to play backgammon?",
-                "example_tr": "Tavla oynamayı biliyor musun?"
+                "notes_tr": "İngilizcede spor ve masa oyunlarının isimleri <b>play</b> fiilinden sonra daima <b>artikelsiz (the/a olmadan)</b> kullanılır: <b>play backgammon</b>, <b>play chess</b>, <b>play tennis</b>. Müzik aletlerinin aksine (<b>play the piano / guitar</b>) oyun isimlerinin önüne asla <b>the</b> getirilmez; ayrıca tekil <i>*play a backgammon</i> da denmez.",
+                "example": "Do you know how to <b>play backgammon</b>, or would you rather learn the basic rules tonight?",
+                "example_tr": "<b>Tavla oynamayı</b> biliyor musun, yoksa bu akşam temel kuralları öğrenmeyi mi tercih edersin?"
             },
             {
-                "pattern": "a game of backgammon",
+                "pattern": "a game / match / set of backgammon",
+                "usage_level": "Core",
+                "notes_tr": "Oyun adı olarak <b>backgammon</b> sayılamayan (uncountable) bir isimdir. Tek bir elden, seriden veya karşılıklı maçtan bahsederken sayılabilir bir ölçü birimi eklenir: <b>a game of backgammon</b> (bir el/oyun tavla), <b>a match of backgammon</b> (bir tavla maçı), <b>have a quick game of backgammon</b> (hızlı bir el tavla atmak).",
+                "example": "After dinner, my uncle always challenges someone to <b>a quick game of backgammon</b> before the tea gets cold.",
+                "example_tr": "Akşam yemeğinden sonra amcam, çay soğumadan birine mutlaka <b>hızlı bir el tavla</b> için meydan okur."
+            },
+            {
+                "pattern": "beat someone at backgammon vs. win (a game of) backgammon",
                 "usage_level": "Advanced",
-                "notes_tr": "Tek bir maçtan veya seriden bahsederken 'a game of...' kalıbı kullanılır.",
-                "example": "Let's have a game of backgammon.",
-                "example_tr": "Hadi bir el (oyun) tavla atalım."
+                "notes_tr": "Türkçe düşünen öğrencilerin en sık yaptığı iki hata burada birleşir: 1) Bir <b>kişiyi</b> yenmek için daima <b>beat</b> kullanılır, <i>*win someone</i> kesinlikle yanlıştır. 2) Oyun ve becerilerde kullanılan edat <b>at</b> olur (<i>good at, terrible at, beat someone at backgammon</i>); <i>*in backgammon</i> kullanılmaz. <b>Win</b> ise yalnızca maç, oyun veya ödül için kullanılır.",
+                "example": "She has <b>beaten me at backgammon</b> four times in a row, though I finally managed to <b>win a match</b> last Friday.",
+                "example_tr": "Beni üst üste dört kez <b>tavlada yendi</b>, ancak geçen cuma nihayet <b>bir maç kazanmayı</b> başardım."
+            },
+            {
+                "pattern": "backgammon + [noun] (Compound Noun Adjunct)",
+                "usage_level": "Advanced",
+                "notes_tr": "<b>Backgammon</b> sözcüğü başka isimlerin önüne gelerek niteleyici (noun adjunct) görevi üstlenir ve bu durumda daima tekil kalır: <b>backgammon board</b> (tavla tahtası), <b>backgammon set</b> (tavla takımı), <b>backgammon club</b> (tavla kulübü), <b>backgammon tournament</b> (tavla turnuvası), <b>backgammon player</b> (tavla oyuncusu).",
+                "example": "He brought back a handcrafted mother-of-pearl <b>backgammon set</b> from Gaziantep as a wedding gift.",
+                "example_tr": "Düğün hediyesi olarak Gaziantep'ten el yapımı sedef kakmalı bir <b>tavla takımı</b> getirdi."
             }
         ],
         "tense_logic": {
-            "why_use_it": "Genel bir hobi olduğu için Geniş Zaman (Simple Present) ile, oyun anı anlatılırken Şimdiki Zaman (Continuous) ile sık kullanılır.",
+            "why_use_it": "<b>Backgammon</b> genel bir hobi ve kültürel alışkanlık olarak anlatılırken <b>Simple Present</b> (<i>'They play backgammon every weekend'</i>), o an oynanan çekişmeli bir maç betimlenirken <b>Present Continuous</b> (<i>'We are playing a heated game of backgammon'</i>), geçmiş deneyimler için ise <b>Past Simple / Present Perfect</b> ile sık kullanılır. Türk öğrenciler açısından asıl dilbilgisi tuzağı zaman seçiminden çok <b>artikel</b> (<i>*play the backgammon</i>), <b>edat</b> (<i>*good in backgammon</i>) ve <b>fiil seçimi</b> (<i>*win someone</i> yerine <b>beat someone at</b>) üçgenindedir.",
             "critical_comparison": {
-                "context": "Backgammon vs Tavla",
-                "rule": "İngilizce 'Backgammon' ile Türk 'Tavlası' arasında kural farkları vardır. Batı'daki Backgammon'da 'Doubling Cube' (Katlama Küpü) vardır ve strateji daha karmaşıktır. Tavla ise daha gelenekseldir.",
-                "example_wrong": "Let's play Tavla.",
-                "example_wrong_tr": "Yabancılar 'Tavla' kelimesini bilmez, kültürel bir öge olarak açıklanmadıkça 'Backgammon' denmelidir.",
-                "example_right": "Let's play Backgammon.",
-                "example_right_tr": "Hadi tavla oynayalım."
+                "context": "Artikel Tuzağı: 'play backgammon' (Oyunlar = Artikelsiz) vs. 'play the piano' (Müzik Aletleri = the)",
+                "rule": "İngilizcede <b>play</b> fiili spor ve masa oyunlarıyla kullanıldığında önüne <b>the</b> veya <b>a</b> almaz (<b>play backgammon, play chess, play basketball</b>). Buna karşılık müzik aletlerinde genellikle <b>the</b> kullanılır (<b>play the piano, play the violin</b>). Ayrıca birini yenmek için <b>beat [person] at backgammon</b> kalıbı şarttır.",
+                "example_wrong": "My grandfather loves to play the backgammon, and he always wins me in the game.",
+                "example_wrong_tr": "Dedem tavla oynamayı çok sever ve beni oyunda hep yener. (Hatalı: oyun adında 'the' olmaz; kişi yenmede 'win' değil 'beat', edat olarak 'in' değil 'at' gerekir)",
+                "example_right": "My grandfather loves to <b>play backgammon</b>, and he always <b>beats me at</b> the game.",
+                "example_right_tr": "Dedem <b>tavla oynamayı</b> çok sever ve beni bu oyunda hep <b>yener</b>."
             }
         }
     },
     "sentence_progression": {
-        "description": "Basit oyun eyleminden stratejik ve kültürel analizlere geçiş.",
+        "description": "Basit günlük oyun eyleminden stratejik, kültürel ve akademik analizlere geçiş.",
         "levels": [
             {
                 "cefr": "A1",
-                "en": "I like backgammon.",
-                "tr": "Tavlayı severim.",
-                "grammar_focus": "Present Simple"
+                "en": "My grandfather plays <b>backgammon</b> with his neighbor in the park every Sunday.",
+                "tr": "Dedem her pazar parkta komşusuyla <b>tavla</b> oynar.",
+                "grammar_focus": "Present Simple + zero article (play backgammon)"
             },
             {
                 "cefr": "A2",
-                "en": "We played backgammon all night.",
-                "tr": "Tüm gece tavla oynadık.",
-                "grammar_focus": "Past Simple + Time Expression"
+                "en": "Last summer, we played <b>backgammon</b> on the balcony until midnight while drinking cold tea.",
+                "tr": "Geçen yaz soğuk çay içerken gece yarısına kadar balkonda <b>tavla</b> oynadık.",
+                "grammar_focus": "Past Simple + time clause (while + V-ing)"
             },
             {
                 "cefr": "B1",
-                "en": "Backgammon is one of the oldest games in history.",
-                "tr": "Tavla, tarihteki en eski oyunlardan biridir.",
-                "grammar_focus": "Superlatives"
+                "en": "<b>Backgammon</b> is one of the oldest board games in human history, yet it remains just as popular today.",
+                "tr": "<b>Tavla</b>, insanlık tarihindeki en eski tahta oyunlarından biridir; yine de bugün hâlâ aynı ölçüde popülerdir.",
+                "grammar_focus": "Superlative (one of the oldest...) + contrast conjunction (yet)"
             },
             {
                 "cefr": "B2",
-                "en": "If you throw double sixes, you will probably win the game.",
-                "tr": "Eğer düşeş (çift altı) atarsan, muhtemelen oyunu kazanırsın.",
-                "grammar_focus": "Conditionals (Type 1)"
+                "en": "If you roll double sixes at this critical moment, you will not only escape the trap but also win the <b>backgammon</b> match.",
+                "tr": "Bu kritik anda düşeş atarsan yalnızca tuzaktan kurtulmakla kalmayacak, aynı zamanda <b>tavla</b> maçını da kazanacaksın.",
+                "grammar_focus": "Conditional Type 1 + correlative conjunction (not only... but also)"
             },
             {
                 "cefr": "C1",
-                "en": "Despite being largely based on luck, backgammon requires significant strategic foresight.",
-                "tr": "Büyük ölçüde şansa dayalı olmasına rağmen, tavla önemli bir stratejik öngörü gerektirir.",
-                "grammar_focus": "Concession (Despite + Gerund)"
+                "en": "Despite being heavily influenced by the randomness of dice, competitive <b>backgammon</b> demands rigorous probabilistic reasoning and long-term strategic foresight.",
+                "tr": "Zarların rastgeleliğinden yoğun biçimde etkilenmesine rağmen, rekabetçi <b>tavla</b> titiz bir olasılık muhakemesi ve uzun vadeli stratejik öngörü gerektirir.",
+                "grammar_focus": "Concession (Despite + passive gerund) + academic collocations"
             }
         ]
     },
@@ -100,71 +145,132 @@
             {
                 "turkish": "ateşli, çekişmeli",
                 "word": "heated",
-                "strength": "medium",
-                "example": "A heated backgammon match.",
-                "example_tr": "Çekişmeli (ateşli) bir tavla maçı."
+                "strength": "strong",
+                "example": "A crowd gathered around the wooden table to watch the <b>heated backgammon</b> match between the two veterans.",
+                "example_tr": "İki usta oyuncu arasındaki <b>çekişmeli tavla</b> maçını izlemek için ahşap masanın etrafında bir kalabalık toplandı."
+            },
+            {
+                "turkish": "dostane, keyifli",
+                "word": "friendly",
+                "strength": "strong",
+                "example": "Nothing helps break the ice after a family meal quite like a <b>friendly backgammon</b> game over Turkish coffee.",
+                "example_tr": "Aile yemeğinden sonra Türk kahvesi eşliğinde oynanan <b>dostane bir tavla</b> oyunu kadar ortamı ısıtan bir şey yoktur."
             },
             {
                 "turkish": "geleneksel",
                 "word": "traditional",
+                "strength": "strong",
+                "example": "In <b>traditional backgammon</b> played across Anatolia, the doubling cube is rarely used and matches usually run to five points.",
+                "example_tr": "Anadolu'da oynanan <b>geleneksel tavlada</b> katlama küpü nadiren kullanılır ve maçlar genellikle beş sayı üzerinden biter."
+            },
+            {
+                "turkish": "rekabetçi, turnuva düzeyinde",
+                "word": "competitive",
+                "strength": "strong",
+                "example": "<b>Competitive backgammon</b> players spend hours analyzing error rates with neural-network software after each tournament.",
+                "example_tr": "<b>Rekabetçi tavla</b> oyuncuları her turnuvadan sonra sinir ağı yazılımlarıyla hata oranlarını analiz ederek saatler geçirir."
+            },
+            {
+                "turkish": "çevrimiçi / dijital",
+                "word": "online",
                 "strength": "medium",
-                "example": "Traditional backgammon rules.",
-                "example_tr": "Geleneksel tavla kuralları."
+                "example": "During the winter lockdown, thousands of enthusiasts joined <b>online backgammon</b> leagues to compete with opponents abroad.",
+                "example_tr": "Kış kapanması sırasında binlerce meraklı, yurt dışındaki rakiplerle yarışmak için <b>çevrimiçi tavla</b> liglerine katıldı."
             }
         ],
         "verbs_preceding": [
             {
-                "turkish": "zar atmak",
-                "word": "roll the dice",
-                "example": "It is your turn to roll the dice.",
-                "example_tr": "Zar atma sırası sende."
+                "turkish": "tavla oynamak",
+                "word": "play",
+                "example": "My father taught me how to <b>play backgammon</b> when I was only eight years old.",
+                "example_tr": "Babam bana henüz sekiz yaşındayken <b>tavla oynamayı</b> öğretti."
             },
             {
-                "turkish": "pul kırmak",
-                "word": "hit the checker",
-                "example": "He hit my checker and sent it to the bar.",
-                "example_tr": "Pulumu kırdı ve bara (kenara) gönderdi."
+                "turkish": "zar atmak",
+                "word": "roll / throw (the dice)",
+                "example": "Shake the leather cup carefully before you <b>roll the dice</b> onto the felt surface.",
+                "example_tr": "Keçe yüzeye <b>zar atmadan</b> önce deri zar kabını dikkatlice salla."
+            },
+            {
+                "turkish": "tavlada (birini) yenmek",
+                "word": "beat (someone at)",
+                "example": "Nobody in the neighborhood has managed to <b>beat</b> Uncle Hasan <b>at backgammon</b> this whole summer.",
+                "example_tr": "Mahallede kimse bu yaz boyunca Hasan Amca'yı <b>tavlada yenmeyi</b> başaramadı."
+            },
+            {
+                "turkish": "bahsi / puanı ikiye katlamak (vido çekmek)",
+                "word": "double (the stakes)",
+                "example": "Sensing a clear positional advantage, she reached for the cube to <b>double the stakes</b>.",
+                "example_tr": "Konumsal açıdan net bir üstünlük sezince, <b>bahsi ikiye katlamak</b> için küpe uzandı."
+            },
+            {
+                "turkish": "pul kırmak (açık taş vurmak)",
+                "word": "hit (a checker)",
+                "example": "With a lucky four-and-one roll, he managed to <b>hit my checker</b> and send it back to the bar.",
+                "example_tr": "Şanslı bir dört-bir zarıyla <b>pulumu kırmayı</b> ve onu başa göndermeyi başardı."
             }
         ]
     },
     "lexical_nuance": {
         "synonym_scale": {
-            "concept": "Tabletop Games",
-            "turkishConcept": "Masaüstü Oyunları",
-            "description": "Benzer masa oyunlarının karşılaştırması",
+            "concept": "Classic Board Games: From Pure Dice Luck to Deep Abstract Strategy",
+            "turkishConcept": "Klasik Masa Oyunları: Saf Zar Şansından Derin Soyut Stratejiye",
+            "description": "Klasik iki veya çok oyunculu masa oyunlarının şans-strateji dengesine ve zihinsel karmaşıklığına göre sıralanmış ölçeği: neredeyse tamamen zar şansına dayalı çocuk oyunlarından (ludo / snakes and ladders), zarsız ama sade kurallı damaya (checkers), olasılık ile stratejiyi harmanlayan tavlaya (backgammon), sıfır şanslı satranca (chess) ve uçsuz bucaksız konumsal derinliğe sahip Go oyununa kadar.",
             "scale": [
                 {
                     "value": 2,
-                    "word": "checkers / draughts",
-                    "turkish": "dama",
-                    "note": "Basit strateji",
-                    "usage": "Simple board game",
-                    "description_tr": "Zarsız, sadece taş hareketine dayalı basit oyun.",
-                    "example_en": "Playing checkers.",
-                    "example_tr": "Dama oynamak.",
-                    "strength": "Simple"
+                    "word": "ludo / snakes and ladders",
+                    "turkish": "kızma birader / yılanlar ve merdivenler",
+                    "note": "Yüksek şans, minimal strateji",
+                    "usage": "Casual / Family & Children",
+                    "description_tr": "Sonucun neredeyse tamamen zar atışlarına bağlı olduğu, kuralları dakikalar içinde öğrenilen neşeli aile oyunlarıdır; stratejik karar alanı oldukça sınırlıdır.",
+                    "example_en": "Young children love <b>snakes and ladders</b> and <b>ludo</b> because every player has an equal chance with the dice.",
+                    "example_tr": "Küçük çocuklar <b>yılanlar ve merdivenler</b> ile <b>kızma biraderi</b> çok sever çünkü zarla her oyuncunun eşit şansı vardır.",
+                    "strength": "Şans Ağırlıklı"
                 },
                 {
-                    "value": 5,
+                    "value": 4,
+                    "word": "checkers / draughts",
+                    "turkish": "dama",
+                    "note": "Zarsız, sade ve belirlenimci strateji",
+                    "usage": "Everyday (US: checkers / UK: draughts)",
+                    "description_tr": "Zar içermeyen, yalnızca taşların çapraz veya düz hareketlerine dayalı klasik bir strateji oyunudur. Tavlaya göre şans unsuru yoktur ancak kuralları ve taktik çeşitliliği satranca kıyasla daha sadedir.",
+                    "example_en": "Before learning chess, many kids practice forward planning by playing <b>checkers</b>.",
+                    "example_tr": "Pek çok çocuk satranç öğrenmeden önce <b>dama</b> oynayarak ileriye dönük planlama pratiği yapar.",
+                    "strength": "Sade Strateji"
+                },
+                {
+                    "value": 6,
                     "word": "backgammon",
                     "turkish": "tavla",
-                    "note": "Şans + Strateji",
-                    "usage": "Dice game",
-                    "description_tr": "Zar şansı ve hareket stratejisinin birleşimi.",
-                    "example_en": "Rolling dice in backgammon.",
-                    "example_tr": "Tavlada zar atmak.",
-                    "strength": "Medium"
+                    "note": "Zar şansı + olasılık + taktiksel konumlanma",
+                    "usage": "Core / Social & Competitive",
+                    "description_tr": "Kısa vadede zar şansının heyecanını, uzun vadede ise olasılık hesabı, risk yönetimi ve kapı alma stratejisinin derinliğini birleştiren eşsiz bir denge oyunudur.",
+                    "example_en": "A beginner can win a single game of <b>backgammon</b> with lucky rolls, yet an expert will dominate over a long match.",
+                    "example_tr": "Yeni başlayan biri şanslı zarlarla tek bir <b>tavla</b> elini kazanabilir, ancak uzun bir maçta uzman oyuncu mutlaka üstün gelir.",
+                    "strength": "Şans + Strateji"
                 },
                 {
                     "value": 8,
                     "word": "chess",
                     "turkish": "satranç",
-                    "note": "Saf strateji, sıfır şans",
-                    "usage": "Mind sport",
-                    "description_tr": "Şans faktörü olmayan, tamamen zekaya dayalı oyun.",
-                    "example_en": "Grandmaster of chess.",
-                    "example_tr": "Satranç büyükustası.",
-                    "strength": "Complex"
+                    "note": "Sıfır şans, yoğun taktik ve hesaplama",
+                    "usage": "Mind Sport / Global Classic",
+                    "description_tr": "Hiçbir rastgelelik veya gizli bilgi içermeyen, tüm taşların farklı hareket gücüne sahip olduğu tam bilgili (perfect-information) bir zihin sporudur.",
+                    "example_en": "Unlike backgammon, <b>chess</b> leaves nothing to chance; every victory or blunder belongs solely to the players.",
+                    "example_tr": "Tavlanın aksine <b>satranç</b> hiçbir şeyi şansa bırakmaz; her zafer veya büyük hata yalnızca oyunculara aittir.",
+                    "strength": "Saf Strateji"
+                },
+                {
+                    "value": 10,
+                    "word": "go",
+                    "turkish": "Go oyunu",
+                    "note": "Devasa alan derinliği ve sezgisel strateji",
+                    "usage": "Abstract Mind Sport (East Asian Origin)",
+                    "description_tr": "19x19'luk ızgara üzerinde siyah ve beyaz taşlarla alan çevirmeye dayanan, olası hamle sayısı satrançtan bile katbekat fazla olan en derin soyut strateji oyunudur.",
+                    "example_en": "Even after AI mastered chess and backgammon, the sheer intuitive complexity of <b>Go</b> remained a grand challenge for decades.",
+                    "example_tr": "Yapay zekâ satranç ve tavlada ustalaştıktan sonra bile <b>Go</b> oyununun saf sezgisel karmaşıklığı on yıllarca büyük bir meydan okuma olarak kaldı.",
+                    "strength": "Üst Düzey Derinlik"
                 }
             ]
         },
@@ -173,102 +279,191 @@
     "pragmatics": {
         "idioms_and_phrases": [
             {
-                "phrase": "backgammon board",
-                "meaning_tr": "tavla tahtası",
+                "phrase": "roll the dice",
+                "meaning_tr": "Zar atmak; mecazen sonucu belirsiz bir konuda risk almak, şansını denemek",
+                "register": "idiomatic",
+                "example": "Quitting a secure job to launch a startup felt like deciding to <b>roll the dice</b> on our entire savings.",
+                "example_tr": "Güvenli bir işi bırakıp girişim kurmak, tüm birikimimizle adeta <b>zar atmak (risk almak)</b> gibi hissettirdi."
+            },
+            {
+                "phrase": "double or nothing",
+                "meaning_tr": "Ya iki katı ya da hiç (kaybedenin borcunu silmek ya da ikiye katlamak için son bir el teklif etmesi)",
+                "register": "idiomatic",
+                "example": "After losing the first match, Kerem tapped the board and grinned: 'One last game—<b>double or nothing</b>?'",
+                "example_tr": "İlk maçı kaybettikten sonra Kerem tahtaya vurup gülümsedi: 'Son bir el—<b>ya iki katı ya hiç</b>?'"
+            },
+            {
+                "phrase": "double the stakes",
+                "meaning_tr": "Bahsi / riski ikiye katlamak (hem tavladaki katlama küpünde hem iş ve siyaset dilinde çok yaygın)",
                 "register": "neutral",
-                "example": "Open the backgammon board.",
-                "example_tr": "Tavla tahtasını aç."
+                "example": "By launching an aggressive price cut right before the holiday season, the company chose to <b>double the stakes</b>.",
+                "example_tr": "Şirket, tatil sezonunun hemen öncesinde sert bir fiyat indirimine giderek <b>riski ikiye katlamayı</b> seçti."
+            },
+            {
+                "phrase": "backgammon board / backgammon set",
+                "meaning_tr": "Tavla tahtası / pulları ve zarlarıyla tam tavla takımı",
+                "register": "neutral",
+                "example": "Open the walnut <b>backgammon board</b> and check whether all thirty checkers are inside.",
+                "example_tr": "Ceviz <b>tavla tahtasını</b> aç ve otuz pulun tamamının içinde olup olmadığını kontrol et."
+            },
+            {
+                "phrase": "play a backgame",
+                "meaning_tr": "Geriden gelme stratejisi oynamak (tavlada rakibin evinde en az iki kapı tutarak sonradan pul kırıp oyunu çevirme taktiği)",
+                "register": "technical",
+                "example": "Falling far behind in the race, the veteran calmly shifted gears to <b>play a backgame</b> and wait for a late shot.",
+                "example_tr": "Yarışta çok geriye düşen usta oyuncu, soğukkanlılıkla vites değiştirip <b>geriden gelme stratejisi oynamaya</b> ve son bir kırma fırsatı beklemeye başladı."
             }
         ],
         "sociolinguistics": {
-            "topic": "Social Bonding",
-            "note_en": "In Turkey and the Middle East, backgammon is a primary social bonding activity, especially among men in cafes. The sound of dice hitting the wood is culturally iconic.",
-            "note_tr": "Orta Doğu ve Türkiye'de birincil sosyalleşme aracıdır. Zarın tahtaya vurma sesi kültürel bir koddur."
+            "topic": "Turkish 'Tavla' Culture vs. Western Tournament Backgammon",
+            "note_en": "In Turkey, Greece, and across the Middle East, backgammon (tavla) is a vibrant, loud, and deeply communal ritual performed in teahouses, seaside cafés, and family courtyards—complete with playful trash-talk, Persian dice nicknames (like düşeş for double sixes), and the humorous custom of tucking the closed board under the loser's arm. In Western Europe and North America, by contrast, competitive backgammon is often played in quiet clubs or high-stakes international tournaments (such as Monte Carlo) featuring leather dice cups, precision dice, clocks, and the doubling cube.",
+            "note_tr": "Türkiye, Yunanistan ve Orta Doğu coğrafyasında <b>tavla</b>; çay bahçelerinde, kıraathanelerde ve aile balkonlarında oynanan canlı, sesli ve güçlü bir toplumsal kaynaşma ritüelidir. Pulların ahşap tahtaya çarpma sesi, Farsça kökenli zar adları (<i>düşeş, şeş-beş, hep yek</i>), neşeli atışmalar ve kaybedenin koltuğunun altına tavla verilmesi (<i>koltuk altı</i>) bu kültürün ayrılmaz parçalarıdır. Batı'daki turnuva <b>backgammon</b> kültüründe ise genellikle sessiz salonlarda deri zar kapları, hassas kesimli zarlar, maç saati ve <b>katlama küpü (doubling cube)</b> ile olasılık odaklı ciddi bir rekabet ortamı hâkimdir."
         }
     },
     "cultural_context": {
         "register": {
             "level": "neutral",
-            "description": "Günlük dilde yaygın kullanılır."
+            "description": "Gündelik aile ve arkadaş sohbetlerinden turizm tanıtımlarına, kültür tarihinden yapay zekâ ve olasılık makalelerine kadar her düzeyde doğal biçimde kullanılan nötr bir sözcüktür."
         },
-        "inclusive_language": {
-            "title": "N/A",
-            "content": "Nötr."
-        },
+        "inclusive_language": null,
         "grammar_nuance": {
-            "title": "Uncountable",
-            "content": "Oyun isimleri sayılmaz (uncountable). 'A backgammon' değil, 'A game of backgammon' denir."
+            "title": "Oyun Adlarında Artikelsiz Kullanım, 'at' Edatı ve 'Dice' Çoğul Kuralı",
+            "content": "<b>Backgammon</b> ile birlikte sınavlarda ve konuşmada üç kritik dilbilgisi inceliği öne çıkar:<br>1) <b>Sıfır Artikel:</b> Spor ve masa oyunlarında <b>the</b> kullanılmaz: <b>play backgammon</b> (DOĞRU), <i>*play the backgammon</i> (YANLIŞ). Tek bir oyun için <b>a game of backgammon</b> denir.<br>2) <b>Beceri Edatı 'at':</b> <b>good at backgammon</b>, <b>beat someone at backgammon</b>, <b>lose at backgammon</b> — asla <i>*in</i> kullanılmaz.<br>3) <b>Die vs. Dice:</b> Tavlada iki zar kullanıldığı için daima çoğul <b>dice</b> (<i>roll the dice</i>) geçer; tek zar için geleneksel tekil biçim <b>die</b> olmakla birlikte modern günlük İngilizcede <b>dice</b> tekil olarak da kullanılabilmektedir."
         },
         "business_english": {
-            "title": "N/A",
-            "content": "İş İngilizcesinde doğrudan bir terim karşılığı yoktur."
+            "title": "Wall Street Risk Yönetimi, Oyun Teorisi ve IBM'in TD-Gammon Yapay Zekâ Devrimi",
+            "content": "<b>Backgammon</b> iş dünyasında yalnızca bir hobi değil, belirsizlik altında karar alma (<b>decision-making under uncertainty</b>) sanatının en ünlü metaforlarından biridir. Wall Street fon yöneticileri, opsiyon yatırımcıları ve risk analistleri, tavladaki <b>katlama küpü (doubling cube)</b> mantığının finansal kaldıraç, pozisyon büyüklüğü ve <b>beklenen değer (expected value)</b> hesabı ile birebir örtüştüğünü vurgular. Ayrıca bilgisayar biliminde IBM araştırmacısı <b>Gerald Tesauro</b>'nun 1992'de geliştirdiği <b>TD-Gammon</b> programı, kendi kendine milyonlarca tavla maçı oynayarak dünya şampiyonu düzeyine ulaşmış ve modern <b>pekiştirmeli öğrenme (reinforcement learning)</b> ile yapay sinir ağlarının tarihindeki en büyük dönüm noktalarından biri olmuştur.",
+            "keywords": [
+                "risk management",
+                "expected value",
+                "game theory",
+                "reinforcement learning",
+                "decision-making under uncertainty"
+            ]
         },
         "trivia": {
-            "title": "Tarihi",
-            "content": "5000 yıldan daha eskidir. Antik İran ve Mezopotamya'da ortaya çıkmıştır. Dünyanın en eski oyunlarından biridir."
+            "title": "5000 Yıllık Mezopotamya Mirası, Roma 'Tabula'sı ve Farsça Zar İsimleri",
+            "content": "Tavla ailesinin kökleri 5000 yıl öncesine uzanır: İran'daki <b>Şehri Suhte</b> (MÖ ~3000) ve Mezopotamya'daki <b>Ur Kraliyet Oyunu</b> (MÖ ~2600) kazılarında bulunan tahtalar, günümüz tavlasının en eski ataları kabul edilir. Roma İmparatorluğu'nda <b>Tabula</b> (Latince: tahta/masa) adıyla yayılan oyun, Bizans Yunancasında <i>tavli</i>, Türkçede ise <b>tavla</b> adını almıştır. Türkçede zarları hâlâ Farsça sayılarla okumamız (<i>yek=1, dü=2, se=3, cihar=4, penç=5, şeş=6</i> — örneğin <b>düşeş</b> = çift altı!) oyunun Pers ve İpek Yolu geleneği üzerinden Anadolu'ya aktarılan canlı kültürel izidir."
         }
     },
     "exam_strategies": {
         "frequency": {
-            "yds": 10,
-            "yokdil": 5,
-            "ydt": 20,
-            "description": "Akademik sınavlarda nadir çıkar, ancak kültür veya tarih okuma parçalarında geçebilir."
+            "yds": 15,
+            "yokdil": 12,
+            "ydt": 25,
+            "description": "YDT ve IELTS'te kültür, hobiler ve dilbilgisi (artikelsiz oyun kuralı, beat/win ayrımı) bağlamlarında; YDS ve YÖKDİL'de ise arkeoloji/tarih (Mezopotamya ve antik oyunlar) ile yapay zekâ/oyun teorisi (pekiştirmeli öğrenme) okuma parçalarında karşımıza çıkabilir."
         },
         "vocabulary": [
             {
-                "title": "Game Terminology",
-                "content": "Parçada 'dice' (zar), 'board' (tahta), 'checker' (pul/taş) geçiyorsa konu muhtemelen masa oyunlarıdır.",
-                "example": "He rolled the dice.",
-                "example_tr": "Zarı attı."
+                "title": "Beat vs. Win vs. Defeat Fiil Eşdizim Tuzağı",
+                "content": "YDT ve YDS kelime sorularında en sevilen çeldiricilerden biri <b>win</b> ile <b>beat</b> arasındaki farktır. <b>Win</b> yalnızca <i>a game, a match, a prize, a tournament</i> gibi cansız nesnelerle kullanılır; <b>rakibi (kişiyi/takımı)</b> yenmek için mutlaka <b>beat</b> veya <b>defeat</b> seçilmelidir.",
+                "example": "She <b>beat</b> her opponent comfortably to <b>win</b> the regional backgammon championship.",
+                "example_tr": "Bölgesel tavla şampiyonluğunu <b>kazanmak</b> için rakibini rahatça <b>yendi</b>."
+            },
+            {
+                "title": "Masa Oyunları ve Olasılık Kelime Kümesi",
+                "content": "Parçada <b>dice</b> (zarlar), <b>checker / counter</b> (pul/taş), <b>board</b> (tahta), <b>odds / probability</b> (olasılık), <b>stakes</b> (bahis/risk) ve <b>opponent</b> (rakip) sözcükleri bir arada geçiyorsa metin masa oyunları, oyun teorisi veya karar bilimi etrafında şekilleniyor demektir.",
+                "example": "Calculating the exact <b>odds</b> of a favorable <b>dice</b> roll separates casual players from seasoned champions.",
+                "example_tr": "Lehine bir <b>zar</b> atışının kesin <b>olasılığını</b> hesaplamak, sıradan oyuncuları deneyimli şampiyonlardan ayırır."
+            },
+            {
+                "title": "Okuma Parçalarında Paraphrase Eşleşmeleri",
+                "content": "Soru kökünde <b>backgammon</b> geçerken paragrafta <b>an ancient race game</b> (antik yarış oyunu), <b>a game combining chance and skill</b> (şans ve beceriyi birleştiren oyun) veya <b>a stochastic board game</b> (rastgelelik içeren tahta oyunu) ifadeleri kullanılabilir.",
+                "example": "Researchers tested the algorithm on <b>stochastic board games</b> where players must adapt to unpredictable dice outcomes.",
+                "example_tr": "Araştırmacılar algoritmayı, oyuncuların öngörülemez zar sonuçlarına uyum sağlaması gereken <b>rastgelelik temelli tahta oyunları</b> üzerinde test etti."
             }
         ],
         "grammar": [
             {
-                "title": "Play + Game",
-                "content": "'Play' fiilinden sonra 'the' gelmez. 'Play the backgammon' YANLIŞTIR. 'Play backgammon' DOĞRUDUR (Müzik aletlerinde 'the' gelir: play the guitar).",
-                "example": "I play backgammon. (Correct)",
-                "example_tr": "Tavla oynarım."
+                "title": "Play + Oyun (Artikelsiz) vs. Play + the + Enstrüman",
+                "content": "YDT artikel (a / an / the / Ø) sorularının klasik kuralıdır: <b>play backgammon, play chess, play volleyball</b> ifadelerinde asla <b>the</b> gelmez. Buna karşın müzik aletlerinde <b>the</b> gerekir: <b>play the violin, play the piano</b>.",
+                "example": "While Deniz plays <b>the guitar</b> professionally, he only plays <b>Ø backgammon</b> on holiday.",
+                "example_tr": "Deniz profesyonel olarak <b>gitar</b> çalarken, yalnızca tatillerde <b>tavla</b> oynar."
+            },
+            {
+                "title": "Oyun ve Becerilerde 'at' Edatı Kuralı",
+                "content": "Türkçedeki '-da/-de' eki yüzünden öğrenciler sıkça <i>*in</i> edatına yönelir. Oysa <b>good at, skilled at, terrible at, beat someone at, excel at</b> yapılarının tamamı <b>at</b> edatıyla kurulur.",
+                "example": "Despite his young age, Emre excels <b>at</b> backgammon and rarely loses <b>at</b> strategy games.",
+                "example_tr": "Genç yaşına rağmen Emre tavlada <b>üstün başarı gösterir</b> ve strateji oyunlarında nadiren kaybeder."
+            },
+            {
+                "title": "Sayılamayan Oyun İsimleri (Uncountable Noun + Quantifier)",
+                "content": "<b>Backgammon, chess, tennis</b> gibi oyun isimleri sayılamaz; dolayısıyla <i>*a backgammon</i> (turnuvadaki özel 3x galibiyet terimi hariç) yerine <b>a game of backgammon</b> veya <b>a match of backgammon</b> yapısı kullanılır.",
+                "example": "Would you care for <b>a game of backgammon</b> before the ferry reaches the island?",
+                "example_tr": "Feribot adaya varmadan önce <b>bir el tavla</b> oynamak ister misiniz?"
             }
         ],
         "reading": [
             {
-                "title": "Kültürel Çıkarım",
-                "content": "Metinde 'Middle East', 'Teahouse', 'Old men' geçiyorsa ve bir oyun anlatılıyorsa, cevap 'Backgammon' olabilir.",
-                "example": "Men sipping tea and playing...",
-                "example_tr": "Çayını yudumlayıp ... oynayan adamlar."
+                "title": "Tarih ve Arkeoloji Parçaları (Mezopotamya → Roma → Modern Dünya)",
+                "content": "YDS ve YÖKDİL Sosyal metinlerinde antik oyunlar (<i>Royal Game of Ur, Senet, Tabula, Backgammon</i>) kültürel etkileşim ve ticaret yolları (<i>Silk Road, Mediterranean trade</i>) bağlamında ele alınır. Metindeki kronolojik bağlaçlara (<i>dating back to, evolved from, subsequently spread across</i>) odaklanarak tarih ve köken sorularını hızla çözebilirsiniz.",
+                "example": "Archaeological boards <b>dating back to</b> 3000 BCE suggest that early precursors to <b>backgammon</b> flourished across Mesopotamia and Persia.",
+                "example_tr": "MÖ 3000'e <b>uzanan</b> arkeolojik oyun tahtaları, <b>tavlanın</b> erken öncüllerinin Mezopotamya ve Pers coğrafyasında geliştiğini göstermektedir."
+            },
+            {
+                "title": "Yapay Zekâ ve Oyun Teorisi Metinleri (YÖKDİL Fen / YDS)",
+                "content": "Bilim ve teknoloji parçalarında satranç, <b>backgammon</b> ve Go sıkça yapay zekâ ölçütleri (<i>AI benchmarks</i>) olarak karşılaştırılır. Yazarın <b>deterministic games</b> (satranç/Go: şans yok) ile <b>stochastic/probabilistic games</b> (tavla/poker: şans ve olasılık var) arasında kurduğu karşıtlığı yakalamak çıkarım sorularında doğrudan doğru cevaba götürür.",
+                "example": "Unlike deterministic chess engines, neural networks trained on <b>backgammon</b> had to evaluate shifting probabilities after every dice roll.",
+                "example_tr": "Belirlenimci satranç motorlarının aksine, <b>tavla</b> üzerine eğitilen sinir ağları her zar atışından sonra değişen olasılıkları değerlendirmek zorundaydı."
             }
         ]
     },
     "morphology_tree": {
-        "root": "Back + Gammon (Middle English)",
+        "root": "Orta İngilizce back (geri) + gamen / gammon (oyun) ← Eski İngilizce gamen (eğlence, oyun)",
         "family_members": [
             {
                 "pos": "noun",
                 "word": "backgammon",
                 "level": "B1",
-                "suffix": "compound",
-                "note": "tavla oyunu",
-                "example": "Backgammon requires luck.",
-                "example_tr": "Tavla şans gerektirir."
+                "suffix": "compound (back + gammon)",
+                "note": "Tavla oyunu (sayılamaz); ayrıca turnuvada üç kat puanlı galibiyet / katmerli mars (sayılabilir)",
+                "example": "Few pastimes capture the relaxed rhythm of an Aegean summer evening like a game of <b>backgammon</b>.",
+                "example_tr": "Çok az uğraş bir Ege yaz akşamının dingin ritmini bir el <b>tavla</b> kadar güzel yansıtır."
+            },
+            {
+                "pos": "noun / verb",
+                "word": "gammon",
+                "level": "C2",
+                "suffix": "root / clipping",
+                "note": "Tavlada 'mars' (rakip hiç taş toplayamadan 2 kat puanla kazanma); fiil olarak rakibi mars etmek",
+                "example": "Because he left too many checkers stranded in the back, his opponent managed to <b>gammon</b> him for double points.",
+                "example_tr": "Geride fazla pul bıraktığı için rakibi onu iki kat puanla <b>mars etmeyi</b> başardı."
             },
             {
                 "pos": "noun",
-                "word": "gammon",
+                "word": "backgammoner",
                 "level": "C2",
-                "suffix": "N/A",
-                "note": "Tavlada 'mars' etmek (oyunu 2 kat puanla kazanmak)",
-                "example": "It was a gammon.",
-                "example_tr": "Oyun mars oldu."
+                "suffix": "-er (yapan kişi / oyuncu)",
+                "note": "Tavla oyuncusu; özellikle düzenli veya turnuva düzeyinde tavla oynayan kişi",
+                "example": "As a seasoned <b>backgammoner</b>, she never panics when an unlucky roll sends her checker to the bar.",
+                "example_tr": "Deneyimli bir <b>tavla oyuncusu</b> olarak, şanssız bir zar pulunu başa gönderdiğinde asla paniğe kapılmaz."
             },
             {
                 "pos": "noun",
                 "word": "backgame",
                 "level": "C2",
-                "suffix": "compound",
-                "note": "geriden gelme stratejisi (tavlada)",
-                "example": "He is playing a backgame strategy.",
-                "example_tr": "Geriden gelme stratejisi oynuyor."
+                "suffix": "compound (back + game)",
+                "note": "Geriden gelme stratejisi; rakibin evinde iki veya daha fazla kapı tutarak sonradan pul kırıp maçı çevirme taktiği",
+                "example": "Executing a successful <b>backgame</b> requires impeccable timing so that your inner board does not collapse too early.",
+                "example_tr": "Başarılı bir <b>geriden gelme stratejisi</b> uygulamak, iç tahtanızın erken çökmemesi için kusursuz bir zamanlama gerektirir."
+            },
+            {
+                "pos": "noun",
+                "word": "game",
+                "level": "A1",
+                "suffix": "cognate root (OE gamen)",
+                "note": "Oyun; 'backgammon' içindeki eski 'gammon' parçasının modern İngilizcedeki doğrudan akrabası",
+                "example": "Every <b>game</b> of chance teaches players how to separate smart decisions from lucky outcomes.",
+                "example_tr": "Her şans <b>oyunu</b>, oyunculara akıllı kararları şanslı sonuçlardan nasıl ayıracaklarını öğretir."
+            },
+            {
+                "pos": "noun",
+                "word": "checker / counter",
+                "level": "B2",
+                "suffix": "related game term (US / UK)",
+                "note": "Tavla pulu / taşı (Amerikan İngilizcesinde <b>checker</b>, İngiliz İngilizcesinde <b>counter</b> veya <b>man</b> yaygın kullanılır)",
+                "example": "Each player starts with fifteen wooden <b>checkers</b> arranged symmetrically across the board.",
+                "example_tr": "Her oyuncu tahta üzerine simetrik biçimde dizilmiş on beş ahşap <b>pulla</b> oyuna başlar."
             }
         ]
     },
@@ -276,74 +471,104 @@
         "common_errors": [
             {
                 "error_id": "err_play_the",
-                "incorrect": "I play the backgammon.",
-                "correction": "I play backgammon.",
-                "explanation": "Spor ve oyun isimlerinden önce 'the' kullanılmaz."
+                "incorrect": "Every Sunday afternoon, my father and I play the backgammon in the garden.",
+                "correction": "Every Sunday afternoon, my father and I <b>play backgammon</b> in the garden.",
+                "explanation": "Spor ve masa oyunlarının isimlerinden önce <b>the</b> kullanılmaz (<b>play backgammon, play chess</b>). <b>The</b> yalnızca müzik aletleriyle kullanılır (<b>play the piano</b>)."
+            },
+            {
+                "error_id": "err_win_vs_beat_and_prep",
+                "incorrect": "My grandfather always wins me in backgammon because he knows every trick.",
+                "correction": "My grandfather always <b>beats me at backgammon</b> because he knows every trick.",
+                "explanation": "Burada iki klasik Türkçe aktarımı birlikte düzeltilir: Bir kişiyi yenmek için <i>win</i> değil <b>beat</b> kullanılır, oyun ve beceri edatı olarak ise <i>in</i> değil <b>at</b> getirilir."
+            },
+            {
+                "error_id": "err_uncountable_a_backgammon",
+                "incorrect": "Would you like to play a backgammon while we wait for dinner?",
+                "correction": "Would you like to play <b>a game of backgammon</b> while we wait for dinner?",
+                "explanation": "Oyun adı olarak <b>backgammon</b> sayılamayan (uncountable) bir isimdir; tek bir elden bahsederken önüne mutlaka <b>a game of</b> veya <b>a match of</b> getirilmelidir."
             }
         ],
         "exam_prep": {
-            "ielts_tag": "Hobbies and Interests",
-            "tip": "Speaking sınavında hobileriniz sorulursa 'backgammon' demek ilginç ve kültürel bir cevap olabilir, examiner ile diyalog başlatabilir.",
+            "ielts_tag": "IELTS Speaking Part 1 & Part 2 (Traditional Games & Pastimes) + YDT Grammar",
+            "tip": "IELTS Speaking Part 2'de sık gelen 'Describe a traditional game popular in your country' sorusunda <b>backgammon</b> harika, özgün ve yüksek puan getiren bir seçimdir. Cevabınızı Band 7+ seviyesine taşımak için yalnızca kuralları anlatmakla kalmayın; <b>social bonding</b> (sosyal bağ kurma), <b>blend of luck and strategy</b> (şans ve strateji bileşimi), <b>calculated risk</b> (hesaplı risk) ve <b>cultural heritage</b> (kültürel miras) kalıplarıyla Türk çay bahçesi kültürünü canlı biçimde betimleyin.",
             "keywords": [
-                "strategy",
-                "luck",
-                "socialize"
+                "traditional pastime",
+                "social bonding",
+                "calculated risk",
+                "chance and strategy",
+                "cultural heritage"
             ]
         },
         "gamification": {
             "challenge_type": "multiple_choice",
-            "question": "Which game is played with dice and checkers on a board with triangles?",
-            "answer": "Backgammon",
+            "question": "Every Sunday afternoon, my uncle invites his neighbors to play _______, yet none of them can beat him _______ the game.",
+            "answer": "backgammon / at",
             "distractors": [
-                "Chess",
-                "Poker",
-                "Scrabble"
+                "the backgammon / at",
+                "a backgammon / in",
+                "the backgammon / in"
             ]
         }
     },
     "word_journey": {
         "timeline": [
             {
-                "era": "1640s",
-                "word": "baggamon",
-                "meaning": "back game"
+                "era": "Antik Mezopotamya ve İran (MÖ ~3000 - 2600)",
+                "word": "Şehri Suhte Tahtası / Ur Kraliyet Oyunu",
+                "meaning": "İran ve Mezopotamya kazılarında ortaya çıkarılan, zar ve pullarla oynanan yarış tipi tahta oyunlarının en eski arkeolojik ataları."
             },
             {
-                "era": "Modern English",
+                "era": "Roma İmparatorluğu (MS 1. - 5. yy)",
+                "word": "Tabula",
+                "meaning": "Latince 'tahta / masa' anlamına gelen ve 24 haneli modern tavlaya çok benzeyen Roma oyunu; Bizans Yunancası 'tavli' üzerinden Türkçe 'tavla' sözcüğünün doğrudan kaynağı."
+            },
+            {
+                "era": "Eski ve Orta İngilizce (MS 900 - 1500)",
+                "word": "gamen",
+                "meaning": "Oyun, eğlence, neşeli yarışma — hem modern 'game' hem de 'backgammon' içindeki 'gammon' parçasının ortak kökü."
+            },
+            {
+                "era": "Erken Modern İngilizce (1645)",
+                "word": "baggamon / back-gammon",
+                "meaning": "Yazılı kaynaklarda ilk kez 17. yüzyıl ortasında İskoçya'da görüldü; 'back' (geri) + 'gammon' (oyun) birleşimi, kırılan taşların en başa geri dönmesine gönderme yapar."
+            },
+            {
+                "era": "Modern Dönem (1920'ler - Günümüz)",
                 "word": "backgammon",
-                "meaning": "The board game"
+                "meaning": "1920'lerde New York kulüplerinde katlama küpünün icadıyla rekabetçi turnuva oyununa dönüştü; 1992'de IBM'in TD-Gammon yapay zekâsıyla bilgisayar biliminde efsaneleşti."
             }
         ],
         "turkish_cognate_hint": {
-            "connection_type": "Mnemonic (Kelime Analizi)",
-            "story": "Kelime iki parçadan oluşur: BACK (Geri) + GAMMON (Eski İngilizce 'Game'/Oyun). Yani 'Geri Oyunu' veya 'Geri Gelme Oyunu'. Tavlada kırılan taşlar en başa (geriye) gider veya geride kalan taşları toplamak önemlidir. Aklınıza 'Taşların Geri (Back) gittiği Oyun' olarak kodlayabilirsiniz.",
-            "example": "Back (Geri) + Gammon (Game) = Backgammon"
+            "word": "Back (Geri) + Gammon (Oyun) = Tavla",
+            "connection_type": "Etymological Mnemonic & Cultural Bridge (Tabula → Tavla)",
+            "story": "İngilizce <b>backgammon</b> kelimesi iki parçadan oluşur: <b>back</b> (geri) + <b>gammon</b> (Eski İngilizce <i>gamen</i> = oyun). Yani kelimenin tam anlamı <b>'Geri Oyunu'</b>dur! Tavlada açık kalan taş kırıldığında tahtanın en başına, yani <b>geriye (back)</b> gider; bu görsel sahne kelimeyi tek seferde aklınıza kazır. Türkçe <b>tavla</b> ise çok daha eski bir köprüden, Latince 'tahta' demek olan <b>Tabula</b> ve Yunanca <b>tavli</b> sözcüğünden gelir — yani biz Roma adını korurken, İngilizler oyunun 'geri dönme' mekaniğine göre yeni bir isim vermiştir.",
+            "example": "Back (geri) + Gammon (eski 'game' = oyun) = Backgammon | Latince Tabula (tahta) → Yunanca Tavli → Türkçe Tavla"
         }
     },
     "stories": {
         "A1": {
-            "tr": "Dedem <strong>tavla</strong>yı çok seviyor. Her pazar parkta oynuyor. Arkadaşı ile oynuyor. Onların bir <strong>tavla</strong> tahtası var. Zar atıyorlar. Dedem kazandığında çok mutlu oluyor.",
-            "en": "My grandfather loves <strong>backgammon</strong> very much. He plays in the park every Sunday. He plays with his friend. They have a <strong>backgammon</strong> board. They roll the dice. When my grandfather wins, he becomes very happy."
+            "tr": "Dedem her pazar sabahı mahalledeki çay bahçesinde <strong>tavla</strong> oynar. Yanında eski ama çok güzel bir ahşap <strong>tavla</strong> tahtası götürür. En yakın arkadaşıyla oturur, sıcak çay içer ve sırayla zar atarlar. İkisi de kazanmayı çok sever ama hiç kızmazlar. Dedem <strong>tavla</strong> oynarken yüzü hep güler ve ben de onları izlemeye bayılırım.",
+            "en": "My grandfather plays <strong>backgammon</strong> at the neighborhood tea garden every Sunday morning. He brings an old but very handsome wooden <strong>backgammon</strong> board with him. He sits with his best friend, drinks hot tea, and they roll the dice in turn. Both of them love to win, yet they never get angry. My grandfather always smiles while playing <strong>backgammon</strong>, and I love watching them."
         },
         "A2": {
-            "tr": "Tatile gittiğimizde sahilde <strong>tavla</strong> oynadık. Babam bana oyunu öğretti. Kurallar kolaydı. Taşları (pulları) hareket ettirmek için zar atıyorsun. Babam beni yendi ama eğlenceliydi. Oynamayı (play <strong>backgammon</strong>) seviyorum.",
-            "en": "When we went on holiday, we played <strong>backgammon</strong> on the beach. My father taught me the game. The rules were easy. You roll the dice to move the checkers. My dad beat me, but it was fun. I like playing <strong>backgammon</strong>."
+            "tr": "Geçen yaz Ayvalık'a tatile gittiğimizde akşamları deniz kenarında <strong>tavla</strong> oynadık. İlk gün kuralları bilmiyordum, bu yüzden babam bana sabırla pulları nasıl hareket ettireceğimi gösterdi. İki zar atıp taşları doğru hanelere yerleştirmek beklediğimden daha eğlenceliydi. İlk üç oyunda babam beni kolayca yendi, ama dördüncü elde şanslı zarlar attım ve ilk <strong>tavla</strong> galibiyetimi kazandım. O tatilden beri ailece <strong>tavla</strong> oynamak en sevdiğimiz akşam alışkanlığı oldu.",
+            "en": "When we went on holiday to Ayvalik last summer, we played <strong>backgammon</strong> by the sea every evening. On the first day I did not know the rules, so my father patiently showed me how to move the checkers. Rolling two dice and placing the pieces on the right points was much more fun than I expected. My dad beat me easily in the first three games, yet in the fourth round I rolled lucky dice and won my very first <strong>backgammon</strong> match. Since that holiday, playing <strong>backgammon</strong> together has become our favorite evening habit."
         },
         "B1": {
-            "tr": "Çay bahçesinde otururken, yan masadan yüksek bir ses duyduk. İki adam heyecanlı bir <strong>tavla</strong> oyunu (game of <strong>backgammon</strong>) oynuyordu. Biri zarları attı ve bağırdı. Diğeri ise sakindi. Türkiye'de bu oyun sadece bir oyun değil, bir kültürdür. İnsanlar sohbet etmek ve çay içmek için <strong>tavla</strong> oynarlar.",
-            "en": "While sitting in the tea garden, we heard a loud noise from the table next to us. Two men were playing an exciting game of <strong>backgammon</strong>. One rolled the dice and shouted. The other was calm. In Turkey, this game is not just a game, it is a culture. People play <strong>backgammon</strong> to chat and drink tea."
+            "tr": "Büyük çınar ağacının altındaki çay bahçesinde otururken yan masadan gelen neşeli kahkahalar ve pulların ahşaba vuran net sesi dikkatimizi çekti. İki deneyimli <strong>tavla oyuncusu</strong>, etrafındaki arkadaşlarının şakaları eşliğinde oldukça çekişmeli bir <strong>tavla</strong> maçı yapıyordu. Genç olan oyuncu düşeş atınca sevinçle ayağa fırladı, ancak yılların ustası hiç telaşlanmadan çayından bir yudum aldı ve sakince savunmasını kurdu. Kısa süre sonra rüzgâr tersine döndü ve sabırlı oyuncu maçı kazandı. Türkiye'de <strong>tavla</strong> yalnızca bir şans oyunu değil; dostluğu, sabrı ve sohbeti yaşatan canlı bir kültürdür.",
+            "en": "While sitting in the tea garden beneath a huge plane tree, our attention was drawn by cheerful laughter and the crisp clatter of wooden checkers from the next table. Two experienced <strong>backgammoners</strong> were locked in a heated game of <strong>backgammon</strong> while their friends teased them from the sidelines. When the younger player rolled double sixes, he jumped up in delight, whereas the seasoned veteran calmly sipped his tea and built a solid defense. Soon the tide turned, and the patient player won the match. In Turkey, <strong>backgammon</strong> is far more than a game of chance; it is a living culture that keeps friendship, patience, and conversation alive."
         },
         "B2": {
-            "tr": "Pek çok insan <strong>tavla</strong>nın sadece şans olduğunu düşünür, ama yanılıyorlar. Evet, zarlar şanstır, ama o şansı nasıl kullandığınız stratejidir. İyi bir <strong>tavla</strong> oyuncusu olasılıkları hesaplar. Eğer rakibiniz sizi 'mars' (<strong>gammon</strong>) etmek üzereyse, savunma yapmalısınız. Riske girmek ile güvenli oynamak arasındaki dengeyi bulmak gerekir.",
-            "en": "Many people think <strong>backgammon</strong> is just luck, but they are wrong. Yes, dice are luck, but how you use that luck is strategy. A good <strong>backgammon</strong> player calculates probabilities. If your opponent is about to <strong>gammon</strong> you, you must defend. It is necessary to find the balance between taking risks and playing safe."
+            "tr": "Dışarıdan bakan pek çok kişi <strong>tavla</strong>nın yalnızca zar şansına dayandığını düşünür, ancak tahtanın başına oturan herkes gerçeğin farklı olduğunu hızla fark eder. Evet, zarların nasıl geleceğini kimse kontrol edemez; fakat gelen her sayıyı hangi stratejiyle değerlendireceğiniz tamamen sizin elinizdedir. Yetkin bir <strong>tavla oyuncusu</strong>, riskli bir hamle yapmadan önce olasılıkları hesaplar ve rakibinin açık pul kırma ihtimalini tartarak karar verir. Özellikle geride kaldığınız anlarda paniğe kapılmak yerine soğukkanlı savunma yapmak, rakibinizin sizi <strong>mars</strong> etmesini önlemenin tek yoludur. Uzun bir maçta zaferi getiren şey şanslı bir an değil, yüzlerce küçük karardaki disiplinli dengedir.",
+            "en": "Many outsiders assume that <strong>backgammon</strong> is purely a matter of lucky dice, yet anyone who sits down at the board soon realizes the truth is far richer. Admittedly, no one can control how the dice will fall, but how you use every number is entirely in your hands. A skilled <strong>backgammoner</strong> weighs the probabilities before taking a risk and calculates the exact odds of leaving a vulnerable checker behind. Especially when you fall behind, staying disciplined on defense rather than panicking is the only way to stop your opponent from scoring a <strong>gammon</strong>. Over a long match, victory belongs not to a single lucky roll, but to consistent judgment across hundreds of small decisions."
         },
         "C1": {
-            "tr": "Usta oyuncular genellikle 'geriden gelme oyunu' (<strong>backgame</strong>) stratejisini kullanırlar. Bu, geride savunmasız taşlar (açıklar) bırakarak rakibi tuzağa düşürme taktiğidir. Bu riskli bir hamledir; eğer başarısız olursanız, rakibiniz sizi kolayca yenebilir. Ancak başarılı olursanız, kaybedilen bir <strong>tavla</strong> maçını muhteşem bir zaferle çevirebilirsiniz. Bu karmaşıklık, <strong>tavla</strong>yı satranç kadar derin olmasa da, basit bir zar oyunundan çok daha fazlası yapar.",
-            "en": "Master players often use the **backgame** strategy. This is a tactic of leaving vulnerable checkers (blots) behind to trap the opponent. It is a risky move; if you fail, your opponent can easily defeat you. However, if you succeed, you can turn a lost <strong>backgammon</strong> match into a magnificent victory. This complexity makes <strong>backgammon</strong> much more than a simple dice game, even if not as deep as chess."
+            "tr": "Uluslararası turnuvanın final setinde skor aleyhine dönen tecrübeli <strong>tavla oyuncusu</strong>, pek çok kişinin çoktan pes edeceği bir konumda alışılmadık bir yol seçti. Rakibinin hızla taş toplamaya başlamasına karşın o, bilinçli olarak geride kaldı ve rakip evinde iki sağlam kapı kurarak ustaca bir <strong>geriden gelme stratejisi</strong> başlattı. Bu hamle yüksek risk taşıyordu; çünkü zamanlaması şaşarsa kendi iç tahtası çökecek ve ağır bir <strong>mars</strong> yenilgisiyle masadan kalkacaktı. Ancak sabırla beklediği kritik anda rakibi açık vermek zorunda kaldı, kırılan pul oyunu baştan aşağı çevirdi ve kaybedilmiş gibi görünen <strong>tavla</strong> maçı unutulmaz bir geri dönüşle sonuçlandı. İşte bu ince zamanlama ve risk yönetimi, <strong>tavla</strong>yı sıradan bir zar oyunundan ayırıp derin bir akıl sınavına dönüştürür.",
+            "en": "Trailing badly in the final set of the international tournament, the veteran <strong>backgammoner</strong> chose an unconventional path from a position where most rivals would have resigned. Even as his opponent raced ahead to bear off checkers, he deliberately held back, anchoring two secure points deep inside his rival's home board to execute a classic <strong>backgame</strong>. The tactic carried immense danger: if his timing slipped, his own inner board would collapse and he would suffer a devastating <strong>gammon</strong>. Yet at the decisive moment his patience paid off—his opponent was forced to leave a blot, a single hit inverted the entire race, and a seemingly lost <strong>backgammon</strong> match turned into an unforgettable comeback. It is precisely this delicate interplay of timing and risk that elevates <strong>backgammon</strong> from a casual dice pastime into a formidable test of intellect."
         },
         "C2": {
-            "tr": "Hayat <strong>tavla</strong> gibidir, satranç gibi değil. Satrançta her şey açık ve belirgindir; şans faktörü yoktur. Ancak <strong>tavla</strong>da, en iyi hamleyi yapsanız bile, kader (zarlar) planlarınızı bozabilir. Önemli olan, gelen zarlara (şartlara) en iyi şekilde uyum sağlamaktır. Bazen geri adım atmanız, bazen savunmada kalmanız gerekir. İyi bir oyuncu, şanssızlığı yönetebilen kişidir. <strong>Tavla</strong> bize, kontrol edemediğimiz kaos içinde rasyonel kararlar alma sanatını öğretir.",
-            "en": "Life is like <strong>backgammon</strong>, not chess. In chess, everything is open and determined; there is no luck factor. However, in <strong>backgammon</strong>, even if you make the best move, fate (the dice) can ruin your plans. The important thing is to adapt to the dice (circumstances) in the best way. Sometimes you need to step back, sometimes stay in defense. A good player is one who can manage bad luck. <strong>Backgammon</strong> teaches us the art of making rational decisions within chaos we cannot control."
+            "tr": "Hayat, kusursuz bir belirlenimcilik sunan satrançtan çok <strong>tavla</strong>ya benzer. Satrançta her şey masanın üzerinde açıkça durur ve rastgeleliğe yer yoktur; oysa <strong>tavla</strong>da en rasyonel hamleyi yapsanız bile kaderin zarları planlarınızı bir anda altüst edebilir. Bu yüzden usta bir <strong>tavla oyuncusu</strong> ile sıradan bir amatörü ayıran şey kusursuz sonuçlara takılmak değil, belirsizlik altında en yüksek beklenen değeri üreten kararı soğukkanlılıkla verebilmektir. Kimi zaman saldırıya geçip riski büyütmek, kimi zaman ise olası bir <strong>mars</strong> felaketini önlemek adına sabırlı bir <strong>geriden gelme stratejisi</strong> kurmak gerekir. Nitekim finans dünyasının risk analistlerinden IBM'in pekiştirmeli öğrenme devrimini ateşleyen yapay zekâ araştırmacılarına kadar pek çok öncünün <strong>tavla</strong>ya hayranlık duyması tesadüf değildir: Bu beş bin yıllık oyun, kontrol edemediğimiz kaosun ortasında bile akılcı kalabilme sanatını öğretir.",
+            "en": "Life resembles <strong>backgammon</strong> far more closely than it resembles chess. In chess, every piece stands in plain sight within a closed deterministic system; in <strong>backgammon</strong>, however, even the most rational move can be upended in an instant by an unkind roll of fate. What separates a master <strong>backgammoner</strong> from a casual amateur is therefore not an obsession with guaranteed outcomes, but the composure to choose the line with the highest expected value under uncertainty. Sometimes wisdom calls for doubling the pressure; at other times it demands a patient <strong>backgame</strong> to avert a catastrophic <strong>gammon</strong> and await a turning tide. It is no coincidence that everyone from Wall Street risk managers to the AI pioneers behind IBM's landmark reinforcement-learning breakthroughs has studied <strong>backgammon</strong> with reverence: this five-thousand-year-old game teaches the rare art of staying rational amid chaos we cannot control."
         }
     }
 }

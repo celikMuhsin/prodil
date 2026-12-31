@@ -1,0 +1,620 @@
+{
+    "id": "biscuit",
+    "meta": {
+        "cefr_level": "A2",
+        "frequency_band": "Medium Frequency",
+        "part_of_speech": [
+            "noun"
+        ]
+    },
+    "phonetics": {
+        "ipa": "/ˈbɪs.kɪt/",
+        "syllabification": [
+            "bis",
+            "cuit"
+        ]
+    },
+    "definitions": [
+        {
+            "sense_id": "def_1",
+            "core_meaning_en": "(British English) A small, flat, crisp baked cake or snack, usually sweet and eaten with tea or coffee, though sometimes savory.",
+            "core_meaning_tr": "(İngiliz İngilizcesi) Genellikle tatlı olan, çay veya kahvenin yanında yenilen küçük, düz ve çıtır bisküvi ya da kurabiye.",
+            "context_tags": [
+                "food",
+                "daily_life",
+                "british_english"
+            ],
+            "grammar_pattern": "a biscuit | some biscuits | a packet/tin of biscuits (countable)",
+            "example": {
+                "sentence": "When I was a child, I used to eat <b>biscuits</b> every morning with a warm glass of milk.",
+                "translation": "Çocukken her sabah ılık bir bardak sütle <b>bisküvi</b> yerdim."
+            }
+        },
+        {
+            "sense_id": "def_2",
+            "core_meaning_en": "(American English) A small, soft, flaky round bread roll leavened with baking powder or buttermilk, typically served warm with butter, honey, or savory gravy.",
+            "core_meaning_tr": "(Amerikan İngilizcesi) Kabartma tozu veya buttermilk ile yapılan, tereyağı, bal ya da sıcak sosla servis edilen yumuşak ve kat kat tuzlu çörek.",
+            "context_tags": [
+                "food",
+                "american_english",
+                "cuisine"
+            ],
+            "grammar_pattern": "a buttermilk biscuit | biscuits and gravy (countable)",
+            "example": {
+                "sentence": "At the family diner in Savannah, the server brought us warm buttermilk <b>biscuits</b> fresh from the oven.",
+                "translation": "Savannah'daki aile lokantasında garson bize fırından yeni çıkmış sıcacık yayık altı sütlü <b>çörekler</b> getirdi."
+            }
+        },
+        {
+            "sense_id": "def_3",
+            "core_meaning_en": "A hard, crunchy baked treat formulated for pets (especially dogs), or historically a rock-hard, twice-baked survival ration carried on long sea voyages.",
+            "core_meaning_tr": "Evcil hayvanlar (özellikle köpekler) için üretilen sert ödül bisküvisi; tarihsel olarak denizcilerin uzun seferlerde tükettiği dayanıklı peksimet.",
+            "context_tags": [
+                "pets",
+                "history",
+                "maritime"
+            ],
+            "grammar_pattern": "a dog biscuit | a sea/ship's biscuit (countable)",
+            "example": {
+                "sentence": "Whenever our terrier hears the pantry door click open, she sits neatly waiting for a dog <b>biscuit</b>.",
+                "translation": "Teriyerimiz kiler kapısının açılma sesini ne zaman duysa bir köpek <b>bisküvisi</b> bekleyerek usulca oturur."
+            }
+        },
+        {
+            "sense_id": "def_4",
+            "core_meaning_en": "(Ceramics) Unglazed pottery or porcelain that has been fired once in a kiln to harden the clay before decorative painting and glazing are applied.",
+            "core_meaning_tr": "(Seramik) Sırlanmadan ve boyanmadan önce kilin sertleşmesi için fırında ilk kez pişirilmiş mat seramik veya porselen aşaması.",
+            "context_tags": [
+                "art",
+                "ceramics",
+                "craftsmanship"
+            ],
+            "grammar_pattern": "biscuit firing | biscuit ware | in the biscuit state",
+            "example": {
+                "sentence": "The ceramicist checked every stoneware bowl after the first <b>biscuit</b> firing to make sure no hairline cracks had formed.",
+                "translation": "Seramik sanatçısı, kılcal çatlak oluşmadığından emin olmak için ilk <b>bisküvi</b> pişiriminden sonra her çömlek kâseyi tek tek inceledi."
+            }
+        },
+        {
+            "sense_id": "def_5",
+            "core_meaning_en": "A warm, pale yellowish-brown or light beige color resembling the shade of a baked wheat biscuit, frequently used in fashion and interior design.",
+            "core_meaning_tr": "Pişmiş buğday bisküvisini andıran sıcak açık bej veya sarımsı kahverengi tonu.",
+            "context_tags": [
+                "color",
+                "design",
+                "fashion"
+            ],
+            "grammar_pattern": "a shade of biscuit | biscuit-colored + [noun]",
+            "example": {
+                "sentence": "They chose linen curtains in a soft shade of <b>biscuit</b> to brighten the north-facing living room.",
+                "translation": "Kuzeye bakan oturma odasını aydınlatmak için yumuşak bir <b>bisküvi</b> tonunda keten perdeler seçtiler."
+            }
+        }
+    ],
+    "grammar_profile": {
+        "structures": [
+            {
+                "pattern": "a biscuit / some biscuits (Strictly Countable Noun)",
+                "usage_level": "Core",
+                "notes_tr": "<b>Biscuit</b> İngilizcede <b>bread</b> (ekmek) gibi sayılamaz değildir; her zaman <b>sayılabilir (countable)</b> bir isimdir. Tek bir adetten söz ederken mutlaka <b>a biscuit</b>, genel alışkanlıklardan veya belirsiz miktardan söz ederken ise çoğul <b>biscuits</b> (veya <i>some biscuits</i>) kullanılmalıdır. Tekil ve tanımlıksız <i>'eat biscuit'</i> ifadesi dilbilgisel olarak yanlıştır.",
+                "example": "She always keeps <b>a few biscuits</b> in her desk drawer in case afternoon meetings run late.",
+                "example_tr": "Öğleden sonraki toplantıların uzaması ihtimaline karşı masa çekmecesinde her zaman <b>birkaç bisküvi</b> bulundurur."
+            },
+            {
+                "pattern": "a packet / tin / box / batch of biscuits (Partitives & Containers)",
+                "usage_level": "Core",
+                "notes_tr": "İngiliz İngilizcesinde marketten alınan kapalı ambalaj için <b>a packet of biscuits</b>, evdeki metal saklama kutusu için <b>a tin of biscuits</b> (veya <i>a biscuit tin</i>) kullanılır. Amerikan İngilizcesinde fırından yeni çıkan bir tepsi sıcak çörek için en doğal kalıp <b>a batch of biscuits</b> ifadesidir.",
+                "example": "Could you pick up <b>a packet of digestive biscuits</b> on your way home from the station?",
+                "example_tr": "İstasyondan eve dönerken bir <b>paket tam buğdaylı bisküvi</b> alabilir misin?"
+            },
+            {
+                "pattern": "[noun / adjective] + biscuit (Compound Types)",
+                "usage_level": "Core",
+                "notes_tr": "<b>Biscuit</b> sözcüğü malzemesini, kullanım alanını veya tarifini belirtmek için çok sayıda ad ve sıfat tamlaması oluşturur: <b>chocolate biscuit</b>, <b>digestive biscuit</b>, <b>shortbread biscuit</b>, <b>oat biscuit</b>, <b>dog biscuit</b> ve Amerikan mutfağında <b>buttermilk biscuit</b>.",
+                "example": "In Scotland, guests are often welcomed with a steaming cup of tea and a rich <b>shortbread biscuit</b>.",
+                "example_tr": "İskoçya'da konuklar genellikle dumanı tüten bir fincan çay ve bol tereyağlı bir <b>İskoç kurabiyesiyle</b> karşılanır."
+            },
+            {
+                "pattern": "dunk / dip a biscuit in (or into) tea / coffee / milk",
+                "usage_level": "Core",
+                "notes_tr": "Bisküviyi sıcak bir içeceğe batırıp yumuşatmak için en özgün İngilizce fiil <b>dunk</b> fiilidir (daha genel alternatifi <b>dip</b>). Edat olarak <b>in</b> veya hareket vurgusuyla <b>into</b> kullanılır.",
+                "example": "Be careful not to <b>dunk your biscuit into</b> hot tea for too long, or half of it will sink to the bottom.",
+                "example_tr": "<b>Bisküvini</b> sıcak çaya çok uzun süre <b>batırmamaya</b> dikkat et, yoksa yarısı dibe çöker."
+            },
+            {
+                "pattern": "biscuit + [noun] (Noun Adjunct Usage)",
+                "usage_level": "Advanced",
+                "notes_tr": "<b>Biscuit</b> başka bir ismin önüne gelerek niteleyici işlevi gördüğünde daima tekil kalır: <b>biscuit crumbs</b> (bisküvi kırıntıları), <b>biscuit tin</b> (bisküvi kutusu), <b>biscuit base</b> (cheesecake tabanı) ve seramikte <b>biscuit firing</b> (bisküvi pişirimi).",
+                "example": "Press the crushed <b>biscuit crumbs</b> firmly into the pan to form an even <b>biscuit base</b> for the cheesecake.",
+                "example_tr": "Cheesecake için düzgün bir <b>bisküvi tabanı</b> oluşturmak üzere ufalanmış <b>bisküvi kırıntılarını</b> kalıba sıkıca bastırın."
+            }
+        ],
+        "tense_logic": {
+            "why_use_it": "Türkçe konuşan öğrenciler <b>biscuit</b> kelimesinde üç temel hataya düşer: (1) Türkçedeki 'her sabah bisküvi yerim' yapısını İngilizceye <i>'eat biscuit'</i> diye çıplak tekil aktarmak; (2) yazılıştaki sessiz <b>u</b> harfini seslendirip kelimeyi <i>/bɪs.kwɪt/</i> veya <i>/bɪs.ky.vi/</i> gibi okumak; (3) İngiliz ve Amerikan İngilizcesindeki köklü anlam farkını (tatlı çıtır bisküvi vs. sıcak tuzlu çörek) gözden kaçırmak.",
+            "critical_comparison": {
+                "context": "Sayılabilir Tekil İsim Tuzağı: 'eat biscuit' vs. 'eat biscuits / eat a biscuit'",
+                "rule": "Türkçede 'Çocukken her sabah bisküvi yerdim' cümlesinde isim tekil ve belirteçsiz olabilir. Ancak İngilizcede <b>biscuit</b> sayılabilir (countable) bir isim olduğundan çıplak tekil biçimde asla kullanılmaz: Genel alışkanlıklar için çoğul <b>biscuits</b>, tek bir adet için <b>a biscuit</b> şarttır.",
+                "example_wrong": "When I was a child, I used to eat biscuit every morning.",
+                "example_wrong_tr": "Çocukken her sabah bisküvi yerdim. (Hatalı: sayılabilir isim tanımlıksız ve tekil kullanılamaz)",
+                "example_right": "When I was a child, I used to eat biscuits every morning.",
+                "example_right_tr": "Çocukken her sabah bisküvi yerdim."
+            }
+        }
+    },
+    "sentence_progression": {
+        "description": "Kelimenin seviyelere göre kullanım karmaşıklığı",
+        "levels": [
+            {
+                "cefr": "A1",
+                "en": "Would you like a biscuit with your tea?",
+                "tr": "Çayının yanında bir bisküvi ister misin?",
+                "grammar_focus": "Polite Offer (Would you like) + Indefinite Article (a)"
+            },
+            {
+                "cefr": "A2",
+                "en": "When I was a child, I used to eat biscuits every morning before walking to school.",
+                "tr": "Çocukken okula yürümeden önce her sabah bisküvi yerdim.",
+                "grammar_focus": "Past Habit (used to) + Plural Countable Noun"
+            },
+            {
+                "cefr": "B1",
+                "en": "Although British speakers use the word biscuit for a crisp sweet snack, Americans use it for a soft savory bread roll.",
+                "tr": "İngilizler biscuit sözcüğünü çıtır ve tatlı bir atıştırmalık için kullansa da Amerikalılar aynı kelimeyi yumuşak ve tuzlu bir çörek için kullanır.",
+                "grammar_focus": "Adverbial Clause of Contrast (Although) + Regional Lexical Distinction"
+            },
+            {
+                "cefr": "B2",
+                "en": "Not only did eighteenth-century sailors rely on twice-baked sea biscuits to survive long voyages, but they also soaked them in soup to soften their rock-hard crust.",
+                "tr": "On sekizinci yüzyıl denizcileri uzun seferlerde hayatta kalmak için yalnızca iki kez pişirilmiş gemici peksimetlerine bel bağlamakla kalmadı, taş gibi sert kabuklarını yumuşatmak için onları çorbaya da batırdı.",
+                "grammar_focus": "Negative Inversion (Not only... but also...) + Compound Noun"
+            },
+            {
+                "cefr": "C1",
+                "en": "Having undergone an initial biscuit firing to stabilize its porous clay body, the handcrafted teapot is ready to receive its final mineral glaze.",
+                "tr": "Gözenekli kil gövdesini sabitlemek üzere ilk bisküvi pişiriminden geçen el yapımı çaydanlık, son mineral sırrını almaya hazırdır.",
+                "grammar_focus": "Perfect Participle Clause (Having undergone) + Technical Craft Register"
+            }
+        ]
+    },
+    "collocations": {
+        "modifiers_adverbs": [
+            {
+                "turkish": "tam buğdaylı / sindirim (bisküvisi)",
+                "word": "digestive",
+                "strength": "strong",
+                "example": "A cup of strong black tea and two <b>digestive biscuits</b> is a classic British afternoon break.",
+                "example_tr": "Bir fincan koyu siyah çay ve iki <b>tam buğdaylı bisküvi</b>, klasik bir İngiliz öğleden sonra molasıdır."
+            },
+            {
+                "turkish": "çikolatalı / çikolata kaplı",
+                "word": "chocolate",
+                "strength": "strong",
+                "example": "She brought a tin of Belgian <b>chocolate biscuits</b> to share with her colleagues during the break.",
+                "example_tr": "Molada meslektaşlarıyla paylaşmak için bir kutu Belçika <b>çikolatalı bisküvisi</b> getirdi."
+            },
+            {
+                "turkish": "ev yapımı",
+                "word": "homemade",
+                "strength": "strong",
+                "example": "The whole kitchen filled with the comforting scent of cinnamon and <b>homemade biscuits</b>.",
+                "example_tr": "Bütün mutfak tarçın ve <b>ev yapımı bisküvilerin</b> iç ısıtan kokusuyla doldu."
+            },
+            {
+                "turkish": "yayık altı sütlü (Amerikan çöreği)",
+                "word": "buttermilk",
+                "strength": "strong",
+                "example": "Southern American breakfasts rarely feel complete without flaky, warm <b>buttermilk biscuits</b>.",
+                "example_tr": "Güney Amerika kahvaltıları, kat kat ve sıcacık <b>yayık altı sütlü çörekler</b> olmadan nadiren tamamlanmış sayılır."
+            },
+            {
+                "turkish": "bayat / yumuşamış",
+                "word": "stale",
+                "strength": "medium",
+                "example": "Because someone forgot to close the lid of the tin, all the ginger snaps turned into <b>stale biscuits</b>.",
+                "example_tr": "Biri teneke kutunun kapağını kapatmayı unuttuğu için tüm zencefilli kurabiyeler <b>bayat bisküvilere</b> dönüştü."
+            }
+        ],
+        "verbs_preceding": [
+            {
+                "turkish": "çaya/kahveye batırmak",
+                "word": "dunk",
+                "example": "My grandfather insists that ginger biscuits taste twice as good when you <b>dunk</b> them in hot tea.",
+                "example_tr": "Büyükbabam, zencefilli bisküvileri sıcak çaya <b>batırdığında</b> tadının iki kat güzel olduğu konusunda ısrar eder."
+            },
+            {
+                "turkish": "fırında pişirmek",
+                "word": "bake",
+                "example": "Every Sunday morning, he wakes up early to <b>bake</b> fresh lemon biscuits for the family.",
+                "example_tr": "Her pazar sabahı aile için taze limonlu bisküvi <b>pişirmek</b> üzere erkenden uyanır."
+            },
+            {
+                "turkish": "ufalamak",
+                "word": "crumble",
+                "example": "To make the dessert base, <b>crumble</b> twenty plain biscuits in a bowl and mix them with melted butter.",
+                "example_tr": "Tatlı tabanını hazırlamak için yirmi sade bisküviyi bir kâsede <b>ufalayın</b> ve eritilmiş tereyağıyla karıştırın."
+            },
+            {
+                "turkish": "ucundan kemirmek / yavaşça atıştırmak",
+                "word": "nibble",
+                "example": "Too nervous to eat a full meal before the exam, she just <b>nibbled</b> a dry biscuit at her desk.",
+                "example_tr": "Sınav öncesi tam bir öğün yiyemeyecek kadar gergin olduğundan masasında yalnızca kuru bir bisküvi <b>kemirdi</b>."
+            },
+            {
+                "turkish": "ikram etmek",
+                "word": "offer",
+                "example": "As soon as we stepped into the cottage, our host <b>offered</b> us freshly brewed tea and oat biscuits.",
+                "example_tr": "Kır evine adım atar atmaz ev sahibimiz bize taze demlenmiş çay ve yulaflı bisküvi <b>ikram etti</b>."
+            }
+        ]
+    },
+    "lexical_nuance": {
+        "synonym_scale": {
+            "concept": "Baked Flour Snacks & Regional Counterparts (From Thin Savory to Soft Fluffy)",
+            "turkishConcept": "Fırınlanmış Atıştırmalıklar ve Bölgesel Karşılıklar (İnce Tuzludan Yumuşak Çöreğe)",
+            "description": "İngiliz ve Amerikan İngilizcesinde sıklıkla karıştırılan ince tuzlu krakerden gevrek bisküviye, yumuşak kurabiyeden tereyağlı İskoç kurabiyesine ve sıcak çöreğe uzanan doku skalası.",
+            "scale": [
+                {
+                    "value": 2,
+                    "word": "cracker",
+                    "turkish": "kraker",
+                    "note": "Çok ince, kuru ve çıtır; neredeyse her zaman tuzludur ve peynir, zeytin ezmesi ya da çorbayla yenir.",
+                    "usage": "Hem İngiliz hem Amerikan İngilizcesinde tuzlu çıtır atıştırmalıklar için ortak olarak kullanılır.",
+                    "description_tr": "Tatlı olmayan, ince ve gevrek yapısıyla özellikle peynir tabaklarına eşlik eden fırın ürünüdür.",
+                    "example_en": "She arranged slices of aged cheddar alongside crispy whole-wheat <b>crackers</b>.",
+                    "example_tr": "Çıtır tam buğday <b>krakerlerinin</b> yanına olgunlaştırılmış çedar peyniri dilimleri dizdi.",
+                    "strength": "En İnce & Tuzlu"
+                },
+                {
+                    "value": 4,
+                    "word": "biscuit",
+                    "turkish": "bisküvi (UK) / sıcak tuzlu çörek (US)",
+                    "note": "İngiltere'de çıtır, düz ve çoğunlukla tatlı çay atıştırmalığı; ABD'de ise tamamen farklı olarak kabarmış sıcak tuzlu çörektir.",
+                    "usage": "Konuşmacının İngiliz mi yoksa Amerikalı mı olduğuna göre bambaşka bir yiyeceği işaret eder.",
+                    "description_tr": "İngiliz kültüründe çay saatinin vazgeçilmez çıtır bisküvisi, Amerikan mutfağında ise kahvaltılık yumuşak çörektir.",
+                    "example_en": "In London, a <b>biscuit</b> belongs beside your teacup, whereas in Texas it belongs beside butter and gravy.",
+                    "example_tr": "Londra'da <b>bisküvi</b> çay fincanının yanında yer alırken Teksas'ta tereyağı ve sıcak sosun yanında servis edilir.",
+                    "strength": "Çift Kültürlü Anahtar"
+                },
+                {
+                    "value": 6,
+                    "word": "cookie",
+                    "turkish": "kurabiye (US genel / UK büyük yumuşak)",
+                    "note": "ABD'de tüm tatlı bisküvi ve kurabiyelerin genel adıdır; İngiltere'de ise özellikle büyük, kenarı çıtır içi yumuşak çikolata parçacıklı kurabiyeleri anlatır.",
+                    "usage": "Ayrıca dijital dünyada tarayıcıların sakladığı küçük veri dosyaları (çerezler) için tüm dünyada kullanılır.",
+                    "description_tr": "Amerikan İngilizcesinde İngiliz <i>biscuit</i>'inin tatlı karşılığı olup genellikle daha kalın ve yumuşak dokuludur.",
+                    "example_en": "He baked a tray of warm chocolate chip <b>cookies</b> that stayed chewy in the center.",
+                    "example_tr": "Ortası yumuşak kalan bir tepsi sıcak damla çikolatalı <b>kurabiye</b> pişirdi.",
+                    "strength": "Tatlı & Yumuşak"
+                },
+                {
+                    "value": 8,
+                    "word": "shortbread",
+                    "turkish": "bol tereyağlı İskoç kurabiyesi",
+                    "note": "Yalnızca un, şeker ve yüksek oranda tereyağıyla yapılan, kabartma tozu içermeyen yoğun ve ağızda dağılan geleneksel bisküvidir.",
+                    "usage": "İskoçya'nın simge lezzetidir ve genellikle hediyelik metal kutularda sunulur.",
+                    "description_tr": "Klasik bisküviden daha kalın, tereyağlı ve ufalanan dokusuyla öne çıkan geleneksel bir fırın ürünüdür.",
+                    "example_en": "They brought back two tartan tins of buttery Scottish <b>shortbread</b> from Edinburgh.",
+                    "example_tr": "Edinburgh'dan ekose desenli iki teneke kutu bol tereyağlı İskoç <b>kurabiyesi</b> getirdiler.",
+                    "strength": "Yoğun & Tereyağlı"
+                },
+                {
+                    "value": 10,
+                    "word": "scone",
+                    "turkish": "İngiliz çay çöreği (scone)",
+                    "note": "Dışı hafif gevrek, içi kekle ekmek arası yumuşaklıkta kabarık hamur işidir; Amerikan <i>biscuit</i>'inin yapıca en yakın İngiliz muadilidir.",
+                    "usage": "İngiltere'de geleneksel beş çayında kaymak (clotted cream) ve çilek reçeliyle yenir.",
+                    "description_tr": "Yumuşak ve kabarık yapısıyla çıtır bisküviden tamamen ayrılan, hafif tatlı veya peynirli olabilen geleneksel çörektir.",
+                    "example_en": "If an American misses Southern biscuits in England, a freshly baked plain <b>scone</b> is the closest match.",
+                    "example_tr": "Bir Amerikalı İngiltere'de güney usulü sıcak çörekleri özlerse fırından yeni çıkmış sade bir <b>scone</b> en yakın karşılıktır.",
+                    "strength": "En Kabarık & Yumuşak"
+                }
+            ]
+        },
+        "antonyms": []
+    },
+    "pragmatics": {
+        "idioms_and_phrases": [
+            {
+                "phrase": "take the biscuit",
+                "meaning_tr": "bardağı taşıran son damla olmak, pes dedirtmek, şaşırtıcı derecede aşırı veya saçma olmak (İngiliz İngilizcesi; Amerikan karşılığı: 'take the cake')",
+                "register": "informal (British English)",
+                "example": "He broke my umbrella without apologizing, and then asked to borrow my coat—that really <b>takes the biscuit</b>!",
+                "example_tr": "Özür dilemeden şemsiyemi kırdı, üstüne bir de paltomu ödünç istedi; bu artık gerçekten <b>pes dedirtti</b>!"
+            },
+            {
+                "phrase": "dunk a biscuit",
+                "meaning_tr": "çaya veya kahveye bisküvi batırmak",
+                "register": "informal / everyday",
+                "example": "Half the office insisted you should never <b>dunk a biscuit</b> in a formal meeting, while the other half defended it passionately.",
+                "example_tr": "Ofisin yarısı resmi bir toplantıda asla <b>çaya bisküvi batırılmaması</b> gerektiğini savunurken diğer yarısı bunu tutkuyla destekledi."
+            },
+            {
+                "phrase": "risk it for the biscuit",
+                "meaning_tr": "büyük ödül uğruna riski göze almak, 'ya herro ya merro' demek",
+                "register": "informal / slang",
+                "example": "With only thirty seconds left in the final match, the captain decided to <b>risk it for the biscuit</b> and sprint forward.",
+                "example_tr": "Final maçının bitmesine yalnızca otuz saniye kala kaptan <b>büyük ödül için riski göze alıp</b> ileri atılmaya karar verdi."
+            },
+            {
+                "phrase": "biscuit tin",
+                "meaning_tr": "metal bisküvi kutusu (İngiliz evlerinde hem bisküvi hem de esprili biçimde dikiş malzemesi saklanan kültürel sembol)",
+                "register": "neutral (British English)",
+                "example": "Every grandchild knows the heartbreak of opening a decorative <b>biscuit tin</b> only to find needles and thread inside.",
+                "example_tr": "Her torun, süslü bir <b>bisküvi kutusunu</b> açıp içinde yalnızca iğne iplik bulmanın hayal kırıklığını bilir."
+            },
+            {
+                "phrase": "dog biscuit",
+                "meaning_tr": "köpek ödül bisküvisi (sert, gevrek köpek maması)",
+                "register": "neutral",
+                "example": "The trainer rewarded the puppy with a small <b>dog biscuit</b> each time it responded to its name.",
+                "example_tr": "Eğitmen, yavru köpek adına her karşılık verdiğinde onu küçük bir <b>köpek bisküvisiyle</b> ödüllendirdi."
+            },
+            {
+                "phrase": "sea biscuit / ship's biscuit",
+                "meaning_tr": "gemici peksimeti / hardtack (eski denizcilerin aylarca bozulmadan sakladığı taş gibi sert peksimet)",
+                "register": "historical",
+                "example": "Sailors in the eighteenth century often tapped their <b>sea biscuits</b> on the table before soaking them in hot stew.",
+                "example_tr": "On sekizinci yüzyıl denizcileri <b>gemici peksimetlerini</b> sıcak yahniye batırmadan önce sık sık masaya vururlardı."
+            }
+        ],
+        "sociolinguistics": {
+            "topic": "Atlantik'in İki Yakasında 'Biscuit' ve İngiliz Çay Kültüründe İkram Ritüeli",
+            "note_en": "Few everyday food words cause as much transatlantic confusion as 'biscuit.' A British tourist ordering 'biscuits and gravy' in an American diner is often astonished to receive fluffy savory bread rolls covered in peppered white sauce instead of sweet cookies. Conversely, in Britain, offering someone 'a cup of tea and a biscuit' is a deeply ingrained social script signaling warmth, solidarity, and comfort—whether welcoming a neighbor, calming someone after bad news, or taking a quiet workplace pause.",
+            "note_tr": "Günlük hayatta çok az yiyecek sözcüğü <b>biscuit</b> kadar büyük bir Atlantik ötesi yanlış anlaşılmaya yol açar. Amerika'daki bir lokantada <i>'biscuits and gravy'</i> sipariş eden bir İngiliz turist, tatlı kurabiye yerine karabiberli et sosuna bulanmış sıcak tuzlu çörekler görünce şaşkına döner. İngiltere'de ise birine <i>'a cup of tea and a biscuit'</i> (bir fincan çay ve bir bisküvi) teklif etmek; komşuyu ağırlamaktan kötü bir haber sonrası teselli vermeye kadar sıcaklık, dayanışma ve huzur ifade eden köklü bir toplumsal ritüeldir."
+        }
+    },
+    "cultural_context": {
+        "register": {
+            "level": "neutral",
+            "description": "<b>Biscuit</b> günlük mutfak sohbetlerinden gastronomi yazılarına ve seramik sanatı literatürüne kadar tamamen nötr bir isimdir. Ancak <b>take the biscuit</b> ve <b>risk it for the biscuit</b> gibi deyimsel kullanımlar samimi ve konuşma diline özgüdür."
+        },
+        "inclusive_language": null,
+        "grammar_nuance": {
+            "title": "Sessiz 'U' Harfi, Bölgesel Anlam Ayrımı ve Sayılabilirlik",
+            "content": "<b>Biscuit</b> kelimesinde yazılıştaki <b>u</b> harfi tamamen sessizdir ve kelime <b>/ˈbɪs.kɪt/</b> biçiminde okunur (Türkçedeki <i>bisküvi</i> telaffuzuyla karıştırılmamalıdır). İkinci kritik nokta bölgesel ayrımdır: İngiliz <b>biscuit</b> = Amerikan <b>cookie</b>; Amerikan <b>biscuit</b> ≈ İngiliz <b>scone</b>. Dilbilgisi bakımından ise <i>bread</i> gibi sayılamaz değildir; her zaman <b>a biscuit</b> veya <b>biscuits</b> biçiminde sayılabilir kullanılır."
+        },
+        "business_english": {
+            "title": "Gıda Perakendesi, Hızlı Tüketim (FMCG) ve Ünlü İngiliz KDV (VAT) Ayrımı",
+            "content": "İngiltere'de hızlı tüketim malları (<b>fast-moving consumer goods</b>) ve şekerleme/unlu mamul (<b>confectionery</b>) sektöründe <b>biscuit</b> kelimesi yalnızca bir ürün adı değil, ciddi bir vergi hukuku kategorisidir. Birleşik Krallık vergi kurallarına göre sade veya tam buğdaylı bisküviler temel gıda sayılarak KDV'den muaf (<i>zero-rated</i>) tutulurken, çikolata kaplı bisküviler lüks şekerleme sayılarak standart KDV'ye (<b>VAT classification</b>) tabi olur. Ayrıca raf ömrü (<b>shelf life</b>) ve ambalaj tazeliği bu sektörün ana ticari ölçütlerindendir.",
+            "keywords": [
+                "confectionery sector",
+                "VAT classification",
+                "shelf life",
+                "fast-moving consumer goods",
+                "bakery retail"
+            ]
+        },
+        "trivia": {
+            "title": "Tarihe Geçen 1991 Mahkemesi: Jaffa Cake 'Kek' mi, 'Bisküvi' mi?",
+            "content": "1991 yılında İngiltere'de vergi dairesiyle ünlü üretici McVitie's arasında mahkemeye taşınan efsanevi bir dava yaşandı! Çikolata kaplı <b>biscuit</b>'ler vergiye tabi, <b>cake</b>'ler (kekler) ise vergisiz olduğu için Jaffa Cake'in hangisi olduğu belirlenmeliydi. Üretici mahkemede 30 santimetrelik dev bir Jaffa Cake pişirip bilimsel bir kanıt sundu: <b>Kekler bayatlayınca sertleşir, bisküviler ise nem çekip yumuşar!</b> Jaffa Cake bayatlayınca taş gibi sertleştiği için mahkeme onun bir kek olduğuna hükmetti ve milyonlarca sterlinlik vergi muafiyeti kazanıldı."
+        }
+    },
+    "exam_strategies": {
+        "frequency": {
+            "yds": 20,
+            "yokdil": 15,
+            "ydt": 50,
+            "description": "YDT'de özellikle günlük diyaloglar, İngiliz/Amerikan kültürel farkları, sayılabilir isim soruları ve <b>take the biscuit</b> gibi deyim testlerinde sıkça karşınıza çıkar. IELTS Listening bölümlerinde ise İngiliz aksanıyla <i>packet of biscuits</i> veya çay ikramı bağlamlarında doğrudan duyulur."
+        },
+        "vocabulary": [
+            {
+                "title": "İngiliz vs. Amerikan İngilizcesi Eşleştirme Tuzağı",
+                "content": "YDT ve IELTS metinlerinde konuşmacının kökenine dikkat edin: İngiliz bir karakter <b>biscuit</b> dediğinde tatlı çıtır bisküvi/kurabiyeyi (Amerikan <i>cookie</i>), Amerikalı bir karakter <b>biscuit</b> dediğinde ise kahvaltılık sıcak tuzlu çöreği (İngiliz <i>scone</i> benzeri) kasteder. Okuma ve dinleme çıkarımlarında bu fark sorunun anahtarı olabilir.",
+                "example": "Unlike British <b>biscuits</b>, which are crisp and sweet, American buttermilk <b>biscuits</b> are soft and savory.",
+                "example_tr": "Çıtır ve tatlı olan İngiliz <b>bisküvilerinin</b> aksine Amerikan yayık altı sütlü <b>çörekleri</b> yumuşak ve tuzludur."
+            },
+            {
+                "title": "Deyim Sorularında 'Take the Biscuit' (= Take the Cake)",
+                "content": "YDT diyalog tamamlama ve anlam bütünlüğü sorularında <b>'That takes the biscuit!'</b> ifadesi 'Bu artık bardağa taşıran son damla oldu / pes doğrusu!' anlamıyla şaşkınlık veya öfke bildirir. Gerçek anlamda bir bisküvi almakla hiçbir ilgisi yoktur; çeldiricilerde yiyecek odaklı literal seçenekleri eleyin.",
+                "example": "Missing two rehearsals was bad enough, but showing up without his instrument on opening night really <b>took the biscuit</b>.",
+                "example_tr": "İki provayı kaçırması zaten yeterince kötüydü ama açılış gecesinde enstrümansız çıkagelmesi artık gerçekten <b>pes dedirtti</b>."
+            },
+            {
+                "title": "Doku ve Tazelik Sıfatları: Crisp / Crunchy vs. Stale / Soggy",
+                "content": "Yiyecek ve kültür paragraflarında bisküvinin olumlu dokusu <b>crisp / crispy</b> (çıtır), <b>crunchy</b> (gevrek) ve <b>flaky</b> (kat kat dağılan); olumsuz veya bozulmuş hali ise <b>stale</b> (bayatlamış) ve çaya fazla batırıldığında oluşan <b>soggy</b> (ıslanıp hamurlaşmış) sıfatlarıyla anlatılır.",
+                "example": "If you dunk the biscuit for more than three seconds, it turns <b>soggy</b> and breaks off into your mug.",
+                "example_tr": "Bisküviyi üç saniyeden fazla çaya batırırsan <b>hamurlaşır</b> ve kopup kupanın içine düşer."
+            }
+        ],
+        "grammar": [
+            {
+                "title": "Sayılabilir (Countable) vs. Sayılamaz (Uncountable) Yiyecek Ayrımı",
+                "content": "Dilbilgisi testlerinde <b>bread, butter, flour, sugar</b> gibi sayılamaz yiyeceklerle <b>biscuit, cookie, cake (bütün), roll</b> gibi sayılabilir isimler sıklıkla aynı cümlede karşılaştırılır. <i>Much biscuit</i> veya çıplak tekil <i>eat biscuit</i> her zaman hatalıdır; doğru yapılar <b>many biscuits</b>, <b>a few biscuits</b> ve <b>a biscuit</b> şeklindedir.",
+                "example": "We have very little <b>bread</b> left in the kitchen, but there are still <b>a few biscuits</b> in the tin.",
+                "example_tr": "Mutfakta çok az <b>ekmek</b> kaldı ama kutuda hâlâ <b>birkaç bisküvi</b> var."
+            },
+            {
+                "title": "Ölçü ve Kap Kalıpları: A Packet / Tin / Batch of Biscuits",
+                "content": "Cloze testlerde <i>'of biscuits'</i> yapısından önce gelen uygun kap veya birim adını seçerken bağlama bakın: market ambalajı için <b>packet</b>, metal ev kutusu için <b>tin</b>, fırından yeni çıkmış bir pişirimlik grup için <b>batch</b> doğru tercihtir.",
+                "example": "Before the guests arrived, she baked a fresh <b>batch</b> of ginger biscuits and opened a <b>packet</b> of shortbread.",
+                "example_tr": "Misafirler gelmeden önce taze bir <b>tepsi</b> zencefilli bisküvi pişirdi ve bir <b>paket</b> İskoç kurabiyesi açtı."
+            }
+        ],
+        "reading": [
+            {
+                "title": "Tarih ve Denizcilik Metinlerinde 'Twice-Baked' Besin Koruma İpucu",
+                "content": "YDS ve IELTS okuma parçalarında keşif çağları veya denizcilik tarihi anlatılırken <b>sea biscuit</b> (veya <b>hardtack</b>) ifadesi gıda saklama teknolojisi ve uzun seferlerde beslenme yetersizliği (ör. iskorbüt) konularıyla birlikte geçer. 'Twice-baked' (iki kez fırınlanmış) ifadesi nemin giderilmesi ve raf ömrünün uzatılması mantığını açıklayan anahtar ipucudur.",
+                "example": "Because moisture caused ordinary bread to mold within days, naval kitchens relied on twice-baked <b>sea biscuits</b> that lasted for months.",
+                "example_tr": "Nem sıradan ekmeğin birkaç gün içinde küflenmesine yol açtığı için donanma mutfakları aylarca dayanan iki kez pişirilmiş <b>gemici peksimetlerine</b> güveniyordu."
+            },
+            {
+                "title": "Diyaloglarda İngiliz Mizahı, İroni ve Abartı Okuması",
+                "content": "İngiliz kültürünü konu alan okuma veya diyalog parçalarında <b>take the biscuit</b> gibi ifadeler konuşmacının alaycı hayretini veya sabrının taştığını gösterir. Yazarın tutumunu (<i>author's attitude / tone</i>) soran sorularda bu kalıplar <i>exasperated</i> (sabır taşıran/bezmiş) veya <i>incredulous</i> (inanamaz halde) seçeneklerine doğrudan işaret eder.",
+                "example": "Charging extra for tap water at a luxury hotel truly <b>took the biscuit</b>, leaving the reviewers both amused and outraged.",
+                "example_tr": "Lüks bir otelde musluk suyu için ekstra ücret istemek gerçekten <b>pes dedirtti</b> ve eleştirmenleri hem güldürdü hem öfkelendirdi."
+            }
+        ]
+    },
+    "morphology_tree": {
+        "root": "Latince bis ('iki kez') + coquere / coctus ('pişirmek / pişirilmiş')",
+        "family_members": [
+            {
+                "pos": "noun",
+                "word": "biscuit",
+                "level": "A2",
+                "suffix": "bis- + cuit (root)",
+                "note": "Ana isim: 'iki kez pişirilmiş' kökünden İngiliz İngilizcesinde çıtır bisküvi, Amerikan İngilizcesinde sıcak tuzlu çörek.",
+                "example": "She offered every visitor a warm cup of Earl Grey and a ginger <b>biscuit</b>.",
+                "example_tr": "Her ziyaretçiye sıcak bir fincan bergamotlu çay ve bir zencefilli <b>bisküvi</b> ikram etti."
+            },
+            {
+                "pos": "adjective",
+                "word": "biscuity",
+                "level": "C1",
+                "suffix": "biscuit + -y",
+                "note": "Bisküviyi andıran; özellikle çay, kahve, peynir, şarap ve bira tadım notlarında fırınlanmış tahıl, malt ve tereyağı aroması taşıyan.",
+                "example": "The sommelier noted a delicate <b>biscuity</b> aroma layered beneath the crisp apple notes of the aged sparkling wine.",
+                "example_tr": "Sommelier, yıllanmış köpüklü şarabın ferah elma notalarının altında zarif bir <b>bisküvimsi</b> aroma bulunduğunu belirtti."
+            },
+            {
+                "pos": "noun",
+                "word": "biscotti",
+                "level": "B2",
+                "suffix": "bis- + cotto (Italian cognate)",
+                "note": "Birebir aynı Latince kökün İtalyanca çoğul kuzeni: uzun dilimler halinde iki kez fırınlanan bademli çıtır İtalyan bisküvisi.",
+                "example": "In Florence, locals traditionally dip crunchy almond <b>biscotti</b> into sweet dessert wine or espresso.",
+                "example_tr": "Floransa'da yerliler gevrek bademli <b>biskottileri</b> geleneksel olarak tatlı şaraba veya espressoya batırır."
+            },
+            {
+                "pos": "noun",
+                "word": "sea biscuit",
+                "level": "B2",
+                "suffix": "sea + biscuit (compound)",
+                "note": "Tarihsel denizcilik terimi: yalnızca un, su ve tuzla yapılıp nemini tamamen kaybedene dek pişirilen taş gibi dayanıklı gemici peksimeti.",
+                "example": "Museums in Portsmouth still preserve a two-hundred-year-old <b>sea biscuit</b> stamped with the Royal Navy's broad arrow.",
+                "example_tr": "Portsmouth'taki müzeler, üzerinde Kraliyet Donanması damgası bulunan iki yüz yıllık bir <b>gemici peksimetini</b> hâlâ koruyor."
+            },
+            {
+                "pos": "verb",
+                "word": "cook",
+                "level": "A1",
+                "suffix": "root cousin (Lat. coquere)",
+                "note": "<b>Biscuit</b> içindeki <i>-cuit</i> ('pişirilmiş') parçasının doğrudan köken kuzeni: yemek pişirmek (isim olarak aşçı).",
+                "example": "Learning to <b>cook</b> simple seasonal dishes at home saves money and builds culinary confidence.",
+                "example_tr": "Evde basit mevsimlik yemekler <b>pişirmeyi</b> öğrenmek hem tasarruf sağlar hem mutfak özgüveni kazandırır."
+            },
+            {
+                "pos": "noun",
+                "word": "cuisine",
+                "level": "B2",
+                "suffix": "root cousin (Lat. coquina → OFr. cuisine)",
+                "note": "Aynı Latince <i>coquere</i> ('pişirmek') kökünden: bir bölgeye veya kültüre özgü mutfak sanatı ve yemek geleneği.",
+                "example": "Anatolian <b>cuisine</b> blends centuries of nomadic, Mediterranean, and Ottoman culinary traditions.",
+                "example_tr": "Anadolu <b>mutfak kültürü</b>, yüzyıllık göçebe, Akdeniz ve Osmanlı aşçılık geleneklerini harmanlar."
+            },
+            {
+                "pos": "verb",
+                "word": "concoct",
+                "level": "C1",
+                "suffix": "con- + coctus (etymological cousin)",
+                "note": "YDS/YÖKDİL hazinesi! Latince 'birlikte pişirmek' anlamından mecazen: karışım/içki hazırlamak veya zekice bir bahane/hikâye uydurmak.",
+                "example": "Caught sneaking in past midnight, the teenager tried to <b>concoct</b> an elaborate excuse about a delayed bus.",
+                "example_tr": "Gece yarısından sonra gizlice eve girerken yakalanan genç, geciken bir otobüs hakkında ayrıntılı bir bahane <b>uydurmaya</b> çalıştı."
+            }
+        ]
+    },
+    "pedagogy_engine": {
+        "common_errors": [
+            {
+                "error_id": "err_countable_bare",
+                "incorrect": "When I was a child, I used to eat biscuit every morning.",
+                "correction": "When I was a child, I used to eat biscuits every morning.",
+                "explanation": "<b>Biscuit</b> sayılabilir (countable) bir isimdir. Türkçedeki 'her sabah bisküvi yerdim' cümlesine öykünerek tanımlıksız ve tekil kullanılamaz; genel alışkanlıklarda çoğul <b>biscuits</b>, tek adette ise <b>a biscuit</b> kullanılmalıdır."
+            },
+            {
+                "error_id": "err_silent_u_pronunciation",
+                "incorrect": "Pronouncing 'biscuit' as /ˈbɪs.kwɪt/ or /bɪs.ky.vi/ (saying the 'u')",
+                "correction": "Pronounce 'biscuit' as /ˈbɪs.kɪt/ (completely silent 'u').",
+                "explanation": "Kelimedeki <b>u</b> harfi 17. yüzyıldaki Fransızca yazım etkisinden kalmadır ve İngilizcede hiç okunmaz. Türkçedeki <i>bisküvi</i> alışkanlığıyla <i>u</i> sesini telaffuz etmek yerine net biçimde <b>/ˈbɪs.kɪt/</b> demelisiniz."
+            },
+            {
+                "error_id": "err_us_uk_confusion",
+                "incorrect": "We ordered sweet chocolate biscuits and gravy for dessert at a diner in Texas.",
+                "correction": "We ordered chocolate chip cookies for dessert—and savory buttermilk biscuits with gravy for breakfast!",
+                "explanation": "Amerika'da <b>biscuit</b> tatlı bisküvi değil, sıcak ve tuzlu kabarmış çörektir; çikolatalı tatlı kurabiye için ABD'de <b>cookie</b> kullanılır. <b>Biscuits and gravy</b> ise tatlı değil, klasik bir Amerikan kahvaltı yemeğidir."
+            }
+        ],
+        "exam_prep": {
+            "ielts_tag": "IELTS Listening Part 1/2 (UK Daily Life) & Speaking Part 1 (Food & Hospitality)",
+            "tip": "IELTS Listening kayıtlarında İngiliz konuşmacılar sıkça <b>a packet of biscuits</b>, <b>biscuit tin</b> veya çay molası bağlamında <b>/ˈbɪs.kɪt/</b> telaffuzunu kullanır; yazım testinde sessiz <b>u</b> harfini unutmayın (<i>b-i-s-c-u-i-t</i>). Speaking'de misafirperverlik ve çay kültürünü anlatırken <b>dunk biscuits in tea</b>, <b>homemade biscuits</b> ve <b>biscuity aroma</b> ifadeleri akıcılığınızı öne çıkarır.",
+            "keywords": [
+                "packet of biscuits",
+                "dunk in tea",
+                "homemade",
+                "savory vs. sweet",
+                "biscuity aroma"
+            ]
+        },
+        "gamification": {
+            "challenge_type": "multiple_choice",
+            "question": "First he arrived an hour late without calling, and then he complained about the free lunch—that really ______ the biscuit!",
+            "answer": "takes",
+            "distractors": [
+                "bakes",
+                "eats",
+                "breaks"
+            ]
+        }
+    },
+    "word_journey": {
+        "timeline": [
+            {
+                "era": "Classical Latin (M.Ö. 1. yy – M.S. 2. yy)",
+                "word": "bis coctus (panis biscotus)",
+                "meaning": "'İki kez pişirilmiş' (bis 'iki kez' + coctus 'pişirilmiş'); Roma lejyonerlerinin uzun yürüyüşlerde küflenmeden taşıdığı kuru ekmek."
+            },
+            {
+                "era": "Old French (12.–14. yy)",
+                "word": "bescuit",
+                "meaning": "Nemi tamamen uçurulsun diye fırında iki kez pişirilen, deniz yolculuklarında ve kuşatmalarda aylarca bozulmayan peksimet."
+            },
+            {
+                "era": "Middle English (14. yy)",
+                "word": "bisket / bisquite",
+                "meaning": "Norman Fransızcası üzerinden İngilizceye girerek gemi mürettebatının ve yolcuların temel kuru kumanyasını adlandırması."
+            },
+            {
+                "era": "Early Modern English (17.–18. yy)",
+                "word": "biscuit",
+                "meaning": "Fransızca imla etkisiyle okunmayan 'u' harfinin yazılışa yerleşmesi; şeker ve tereyağının yaygınlaşmasıyla İngiltere'de tatlı çay bisküvisine evrilmesi."
+            },
+            {
+                "era": "Transatlantic Divergence (19. yy – Günümüz)",
+                "word": "biscuit (UK) vs. biscuit (US)",
+                "meaning": "İngiltere'de çıtır tatlı atıştırmalık anlamı kalıcılaşırken, Kuzey Amerika'da tatlı kurabiye için Hollandaca kökenli 'cookie' yerleşti; 'biscuit' ise sıcak tuzlu çöreğe dönüştü."
+            }
+        ],
+        "turkish_cognate_hint": {
+            "word": "Bisküvi & İki Kez Pişirilmiş Peksimet",
+            "connection_type": "Direct Loan & Shared Etymology",
+            "story": "Türkçedeki <b>bisküvi</b> sözcüğü Fransızca <i>biscuit</i> kelimesinden (Fransızcada sondaki <b>-t</b> okunmadığı için!) dilimize doğrudan geçmiştir. İngilizce ise aynı Fransızca sözcüğü alırken tam tersini yapmıştır: sondaki <b>-t</b> sesini korumuş, ortadaki <b>u</b> harfini susturmuştur (<b>/ˈbɪs.kɪt/</b>)! Kökenindeki Latince <b>bis</b> ('iki kez' — tıpkı <i>bicycle</i>'daki 'iki tekerlek' gibi!) ve <b>coctus</b> ('pişirilmiş') parçaları size hem İtalyan <b>biscotti</b>'sini hem de aynı <i>coquere</i> kökünden doğan <b>cook</b>, <b>cuisine</b> ve <b>concoct</b> kelimelerini tek hamlede ezberletir!",
+            "example": "<b>Bis</b> (iki kez) + <b>coctus</b> (pişirilmiş) → Fransızca <b>biscuit</b> → Türkçe <b>bisküvi</b>, İngilizce <b>biscuit</b> (/ˈbɪs.kɪt/) ve İtalyanca <b>biscotti</b>!"
+        }
+    },
+    "stories": {
+        "A1": {
+            "tr": "Her cumartesi sabahı Ela, büyükannesinin sıcak mutfağına gider. Büyükannesi yemek <strong>pişirmeyi</strong> çok sever ve misafirleri için her zaman taze <strong>bisküviler</strong> hazırlar. Masada iki fincan sıcak çay ve küçük bir tabak dolusu tereyağlı <strong>bisküvi</strong> vardır. Ela bir <strong>bisküvi</strong> alır, çıtır sesini duyar ve mutlu olur. Büyükannesi ona gülümser: 'Çayının yanında bir <strong>bisküvi</strong> daha ister misin?' der. Ela başını sallar ve ikinci <strong>bisküviyi</strong> afiyetle yer.",
+            "en": "Every Saturday morning, Ela visits her grandmother's warm kitchen. Her grandmother loves to <strong>cook</strong> and always prepares fresh <strong>biscuits</strong> for her guests. On the table, there are two cups of hot tea and a small plate full of butter <strong>biscuits</strong>. Ela picks up a <strong>biscuit</strong>, hears the crisp snap, and smiles happily. Her grandmother looks at her and asks, 'Would you like another <strong>biscuit</strong> with your tea?' Ela nods and enjoys the second <strong>biscuit</strong>."
+        },
+        "A2": {
+            "tr": "Mert, dil okulu için Londra'ya ilk kez gittiğinde ev sahibi Bayan Clarke onu hemen mutfağa davet etti. Kısa sürede sıcak bir çay demledi ve masaya mavi bir kutu tam buğdaylı <strong>bisküvi</strong> koydu. Mert gülerek, 'Çocukken her sabah sütle <strong>bisküvi</strong> yerdim,' dedi. Bayan Clarke ona bir <strong>bisküviyi</strong> çaya nasıl batıracağını gösterdi. Ertesi hafta Amerikalı sınıf arkadaşı kahvaltıda sıcak tuzlu <strong>çörek</strong> yediğini söyleyince Mert çok şaşırdı; çünkü aynı kelimenin Atlantik'in iki yakasında bambaşka yiyecekler anlattığını o gün öğrendi.",
+            "en": "When Mert traveled to London for language school for the first time, his host Mrs. Clarke immediately invited him into the kitchen. She brewed a pot of hot tea and placed a blue tin of digestive <strong>biscuits</strong> on the table. Smiling, Mert said, 'When I was a child, I used to eat <strong>biscuits</strong> with milk every morning.' Mrs. Clarke showed him how to dunk a <strong>biscuit</strong> gently into his tea. The next week, Mert was amazed when his American classmate talked about eating warm savory <strong>biscuits</strong> for breakfast; that day he discovered that the exact same word means two completely different foods across the Atlantic."
+        },
+        "B1": {
+            "tr": "Kadıköy'ün ara sokaklarından birinde küçük bir fırın açan Selin, çocukluğundan beri farklı ülkelerin <strong>mutfak kültürlerine</strong> meraklıydı. Her sabah gün doğmadan fırını yakıyor, bir tepsi geleneksel tarçınlı <strong>bisküvi</strong> ile bir tepsi bademli İtalyan <strong>biskottisi</strong> hazırlıyordu. Müşteriler özellikle iki kez fırınlanan bu gevrek <strong>biskottileri</strong> sıcak kahvelerine batırmayı çok seviyordu. Bir gün meraklı bir çocuk tezgâha yaklaşıp bunların neden bu kadar çıtır olduğunu sordu. Selin gülümseyerek fırını işaret etti ve hamuru iki kez <strong>pişirdiğinde</strong> nemin uçtuğunu, böylece her bir <strong>bisküvinin</strong> günlerce taze kaldığını anlattı.",
+            "en": "Selin, who opened a tiny bakery on a quiet side street in Kadıköy, had been fascinated by world <strong>cuisine</strong> since childhood. Every morning before sunrise, she warmed up the oven and prepared one tray of traditional cinnamon <strong>biscuits</strong> alongside a tray of almond Italian <strong>biscotti</strong>. Her customers especially loved dipping the twice-baked crunchy <strong>biscotti</strong> into their hot coffee. One day, a curious child approached the counter and asked why they were so extraordinarily crisp. Smiling, Selin pointed toward the oven and explained that when you <strong>cook</strong> the dough twice, all the moisture escapes, keeping every <strong>biscuit</strong> fresh for days."
+        },
+        "B2": {
+            "tr": "Portsmouth Denizcilik Müzesi'ni gezen tarih öğrencileri, cam bir vitrinin içinde iki yüz yıllık bir <strong>gemici peksimeti</strong> görünce şaşkınlıkla durdu. Rehber, on sekizinci yüzyılda uzun okyanus seferlerine çıkan mürettebatın aylarca küflenmeyen bu sert <strong>bisküvilere</strong> bel bağladığını açıkladı. Sıradan ekmek deniz neminde birkaç günde bozulduğu için geminin <strong>aşçısı</strong>, dar erzakla yenilebilir yemekler <strong>hazırlayıp uydurmak</strong> zorundaydı. Denizciler dişlerini kırmamak adına bu taş gibi <strong>bisküvileri</strong> sıcak çorbanın içine ufalıyor, bazen de kahveyle yumuşatıyordu. Öğrenciler müzeden çıkarken günlük çay saatlerinin masum <strong>bisküvisinin</strong> ardında böylesine zorlu bir hayatta kalma tarihi yatmasına hayran kaldı.",
+            "en": "While touring the maritime museum in Portsmouth, a group of history students stopped in astonishment before a glass case displaying a two-hundred-year-old <strong>sea biscuit</strong>. The guide explained that eighteenth-century crews embarking on long oceanic voyages depended on these rock-hard <strong>biscuits</strong>, which resisted mold for months. Because ordinary bread spoiled within days in the damp sea air, the ship's <strong>cook</strong> often had to <strong>concoct</strong> edible meals from meager rations. To avoid breaking their teeth, sailors crumbled the dry <strong>biscuits</strong> into hot broth or softened them in coffee. Leaving the museum, the students marveled that such a dramatic history of survival lay behind the humble <strong>biscuit</strong> of modern afternoon tea."
+        },
+        "C1": {
+            "tr": "Edinburgh'da yağmurlu bir ekim öğleden sonrasında düzenlenen zanaat çay tadımında, uzman tadımcı fincanını havaya kaldırıp Assam çayının altın rengini inceledi. İlk yudumun ardından, 'Burada belirgin bir malt tatlılığı ve hemen ardında sıcak, <strong>bisküvimsi</strong> bir aroma hissediyorsunuz,' dedi. Masada tadıma eşlik etmesi için tereyağlı İskoç <strong>bisküvileri</strong> ve ince dilimlenmiş portakallı <strong>biskottiler</strong> sunulmuştu. Konuklardan biri çayını övdükten sonra garsondan fincanı mikrodalgada ısıtmasını isteyince salondaki yaşlı bir beyefendi kulağıma eğilip fısıldadı: 'Gördüğüm onca tuhaf alışkanlık arasında bu gerçekten <strong>bardağı taşıran son damla</strong> oldu!' Bu zarif İngiliz ironisi eşliğinde herkes gülümsedi ve sohbet, bir <strong>bisküvinin</strong> basit bir hamur işinden çok öte, köklü bir <strong>mutfak kültürünün</strong> simgesi olduğu fikrinde birleşti.",
+            "en": "At an artisanal tea tasting on a rainy October afternoon in Edinburgh, the master taster raised her porcelain cup to examine the golden liquor of an Assam harvest. After the first sip, she observed, 'You immediately detect a rich malty sweetness followed by a warm, <strong>biscuity</strong> undertone.' Alongside the cups stood platters of crumbly Scottish shortbread <strong>biscuits</strong> and thinly sliced orange <strong>biscotti</strong>. When one eccentric guest praised the blend and then asked the server to reheat his teacup in a microwave, an elderly gentleman beside me leaned over and whispered, 'Of all the culinary crimes I have witnessed, that truly takes the <strong>biscuit</strong>!' Amid quiet British laughter, the table agreed that a simple <strong>biscuit</strong> is far more than a snack—it is an emblem of enduring <strong>cuisine</strong> and ritual."
+        },
+        "C2": {
+            "tr": "İznik'ten Kyoto'ya uzanan bir seramik ve gastronomi sergisinde küratör, ziyaretçileri önce sırsız, mat bir çaydanlığın önünde topladı. 'Bu parça ilk <strong>bisküvi</strong> pişiriminden henüz çıktı,' diye açıkladı; 'tıpkı fırınların uzun seferler için nemini kurutarak iki kez <strong>pişirdiği</strong> o kadim <strong>gemici peksimetleri</strong> gibi, kil de burada kalıcı bir direnç kazanıyor.' Ardından serginin tadım salonuna geçildi; orada modern pastacılar, tarihsel tariflerden esinlenerek kakuleli <strong>biskottiler</strong> ve yıllanmış çayın hafif <strong>bisküvimsi</strong> notalarıyla eşleşen tereyağlı <strong>bisküviler</strong> <strong>kurgulayıp yaratmıştı</strong>. Bir zamanlar Roma lejyonlarının kuru kumanyası olan o mütevazı sözcüğün yüzyıllar içinde hem Atlantik'in iki yakasında farklı <strong>mutfak kültürlerine</strong> bölünmesi hem de çömlekçilikten yüksek şarap tadımına dek dilin her katmanına sızması, kelimelerin insan uygarlığıyla birlikte nasıl nefes aldığının çarpıcı bir kanıtıydı.",
+            "en": "At a ceramics and gastronomy exhibition bridging Iznik and Kyoto, the curator first gathered visitors before an unglazed, matte stoneware teapot. 'This vessel has just emerged from its initial <strong>biscuit</strong> firing,' she explained; 'much like the ancient <strong>sea biscuits</strong> that bakers would <strong>cook</strong> twice to banish moisture for long voyages, the clay acquires its enduring resilience through this transformation.' Guests then moved into the tasting gallery, where contemporary pastry chefs had drawn upon archival recipes to <strong>concoct</strong> cardamom-scented <strong>biscotti</strong> and delicate butter <strong>biscuits</strong> tailored to mirror the subtle <strong>biscuity</strong> finish of aged oolong tea. That a humble term born as dry rations for Roman legions could diverge across Atlantic <strong>cuisine</strong> while permeating fields as distant as kiln craftsmanship and fine tasting notes stood as vivid testimony to how language breathes alongside human civilization."
+        }
+    }
+}

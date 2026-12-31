@@ -17,137 +17,254 @@
     "definitions": [
         {
             "sense_id": "def_1",
-            "core_meaning_en": "the season between summer and winter when leaves change color",
-            "core_meaning_tr": "sonbahar, güz",
+            "core_meaning_en": "The third season of the year, between summer and winter, when temperatures grow cooler, daylight shortens, and deciduous trees shed their golden and crimson leaves (September to November in the Northern Hemisphere; March to May in the Southern Hemisphere).",
+            "core_meaning_tr": "Yaz ile kış arasındaki üçüncü mevsim; havaların serinlediği, günlerin kısaldığı ve yaprakların sararıp döküldüğü mevsim; sonbahar, güz.",
             "context_tags": [
                 "seasons",
                 "nature",
-                "time"
+                "weather",
+                "daily_life"
             ],
-            "grammar_pattern": "uncountable / countable noun",
+            "grammar_pattern": "in (the) autumn | early/late autumn | uncountable (or countable with modifier)",
             "example": {
-                "sentence": "Autumn is my favorite season.",
-                "translation": "Sonbahar benim en sevdiğim mevsimdir."
+                "sentence": "<b>Autumn</b> is my favorite season because the crisp air and golden leaves make every walk through the park feel magical.",
+                "translation": "<b>Sonbahar</b> benim en sevdiğim mevsimdir çünkü serin, taze hava ve altın sarısı yapraklar parktaki her yürüyüşü büyülü kılar."
+            }
+        },
+        {
+            "sense_id": "def_2",
+            "core_meaning_en": "The mature, mellow, or late stage of a person's life, career, institution, or historical era—often associated with accumulated wisdom, harvest, and graceful decline.",
+            "core_meaning_tr": "Bir insanın ömrünün, kariyerinin ya da bir dönemin olgunluk, dinginlik ve son evresi; ömrün sonbaharı, geç dönem.",
+            "context_tags": [
+                "figurative",
+                "literature",
+                "life_stages"
+            ],
+            "grammar_pattern": "in the autumn of one's life / career | autumn years",
+            "example": {
+                "sentence": "Even in the <b>autumn</b> of her literary career, the novelist produced some of her most luminous and compassionate essays.",
+                "translation": "Edebiyat kariyerinin <b>sonbaharında</b> (olgunluk ve son döneminde) bile romancı, en parlak ve şefkatli denemelerinden bazılarını kaleme aldı."
+            }
+        },
+        {
+            "sense_id": "def_3",
+            "core_meaning_en": "Used before another noun to designate academic semesters, seasonal retail collections, agricultural harvests, or cultural events taking place during the autumn months.",
+            "core_meaning_tr": "Güz/sonbahar dönemine ait olan; akademik yarıyıl, moda koleksiyonu, hasat veya mevsimlik etkinlikleri niteleyen (isim sıfatı kullanımı).",
+            "context_tags": [
+                "education",
+                "business",
+                "calendar"
+            ],
+            "grammar_pattern": "autumn + [noun] (autumn term, autumn collection, autumn equinox, autumn foliage)",
+            "example": {
+                "sentence": "Registration for the <b>autumn</b> term opens in late August, right after the university publishes its updated course catalog.",
+                "translation": "<b>Güz</b> dönemi kayıtları, üniversitenin güncel ders kataloğunu yayımlamasının hemen ardından ağustos sonunda açılır."
             }
         }
     ],
     "grammar_profile": {
         "structures": [
             {
-                "pattern": "in (the) autumn",
+                "pattern": "in (the) autumn vs. in the autumn of [year] vs. on an autumn [day/morning]",
                 "usage_level": "Core",
-                "notes_tr": "Mevsimlerle birlikte 'in' edatı kullanılır. 'The' kullanımı opsiyoneldir ancak yaygındır (in the autumn). 'On' veya 'at' kullanılmaz.",
-                "example": "Leaves fall in autumn.",
-                "example_tr": "Yapraklar sonbaharda dökülür."
+                "notes_tr": "Mevsimlerden genel olarak söz ederken daima <b>in</b> edatı kullanılır; <b>the</b> kullanımı isteğe bağlıdır (<b>in autumn</b> / <b>in the autumn</b>). Belirli bir yılın sonbaharını belirtirken ise <b>the</b> zorunlu hale gelir: <b>in the autumn of 2024</b>. Ancak kelimenin ardından <b>day, morning, afternoon, evening</b> gibi gün bölümü gelirse edat <b>on</b> olur: <b>on a crisp autumn morning</b>. Asla <i>*on autumn</i> veya <i>*at autumn</i> denmez!",
+                "example": "Migratory birds head south <b>in autumn</b>, and we first spotted the flock <b>on</b> a misty <b>autumn</b> morning <b>in the autumn of 2024</b>.",
+                "example_tr": "Göçmen kuşlar <b>sonbaharda</b> güneye uçar; biz de sürüyü ilk kez <b>2024 sonbaharında</b> sisli <b>bir sonbahar sabahında</b> gördük."
             },
             {
-                "pattern": "autumn of (year)",
+                "pattern": "No Capitalization Rule: autumn (NOT *Autumn)",
+                "usage_level": "Core",
+                "notes_tr": "Türk öğrencilerin IELTS, TOEFL ve akademik yazmada en sık yaptığı yazım hatalarından biridir: İngilizcede gün adları (<i>Monday</i>) ve ay adları (<i>September, October</i>) büyük harfle yazılırken, <b>mevsim adları (spring, summer, autumn, winter) özel isim değildir ve cümle içinde daima küçük harfle yazılır!</b> Yalnızca cümle başında veya özel bir başlığın/etkinliğin parçası olduğunda (<i>Autumn Festival</i>) büyük harf alır.",
+                "example": "Classes resume in September, when <b>autumn</b> officially begins across Europe.",
+                "example_tr": "Dersler, Avrupa genelinde <b>sonbaharın</b> resmen başladığı eylül ayında yeniden başlar."
+            },
+            {
+                "pattern": "Uncountable vs. Countable: autumn vs. a mild autumn / warm autumns",
+                "usage_level": "Core",
+                "notes_tr": "Genel mevsim kavramından bahsederken <b>autumn</b> sayılamaz gibi davranır ve önüne <i>a/an</i> almaz (<i>I love autumn</i>). Ancak belirli bir yılın sonbaharını bir sıfatla niteliyorsanız sayılabilir hale gelir ve <b>a/an</b> veya çoğul <b>-s</b> alır: <b>a rainy autumn</b>, <b>an unusually warm autumn</b>, <b>dry autumns</b>.",
+                "example": "Farmers welcomed <b>a mild autumn</b> this year, although climate scientists warn that unusually warm <b>autumns</b> disrupt ecosystems.",
+                "example_tr": "Çiftçiler bu yıl <b>ılıman bir sonbaharı</b> memnuniyetle karşıladı; ancak iklim bilimciler alışılmadık derecede sıcak <b>sonbaharların</b> ekosistemleri bozduğu konusunda uyarıyor."
+            },
+            {
+                "pattern": "UK 'autumn' vs. US 'fall' & Noun Adjuncts (autumn + noun)",
                 "usage_level": "Advanced",
-                "notes_tr": "Belirli bir yılın sonbaharından bahsederken kullanılır.",
-                "example": "We met in the autumn of 1998.",
-                "example_tr": "1998 sonbaharında tanıştık."
+                "notes_tr": "İngiliz İngilizcesinde (BrE) ve uluslararası akademik metinlerde <b>autumn</b> standarttır; Amerikan ve Kanada İngilizcesinde (AmE) günlük dilde <b>fall</b> çok daha yaygındır (<i>autumn term</i> vs. <i>fall semester</i>). Her iki sözcük de başka bir ismin önüne gelerek tekil sıfat görevi görür: <b>autumn leaves</b>, <b>autumn foliage</b>, <b>autumn breeze</b>, <b>autumn harvest</b>.",
+                "example": "British universities refer to the <b>autumn term</b>, whereas American campuses call the same academic period the <b>fall semester</b>.",
+                "example_tr": "İngiliz üniversiteleri <b>güz dönemi</b> için 'autumn term' derken, Amerikan kampüsleri aynı akademik döneme 'fall semester' adını verir."
             }
         ],
         "tense_logic": {
-            "why_use_it": "Doğa olayları ve döngüler anlatıldığı için Geniş Zaman (Simple Present) ile çok sık kullanılır. Değişim anlatan fiillerle (change, turn, fall) birleşir.",
+            "why_use_it": "<b>Autumn</b> mevsimsel doğa döngülerini anlattığı için en sık <b>Simple Present</b> (<i>Leaves turn amber in autumn</i>) ve değişim vurgulayan <b>Present Continuous</b> (<i>Days are getting shorter as autumn approaches</i>) zamanlarıyla kullanılır. Ayrıca telaffuz açısından Türk öğrenciler için kritik bir sessiz harf tuzağı barındırır: Sondaki <b>'n'</b> harfi kesinlikle okunmaz (<b>/ˈɔː.təm/</b>), ancak sıfat türevi <b>autumnal</b> (/ɔːˈtʌm.nəl/) kelimesinde bu <b>'n'</b> yeniden ses kazanır.",
             "critical_comparison": {
-                "context": "Autumn vs Fall",
-                "rule": "'Autumn' İngiliz İngilizcesinde (BrE), 'Fall' Amerikan İngilizcesinde (AmE) yaygındır. Ancak her iki taraf da diğerini anlar.",
-                "example_wrong": "I love the Fall (in London contexts).",
-                "example_wrong_tr": "Londra'da 'Fall' derseniz anlaşılır ama 'Amerikanvari' bulunur. 'Autumn' tercih edilir.",
-                "example_right": "I love Autumn.",
-                "example_right_tr": "Sonbaharı severim."
+                "context": "Yazım ve Edat Tuzağı: 'in autumn' vs. '*in Autumn' / '*on autumn'",
+                "rule": "İngilizcede mevsimler aylar gibi büyük harfle yazılmaz ve günler gibi <i>on</i> edatı almaz. Genel mevsim için küçük harfle <b>in autumn</b> (veya <b>in the autumn</b>), belirli bir yıl için <b>in the autumn of 2024</b> yazın. <b>On</b> yalnızca ardından <i>day/morning/evening</i> gibi bir isim geldiğinde kullanılır.",
+                "example_wrong": "We usually travel to Cappadocia on Autumn, especially in October.",
+                "example_wrong_tr": "Genellikle sonbaharda, özellikle ekimde Kapadokya'ya seyahat ederiz. (Çifte hata: 'on' yerine 'in' gerekir ve 'Autumn' cümle içinde küçük harfle 'autumn' yazılmalıdır!)",
+                "example_right": "We usually travel to Cappadocia <b>in autumn</b>, especially <b>on</b> a crisp <b>autumn</b> weekend in October.",
+                "example_right_tr": "Genellikle <b>sonbaharda</b>, özellikle ekimdeki serin <b>bir sonbahar hafta sonunda</b> Kapadokya'ya seyahat ederiz."
             }
         }
     },
     "sentence_progression": {
-        "description": "Basit mevsim tanımından metaforik anlamlara geçiş.",
+        "description": "Temel mevsim bilgisinden akademik iklim ve edebi metafor kullanımına adım adım geçiş",
         "levels": [
             {
                 "cefr": "A1",
-                "en": "It is cold in autumn.",
-                "tr": "Sonbaharda hava soğuktur.",
-                "grammar_focus": "Be verb + Adjectives"
+                "en": "The weather gets cool and windy in <b>autumn</b>, so I wear my light jacket.",
+                "tr": "<b>Sonbaharda</b> hava serin ve rüzgârlı olur, bu yüzden ince ceketimi giyerim.",
+                "grammar_focus": "Present Simple + linking verb (get + adjective) + in autumn"
             },
             {
                 "cefr": "A2",
-                "en": "The trees change color in the autumn.",
-                "tr": "Ağaçlar sonbaharda renk değiştirir.",
-                "grammar_focus": "Present Simple"
+                "en": "Last <b>autumn</b>, we took a road trip to Bolu to photograph the yellow and red forest leaves.",
+                "tr": "Geçen <b>sonbahar</b> sarı ve kırmızı orman yapraklarını fotoğraflamak için Bolu'ya arabayla geziye gittik.",
+                "grammar_focus": "Past Simple + time expression (last autumn — without 'in')"
             },
             {
                 "cefr": "B1",
-                "en": "Since autumn has arrived, days are getting shorter.",
-                "tr": "Sonbahar geldiği için günler kısalıyor.",
-                "grammar_focus": "Present Perfect + Cause/Effect"
+                "en": "As soon as <b>autumn</b> sets in, days grow noticeably shorter and cafés fill with the scent of roasted chestnuts.",
+                "tr": "<b>Sonbahar</b> bastırır bastırmaz günler belirgin biçimde kısalır ve kafeler kavrulmuş kestane kokusuyla dolar.",
+                "grammar_focus": "Time clause (As soon as) + phrasal verb (set in)"
             },
             {
                 "cefr": "B2",
-                "en": "If it weren't for the rain, autumn would be the perfect season.",
-                "tr": "Yağmur olmasaydı, sonbahar mükemmel bir mevsim olurdu.",
-                "grammar_focus": "Conditionals (Type 2 - Mixed)"
+                "en": "If it had not been for the sudden storms in late <b>autumn</b>, the vineyard owners would have completed the grape harvest ahead of schedule.",
+                "tr": "Geç <b>sonbahardaki</b> ani fırtınalar olmasaydı, bağ sahipleri üzüm hasadını planlanandan önce tamamlamış olacaktı.",
+                "grammar_focus": "Third Conditional (If it had not been for...) + late autumn"
             },
             {
                 "cefr": "C1",
-                "en": "The colors of late autumn are spectacularly vibrant.",
-                "tr": "Geç sonbaharın renkleri muazzam derecede canlıdır.",
-                "grammar_focus": "Advanced Adjectives"
+                "en": "Delayed <b>autumns</b> driven by rising global temperatures are altering bird migration schedules and disrupting the delicate synchronization of deciduous forest ecosystems.",
+                "tr": "Artan küresel sıcaklıkların tetiklediği gecikmiş <b>sonbaharlar</b>, kuşların göç takvimlerini değiştiriyor ve yaprak döken orman ekosistemlerinin hassas eşzamanlılığını bozuyor.",
+                "grammar_focus": "Countable plural (autumns) + participle modifier (driven by) + academic cause-effect"
             }
         ]
     },
     "collocations": {
         "modifiers_adverbs": [
             {
-                "turkish": "altın (gibi)",
-                "word": "golden",
+                "turkish": "erken / geç sonbahar",
+                "word": "early / late",
                 "strength": "strong",
-                "example": "A golden autumn day.",
-                "example_tr": "Altın gibi (güneşli ve sarı) bir sonbahar günü."
+                "example": "Temperatures remain pleasant in <b>early autumn</b>, but frost often appears by <b>late autumn</b>.",
+                "example_tr": "Sıcaklıklar <b>erken sonbaharda</b> hoş kalır, ancak <b>geç sonbahara</b> gelindiğinde sık sık kırağı görülür."
             },
             {
-                "turkish": "gevrek, serin ve taze",
+                "turkish": "serin, berrak ve ferah (sonbahar havası/sabahı)",
                 "word": "crisp",
                 "strength": "strong",
-                "example": "A crisp autumn morning.",
-                "example_tr": "Serin ve taze bir sonbahar sabahı."
+                "example": "Nothing beats jogging through a quiet forest in the <b>crisp autumn</b> air.",
+                "example_tr": "<b>Serin ve ferah sonbahar</b> havasında sakin bir ormanda koşu yapmanın yerini hiçbir şey tutamaz."
+            },
+            {
+                "turkish": "altın sarısı, güneşli (sonbahar)",
+                "word": "golden",
+                "strength": "strong",
+                "example": "Tourists flock to Yedigöller National Park to admire the <b>golden autumn</b> foliage.",
+                "example_tr": "Turistler, <b>altın sarısı sonbahar</b> yaprak örtüsüne hayranlık duymak için Yedigöller Millî Parkı'na akın ediyor."
+            },
+            {
+                "turkish": "ılıman (sonbahar)",
+                "word": "mild",
+                "strength": "strong",
+                "example": "An unusually <b>mild autumn</b> extended the olive harvest well into November.",
+                "example_tr": "Alışılmadık derecede <b>ılıman bir sonbahar</b>, zeytin hasadını kasım ayının içlerine kadar uzattı."
+            },
+            {
+                "turkish": "yağışlı / serin ve rüzgârlı (sonbahar)",
+                "word": "chilly / blustery",
+                "strength": "medium",
+                "example": "They huddled around the fireplace on a <b>chilly autumn</b> evening after the equinox.",
+                "example_tr": "Ekinokstan sonraki <b>serin bir sonbahar</b> akşamında şöminenin etrafında toplandılar."
             }
         ],
         "verbs_preceding": [
             {
-                "turkish": "gelmek (mevsim)",
-                "word": "arrive / set in",
-                "example": "Autumn has finally arrived.",
-                "example_tr": "Sonbahar nihayet geldi."
+                "turkish": "bastırmak, iyice yerleşmek (mevsim)",
+                "word": "set in",
+                "example": "Once <b>autumn sets in</b>, coastal towns grow peaceful and hotel prices drop sharply.",
+                "example_tr": "<b>Sonbahar iyice bastırınca</b> sahil kasabaları sakinleşir ve otel fiyatları keskin biçimde düşer."
+            },
+            {
+                "turkish": "yaklaşmak",
+                "word": "approach",
+                "example": "As <b>autumn approaches</b>, squirrels frantically gather acorns and store them for winter.",
+                "example_tr": "<b>Sonbahar yaklaştıkça</b> sincaplar telaşla meşe palamutları toplayıp kış için saklar."
+            },
+            {
+                "turkish": "gelmek, ulaşmak",
+                "word": "arrive",
+                "example": "When <b>autumn arrives</b> in the Northern Hemisphere, spring is just beginning in Australia.",
+                "example_tr": "Kuzey Yarımküre'ye <b>sonbahar geldiğinde</b>, Avustralya'da ilkbahar henüz başlıyordur."
+            },
+            {
+                "turkish": "yerini (sonbahara) bırakmak",
+                "word": "give way to",
+                "example": "In September, the scorching heat of summer gradually <b>gives way to autumn</b>.",
+                "example_tr": "Eylül ayında yazın kavurucu sıcağı yavaş yavaş <b>yerini sonbahara bırakır</b>."
             }
         ]
     },
     "lexical_nuance": {
         "synonym_scale": {
-            "concept": "The Season",
-            "turkishConcept": "Mevsim İsimleri",
-            "description": "Bölgesel farklar",
+            "concept": "Seasonal Transition & Naming Spectrum from Late Summer to Autumn",
+            "turkishConcept": "Yaz Sonundan Sonbahara Geçiş ve Bölgesel/Anlamsal Adlandırma Yelpazesi",
+            "description": "Yazın son günlerinden (late summer), sonbahar içinde yaşanan beklenmedik sıcak günlere (Indian summer), tarımsal hasat dönemine (harvest season) ve Amerikan (fall) ile İngiliz/uluslararası (autumn) mevsim adlarına uzanan anlamsal ve bölgesel ölçek.",
             "scale": [
                 {
-                    "value": 5,
-                    "word": "fall",
-                    "turkish": "sonbahar (Amerikan)",
-                    "note": "Amerikan İngilizcesi",
-                    "usage": "USA / Canada",
-                    "description_tr": "Daha gayri resmi ve doğrudan 'yaprak dökümü'nü (falling leaves) çağrıştıran isim.",
-                    "example_en": "Fall semester starts in September.",
-                    "example_tr": "Güz dönemi Eylül'de başlar.",
-                    "strength": "Regional"
+                    "value": 2,
+                    "word": "late summer",
+                    "turkish": "yaz sonu / geç yaz",
+                    "note": "Sonbahardan hemen önceki geçiş evresi",
+                    "usage": "Neutral / Everyday & Meteorology",
+                    "description_tr": "Ağustos sonu ile eylül başını kapsayan, yaz sıcaklığının hâlâ sürdüğü ama akşamların hafifçe serinlemeye başladığı eşik dönemdir.",
+                    "example_en": "Figs and late peaches reach peak sweetness during <b>late summer</b>.",
+                    "example_tr": "İncirler ve geç şeftaliler <b>yaz sonunda</b> en tatlı hallerine ulaşır.",
+                    "strength": "Geçiş Öncesi"
                 },
                 {
-                    "value": 5,
+                    "value": 4,
+                    "word": "Indian summer",
+                    "turkish": "pastırma yazı / sonbahar ortası sıcak dönemi",
+                    "note": "Sonbaharda yaşanan alışılmadık ılık ve güneşli günler",
+                    "usage": "Idiomatic / Weather & Cultural",
+                    "description_tr": "İlk sonbahar serinliğinden (özellikle ilk kırağıdan) sonra ekim veya kasım aylarında ortaya çıkan güneşli, sakin ve sıcak hava dalgasıdır; Türkçedeki 'pastırma yazı' kavramının doğrudan karşılığıdır.",
+                    "example_en": "Thanks to an unexpected <b>Indian summer</b> in October, people were still swimming along the Aegean coast.",
+                    "example_tr": "Ekimdeki beklenmedik <b>pastırma yazı</b> sayesinde insanlar Ege kıyılarında hâlâ yüzüyordu.",
+                    "strength": "Mevsim İçi Sıcaklık"
+                },
+                {
+                    "value": 6,
+                    "word": "harvest season",
+                    "turkish": "hasat mevsimi / bağ bozumu dönemi",
+                    "note": "Sonbaharın tarımsal ve tarihsel adı",
+                    "usage": "Agricultural / Cultural",
+                    "description_tr": "16. yüzyıla kadar İngilizcede sonbaharın asıl adı olan 'harvest' kökünden gelir. Üzüm, elma, mısır, zeytin ve tahılların toplandığı bereketli sonbahar dönemini vurgular.",
+                    "example_en": "Rural villages celebrate the end of the <b>harvest season</b> with music, cider, and communal feasts.",
+                    "example_tr": "Kırsal köyler <b>hasat mevsiminin</b> sonunu müzik, elma şırası ve ortak şölenlerle kutlar.",
+                    "strength": "Tarımsal Odak"
+                },
+                {
+                    "value": 8,
+                    "word": "fall",
+                    "turkish": "sonbahar (Amerikan İngilizcesi)",
+                    "note": "ABD ve Kanada'da standart günlük terim",
+                    "usage": "North American English (AmE)",
+                    "description_tr": "Eski İngilizcedeki 'fall of the leaf' (yaprak dökümü) deyiminden kısalmıştır. ABD ve Kanada'da günlük konuşmada, akademik takvimde (fall semester) ve medyada baskın kelimedir.",
+                    "example_en": "New England attracts millions of visitors every <b>fall</b> to see its scarlet maple trees.",
+                    "example_tr": "New England, kızıl akçaağaçlarını görmek isteyen milyonlarca ziyaretçiyi her <b>sonbaharda</b> kendine çeker.",
+                    "strength": "Bölgesel (AmE)"
+                },
+                {
+                    "value": 10,
                     "word": "autumn",
-                    "turkish": "sonbahar",
-                    "note": "İngiliz İngilizcesi / Resmi",
-                    "usage": "UK / Australia / Academic",
-                    "description_tr": "Latince kökenli, daha resmi ve edebidir. ABD'de de bilinir ve kullanılır (özellikle başlıklarda).",
-                    "example_en": "Autumn collection.",
-                    "example_tr": "Sonbahar koleksiyonu.",
-                    "strength": "Standard/Formal"
+                    "turkish": "sonbahar / güz",
+                    "note": "İngiliz İngilizcesi, uluslararası standart ve edebi terim",
+                    "usage": "BrE / International / Academic & Literary",
+                    "description_tr": "Latince 'autumnus' kökenlidir. Birleşik Krallık, Avustralya ve uluslararası İngilizcede temel sözcüktür; ABD'de de daha şiirsel, zarif veya resmi bir ton istendiğinde ('autumn collection', 'autumn of life') tercih edilir.",
+                    "example_en": "The botanical garden hosts an exhibition celebrating the subtle colors of <b>autumn</b>.",
+                    "example_tr": "Botanik bahçesi, <b>sonbaharın</b> incelikli renklerini kutlayan bir sergiye ev sahipliği yapıyor.",
+                    "strength": "Standart / Edebi"
                 }
             ]
         },
@@ -156,203 +273,303 @@
                 "value": 0,
                 "word": "spring",
                 "turkish": "ilkbahar",
-                "note": "Doğrudan zıt mevsim",
-                "description_tr": "Canlanma ve doğum mevsimi, sonbaharın (çürüme ve uyku) zıttıdır.",
-                "example_en": "Spring implies life; autumn implies sleep.",
-                "example_tr": "İlkbahar yaşamı, sonbahar uykuyu ima eder."
+                "note": "Astronomik ve sembolik tam zıt mevsim",
+                "description_tr": "Doğa döngüsünde uyanış, filizlenme ve gençlik mevsimi olan 'spring', yaprak dökümü, olgunluk ve dinginlik mevsimi olan 'autumn' sözcüğünün doğrudan karşıtıdır.",
+                "example_en": "While <b>spring</b> symbolizes renewal and youth, <b>autumn</b> evokes harvest, reflection, and maturity.",
+                "example_tr": "<b>İlkbahar</b> yenilenmeyi ve gençliği simgelerken, <b>sonbahar</b> hasadı, tefekkürü ve olgunluğu çağrıştırır."
             }
         ]
     },
     "pragmatics": {
         "idioms_and_phrases": [
             {
-                "phrase": "autumn years",
-                "meaning_tr": "yaşlılık yılları, ömrün sonbaharı",
-                "register": "literary/polite",
-                "example": "He is enjoying his autumn years in peace.",
-                "example_tr": "Ömrünün sonbaharını huzur içinde geçiriyor."
+                "phrase": "the autumn of one's life / career",
+                "meaning_tr": "ömrün veya kariyerin sonbaharı; olgunluk, bilgelik ve yavaş yavaş geri çekilme dönemi",
+                "register": "literary / formal",
+                "example": "In <b>the autumn of his life</b>, the retired architect dedicated his days to mentoring young urban planners.",
+                "example_tr": "<b>Ömrünün sonbaharında</b> emekli mimar günlerini genç şehir plancılarına rehberlik etmeye adadı."
             },
             {
-                "phrase": "apple of one's eye",
-                "meaning_tr": "göz bebeği (Sonbahar hasat zamanı ile dolaylı ilişkili)",
-                "register": "idiomatic",
-                "example": "His daughter is the apple of his eye.",
-                "example_tr": "Kızı onun göz bebeğidir."
+                "phrase": "autumn years",
+                "meaning_tr": "yaşlılık / olgunluk yılları (saygılı ve nazik edebi ifade)",
+                "register": "polite / literary",
+                "example": "After forty years of teaching, she looked forward to spending her <b>autumn years</b> by the Aegean Sea.",
+                "example_tr": "Kırk yıllık öğretmenliğin ardından <b>olgunluk yıllarını</b> Ege Denizi kıyısında geçirmeyi dört gözle bekliyordu."
+            },
+            {
+                "phrase": "autumnal equinox",
+                "meaning_tr": "sonbahar ekinoksu (22–23 Eylül civarında gece ile gündüzün eşitlendiği gökbilimsel an)",
+                "register": "academic / scientific",
+                "example": "Astronomically, autumn begins in the Northern Hemisphere on the <b>autumnal equinox</b> around September 22.",
+                "example_tr": "Gökbilimsel olarak Kuzey Yarımküre'de sonbahar, 22 Eylül civarındaki <b>sonbahar ekinoksu</b> ile başlar."
+            },
+            {
+                "phrase": "spring-autumn romance",
+                "meaning_tr": "ilkbahar-sonbahar aşkı (genç bir kişi ile daha olgun yaştaki bir partner arasındaki ilişki; ABD'de 'May-December romance')",
+                "register": "idiomatic / journalistic",
+                "example": "The classic film explores a tender <b>spring-autumn romance</b> between a young violinist and a veteran conductor.",
+                "example_tr": "Klasik film, genç bir kemancı ile kıdemli bir orkestra şefi arasındaki zarif bir <b>ilkbahar-sonbahar aşkını</b> işliyor."
+            },
+            {
+                "phrase": "autumn term (UK) / fall semester (US)",
+                "meaning_tr": "güz dönemi (okulların ve üniversitelerin yeni akademik yıla başladığı sonbahar yarıyılı)",
+                "register": "neutral / academic",
+                "example": "International exchange students must submit their housing applications before the <b>autumn term</b> starts.",
+                "example_tr": "Uluslararası değişim öğrencilerinin <b>güz dönemi</b> başlamadan önce konaklama başvurularını iletmeleri gerekiyor."
             }
         ],
         "sociolinguistics": {
-            "topic": "Academic Calendar",
-            "note_en": "In Western culture, 'Autumn' marks the beginning of the 'New Year' for schools and universities. It symbolizes a fresh start mentally, despite nature going to sleep.",
-            "note_tr": "Batı kültüründe sonbahar, okulların açılmasıyla 'zihinsel başlangıç' dönemidir. Doğa uykuya dalarken, insan hayatı (iş/okul) hızlanır."
+            "topic": "The 'Second New Year', Poetic Melancholy, and Hemispheric Reversal",
+            "note_en": "Across Europe, North America, and Turkey, autumn functions sociologically as a 'second New Year': while nature slows down, schools reopen, universities begin the autumn term, and cultural institutions launch new seasons. Linguistically, global English speakers must also be mindful of hemispheric bias—saying 'autumn in October' reflects Northern Hemisphere norms, whereas in Australia, New Zealand, and South Africa, autumn runs from March to May.",
+            "note_tr": "Avrupa, Kuzey Amerika ve Türkiye'de sonbahar sosyolojik açıdan âdeta bir <b>'ikinci yeni yıl'</b> işlevi görür: Doğa uykuya hazırlanırken okullar açılır, üniversitelerde <b>autumn term</b> (güz dönemi) başlar, tiyatro ve konser salonları yeni sezonu duyurur. Kültürel çağrışım olarak da Türk ve İngiliz edebiyatında hüzünle olgunluk arasındaki ince dengeyi (Romantik şairlerin melankolisi) temsil eder. Ayrıca küresel İngilizcede yarımküre farkını unutmamak gerekir: Kuzey Yarımküre'de eylül–kasım olan <b>autumn</b>, Avustralya ve Yeni Zelanda gibi Güney Yarımküre ülkelerinde mart–mayıs aylarıdır."
         }
     },
     "cultural_context": {
         "register": {
-            "level": "neutral/formal",
-            "description": "'Fall' daha gündelik, 'Autumn' biraz daha şiirsel veya resmidir."
+            "level": "neutral / slightly formal",
+            "description": "Gündelik konuşmadan yüksek akademik metinlere ve şiire kadar her düzlemde kullanılan temel bir sözcüktür. Amerikan İngilizcesindeki daha gündelik <b>fall</b> kelimesine kıyasla <b>autumn</b>, özellikle moda, edebiyat ve uluslararası İngilizcede bir kademe daha zarif ve resmi bir tını taşır."
         },
         "inclusive_language": {
-            "title": "N/A",
-            "content": "Nötr."
+            "title": "Yaş Dostu Dil: 'Autumn Years' Kullanımının Sınırları",
+            "content": "Mevsim adı olarak <b>autumn</b> tamamen nötrdür. Ancak mecazi kullanımda <b>autumn years</b> veya <b>in the autumn of one's life</b> ifadeleri, yaşlılığı kaba ya da olumsuz bir ton yerine saygılı ve şiirsel biçimde anlatmak için tercih edilir. Bununla birlikte insan kaynakları, tıp veya sosyal politika gibi nesnel alanlarda gereksiz edebi örtmecelerden kaçınıp doğrudan <b>older adults</b> veya <b>later life</b> ifadelerini kullanmak daha kapsayıcı ve profesyonel kabul edilir."
         },
         "grammar_nuance": {
-            "title": "Silent N",
-            "content": "Kelimenin sonundaki 'n' harfi okunmaz (Silent Letter). 'O-tım' (Autumn) şeklinde okunur. Ancak 'Autumnal' türevinde 'n' okunur."
+            "title": "Sessiz 'N' Kuralı (autumn vs. autumnal) ve Küçük Harf Yazımı",
+            "content": "<b>1) Sessiz 'n' (Silent N):</b> İngilizcede kelime sonundaki <b>-mn</b> bileşiminde sondaki <b>n</b> harfi okunmaz: <b>autumn</b> (/ˈɔː.təm/), <b>column</b> (/ˈkɒl.əm/), <b>solemn</b> (/ˈsɒl.əm/), <b>condemn</b> (/kənˈdem/). Ancak kelimeye sesliyle başlayan bir ek geldiğinde gizlenen <b>n</b> geri döner: <b>autumnal</b> (/ɔːˈtʌm.nəl/), <b>columnist</b>, <b>solemnity</b>, <b>condemnation</b>!<br><b>2) Küçük Harf Kuralı:</b> Aylar (<i>October</i>) ve günler (<i>Friday</i>) büyük harfle yazılır ama <b>autumn</b> cümle içinde asla büyük harfle yazılmaz (<i>in autumn</i>, NOT <i>*in Autumn</i>)."
         },
         "business_english": {
-            "title": "Fashion & Retail",
-            "content": "Perakende sektöründe 'AW' (Autumn/Winter) koleksiyonları çok önemli bir terimdir.",
+            "title": "Moda (AW Koleksiyonları), Mali Q3/Q4 Döngüsü ve Akademik Takvim",
+            "content": "İş dünyasında <b>autumn</b> stratejik bir ticari dönemdir:<br>1) <b>Perakende ve Moda:</b> Markalar yılın en yüksek kârlı sezonunu <b>AW (Autumn/Winter) Collection</b> olarak planlar ve eylüldeki <i>back-to-school</i> (okula dönüş) harcama dalgasıyla satışlara hız verir.<br>2) <b>Mali Takvim (Fiscal Q3/Q4):</b> Pek çok şirket için sonbahar, üçüncü çeyreğin kapanışı (<b>Q3</b>) ve yıl sonu hedeflerinin belirlendiği kritik dördüncü çeyreğin (<b>Q4</b>) başlangıcıdır; tarım emtialarında ise hasat verimi (<b>harvest yield</b>) fiyatları belirler.<br>3) <b>Eğitim ve Eko-Turizm:</b> Üniversiteler yeni bütçe ve öğrenci alımını <b>autumn term</b> üzerinden yönetirken, turizm sektörü sonbahar yaprak dökümü turlarını (<b>autumn foliage tourism / leaf-peeping</b>) büyüyen bir niş pazar olarak değerlendirir.",
             "keywords": [
-                "AW Collection",
-                "seasonal sales"
+                "AW collection",
+                "autumn term",
+                "Q3/Q4 seasonal cycle",
+                "harvest yield",
+                "foliage tourism"
             ]
         },
         "trivia": {
-            "title": "Kelime Kökeni",
-            "content": "16. yüzyıla kadar İngilizcede bu mevsime sadece 'Harvest' (Hasat) denirdi. Şehirleşme arttıkça hasat kelimesi azaldı, Latince 'Autumnus' ve Germen 'Fall of the leaf' (Yaprak dökümü -> Fall) yaygınlaştı."
+            "title": "Eskiden Adı 'Harvest' İdi: İngiltere 'Autumn'u, Amerika 'Fall'u Nasıl Seçti?",
+            "content": "16. yüzyıla kadar İngilizcede bu mevsime yalnızca <b>harvest</b> (hasat) deniyordu. Kent yaşamı büyüdükçe çiftçilikle doğrudan bağı kopan şehirli İngilizler, hasat yerine Latince kökenli <b>autumn</b> ile şiirsel <b>fall of the leaf</b> (yaprağın düşüşü → <b>fall</b>) ifadelerini birlikte kullanmaya başladı. 17. yüzyılda Kuzey Amerika'ya göçen İngilizler o dönemde Londra'da çok popüler olan <b>fall</b> sözcüğünü yanlarında götürdü; İngiltere ise zamanla <b>autumn</b> sözcüğünde karar kıldı. Ayrıca İngiliz Romantik şairi <b>John Keats</b>'in 1819 tarihli ünlü <i>'To Autumn'</i> (Sonbahara) şiiri, kelimeyi <i>'Season of mists and mellow fruitfulness'</i> (Sislerin ve olgun bereketin mevsimi) dizesiyle edebiyat tarihine kazıdı."
         }
     },
     "exam_strategies": {
         "frequency": {
-            "yds": 30,
-            "yokdil": 25,
-            "ydt": 40,
-            "description": "Mevsimler temel kelimelerdir. Paragraf sorularında zaman belirleci olarak kritiktir."
+            "yds": 38,
+            "yokdil": 42,
+            "ydt": 55,
+            "description": "YDT, YDS ve YÖKDİL Fen/Sosyal metinlerinde iklim değişikliği, kuş göçü, tarım/hasat, edebiyat ve zaman-edat sorularında düzenli olarak yer alır. Özellikle UK 'autumn' / US 'fall' eşleştirmesi ve 'autumnal' sıfatı önemli sınav kazandırıcılarıdır."
         },
         "vocabulary": [
             {
-                "title": "Season Adjectives",
-                "content": "Sıfat sorularında 'autumnal' (sonbahara özgü) şıklarda çıkabilir. 'Wintry' (kışa özgü) ve 'Summery' (yaza özgü) ile birlikte bilinmelidir.",
-                "example": "An <b>autumnal</b> breeze.",
-                "example_tr": "Sonbahara özgü (serin) bir esinti."
+                "title": "UK 'autumn' ↔ US 'fall' Eşleştirmesi ve İsim/Fiil Ayrımı",
+                "content": "Amerikan kaynaklı YDS ve YÖKDİL parçalarında <b>fall</b> sözcüğü 'düşmek' fiili olarak değil, <b>autumn</b> (sonbahar) anlamında isim olarak geçebilir. Özellikle <b>in the fall</b>, <b>late fall</b> veya <b>fall migration</b> kalıplarında <b>fall = autumn</b> olduğunu anında fark edin; soru şıklarında metindeki <b>fall</b> kelimesi <b>autumn</b> ile yeniden ifade (paraphrase) edilebilir.",
+                "example": "Monarch butterflies begin their southward journey in <b>the fall</b> (paraphrase: <b>in autumn</b>).",
+                "example_tr": "Kral kelebekleri güneye doğru yolculuklarına <b>sonbaharda</b> başlar."
+            },
+            {
+                "title": "Mevsim Sıfatları Dörtlüsü ve Ekoloji Sözlüğü",
+                "content": "YDS/YÖKDİL kelime sorularında <b>autumnal</b> (sonbahara özgü, serin/olgun) sıfatı; <b>wintry</b> (kışa özgü), <b>summery</b> (yaza özgü) ve <b>vernal</b> (ilkbahara özgü) ile birlikte karşınıza çıkabilir. Ekoloji parçalarında ise <b>autumn foliage</b> (sonbahar yaprak örtüsü), <b>deciduous</b> (yaprak döken) ve <b>equinox</b> (ekinoks) kümesi sıkça bir arada geçer.",
+                "example": "As temperatures dip, <b>deciduous</b> forests display brilliant <b>autumnal</b> foliage before shedding their leaves.",
+                "example_tr": "Sıcaklıklar düştükçe <b>yaprak döken</b> ormanlar, yapraklarını dökmeden önce göz alıcı <b>sonbahar</b> yaprak renklerini sergiler."
+            },
+            {
+                "title": "Mecazi Anlam (Restatement / Yakın Anlam Soruları)",
+                "content": "YDT ve YDS yakın anlam sorularında <b>in the autumn of his career / life</b> ifadesi geçtiğinde mevsimden değil, <b>later / final / mature stage</b> (kariyerinin veya ömrünün son/olgunluk evresi) anlamından söz edildiğini unutmayın.",
+                "example": "In the <b>autumn</b> of his political career (= during the <b>final years</b> of his career), he focused on diplomacy.",
+                "example_tr": "Siyasi kariyerinin <b>sonbaharında</b> (= kariyerinin son yıllarında) diplomasiye odaklandı."
             }
         ],
         "grammar": [
             {
-                "title": "Prepositions (In/On)",
-                "content": "Mevsimlerde SADECE 'in' kullanılır. 'On autumn' YANLIŞTIR. Ancak 'On an autumn day' (bir sonbahar gününde) derken 'day' olduğu için 'on' gelir.",
-                "example": "<b>In</b> autumn (Genel) vs <b>On</b> an autumn morning (Özel gün).",
-                "example_tr": "Sonbaharda vs Bir sonbahar sabahında."
+                "title": "Edat Tuzağı: 'in autumn' vs. 'on an autumn morning'",
+                "content": "YDT/YDS edat sorularında mevsim tek başına veya bir yılla birlikteyse <b>in</b> (<b>in autumn</b>, <b>in the autumn of 2019</b>), ancak mevsim adı bir gün veya gün bölümünü niteliyorsa <b>on</b> (<b>on a rainy autumn afternoon</b>) kullanılır. Ayrıca <b>last / next / this / every autumn</b> kalıplarının önüne hiç edat (<s>in last autumn</s>) gelmez!",
+                "example": "They moved to Izmir <b>in</b> autumn, yet the contract was signed <b>on</b> a breezy autumn morning.",
+                "example_tr": "<b>Sonbaharda</b> İzmir'e taşındılar, ancak sözleşme esintili <b>bir sonbahar sabahında</b> imzalandı."
+            },
+            {
+                "title": "Büyük Harf ve Belirteç (Article) Tuzağı",
+                "content": "IELTS ve TOEFL yazma bölümlerinde mevsimleri büyük harfle yazmak (<i>*in Autumn</i>) doğrudan yazım/mekanik puan kaybına yol açar. Öte yandan genel anlamda <b>autumn</b> belirteçsiz kullanılabilirken (<i>Autumn brings cooler nights</i>), sıfatla nitelenen tekil bir sonbahar mutlaka <b>a/an</b> alır (<i>We had <b>a</b> remarkably dry autumn</i>).",
+                "example": "Although <b>autumn</b> is usually wet here, we experienced <b>an</b> unusually sunny <b>autumn</b> last year.",
+                "example_tr": "<b>Sonbahar</b> burada genellikle yağışlı geçse de geçen yıl alışılmadık derecede güneşli <b>bir sonbahar</b> yaşadık."
             }
         ],
         "reading": [
             {
-                "title": "Fall vs Autumn",
-                "content": "Metin Amerikan kaynaklıysa sürekli 'Fall' göreceksiniz. Bunu 'düşmek' fiiliyle karıştırmayın. 'In the fall' yapısındaki 'the' belirteci onun isim olduğunu gösterir.",
-                "example": "Prices drop in the fall.",
-                "example_tr": "Fiyatlar sonbaharda düşer."
+                "title": "YÖKDİL Fen: İklim Değişikliği ve Fenoloji (Delayed Autumn)",
+                "content": "Biyoloji ve çevre okuma parçalarında <b>warmer / delayed autumns</b> (ısınan / geciken sonbaharlar) teması çok popülerdir. Bu metinlerde yaprak dökümünün gecikmesi, karbon emilimi (<i>carbon uptake</i>), tarımsal hasat takviminin kayması ve göçmen kuşların besin zinciriyle uyumsuzluğu (<i>ecological mismatch</i>) gibi neden-sonuç zincirleri sorgulanır.",
+                "example": "Prolonged, warmer <b>autumns</b> can delay leaf senescence and disrupt seasonal dormancy in temperate trees.",
+                "example_tr": "Uzayan ve ısınan <b>sonbaharlar</b>, ılıman iklim ağaçlarında yaprak yaşlanmasını geciktirebilir ve mevsimsel uyku dönemini bozabilir."
+            },
+            {
+                "title": "Güney Yarımküre Detay Sorusu Tuzağı",
+                "content": "Avustralya, Yeni Zelanda, Şili, Arjantin veya Güney Afrika hakkındaki YDS/IELTS okuma parçalarında <b>autumn</b> sözcüğünün <b>March–May</b> (Mart–Mayıs) aylarını ifade ettiğini gözden kaçırmayın. Tarih-mevsim eşleştirmesi yapan detay sorularında Kuzey Yarımküre alışkanlığı çeldirici olarak kullanılır.",
+                "example": "In Melbourne, <b>autumn</b> arrives in March and brings calm, sunny days ideal for outdoor festivals.",
+                "example_tr": "Melbourne'de <b>sonbahar</b> mart ayında gelir ve açık hava festivalleri için ideal sakin, güneşli günler getirir."
             }
         ]
     },
     "morphology_tree": {
-        "root": "Autumnus (Latin)",
+        "root": "autumnus (Latince: sonbahar, hasat ve olgunlaşma mevsimi)",
         "family_members": [
             {
                 "pos": "noun",
                 "word": "autumn",
                 "level": "A1",
-                "suffix": "N/A",
-                "note": "sonbahar",
-                "example": "Autumn comes after summer.",
-                "example_tr": "Sonbahar yazdan sonra gelir."
+                "suffix": "root (sessiz 'n')",
+                "note": "Sonbahar, güz; mecazen ömrün veya bir dönemin olgunluk/son evresi (/ˈɔː.təm/)",
+                "example": "The valley turns shades of copper and gold every <b>autumn</b>.",
+                "example_tr": "Vadi her <b>sonbaharda</b> bakır ve altın tonlarına bürünür."
             },
             {
                 "pos": "adjective",
                 "word": "autumnal",
                 "level": "C1",
-                "suffix": "-al",
-                "note": "sonbahara ait, sonbahar gibi (hüzünlü/olgun)",
-                "example": "An <b>autumnal</b> mood.",
-                "example_tr": "Hüzünlü (sonbahar gibi) bir ruh hali."
+                "suffix": "-al (ile ilgili; 'n' okunur!)",
+                "note": "Sonbahara özgü, sonbahar gibi (serin, kızıl-sarı, olgun veya hafif hüzünlü); burada sessiz 'n' yeniden telaffuz edilir (/ɔːˈtʌm.nəl/)",
+                "example": "An <b>autumnal</b> chill settled over the lake just as the sun dipped behind the hills.",
+                "example_tr": "Güneş tepelerin ardında kaybolurken gölün üzerine <b>sonbahara özgü</b> bir serinlik çöktü."
+            },
+            {
+                "pos": "noun / adjective",
+                "word": "mid-autumn",
+                "level": "B2",
+                "suffix": "mid- (orta) + autumn",
+                "note": "Sonbahar ortası (özellikle ekim ayı ve Doğu Asya'daki ünlü Mid-Autumn Festival için kullanılır)",
+                "example": "Families gather under the full moon to share mooncakes during the <b>Mid-Autumn</b> Festival.",
+                "example_tr": "Aileler <b>Sonbahar Ortası</b> Festivali'nde dolunayın altında toplanıp ay kekleri paylaşır."
+            },
+            {
+                "pos": "adjective",
+                "word": "autumn-like",
+                "level": "B2",
+                "suffix": "-like (gibi, andıran)",
+                "note": "Sonbaharı andıran, sonbahar havasında (başka bir mevsimde serin ve puslu hava için çok doğal kullanılır)",
+                "example": "Despite being late August, a sudden cold front brought surprisingly <b>autumn-like</b> weather.",
+                "example_tr": "Ağustos sonu olmasına rağmen ani bir soğuk hava dalgası şaşırtıcı derecede <b>sonbaharı andıran</b> bir hava getirdi."
+            },
+            {
+                "pos": "adverb",
+                "word": "autumnally",
+                "level": "C2",
+                "suffix": "-al + -ly (zarf eki)",
+                "note": "Sonbahar havasıyla, sonbahara özgü biçimde (nadir ve edebi zarf)",
+                "example": "The café terrace was <b>autumnally</b> decorated with dried hydrangeas, cinnamon sticks, and warm lanterns.",
+                "example_tr": "Kafenin terası kurutulmuş ortancalar, tarçın çubukları ve sıcak fenerlerle <b>sonbahar havasında</b> süslenmişti."
             },
             {
                 "pos": "noun",
-                "word": "mid-autumn",
-                "level": "B2",
-                "suffix": "prefix",
-                "note": "sonbahar ortası",
-                "example": "Mid-autumn festival.",
-                "example_tr": "Sonbahar ortası festivali."
+                "word": "fall",
+                "level": "A2",
+                "suffix": "US counterpart (Germen kökenli eşdeğer)",
+                "note": "Amerikan ve Kanada İngilizcesindeki karşılığı ('fall of the leaf' deyiminden kısaltma; Latince kök değil ama sınav ve konuşmada zorunlu eşleşme)",
+                "example": "She plans to start her master's degree in Boston next <b>fall</b>.",
+                "example_tr": "Gelecek <b>sonbaharda</b> Boston'da yüksek lisansına başlamayı planlıyor."
             }
         ]
     },
     "pedagogy_engine": {
         "common_errors": [
             {
-                "error_id": "err_pronounce_n",
-                "incorrect": "Pronouncing the 'n' at the end (/ɔːtəmn/).",
-                "correction": "Silent N (/ɔːtəm/).",
-                "explanation": "Kelime sonundaki 'mn' kombinasyonunda 'n' genellikle düşer (Column, Damn, Autumn)."
+                "error_id": "err_silent_n_pronunciation",
+                "incorrect": "Pronouncing the final 'n' as /ˈɔː.təmn/ or /ˈaʊ.tumn/.",
+                "correction": "Pronounce it <b>/ˈɔː.təm/</b> ('o-tım') with a completely silent <b>n</b>.",
+                "explanation": "Türkçede her harf okunduğu için öğrenciler <b>autumn</b> kelimesinin sonundaki <b>n</b> harfini söyleme eğilimindedir. İngilizcede <b>-mn</b> ile biten kelimelerde sondaki <b>n</b> düşer (<i>column, solemn, condemn, autumn</i>). Ancak sıfat türevi <b>autumnal</b> (/ɔːˈtʌm.nəl/) kelimesinde <b>n</b> açıkça okunur."
+            },
+            {
+                "error_id": "err_capitalizing_seasons",
+                "incorrect": "My favorite season is Autumn because the weather is mild.",
+                "correction": "My favorite season is <b>autumn</b> because the weather is mild.",
+                "explanation": "İngilizcede aylar (<i>September, October</i>) ve günler (<i>Monday</i>) büyük harfle başlar; fakat mevsim adları (<i>spring, summer, autumn, winter</i>) cins isimdir ve cümle içinde <b>küçük harfle</b> yazılır."
+            },
+            {
+                "error_id": "err_preposition_on_autumn",
+                "incorrect": "Leaves change color on autumn, and we went hiking in a crisp autumn morning.",
+                "correction": "Leaves change color <b>in autumn</b>, and we went hiking <b>on</b> a crisp autumn morning.",
+                "explanation": "Mevsimin kendisi için <b>in</b> (<b>in autumn</b> / <b>in the autumn of 2024</b>), mevsimin nitelediği belirli bir gün ya da gün bölümü içinse <b>on</b> (<b>on a crisp autumn morning</b>) kullanılır."
             }
         ],
         "exam_prep": {
-            "ielts_tag": "Describe a favorite time",
-            "tip": "Speaking Part 2'de 'favorite season' sorulursa, 'autumn' demek size renkleri (vibrant, golden, rust), havayı (crisp, chilly) ve hisleri (cozy, melancholic) anlatmak için zengin bir kelime hazinesi sunar.",
+            "ielts_tag": "IELTS Speaking Part 2 (Favorite Season), Writing Task 2 & YDS/YDT",
+            "tip": "IELTS Speaking Part 2'de 'Describe your favorite season of the year' sorusunda <b>autumn</b> seçmek size Band 7–8+ kelime hazinesi sergileme fırsatı verir. Sadece 'nice' veya 'cool' demek yerine <b>crisp autumn air</b>, <b>vibrant golden foliage</b>, <b>autumnal equinox</b>, <b>cozy atmosphere</b> ve <b>seasonal transition</b> ifadelerini doğalca kullanın; Writing bölümünde ise mevsim adını daima küçük harfle yazmaya özen gösterin.",
             "keywords": [
-                "cozy",
-                "foliage",
-                "scenery"
+                "crisp autumn air",
+                "vibrant foliage",
+                "autumnal equinox",
+                "seasonal transition",
+                "cozy atmosphere"
             ]
         },
         "gamification": {
-            "challenge_type": "gap_fill",
-            "question": "Farmers are busy with the harvest in ___.",
-            "answer": "autumn",
+            "challenge_type": "multiple_choice",
+            "question": "Deciduous trees shed their golden leaves _______, yet we still went hiking _______ a crisp autumn morning.",
+            "answer": "in autumn / on",
             "distractors": [
-                "spring",
-                "winter",
-                "night"
+                "on autumn / in",
+                "in Autumn / at",
+                "at autumn / on"
             ]
         }
     },
     "word_journey": {
         "timeline": [
             {
-                "era": "Latin",
+                "era": "Antik İtalya / Etrüsk & Erken Latince (MÖ ~500)",
+                "word": "*autu- / auctumnus",
+                "meaning": "Kesin kökeni tartışmalı olmakla birlikte Etrüskçe 'yılın geçişi' anlamındaki bir kökten veya Latince 'augere' (artmak, bereketlenmek) fiilinden beslendiği düşünülür."
+            },
+            {
+                "era": "Klasik Latince (MÖ 1. yy – MS 2. yy)",
                 "word": "autumnus",
-                "meaning": "season of harvest / drying up"
+                "meaning": "Hasat, olgunlaşma ve yılın üçüncü mevsimi (Romalı yazarlar ürünlerin toplandığı ve havaların serinlediği dönem için kullanırdı)."
             },
             {
-                "era": "Old French",
-                "word": "autompne",
-                "meaning": "autumn"
+                "era": "Eski Fransızca (13. – 14. yy)",
+                "word": "autompne / automne",
+                "meaning": "Latince 'autumnus' Fransızcaya geçerek son hecesini kısalttı; Chaucer döneminde İngilizceye girdi."
             },
             {
-                "era": "Modern English",
-                "word": "autumn",
-                "meaning": "The season"
+                "era": "Erken Modern İngilizce (16. – 17. yy)",
+                "word": "autumn vs. harvest vs. fall of the leaf",
+                "meaning": "Eski İngilizce 'harvest' (hasat) yerini şehirlerde 'autumn' ve 'fall of the leaf' (kısaca 'fall') sözcüklerine bıraktı."
+            },
+            {
+                "era": "Modern Küresel İngilizce (Günümüz)",
+                "word": "autumn (BrE/Intl) / fall (AmE)",
+                "meaning": "Birleşik Krallık ve uluslararası standartta 'autumn', Kuzey Amerika günlük dilinde 'fall' yerleşti; 'autumn' dünya çapında edebi ve resmi zarafetini korudu."
             }
         ],
         "turkish_cognate_hint": {
-            "connection_type": "Mnemonic (Sound)",
-            "story": "Kelimenin okunuşu **'O-tım'** (Atım) gibidir. Sonbaharda her yer sararır ve **'Altın'** gibi olur.  **'O-TIM'** -> **'AL-TIN'**. Ses benzerliğinden ve sarı renginden (Golden Autumn) hatırlayabilirsiniz.",
-            "example": "Autumn is Golden. (Sonbahar Altındır)."
+            "word": "O-tım (Autumn) → Altın Sonbahar!",
+            "connection_type": "Ses Benzerliği ve Görsel Çağrışım (Sound Mnemonic)",
+            "story": "İngilizce <b>autumn</b> kelimesinin sonundaki <b>'n'</b> harfi tamamen sessizdir ve kelime <b>'O-tım'</b> (/ˈɔː.təm/) diye okunur. Kulağa Türkçedeki <b>'Altın'</b> sözcüğüne çok yakın gelir! Sonbaharda tüm ormanların, parkların ve yaprakların <b>altın</b> sarısına büründüğünü (<b>golden autumn</b>) gözünüzde canlandırın: <b>O-tım → Altın → Altın Sonbahar!</b> Bu çağrışım hem anlamı hem de sondaki <b>'n'</b> harfini okumamayı tek seferde akılda tutar.",
+            "example": "<b>Autumn</b> (/ˈɔː.təm/ ≈ 'o-tım') → <b>Altın</b> sarısı yapraklar = Golden <b>autumn</b>!"
         }
     },
     "stories": {
         "A1": {
-            "tr": "Ben <strong>Sonbahar</strong>ı seviyorum. Hava çok sıcak değil. Ağaçlar sarı ve kırmızı. Parkta yürüyoruz. Okul <strong>sonbahar</strong>da başlar. Rüzgarlı günleri severim.",
-            "en": "I like <strong>autumn</strong>. The weather is not very hot. The trees are yellow and red. We walk in the park. School starts in <strong>autumn</strong>. I like windy days."
+            "tr": "Ben <strong>sonbaharı</strong> çok seviyorum. Hava artık çok sıcak değil, hafif serin ve rüzgârlı. Parktaki ağaçlar sarı, turuncu ve kırmızı oluyor. Her hafta sonu ailemle <strong>sonbahar</strong> yapraklarının arasında yürüyoruz. Okullar <strong>sonbaharda</strong> açılıyor ve akşamları evde sıcak çay içiyoruz.",
+            "en": "I love <strong>autumn</strong> very much. The weather is not very hot anymore; it is cool and breezy. The trees in the park turn yellow, orange, and red. Every weekend, I walk through the <strong>autumn</strong> leaves with my family. School starts in <strong>autumn</strong>, and we drink warm tea at home in the evenings."
         },
         "A2": {
-            "tr": "Geçen <strong>sonbahar</strong> Londra'daydım. Orada insanlar genellikle 'Fall' yerine '<strong>Autumn</strong>' derler. Parklardaki yapraklar çok güzeldi. Bol bol fotoğraf çektim. <strong>Sonbahar</strong> havası biraz serindi, bu yüzden ceketimi giydim. Sıcak kahve içmek için harika bir zamandı.",
-            "en": "Last <strong>autumn</strong> I was in London. People there usually say '<strong>Autumn</strong>' instead of 'Fall'. The leaves in the parks were very beautiful. I took many photos. The <strong>autumn</strong> weather was a bit crisp, so I wore my jacket. It was a great time to drink hot coffee."
+            "tr": "Geçen <strong>sonbahar</strong> Londra'daki kuzenimi ziyaret ettim. Orada insanlar Amerika'daki gibi 'fall' yerine neredeyse her zaman <strong>sonbahar</strong> karşılığı olarak 'autumn' kelimesini kullanıyor. Hyde Park'taki yaşlı ağaçların renkleri o kadar güzeldi ki yüzlerce fotoğraf çektim. Serin bir <strong>sonbahar</strong> sabahında ceketimi giyip sıcak kahvemi aldım ve yürüyüşe çıktım. <strong>Sonbahar</strong> mevsimi büyük şehirleri bile daha sakin ve samimi yapıyor.",
+            "en": "Last <strong>autumn</strong>, I visited my cousin in London. People there almost always say <strong>autumn</strong> instead of the American word 'fall'. The colors of the old trees in Hyde Park were so lovely that I took hundreds of photos. On a crisp <strong>autumn</strong> morning, I put on my jacket, grabbed a hot coffee, and went for a walk. <strong>Autumn</strong> makes even big cities feel calmer and friendlier."
         },
         "B1": {
-            "tr": "Türkiye'de <strong>sonbahar</strong> (güz), melankolik bir mevsimdir. Yaz biter ve insanlar şehre döner. Şairler genellikle <strong>sonbahar</strong> hakkında şiirler yazarlar. Buna 'hüzün mevsimi' derler. Ama ben katılmıyorum. Bence <strong>sonbahar ortası</strong> (mid-<strong>autumn</strong>) doğanın en renkli zamanıdır. Ormanlar sanki bir tablu gibidir.",
-            "en": "In Turkey, <strong>autumn</strong> is a melancholic season. Summer ends and people return to the city. Poets often write poems about <strong>autumn</strong>. They call it the 'season of sadness'. But I disagree. I think <strong>mid-autumn</strong> is the most colorful time of nature. The forests are like a painting."
+            "tr": "Pek çok şair <strong>sonbaharı</strong> hüzün mevsimi olarak anlatır; yaz tatili biter, okullar ve işler hızlanır, akşamlar daha erken çöker. Oysa ben <strong>sonbahar ortasının</strong> yılın en ilham verici zamanı olduğuna inanıyorum. Özellikle ekim ayında Bolu ormanlarına gittiğinizde doğa âdeta yaşayan bir yağlı boya tabloya dönüşür. Üstelik serinleyen hava insana taze bir enerji verir; yeni kitaplara başlamak ve hedefler belirlemek için <strong>sonbahardan</strong> daha güzel bir mevsim yoktur.",
+            "en": "Many poets describe <strong>autumn</strong> as a season of sadness; summer holidays end, school and work speed up, and evenings arrive much earlier. Yet I believe <strong>mid-autumn</strong> is the most inspiring time of the year. Especially when you visit the forests of Bolu in October, nature turns into a living oil painting. Moreover, the cooling air gives people fresh energy; there is no better season than <strong>autumn</strong> to start new books and set fresh goals."
         },
         "B2": {
-            "tr": "Amerikalı arkadaşım sürekli 'Fall' kelimesini kullanırken, ben '<strong>Autumn</strong>' demeyi tercih ediyorum. Bu kelime bana daha zarif (elegant) geliyor. İkimiz de aynı mevsimi sevsek de, kelime tercihlerimiz farklı. O 'yaprak dökümünü' (falling) vurguluyor, ben ise Latince kökenli klasik bir terimi. Her şeye rağmen, <strong>sonbahar</strong>ın getirdiği o serin (<strong>autumnal</strong>) esinti ikimizi de mutlu ediyor.",
-            "en": "While my American friend constantly uses the word 'Fall', I prefer to say '<strong>Autumn</strong>'. This word sounds more elegant to me. Although we both love the same season, our word choices are different. He emphasizes the 'falling' of leaves, while I emphasize a classical term of Latin origin. Regardless, that crisp <strong>autumnal</strong> breeze makes us both happy."
+            "tr": "Boston'dan gelen değişim öğrencisi arkadaşım sürekli 'güz' anlamında 'fall' derken, İngiltere'de büyüyen ev arkadaşım ısrarla 'autumn' sözcüğünü seçiyor. Bir akşam kahve içerken bu kelime farkını konuştuk: Meğer biri doğrudan yaprakların dökülüşünü vurgularken, diğeri Latince kökenli klasik bir mirası taşıyormuş. Ağustos sonunda bastıran <strong>sonbaharı andıran</strong> serin bir rüzgârda yürürken ikimiz de aynı noktada buluştuk. Adına ne dersek diyelim, yaklaşan <strong>sonbaharın</strong> ferahlığı ve o <strong>sonbahara özgü</strong> altın ışık hepimizi aynı sessiz mutlulukta birleştiriyordu.",
+            "en": "While my exchange-student friend from Boston constantly says 'fall', my flatmate who grew up in England insists on using <strong>autumn</strong>. One evening over coffee, we talked about this difference: one word highlights the falling leaves, whereas the other carries a classical Latin heritage. Walking through a surprisingly <strong>autumn-like</strong> breeze at the end of August, we both agreed on one thing. Whatever name we choose, the freshness of approaching <strong>autumn</strong> and that soft <strong>autumnal</strong> golden light bring us all the same quiet joy."
         },
         "C1": {
-            "tr": "Küresel ısınma nedeniyle mevsimlerin döngüsü değişiyor. Artık bildiğimiz o klasik <strong>sonbahar</strong> günlerini daha geç yaşıyoruz. Bilim insanları, 'sıcak <strong>sonbahar</strong>ların' tarım üzerindeki etkisini tartışıyor. Hasat zamanlaması şaşıyor. Eğer <strong>sonbahar</strong> (hasat zamanı) tahmin edilebilir olmazsa, gıda tedariki risk altına girer. Doğa, takvimdeki <strong>sonbahar</strong>a değil, termometredeki sıcaklığa tepki verir.",
-            "en": "Due to global warming, the cycle of seasons is changing. We now experience those classic <strong>autumn</strong> days much later. Scientists are discussing the impact of 'warm <strong>autumns</strong>' on agriculture. Harvest timing is getting confused. If <strong>autumn</strong> becomes unpredictable, food supply is at risk. Nature reacts to the temperature on the thermometer, not the <strong>autumn</strong> on the calendar."
+            "tr": "İklim bilimciler, küresel ısınmanın yalnızca yaz sıcaklarını artırmakla kalmayıp alışık olduğumuz <strong>sonbahar</strong> takvimini de kaydırdığına dikkat çekiyor. Avrupa ve Anadolu'da giderek uzayan, alışılmadık derecede ılıman <strong>sonbaharlar</strong>, yaprak döken ağaçların kış uykusuna geçişini geciktiriyor. Bu durum ilk bakışta hoş bir pastırma yazı gibi görünse de zeytin ve üzüm hasadından göçmen kuşların beslenme döngüsüne kadar hassas ekolojik dengeleri sarsıyor. Doğa takvimdeki <strong>sonbahar</strong> ekinoksuna değil, toprağın nemine ve termometredeki gerçek düşüşe yanıt veriyor; bu yüzden iklim politikaları <strong>sonbahara özgü</strong> bu sessiz değişimleri de yakından izlemek zorunda.",
+            "en": "Climate scientists warn that global warming does not merely intensify summer heatwaves; it is also shifting the familiar rhythm of <strong>autumn</strong>. Increasingly prolonged and unusually mild <strong>autumns</strong> across Europe and Anatolia are delaying the transition of deciduous trees into winter dormancy. Although this may feel at first like a pleasant Indian summer, it disrupts delicate ecological balances ranging from olive and grape harvests to the feeding cycles of migratory birds. Nature responds not to the <strong>autumn</strong> equinox printed on a calendar, but to soil moisture and actual drops in temperature—which is why climate policy must closely monitor these quiet <strong>autumnal</strong> shifts."
         },
         "C2": {
-            "tr": "Edebiyatta 'ömrün <strong>sonbahar</strong>ı' (<strong>autumn</strong> years), yaşlılığın başlangıcı için kullanılan güçlü bir metafordur. Bu, bir son değil, bir olgunluk dönemidir. Gençliğin fırtınalı baharı bitmiş, yerini bilgelik ve dinginliğe bırakmıştır. Tıpkı <strong>sonbahar</strong>a özgü (<strong>autumnal</strong>) bir güneş gibi; yakmaz ama ısıtır. İnsan bu evrede, hayatın hasadını toplar ve geçmişine altın renkli bir pencereden bakar.",
-            "en": "In literature, 'the <strong>autumn</strong> years' is a powerful metaphor used for the onset of old age. This is not an end, but a period of maturity. The stormy spring of youth is over, replaced by wisdom and tranquility. Just like an <strong>autumnal</strong> sun; it does not burn but warms. In this phase, one reaps the harvest of life and looks back at their past through a golden-colored window."
+            "tr": "Edebiyatta bir insanın ömrünün <strong>sonbaharı</strong>, çoğu kez yanlış anlaşıldığı gibi bir çöküş ya da kayıp değil, dingin bir olgunluk ve hasat dönemidir. Gençliğin fırtınalı ilkbaharı ve orta yaşın kavurucu telaşı geride kaldığında, yerini berrak bir muhakemeye ve seçici bir sükûnete bırakır. Tıpkı <strong>sonbahara özgü</strong> alçak eğimli güneşin gözü yakmadan ısıtması gibi, insan da yaşamının bu <strong>sonbahar</strong> yıllarında hem kendi hatalarını hem başkalarının kırılganlıklarını daha yumuşak bir ışık altında görür. Belki de bu yüzden şairler, baharın aceleci coşkusundan çok <strong>sonbahar ortasının</strong> ölçülü ihtişamına ve bilgece vakarını koruyan zamansız dinginliğine övgüler düzmüştür.",
+            "en": "In literature, the <strong>autumn</strong> of a person's life is not, as is often misunderstood, mere decline or loss, but a serene season of maturity and harvest. Once the stormy spring of youth and the scorching urgency of midlife recede, they give way to lucid judgment and selective stillness. Much like a low-angled <strong>autumnal</strong> sun that warms without blinding, one learns during these <strong>autumn</strong> years to view both personal missteps and human fragility in a gentler light. Perhaps that is why poets have so often praised not the hurried exuberance of spring, but the measured splendor of <strong>mid-autumn</strong> and the timeless poise of a season that knows how to let go with grace."
         }
     }
 }

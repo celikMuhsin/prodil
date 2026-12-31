@@ -1,0 +1,608 @@
+{
+    "id": "bicycle",
+    "meta": {
+        "cefr_level": "A1",
+        "frequency_band": "High Frequency",
+        "part_of_speech": [
+            "noun",
+            "verb"
+        ]
+    },
+    "phonetics": {
+        "ipa": "/ˈbaɪ.sɪ.kəl/",
+        "syllabification": [
+            "bi",
+            "cy",
+            "cle"
+        ]
+    },
+    "definitions": [
+        {
+            "sense_id": "def_1",
+            "core_meaning_en": "A human-powered vehicle with two wheels mounted in a metal or carbon frame, driven by foot pedals and steered by handlebars.",
+            "core_meaning_tr": "İnsan gücüyle çalışan, pedallarla hareket ettirilen ve gidonla yönlendirilen iki tekerlekli taşıt; bisiklet.",
+            "context_tags": [
+                "transport",
+                "daily_life",
+                "sport"
+            ],
+            "grammar_pattern": "ride a bicycle | by bicycle (zero article) | on a bicycle (countable)",
+            "example": {
+                "sentence": "Look! The little boy is going to fall off his <b>bicycle</b>.",
+                "translation": "Bak! Küçük çocuk <b>bisikletinden</b> düşecek."
+            }
+        },
+        {
+            "sense_id": "def_2",
+            "core_meaning_en": "A stationary indoor fitness machine shaped like a bicycle, equipped with pedals and adjustable resistance for cardiovascular exercise.",
+            "core_meaning_tr": "Evde veya spor salonunda kardiyovasküler egzersiz yapmak için kullanılan sabit egzersiz bisikleti.",
+            "context_tags": [
+                "fitness",
+                "health",
+                "gym"
+            ],
+            "grammar_pattern": "an exercise/stationary bicycle | pedal on a stationary bicycle (countable)",
+            "example": {
+                "sentence": "After her knee surgery, the physiotherapist advised her to warm up on a stationary <b>bicycle</b> for fifteen minutes every day.",
+                "translation": "Diz ameliyatından sonra fizyoterapisti ona her gün on beş dakika sabit <b>bisiklette</b> ısınmasını tavsiye etti."
+            }
+        },
+        {
+            "sense_id": "def_3",
+            "core_meaning_en": "To ride or travel on a bicycle from one place to another, especially for commuting, leisure, or touring.",
+            "core_meaning_tr": "Bisiklet sürmek; bir yerden bir yere bisikletle gitmek veya seyahat etmek.",
+            "context_tags": [
+                "transport",
+                "travel",
+                "outdoor"
+            ],
+            "grammar_pattern": "bicycle + to / along / across / through + [place] (intransitive verb)",
+            "example": {
+                "sentence": "Every autumn, groups of university students <b>bicycle</b> along the Aegean coast to raise awareness for clean transport.",
+                "translation": "Her sonbahar üniversite öğrencisi grupları temiz ulaşım farkındalığı yaratmak için Ege kıyısı boyunca <b>bisiklet sürer</b>."
+            }
+        },
+        {
+            "sense_id": "def_4",
+            "core_meaning_en": "A rapid pedaling motion made with the legs in the air, used in abdominal fitness routines or in football to strike the ball overhead.",
+            "core_meaning_tr": "Karın egzersizlerinde veya futbolda rövaşata vuruşu sırasında bacaklarla havada yapılan bisiklet çevirme hareketi.",
+            "context_tags": [
+                "sports",
+                "football",
+                "fitness"
+            ],
+            "grammar_pattern": "a bicycle kick | bicycle crunches (attributive noun)",
+            "example": {
+                "sentence": "In the final minute of the match, the striker scored a breathtaking <b>bicycle</b> kick that brought the entire stadium to its feet.",
+                "translation": "Maçın son dakikasında forvet, tüm stadyumu ayağa kaldıran nefes kesici bir <b>rövaşata</b> golü attı."
+            }
+        }
+    ],
+    "grammar_profile": {
+        "structures": [
+            {
+                "pattern": "ride a bicycle (NEVER 'drive a bicycle')",
+                "usage_level": "Core",
+                "notes_tr": "Türkçe konuşan öğrencilerin yaptığı en yaygın hatalardan biridir! Türkçede hem araba hem bisiklet için 'sürmek' fiili kullanılır; ancak İngilizcede araba, otobüs ve kamyon gibi kapalı motorlu taşıtlar için <b>drive</b>, bisiklet, motosiklet ve at gibi üzerine binilip dengede durulan araçlar için mutlaka <b>ride</b> kullanılır.",
+                "example": "She learned to <b>ride a bicycle</b> along the quiet park lane when she was only five.",
+                "example_tr": "Henüz beş yaşındayken sakin park yolunda <b>bisiklet sürmeyi</b> öğrendi."
+            },
+            {
+                "pattern": "by bicycle (Zero Article) vs. on a/my bicycle",
+                "usage_level": "Core",
+                "notes_tr": "Ulaşım yöntemini genel olarak belirtirken <b>by</b> edatından sonra kesinlikle tanımlık (<i>a, an, the</i>) veya iyelik sıfatı (<i>my, his</i>) getirilmez: <b>by bicycle</b> (<i>by a bicycle</i> hatalıdır!). Eğer belirli bir bisikletten veya kimin bisikleti olduğundan söz ediyorsanız <b>on</b> edatı kullanılır: <b>on a bicycle</b>, <b>on my bicycle</b>.",
+                "example": "Thousands of residents commute <b>by bicycle</b>, and many parents take their children to school <b>on a cargo bicycle</b>.",
+                "example_tr": "Binlerce kent sakini işe <b>bisikletle</b> gidip geliyor ve pek çok ebeveyn çocuklarını okula <b>bir kargo bisikletiyle</b> götürüyor."
+            },
+            {
+                "pattern": "get on / get off / fall off a bicycle (NEVER 'in / out of')",
+                "usage_level": "Core",
+                "notes_tr": "İngilizcede taşıtlara binme, inme ve düşme edatları aracın yapısına göre değişir. Otomobil ve taksi gibi içine girilen kapalı araçlar <i>get in / get out of</i> alırken, bisiklet ve motosiklet gibi üzerine oturulan açık araçlar <b>get on</b> (binmek), <b>get off</b> (inmek) ve <b>fall off</b> (düşmek) öbek fiilleriyle kullanılır.",
+                "example": "Please <b>get off your bicycle</b> before crossing the crowded pedestrian bridge so you do not bump into anyone.",
+                "example_tr": "Kimseye çarpmamak için kalabalık yaya köprüsünden geçmeden önce lütfen <b>bisikletinizden inin</b>."
+            },
+            {
+                "pattern": "bicycle + [noun] (Compound Noun Patterns)",
+                "usage_level": "Core",
+                "notes_tr": "<b>Bicycle</b> sözcüğü başka bir ismi niteleyerek pek çok yerleşik birleşik isim oluşturur: <b>bicycle lane</b> (bisiklet şeridi), <b>bicycle path</b> (bisiklet yolu), <b>bicycle rack</b> (bisiklet park demiri), <b>bicycle helmet</b> (bisiklet kaskı), <b>bicycle pump</b> (bisiklet pompası) ve <b>bicycle bell</b> (bisiklet zili). Niteleyici konumdaki <i>bicycle</i> daima tekil kalır.",
+                "example": "The municipality installed covered <b>bicycle racks</b> next to every metro station and painted wider <b>bicycle lanes</b>.",
+                "example_tr": "Belediye her metro istasyonunun yanına üstü kapalı <b>bisiklet park demirleri</b> yerleştirdi ve daha geniş <b>bisiklet şeritleri</b> çizdi."
+            },
+            {
+                "pattern": "bicycle (verb) + to / through / across + [place]",
+                "usage_level": "Intermediate",
+                "notes_tr": "<b>Bicycle</b> fiil olarak da kullanılabilir ve özellikle Amerikan İngilizcesinde yaygındır (İngiliz İngilizcesinde fiil olarak <b>cycle</b> daha sık tercih edilir). Geçişsiz bir fiildir; bu yüzden hemen ardından yönelme veya güzergâh bildiren bir edat (<i>to, through, across, along</i>) alır.",
+                "example": "During their summer holiday, the two friends <b>bicycled across</b> three coastal provinces in ten days.",
+                "example_tr": "Yaz tatillerinde iki arkadaş on günde üç kıyı ilini <b>bisikletle baştan başa geçti</b>."
+            }
+        ],
+        "tense_logic": {
+            "why_use_it": "Türkçe konuşan öğrenciler <b>bicycle</b> kelimesini cümleye yerleştirirken üç temel dilbilgisi noktasına dikkat etmelidir: (1) Türkçedeki 'sürmek' fiilinden kaynaklanan <i>drive</i> yerine mutlaka <b>ride</b> seçmek; (2) <b>by bicycle</b> yapısında araya <i>a/the/my</i> koymamak; (3) binmek, inmek ve düşmek için <i>in/out of/from</i> yerine <b>get on / get off / fall off</b> kullanmak.",
+            "critical_comparison": {
+                "context": "Fiil ve Sıfır Tanımlık Tuzağı: 'ride a bicycle / by bicycle' vs. 'drive a bicycle / by a bicycle'",
+                "rule": "Bisiklet açık gövdeli ve dengeyle sürülen iki tekerlekli bir araç olduğundan fiil her zaman <b>ride</b> olmalıdır. Ulaşım biçimini <b>by</b> ile ifade ederken ise tanımlık kullanılmaz (<b>by bicycle</b>); iyelik veya tanımlık kullanılacaksa edat <b>on</b> olur (<b>on my bicycle</b>).",
+                "example_wrong": "Every morning I drive my bicycle to school, while my brother goes by a bicycle.",
+                "example_wrong_tr": "Her sabah okula bisikletimi sürerim, erkek kardeşim ise bisikletle gider. (Hatalı: bisiklet için 'drive' yerine 'ride', 'by' sonrasında ise tanımlıksız 'by bicycle' kullanılır)",
+                "example_right": "Every morning I ride my bicycle to school, and my brother commutes by bicycle too.",
+                "example_right_tr": "Her sabah okula bisikletimle giderim, erkek kardeşim de bisikletle gidip gelir."
+            }
+        }
+    },
+    "sentence_progression": {
+        "description": "Kelimenin seviyelere göre kullanım karmaşıklığı",
+        "levels": [
+            {
+                "cefr": "A1",
+                "en": "I ride my bicycle in the park every Sunday.",
+                "tr": "Her pazar parkta bisikletimi sürerim.",
+                "grammar_focus": "Present Simple + Core Verb Collocation (ride a bicycle)"
+            },
+            {
+                "cefr": "A2",
+                "en": "Look! The little boy is going to fall off his bicycle because the pavement is wet.",
+                "tr": "Bak! Kaldırım ıslak olduğu için küçük çocuk bisikletinden düşecek.",
+                "grammar_focus": "Future Prediction (be going to) + Phrasal Verb (fall off)"
+            },
+            {
+                "cefr": "B1",
+                "en": "Although I usually go to work by bicycle, I took the tram today because of the heavy storm.",
+                "tr": "İşe genellikle bisikletle gitsem de şiddetli fırtına yüzünden bugün tramvaya bindim.",
+                "grammar_focus": "Contrast Clause (Although) + Zero Article (by bicycle)"
+            },
+            {
+                "cefr": "B2",
+                "en": "Cities that invest in protected bicycle lanes and affordable bike-sharing networks consistently report lower traffic congestion and cleaner air.",
+                "tr": "Korumalı bisiklet şeritlerine ve uygun fiyatlı paylaşımlı bisiklet ağlarına yatırım yapan şehirler, düzenli olarak daha düşük trafik yoğunluğu ve daha temiz hava bildiriyor.",
+                "grammar_focus": "Defining Relative Clause + Urban Sustainability Collocations"
+            },
+            {
+                "cefr": "C1",
+                "en": "Not only does commuting by bicycle strengthen cardiovascular endurance, but it also transforms how urban residents experience the human scale and rhythm of their neighborhoods.",
+                "tr": "İşe bisikletle gidip gelmek yalnızca kalp-damar dayanıklılığını güçlendirmekle kalmaz, aynı zamanda kent sakinlerinin mahallelerinin insan ölçeğini ve ritmini deneyimleme biçimini de dönüştürür.",
+                "grammar_focus": "Negative Inversion (Not only does...) + Academic Style"
+            }
+        ]
+    },
+    "collocations": {
+        "modifiers_adverbs": [
+            {
+                "turkish": "dağ (bisikleti)",
+                "word": "mountain",
+                "strength": "strong",
+                "example": "With its thick tires and strong suspension, a <b>mountain bicycle</b> handles rocky forest trails effortlessly.",
+                "example_tr": "Kalın lastikleri ve güçlü süspansiyonu sayesinde bir <b>dağ bisikleti</b> taşlı orman patikalarının üstesinden zahmetsizce gelir."
+            },
+            {
+                "turkish": "elektrikli (bisiklet)",
+                "word": "electric",
+                "strength": "strong",
+                "example": "An <b>electric bicycle</b> helps older commuters climb steep hills without arriving exhausted at the office.",
+                "example_tr": "<b>Elektrikli bir bisiklet</b>, ileri yaştaki çalışanların ofise bitkin varmadan dik yokuşları çıkmasına yardımcı olur."
+            },
+            {
+                "turkish": "katlanabilir (bisiklet)",
+                "word": "folding",
+                "strength": "strong",
+                "example": "Because his apartment has no elevator, he bought a lightweight <b>folding bicycle</b> that fits beside his desk.",
+                "example_tr": "Apartmanında asansör olmadığı için çalışma masasının yanına sığan hafif bir <b>katlanabilir bisiklet</b> aldı."
+            },
+            {
+                "turkish": "sabit / egzersiz (bisikleti)",
+                "word": "stationary",
+                "strength": "strong",
+                "example": "When winter rain makes outdoor cycling unsafe, she trains on a <b>stationary bicycle</b> at home.",
+                "example_tr": "Kış yağmuru dışarıda bisiklet sürmeyi güvensiz hale getirdiğinde evde <b>sabit bisiklet</b> üzerinde antrenman yapıyor."
+            },
+            {
+                "turkish": "ikinci el (bisiklet)",
+                "word": "second-hand",
+                "strength": "medium",
+                "example": "Many university freshmen buy a reliable <b>second-hand bicycle</b> at the beginning of the autumn semester.",
+                "example_tr": "Pek çok üniversite birinci sınıf öğrencisi güz döneminin başında sağlam bir <b>ikinci el bisiklet</b> satın alır."
+            }
+        ],
+        "verbs_preceding": [
+            {
+                "turkish": "sürmek / binmek",
+                "word": "ride",
+                "example": "In Amsterdam, children learn to <b>ride</b> a bicycle safely in traffic before they finish primary school.",
+                "example_tr": "Amsterdam'da çocuklar ilkokulu bitirmeden önce trafikte güvenli biçimde bisiklet <b>sürmeyi</b> öğrenir."
+            },
+            {
+                "turkish": "pedal çevirmek / pedallamak",
+                "word": "pedal",
+                "example": "We had to <b>pedal</b> our bicycles hard against the strong coastal wind to reach the ferry on time.",
+                "example_tr": "Feribota zamanında yetişmek için sert kıyı rüzgârına karşı bisikletlerimizin <b>pedallarını var gücümüzle çevirmek</b> zorunda kaldık."
+            },
+            {
+                "turkish": "(bisikletten) düşmek",
+                "word": "fall off",
+                "example": "He scraped his knee when he <b>fell off</b> his bicycle on a patch of loose gravel, but his helmet protected his head.",
+                "example_tr": "Gevşek çakıllı bir zeminde bisikletinden <b>düştüğünde</b> dizini sıyırdı ama kaskı başını korudu."
+            },
+            {
+                "turkish": "kilitlemek",
+                "word": "lock",
+                "example": "Always <b>lock</b> your bicycle to a fixed metal rack with a sturdy U-lock rather than leaving it unattended.",
+                "example_tr": "Bisikletinizi başıboş bırakmak yerine sağlam bir U-kilitle her zaman sabit bir metal park demirine <b>kilitleyin</b>."
+            }
+        ]
+    },
+    "lexical_nuance": {
+        "synonym_scale": {
+            "concept": "Human-Powered & Two-Wheeled Personal Transport",
+            "turkishConcept": "Pedallı ve İki Tekerlekli Kişisel Ulaşım Araçları Skalası",
+            "description": "Denge gerektirmeyen çocuk üç tekerleklisinden standart bisiklete, günlük kullanımdaki eşanlamlısı 'bike'a, elektrik destekli bisiklete ve tamamen motorlu iki tekerlekli araca uzanan güç ve kullanım skalası.",
+            "scale": [
+                {
+                    "value": 2,
+                    "word": "tricycle",
+                    "turkish": "üç tekerlekli bisiklet",
+                    "note": "Üç tekerleği sayesinde denge kurmayı gerektirmeyen, çoğunlukla küçük çocuklar veya yük taşımacılığı için tasarlanmış pedallı araçtır.",
+                    "usage": "Çocuk gelişimi, erişilebilir sürüş ve kargo taşımacılığı bağlamlarında kullanılır.",
+                    "description_tr": "İki tekerlekli bisiklete geçmeden önceki ilk basamak ya da ekstra denge sağlayan üç tekerlekli pedallı taşıttır.",
+                    "example_en": "Her three-year-old nephew proudly pedaled his bright yellow <b>tricycle</b> across the courtyard.",
+                    "example_tr": "Üç yaşındaki yeğeni parlak sarı <b>üç tekerlekli bisikletini</b> avluda gururla pedalladı.",
+                    "strength": "En Düşük"
+                },
+                {
+                    "value": 5,
+                    "word": "bicycle",
+                    "turkish": "bisiklet (standart / nötr)",
+                    "note": "İki tekerlekli, tamamen insan gücüyle çalışan aracın eksiksiz ve anlam belirsizliği taşımayan standart adıdır.",
+                    "usage": "Trafik kuralları, resmi belgeler, akademik metinler ve günlük standart İngilizcede kullanılır.",
+                    "description_tr": "Motosikletle karıştırılma ihtimali olmadan pedallı iki tekerlekli taşıtı net biçimde ifade eden temel sözcüktür.",
+                    "example_en": "Municipal regulations require every <b>bicycle</b> to have front and rear lights after sunset.",
+                    "example_tr": "Belediye yönetmelikleri gün batımından sonra her <b>bisikletin</b> ön ve arka ışığa sahip olmasını zorunlu kılar.",
+                    "strength": "Standart"
+                },
+                {
+                    "value": 6,
+                    "word": "bike",
+                    "turkish": "bisiklet / motosiklet (günlük)",
+                    "note": "<b>Bicycle</b> kelimesinin günlük konuşmada en yaygın eşanlamlı kısaltmasıdır; ancak bağlama göre <i>motorcycle</i> yerine de kullanılabilir.",
+                    "usage": "Samimi sohbetlerde, spor türlerinde (<i>mountain bike</i>) ve modern şehir dilinde (<i>bike-sharing</i>) çok sık geçer.",
+                    "description_tr": "Günlük konuşmada 'bicycle'dan daha akıcı ve samimi durur; motorlu mu pedallı mı olduğu cümlenin bağlamından anlaşılır.",
+                    "example_en": "Grab your helmet and let's go for a quick <b>bike</b> ride along the river before dinner.",
+                    "example_tr": "Kaskını kap da akşam yemeğinden önce nehir boyunca kısa bir <b>bisiklet</b> turuna çıkalım.",
+                    "strength": "Orta-Yüksek"
+                },
+                {
+                    "value": 8,
+                    "word": "e-bike",
+                    "turkish": "elektrikli bisiklet",
+                    "note": "Pedal çevirirken sürücüye bataryalı bir elektrik motoruyla destek veren modern kent içi ulaşım aracıdır.",
+                    "usage": "Sürdürülebilirlik, engebeli şehir içi ulaşım ve mikromobilite haberlerinde yaygınlaşmıştır.",
+                    "description_tr": "Klasik bisikletin çevikliğiyle elektrik motorunun yokuş kolaylığını birleştiren hibrit pedallı taşıttır.",
+                    "example_en": "Switching to an <b>e-bike</b> cut his hilly morning commute from forty minutes to under twenty.",
+                    "example_tr": "<b>Elektrikli bisiklete</b> geçmek onun yokuşlu sabah yolculuğunu kırk dakikadan yirmi dakikanın altına indirdi.",
+                    "strength": "Yüksek"
+                },
+                {
+                    "value": 10,
+                    "word": "motorcycle",
+                    "turkish": "motosiklet",
+                    "note": "Pedal gücü yerine tamamen içten yanmalı veya elektrikli motorla yüksek hızda ilerleyen iki tekerlekli motorlu taşıttır.",
+                    "usage": "Otoyol trafiği, motor sporları ve hızlı uzun mesafe ulaşımında kullanılır; ehliyet gerektirir.",
+                    "description_tr": "Aynı 'cycle' (tekerlek) kökünü paylaşsa da insan gücünden tamamen ayrılıp motorlu taşıt sınıfına geçen en güçlü araçtır.",
+                    "example_en": "Unlike a <b>bicycle</b>, a <b>motorcycle</b> requires a special driving license and mandatory vehicle insurance.",
+                    "example_tr": "Bir <b>bisikletin</b> aksine <b>motosiklet</b> özel sürücü belgesi ve zorunlu araç sigortası gerektirir.",
+                    "strength": "En Üst"
+                }
+            ]
+        },
+        "antonyms": []
+    },
+    "pragmatics": {
+        "idioms_and_phrases": [
+            {
+                "phrase": "like riding a bicycle",
+                "meaning_tr": "bisiklete binmek gibi (bir kez öğrenilince uzun yıllar geçse de asla unutulmayan beceri)",
+                "register": "idiomatic / neutral",
+                "example": "Don't worry about swimming after five years away from the pool—it's <b>like riding a bicycle</b>, your body remembers instantly.",
+                "example_tr": "Havuzdan beş yıl uzak kaldıktan sonra yüzme konusunda endişelenme; bu <b>bisiklete binmek gibidir</b>, bedenin anında hatırlar."
+            },
+            {
+                "phrase": "on your bike!",
+                "meaning_tr": "Hadi işine bak! / Çekil git! / Başka kapıya! (birini tersleyerek veya reddederek uzaklaştırma ifadesi)",
+                "register": "informal (BrE)",
+                "example": "When the salesman demanded twice the normal price for a used laptop, she told him to get <b>on his bike</b>.",
+                "example_tr": "Satıcı ikinci el dizüstü bilgisayar için normal fiyatın iki katını isteyince ona <b>işine bakmasını</b> söyledi."
+            },
+            {
+                "phrase": "bicycle kick",
+                "meaning_tr": "rövaşata (futbolda sırtı kaleye dönükken havada ters makas hareketiyle topa vurma)",
+                "register": "sports terminology",
+                "example": "Fans replayed the midfielder's acrobatic <b>bicycle kick</b> thousands of times on social media.",
+                "example_tr": "Taraftarlar orta saha oyuncusunun akrobatik <b>rövaşatasını</b> sosyal medyada binlerce kez tekrar izledi."
+            },
+            {
+                "phrase": "bicycle lane",
+                "meaning_tr": "bisiklet yolu / bisiklet şeridi (yalnızca bisikletlilere ayrılmış güvenli yol bölümü)",
+                "register": "neutral / urban planning",
+                "example": "Drivers who park illegally in the <b>bicycle lane</b> put commuters in serious danger.",
+                "example_tr": "<b>Bisiklet şeridine</b> yasa dışı park eden sürücüler işe bisikletle gidenleri ciddi tehlikeye atıyor."
+            },
+            {
+                "phrase": "bike-sharing / bicycle-sharing scheme",
+                "meaning_tr": "paylaşımlı bisiklet sistemi (belediye veya uygulama üzerinden kısa süreli kiralanabilen kent içi bisiklet ağı)",
+                "register": "neutral / urban sustainability",
+                "example": "Tourists and locals alike use the municipal <b>bicycle-sharing scheme</b> to explore the waterfront cheaply.",
+                "example_tr": "Hem turistler hem yerel halk sahil şeridini ucuza keşfetmek için belediyenin <b>paylaşımlı bisiklet sistemini</b> kullanıyor."
+            },
+            {
+                "phrase": "get back on the bicycle",
+                "meaning_tr": "düşsen de yeniden denemek; bir başarısızlıktan veya aksilikten sonra yılmadan yola devam etmek",
+                "register": "idiomatic / motivational",
+                "example": "Failing the exam once was disappointing, but she decided to <b>get back on the bicycle</b> and prepare with a stronger plan.",
+                "example_tr": "Sınavda bir kez başarısız olmak üzücüydü ama <b>yılmadan yeniden denemeye</b> ve daha güçlü bir planla hazırlanmaya karar verdi."
+            }
+        ],
+        "sociolinguistics": {
+            "topic": "İngiliz ve Amerikan İngilizcesinde 'Bicycle / Bike / Cycle' Kullanımı ve Kent Kültürü",
+            "note_en": "In everyday conversation across both the UK and the US, speakers frequently shorten 'bicycle' to 'bike' ('I rode my bike to school'). However, 'bicycle' remains the preferred term in legal texts, traffic signs, academic urban-planning studies, and children's education because it avoids any ambiguity with 'motorcycle'. As a verb, British English strongly favors 'cycle' ('I cycle to work'), whereas American English uses 'bike' or 'bicycle'. Culturally, commuting by bicycle has shifted from a marker of thrift in the mid-twentieth century to a prestigious emblem of health, sustainability, and livable cities from Copenhagen to Izmir.",
+            "note_tr": "Hem İngiltere'de hem ABD'de günlük konuşmada <b>bicycle</b> sıkça <b>bike</b> biçiminde kısaltılır (<i>I rode my bike to school</i>). Buna karşın yasalar, trafik tabelaları, akademik şehircilik çalışmaları ve eğitim materyalleri, motosikletle karışmaması için tam biçim olan <b>bicycle</b> sözcüğünü tercih eder. Fiil kullanımında İngiliz İngilizcesi <b>cycle</b> fiilini (<i>I cycle to work</i>), Amerikan İngilizcesi ise <b>bike</b> veya <b>bicycle</b> fiillerini öne çıkarır. Kültürel olarak bisikletle ulaşım, 20. yüzyıl ortasındaki tasarruf imgesinden çıkarak Kopenhag'dan İzmir'e uzanan çağdaş kentlerde sağlık, çevre bilinci ve yaşanabilir şehir kimliğinin prestijli simgesine dönüşmüştür."
+        }
+    },
+    "cultural_context": {
+        "register": {
+            "level": "neutral",
+            "description": "<b>Bicycle</b> hem gündelik dilde hem de akademik, hukuki ve teknik metinlerde güvenle kullanılan tamamen nötr bir sözcüktür. Samimi konuşmalarda yerini sıkça <b>bike</b> kısaltmasına (İngiltere ve Avustralya'da yer yer <i>pushbike</i> ifadesine) bırakır; resmi belgelerde ise kesinlik sağladığı için <b>bicycle</b> tercih edilir."
+        },
+        "inclusive_language": {
+            "title": "Trafik Gazeteciliğinde ve Erişilebilirlikte İnsan Odaklı Dil",
+            "content": "Çağdaş şehircilik ve gazetecilik rehberleri, trafik kazaları veya kent içi ulaşım haberlerinde insanları yalnızca bir araç kategorisine indirgememek için <i>'a cyclist was hit'</i> yerine <b>'a person riding a bicycle was hit'</b> gibi insan odaklı (people-first) ifadeleri teşvik eder. Ayrıca erişilebilir ulaşım kültüründe <b>adaptive bicycle</b> (uyarlanabilir bisiklet) terimi, elle çevrilen <i>handcycle</i> veya denge destekli üç tekerlekli modelleri de kapsayarak bisiklet kültürünün her fiziksel yeterlilikten bireye açık olduğunu vurgular."
+        },
+        "grammar_nuance": {
+            "title": "'Ride' vs. 'Drive' ve 'By Bicycle' Sıfır Tanımlık Kuralı",
+            "content": "İngilizcede bisikletle kurulan üç yapı hataya en açık alandır: (1) Bisiklet asla <i>drive</i> edilmez, <b>ride</b> edilir (<i>ride a bicycle</i>). (2) Genel ulaşım yöntemi olarak <b>by bicycle</b> kullanılır ve araya <i>a/the/my</i> konmaz; iyelik veya tanımlık varsa <b>on my bicycle / on a bicycle</b> seçilir. (3) Bisiklete binmek <b>get on</b>, inmek <b>get off</b>, düşmek ise <b>fall off</b> ile anlatılır (asla <i>get in / get out of</i> değil)."
+        },
+        "business_english": {
+            "title": "Mikromobilite, Yeşil Lojistik ve Kurumsal Sürdürülebilirlik",
+            "content": "Modern iş dünyasında <b>bicycle</b> artık yalnızca bir tüketici ürünü değil, kent lojistiği ve kurumsal İK politikalarının önemli bir parçasıdır. Birleşik Krallık'ta devlet destekli <b>Cycle to Work scheme</b> çalışanların vergi avantajıyla bisiklet edinmesini sağlar. E-ticaret şirketleri dar şehir merkezlerinde <b>last-mile delivery</b> (son kilometre teslimatı) için elektrikli <b>cargo bicycles</b> kullanır; şirketlerin ESG raporlarında ise <b>micromobility</b>, <b>bike-sharing fleet</b> ve <b>carbon footprint reduction</b> anahtar performans göstergeleri olarak öne çıkar.",
+            "keywords": [
+                "micromobility",
+                "Cycle to Work scheme",
+                "last-mile delivery",
+                "cargo bicycle",
+                "bike-sharing fleet"
+            ]
+        },
+        "trivia": {
+            "title": "'Kemik Sarsıcı' Bisikletlerden Kadın Özgürlüğüne Uzanan Devrim!",
+            "content": "1860'ların ahşap ve demir tekerlekli ilk pedallı bisikletleri Arnavut kaldırımlı sokaklarda sürücüsünü öylesine sarsıyordu ki halk onlara <b>boneshaker</b> (kemik sarsıcı) adını takmıştı! Ardından dev ön tekerlekli ama tehlikeli <b>penny-farthing</b> modeli geldi; nihayet 1885'te bugünkü zincirli ve eşit tekerlekli <b>safety bicycle</b> (güvenli bisiklet) icat edilince gerçek bir toplumsal devrim yaşandı. Öyle ki Amerikalı kadın hakları öncüsü Susan B. Anthony, 1896'da bisikletin kadınların kıyafet özgürlüğünü ve bağımsız hareket alanını genişlettiğini vurgulayarak <i>'Bisiklet, kadınları özgürleştirmek için dünyadaki her şeyden daha fazlasını yaptı'</i> sözünü söylemiştir!"
+        }
+    },
+    "exam_strategies": {
+        "frequency": {
+            "yds": 40,
+            "yokdil": 45,
+            "ydt": 75,
+            "description": "YDT'de günlük yaşam okuma parçaları, edat/tanımlık soruları (<b>by bicycle</b>, <b>fall off</b>) ve fiil eşdizimlerinde (<b>ride</b> vs. <b>drive</b>) çok yüksek sıklıkta çıkar. YDS ve YÖKDİL'de ise özellikle kentsel sürdürülebilirlik, mikromobilite, halk sağlığı ve 19. yüzyıl sosyal tarih parçalarında hem kendisi hem de <b>bi-</b> / <b>cycl-</b> köklü akrabaları yoğun biçimde test edilir."
+        },
+        "vocabulary": [
+            {
+                "title": "'bi-' (İki) ve 'cycl-' (Döngü/Tekerlek) Kök Çözümlemesi",
+                "content": "<b>Bicycle</b> kelimesinin iki parçasını bilmek YDS ve YÖKDİL kelime sorularında onlarca akademik sözcüğü anında çözmenizi sağlar: <b>bi-</b> öneki <b>bilateral</b> (iki taraflı), <b>bilingual</b> (iki dilli), <b>biennial</b> (iki yılda bir) sözcüklerini; <b>cycl-</b> kökü ise <b>cyclical</b> (döngüsel), <b>recycle</b> (geri dönüştürmek), <b>cyclone</b> (kasırga/dönen fırtına) ve <b>encyclopedia</b> (ansiklopedi) sözcüklerini açar.",
+                "example": "Economists warned that the housing market was entering a <b>cyclical</b> downturn despite <b>bilateral</b> trade agreements.",
+                "example_tr": "Ekonomistler, <b>iki taraflı</b> ticaret anlaşmalarına rağmen konut piyasasının <b>döngüsel</b> bir gerilemeye girdiğini uyardı."
+            },
+            {
+                "title": "Fiil Eşdizim Tuzağı: 'Ride' vs. 'Drive'",
+                "content": "YDT kelime ve cloze test sorularında boşluktan sonra <i>a bicycle, a bike, a motorcycle</i> veya <i>a horse</i> geliyorsa seçeneklerdeki <i>drive</i> çeldiricisini hemen eleyip <b>ride</b> fiiline yönelin.",
+                "example": "Before children are allowed to <b>ride</b> a bicycle near busy streets, they must master braking and hand signals.",
+                "example_tr": "Çocukların işlek caddelerin yakınında bisiklet <b>sürmelerine</b> izin verilmeden önce fren yapmayı ve el işaretlerini öğrenmeleri gerekir."
+            },
+            {
+                "title": "Sürdürülebilir Ulaşım Paraphrase'leri",
+                "content": "Akademik okuma ve yakın anlam (restatement) sorularında <b>commuting by bicycle</b> ifadesi sıkça <b>active commuting</b>, <b>human-powered transit</b>, <b>zero-emission mobility</b> veya <b>non-motorized transport</b> biçimlerinde yeniden ifade edilir.",
+                "example": "Encouraging <b>active commuting</b> such as walking and cycling dramatically lowers urban greenhouse gas emissions.",
+                "example_tr": "Yürüyüş ve bisiklet gibi <b>aktif ulaşım biçimlerini</b> teşvik etmek, kentsel sera gazı salımını çarpıcı biçimde azaltır."
+            }
+        ],
+        "grammar": [
+            {
+                "title": "Sıfır Tanımlık Kuralı: 'by bicycle' vs. 'on a/the/my bicycle'",
+                "content": "YDT ve YDS dilbilgisi sorularında <b>by</b> edatından sonra gelen ulaşım araçları (<i>by bicycle, by train, by bus, by car</i>) asla tanımlık veya iyelik sıfatı almaz. Eğer cümlede <i>a, the, his, her</i> gibi bir belirleyici varsa boşluğa <b>by</b> değil <b>on</b> (bisiklet/otobüs/tren için) veya <b>in</b> (araba/taksi için) getirilmelidir.",
+                "example": "She prefers traveling <b>by bicycle</b> in spring, yet she only feels safe <b>on her own bicycle</b>.",
+                "example_tr": "Baharda <b>bisikletle</b> yolculuk etmeyi tercih ediyor ama kendini yalnızca <b>kendi bisikletinin üzerinde</b> güvende hissediyor."
+            },
+            {
+                "title": "Öbek Fiil ve Edat Seçimi: 'get on / get off / fall off'",
+                "content": "Cloze testlerde bisiklete binme, inme veya düşme bağlamlarında Türkçe kaynaklı <i>fall from</i> veya <i>get out of</i> çeldiricilerine dikkat edin. Doğal ve sınavda aranan doğru yapılar <b>get on a bicycle</b>, <b>get off a bicycle</b> ve <b>fall off a bicycle</b> şeklindedir.",
+                "example": "He lost his balance on the icy curve and <b>fell off</b> his bicycle, landing softly in a pile of snow.",
+                "example_tr": "Buzlu virajda dengesini kaybedip bisikletinden <b>düştü</b> ve yumuşak bir kar yığınının üzerine indi."
+            }
+        ],
+        "reading": [
+            {
+                "title": "Kentsel Sürdürülebilirlik ve Halk Sağlığı Parçaları",
+                "content": "YÖKDİL Fen/Sosyal ve IELTS okuma parçaları sıklıkla otomobil odaklı şehir planlaması ile bisiklet altyapısı yatırımlarını karşılaştırır. Bu metinlerde <i>congestion</i> (trafik sıkışıklığı), <i>infrastructure</i> (altyapı), <i>sedentary lifestyle</i> (hareketsiz yaşam) ve <i>carbon emissions</i> gibi kavramlar yazarın ana tezini belirler.",
+                "example": "Although building separated <b>bicycle</b> networks requires initial funding, long-term healthcare savings far outweigh the cost.",
+                "example_tr": "Ayrılmış <b>bisiklet</b> ağları inşa etmek başlangıçta finansman gerektirse de uzun vadeli sağlık harcamalarındaki tasarruf bu maliyeti fazlasıyla aşar."
+            },
+            {
+                "title": "Sosyal Tarih Parçalarında İcatların Dönüştürücü Etkisi",
+                "content": "YDS ve YDT kültür-tarih metinleri bazen sıradan görünen bir icadın toplumu nasıl değiştirdiğini inceler. Bisikletin 19. yüzyıl sonunda yalnızca ulaşımı değil, kadın modasını, kırsal evlilik hareketliliğini ve yol asfaltlama talebini nasıl etkilediğine dair neden-sonuç bağlaçlarını (<i>consequently, paved the way for, triggered</i>) dikkatle izleyin.",
+                "example": "The invention of the safety <b>bicycle</b> paved the way for wider social mobility and sparked early campaigns for smoother paved roads.",
+                "example_tr": "Güvenli <b>bisikletin</b> icadı daha geniş toplumsal hareketliliğin önünü açtı ve daha düzgün asfalt yollar için ilk kampanyaları başlattı."
+            }
+        ]
+    },
+    "morphology_tree": {
+        "root": "bi- (Latince 'iki') + kyklos (Antik Yunanca 'çember, tekerlek')",
+        "family_members": [
+            {
+                "pos": "noun",
+                "word": "bicycle",
+                "level": "A1",
+                "suffix": "bi- + cycle",
+                "note": "Temel isim ve fiil: 'iki tekerlekli' insan gücüyle çalışan araç; bisiklet.",
+                "example": "He polished his grandfather's vintage <b>bicycle</b> and rode it along the quiet village lane.",
+                "example_tr": "Dedesinin eski model <b>bisikletini</b> parlattı ve onu sakin köy yolunda sürdü."
+            },
+            {
+                "pos": "noun",
+                "word": "bicyclist",
+                "level": "B1",
+                "suffix": "bicycle + -ist",
+                "note": "Bisiklet süren kişi (özellikle Amerikan İngilizcesinde ve trafik raporlarında sık kullanılır).",
+                "example": "Drivers must check their side mirrors carefully before opening a car door near a passing <b>bicyclist</b>.",
+                "example_tr": "Sürücüler yanlarından geçen bir <b>bisiklet sürücüsünün</b> yakınında araç kapısını açmadan önce yan aynalarını dikkatle kontrol etmelidir."
+            },
+            {
+                "pos": "verb / noun",
+                "word": "cycle",
+                "level": "A2",
+                "suffix": "root (kyklos)",
+                "note": "Hem 'döngü/devir' (isim) hem de özellikle İngiliz İngilizcesinde 'bisiklet sürmek' (fiil) anlamına gelen çekirdek kök.",
+                "example": "During the spring term, she prefers to <b>cycle</b> to campus instead of waiting for crowded buses.",
+                "example_tr": "Bahar döneminde kalabalık otobüsleri beklemek yerine kampüse <b>bisiklet sürmeyi</b> tercih ediyor."
+            },
+            {
+                "pos": "noun",
+                "word": "cyclist",
+                "level": "B1",
+                "suffix": "cycl- + -ist",
+                "note": "Bisikletçi; hem günlük ulaşım için bisiklet sürenleri hem de profesyonel yarışçıları tanımlar.",
+                "example": "Hundreds of amateur <b>cyclists</b> gathered at dawn for the charity tour across the Bosporus bridge.",
+                "example_tr": "Yüzlerce amatör <b>bisikletçi</b>, Boğaz köprüsünden geçen yardım turu için şafak vakti toplandı."
+            },
+            {
+                "pos": "noun",
+                "word": "tricycle",
+                "level": "B1",
+                "suffix": "tri- (üç) + cycle",
+                "note": "Üç tekerlekli bisiklet; küçük çocukların ilk pedallı aracı veya denge destekli taşıt.",
+                "example": "Before he was tall enough for a two-wheeler, he raced his shiny red <b>tricycle</b> around the garden.",
+                "example_tr": "İki tekerlekli bisiklet için boyu yetmeden önce bahçede parlak kırmızı <b>üç tekerlekli bisikletiyle</b> yarış yapardı."
+            },
+            {
+                "pos": "noun",
+                "word": "unicycle",
+                "level": "B2",
+                "suffix": "uni- (tek) + cycle",
+                "note": "Tek tekerlekli bisiklet; çoğunlukla sirk, sokak gösterileri ve denge sporlarında görülür.",
+                "example": "The street artist amazed the crowd by juggling three glowing balls while riding a tall <b>unicycle</b>.",
+                "example_tr": "Sokak sanatçısı yüksek bir <b>tek tekerlekli bisiklet</b> sürerken üç parlak topu havada çevirerek kalabalığı hayran bıraktı."
+            },
+            {
+                "pos": "noun",
+                "word": "motorcycle",
+                "level": "A2",
+                "suffix": "motor + cycle",
+                "note": "Motorlu iki tekerlekli araç; motosiklet.",
+                "example": "He parked his <b>motorcycle</b> outside the cafe and took off his leather gloves.",
+                "example_tr": "<b>Motosikletini</b> kafenin dışına park etti ve deri eldivenlerini çıkardı."
+            },
+            {
+                "pos": "verb",
+                "word": "recycle",
+                "level": "A2",
+                "suffix": "re- (yeniden) + cycle",
+                "note": "Aynı 'döngü' kökünden: atık malzemeyi yeniden üretim döngüsüne sokmak; geri dönüştürmek.",
+                "example": "The community workshop repairs old frames and tries to <b>recycle</b> every damaged aluminum wheel.",
+                "example_tr": "Mahalle atölyesi eski kadroları onarıyor ve hasarlı her alüminyum jantı <b>geri dönüştürmeye</b> çalışıyor."
+            }
+        ]
+    },
+    "pedagogy_engine": {
+        "common_errors": [
+            {
+                "error_id": "err_drive_vs_ride",
+                "incorrect": "My grandfather taught me how to drive a bicycle in our village.",
+                "correction": "My grandfather taught me how to ride a bicycle in our village.",
+                "explanation": "Türkçede hem araba hem bisiklet için 'sürmek' fiili kullanılır. İngilizcede ise kapalı motorlu taşıtlar <b>drive</b> edilirken, bisiklet, motosiklet ve at her zaman <b>ride</b> fiiliyle kullanılır."
+            },
+            {
+                "error_id": "err_by_a_bicycle",
+                "incorrect": "Many university students in Groningen go to class by a bicycle.",
+                "correction": "Many university students in Groningen go to class by bicycle.",
+                "explanation": "<b>By + ulaşım aracı</b> kalıbında araya kesinlikle <i>a, an, the</i> veya iyelik sıfatı girmez (<b>by bicycle</b>). Eğer tanımlık veya iyelik kullanacaksanız <b>on a bicycle</b> / <b>on their bicycles</b> demelisiniz."
+            },
+            {
+                "error_id": "err_fall_from_get_out",
+                "incorrect": "He fell from his bicycle when he tried to get out of it too quickly.",
+                "correction": "He fell off his bicycle when he tried to get off it too quickly.",
+                "explanation": "Bisiklet içine girilen kapalı bir araç değil, üzerine oturulan açık bir araçtır. Bu yüzden düşmek için <b>fall off</b>, binmek için <b>get on</b> ve inmek için <b>get off</b> kullanılır."
+            }
+        ],
+        "exam_prep": {
+            "ielts_tag": "IELTS Writing Task 2 (Urban Transport & Sustainability) & Speaking Part 1/2",
+            "tip": "IELTS Speaking'de ulaşım alışkanlıklarınızı anlatırken veya Writing Task 2'de şehir içi trafiği tartışırken yalnızca <i>'riding a bicycle is good'</i> demek yerine <b>commute by bicycle</b>, <b>dedicated bicycle lanes</b>, <b>bike-sharing schemes</b>, <b>active commuting</b> ve <b>reduce one's carbon footprint</b> ifadelerini kullanmak Lexical Resource puanınızı belirgin şekilde yükseltir.",
+            "keywords": [
+                "commute by bicycle",
+                "dedicated bicycle lanes",
+                "bike-sharing schemes",
+                "active commuting",
+                "carbon footprint"
+            ]
+        },
+        "gamification": {
+            "challenge_type": "multiple_choice",
+            "question": "Since the city opened protected coastal lanes, thousands of commuters now travel to work ______ bicycle.",
+            "answer": "by",
+            "distractors": [
+                "by a",
+                "in",
+                "with"
+            ]
+        }
+    },
+    "word_journey": {
+        "timeline": [
+            {
+                "era": "Ancient Greek (M.Ö. 5. yy)",
+                "word": "kýklos (κύκλος)",
+                "meaning": "Çember, halka, dönen tekerlek; ayrıca zaman ve mevsim döngüsü."
+            },
+            {
+                "era": "Classical Latin",
+                "word": "bi- (bis)",
+                "meaning": "'İki' veya 'iki kez' anlamına gelen önek; daha sonra modern bilim ve teknoloji terimlerinde sıkça kullanıldı."
+            },
+            {
+                "era": "1860s France (1868–1869)",
+                "word": "bicycle / bicyclette",
+                "meaning": "Paris'te pedallı iki tekerlekli araçların (velosipedlerin) hızla yayılmasıyla Latince 'bi-' (iki) ve Yunanca 'kyklos' (tekerlek) birleştirilerek türetilen sözcük; Fransızcada küçültme ekiyle 'bicyclette' biçimi yerleşti."
+            },
+            {
+                "era": "Late 19th Century – Present",
+                "word": "bicycle (EN) / bisiklet (TR)",
+                "meaning": "İngilizceye 1868'de 'bicycle' olarak girip kısa sürede günlük dilde 'bike' kısaltmasını doğurdu; Türkçeye ise Fransızca 'bicyclette' biçiminden 'bisiklet' olarak yerleşti."
+            }
+        ],
+        "turkish_cognate_hint": {
+            "word": "Bisiklet = İki Tekerlek (Bi + Kyklos)",
+            "connection_type": "Shared French Loanword & Classical Hybrid Root",
+            "story": "Türkçedeki <b>bisiklet</b> ile İngilizcedeki <b>bicycle</b> aynı Fransızca kaynaktan (<i>bicyclette</i>) doğan öz kardeşlerdir! Kelime iki parçalı bir bilmece gibidir: Latince <b>bi-</b> 'iki', Yunanca <b>kyklos</b> ise 'tekerlek/çember' demektir—yani tam anlamıyla 'iki tekerlekli'. Bu kodu çözdüğünüz anda tek seferde koca bir İngilizce ailesini ezbersiz hatırlarsınız: <b>unicycle</b> (1 tekerlek), <b>bicycle</b> (2 tekerlek), <b>tricycle</b> (3 tekerlek), <b>motorcycle</b> (motorlu 2 tekerlek) ve <b>recycle</b> (tekrar döngüye sokmak = geri dönüştürmek)!",
+            "example": "<b>Bi-</b> (iki) + <b>kyklos</b> (tekerlek) → Fransızca <i>bicyclette</i> → İngilizce <b>bicycle</b> & Türkçe <b>bisiklet</b>!"
+        }
+    },
+    "stories": {
+        "A1": {
+            "tr": "Pazar sabahı hava çok güneşliydi. Küçük Ali parkta kırmızı <strong>üç tekerlekli bisikletini</strong> sürdü. Ablası Zeynep ise mavi <strong>bisikletine</strong> bindi ve kaskını taktı. Ali çok mutlu oldu ve gülümsedi. Zeynep yavaşça pedal çevirdi ve kardeşini bekledi. Parktaki büyük ağacın altında su içtiler ve eve birlikte döndüler.",
+            "en": "Sunday morning was bright and sunny. Little Ali rode his red <strong>tricycle</strong> in the park. His older sister Zeynep got on her blue <strong>bicycle</strong> and put on her helmet. Ali felt very happy and smiled. Zeynep pedaled slowly and waited for her little brother. They drank water under a big tree in the park and went home together."
+        },
+        "A2": {
+            "tr": "Cumartesi sabahı Kerem yeni <strong>bisikletiyle</strong> sahile gitmek istedi. Babası lastikleri kontrol etti ve ona frenleri dikkatli kullanmasını söyledi. Evden çıkarken ana caddeden hızlı bir <strong>motosiklet</strong> geçti, ama Kerem güvenli bisiklet yolundan ayrılmadı. Sahil boyunca arkadaşlarıyla yan yana <strong>bisiklet sürdü</strong> ve rüzgârı yüzünde hissetti. Eve döndüğünde biraz yorgundu ama harika bir sabah geçirmişti.",
+            "en": "On Saturday morning, Kerem wanted to ride his new <strong>bicycle</strong> to the seaside. His father checked the tires and reminded him to use the brakes carefully. As he left home, a fast <strong>motorcycle</strong> passed along the main street, yet Kerem stayed safely inside the bike lane. He <strong>cycled</strong> side by side with his friends along the waterfront and felt the breeze on his face. When he returned home, he was a little tired, but he had enjoyed a wonderful morning."
+        },
+        "B1": {
+            "tr": "Selin yıllarca her sabah yoğun trafikte sıkışıp kalmıştı; ta ki belediye sahil boyunca güvenli bir <strong>bisiklet</strong> şeridi açana kadar. İlk haftalarda yeni bir <strong>bisikletçi</strong> olarak biraz tedirgindi, özellikle de yan şeritten gürültülü bir <strong>motosiklet</strong> geçtiğinde gidonu sıkıca tutuyordu. Ancak iki hafta içinde sabah serinliğinde pedal çevirmenin ritmine âşık oldu. Daha temiz bir ulaşım seçmenin verdiği ilhamla, evde plastik ve kâğıt atıkları da çok daha özenle <strong>geri dönüştürmeye</strong> başladı.",
+            "en": "For years, Selin sat stuck in heavy morning traffic until the municipality opened a safe coastal <strong>bicycle</strong> lane. During the first few weeks, she felt a little nervous as a new <strong>cyclist</strong>, gripping the handlebars tightly whenever a loud <strong>motorcycle</strong> roared past in the next lane. Within a fortnight, however, she fell in love with the steady rhythm of pedaling in the cool morning air. Inspired by her cleaner commute, she even began to <strong>recycle</strong> plastic and paper waste much more carefully at home."
+        },
+        "B2": {
+            "tr": "İzmir'deki yaz sokak festivalinde izleyiciler, parlak halkaları havada çevirirken yüksek bir <strong>tek tekerlekli bisikletin</strong> üzerinde zahmetsizce dengede duran sanatçının etrafında toplandı. Meydanın hemen karşısında kurulan mahalle atölyesinde gönüllüler, eski kadroları onarmayı ve yıpranmış lastikleri çöpe atmak yerine <strong>geri dönüştürmeyi</strong> öğretiyordu. Ege kıyısındaki pek çok kasabayı <strong>bisikletle gezmiş</strong> deneyimli bir <strong>bisiklet sürücüsü</strong>, kendi <strong>bisikletinin</strong> bakımını yapabilmenin insana yalnızca pratik bir özgürlük değil, yaşadığı mahalleye karşı daha derin bir bağlılık da kazandırdığını anlattı.",
+            "en": "At a summer street festival in Izmir, spectators gathered around a performer who balanced effortlessly atop a tall <strong>unicycle</strong> while juggling brightly painted rings. Just across the square, a community workshop taught residents how to repair old frames and <strong>recycle</strong> worn-out tires instead of throwing them away. One volunteer—an experienced <strong>bicyclist</strong> who had <strong>cycled</strong> across dozens of Aegean coastal towns—explained that learning to maintain a <strong>bicycle</strong> offers not only practical independence, but also a deeper sense of connection to one's neighborhood."
+        },
+        "C1": {
+            "tr": "On yıllar boyunca kent plancıları özel otomobili kentsel ilerlemenin temel ölçütü saydı ve mütevazı <strong>bisikleti</strong> yalnızca hafta sonu gezilerine mahkûm etti. Bu yaklaşım, halk sağlığı araştırmalarının korumalı şeritler sayesinde insanların trafikte beklemek yerine işe <strong>bisikletle gidip gelmeyi</strong> tercih ettiğini ortaya koymasıyla hızla değişti. Bugün bir Kuzey Avrupa ya da Akdeniz şehrinde her sabah yola çıkan kararlı bir <strong>bisikletçi</strong>, yalnızca karbon salımını düşürmekle kalmayan, aynı zamanda terk edilmiş çelik kadroları ortak filolar için <strong>geri dönüştüren</strong> daha geniş bir döngüsel ekonominin parçasıdır; böylece on dokuzuncu yüzyıldan kalma bir icat, yirmi birinci yüzyıl sürdürülebilirliğinin en etkili araçlarından biri olmayı sürdürür.",
+            "en": "For decades, municipal planners treated the private automobile as the default benchmark of urban progress, relegating the humble <strong>bicycle</strong> to weekend recreation. That paradigm shifted rapidly once public-health studies demonstrated how protected lanes persuade ordinary commuters to <strong>cycle</strong> rather than sit idle in gridlock. Today, a committed <strong>cyclist</strong> crossing a Nordic or Mediterranean city participates in a wider circular economy that not only cuts emissions, but also seeks to <strong>recycle</strong> abandoned steel frames into affordable community fleets—proving that a nineteenth-century invention remains one of the sharpest instruments of twenty-first-century sustainability."
+        },
+        "C2": {
+            "tr": "Çocukluk belleği ile çağdaş kent politikası arasında <strong>bisiklet</strong> kadar zarif bir köprü kuran pek az insan yapımı nesne vardır. Yetişkin bir <strong>bisiklet sürücüsü</strong> iş çıkışı kavşaklarının karmaşık koreografisinde teslimat araçlarının ve sabırsız bir <strong>motosikletin</strong> arasından süzülmeden çok önce, pek çoğumuz hareket özgürlüğünün ilk tadını güneşli bir avluda plastik bir <strong>üç tekerlekli bisikletin</strong> üstünde yalpalayarak almışızdır. Günümüz metropolleri iklim krizi ve mekân darlığıyla yüzleşirken, kent kuramcıları günlük yaşamda <strong>bisiklet kullanmayı</strong> yalnızca pratik bir ulaşım tercihi değil, sessiz bir yurttaşlık manifestosu olarak okuyor: kamusal sokakların insan ölçeğine, temiz havaya ve hem fiziksel malzemeleri hem de kentsel mekânın kendisini <strong>geri dönüştürme</strong> iradesine göre tasarlanması gerektiğine dair zarif bir ısrar.",
+            "en": "Few human-made artifacts bridge childhood memory and metropolitan policy as seamlessly as the <strong>bicycle</strong>. Long before an adult <strong>bicyclist</strong> navigates the intricate choreography of rush-hour intersections—gliding past delivery vans and the occasional impatient <strong>motorcycle</strong>—most of us first tasted kinetic autonomy while wobbling atop a plastic <strong>tricycle</strong> in a sunlit courtyard. As contemporary cities confront climate urgency and spatial scarcity, urban theorists increasingly view the choice to <strong>cycle</strong> not merely as a pragmatic mode of transit, but as a quiet civic manifesto: an eloquent insistence that public streets should be shaped around human scale, breathable air, and the restorative capacity to <strong>recycle</strong> both physical materials and urban space itself."
+        }
+    }
+}

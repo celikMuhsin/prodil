@@ -1,0 +1,580 @@
+{
+    "id": "bookstore",
+    "meta": {
+        "cefr_level": "A2",
+        "frequency_band": "High Frequency",
+        "part_of_speech": [
+            "noun"
+        ]
+    },
+    "phonetics": {
+        "ipa": "/ˈbʊk.stɔːr/",
+        "syllabification": [
+            "book",
+            "store"
+        ]
+    },
+    "definitions": [
+        {
+            "sense_id": "def_1",
+            "core_meaning_en": "A physical retail shop where newly published books—and often magazines, notebooks, and literary gifts—are sold to the public (primarily North American English; equivalent to British 'bookshop').",
+            "core_meaning_tr": "Yeni basılmış kitapların, dergilerin ve çoğunlukla okuma aksesuarlarının satıldığı perakende kitapçı veya kitabevi (ağırlıklı olarak Amerikan İngilizcesi; Britanya karşılığı 'bookshop').",
+            "context_tags": [
+                "shopping",
+                "daily_life",
+                "literature"
+            ],
+            "grammar_pattern": "a/the + [modifier] + bookstore | go to / browse a bookstore",
+            "example": {
+                "sentence": "Every Saturday morning, she walks down to the neighborhood <b>bookstore</b> to pick up the latest literary fiction.",
+                "translation": "Her cumartesi sabahı en yeni edebiyat romanlarını almak için mahalledeki <b>kitapçıya</b> yürür."
+            }
+        },
+        {
+            "sense_id": "def_2",
+            "core_meaning_en": "An e-commerce website or digital retail platform that sells printed books, e-books, and audiobooks directly to customers over the internet.",
+            "core_meaning_tr": "İnternet üzerinden basılı kitap, e-kitap ve sesli kitap satışı yapan çevrimiçi kitabevi veya dijital kitap platformu.",
+            "context_tags": [
+                "e-commerce",
+                "technology",
+                "digital_retail"
+            ],
+            "grammar_pattern": "an online / digital bookstore | order from an online bookstore",
+            "example": {
+                "sentence": "When a rare academic textbook is out of stock locally, students usually order it from an online <b>bookstore</b>.",
+                "translation": "Nadir bulunan bir akademik ders kitabı yerel dükkânlarda tükendiğinde öğrenciler onu genellikle çevrimiçi bir <b>kitabevinden</b> sipariş eder."
+            }
+        },
+        {
+            "sense_id": "def_3",
+            "core_meaning_en": "A retail outlet located on a university or college campus that supplies required course textbooks, academic supplies, and official school merchandise.",
+            "core_meaning_tr": "Üniversite veya kolej yerleşkesinde ders kitapları, akademik malzemeler ve okul logolu ürünler satan kampüs kitapçısı.",
+            "context_tags": [
+                "education",
+                "university",
+                "campus_life"
+            ],
+            "grammar_pattern": "the campus / university bookstore | buy textbooks at the campus bookstore",
+            "example": {
+                "sentence": "Long lines formed outside the campus <b>bookstore</b> during the first week of the fall semester.",
+                "translation": "Güz döneminin ilk haftasında kampüs <b>kitapçısının</b> önünde uzun kuyruklar oluştu."
+            }
+        },
+        {
+            "sense_id": "def_4",
+            "core_meaning_en": "A specialized, second-hand, or antiquarian shop dealing in pre-owned, out-of-print, or curated books, frequently serving as a local cultural hub (comparable to Turkish 'sahaflar').",
+            "core_meaning_tr": "İkinci el, baskısı tükenmiş veya özel seçki kitapların satıldığı, çoğu zaman yerel bir kültür durağı işlevi gören sahaf ya da bağımsız kitabevi.",
+            "context_tags": [
+                "culture",
+                "second-hand",
+                "urban_life"
+            ],
+            "grammar_pattern": "a second-hand / used / independent bookstore",
+            "example": {
+                "sentence": "Hidden in a narrow Beyoğlu arcade, the used <b>bookstore</b> holds first-edition poetry collections from the 1960s.",
+                "translation": "Beyoğlu'nun dar bir pasajında gizlenen bu ikinci el <b>kitapçı</b> (sahaf), 1960'lardan kalma ilk baskı şiir derlemelerini barındırıyor."
+            }
+        }
+    ],
+    "grammar_profile": {
+        "structures": [
+            {
+                "pattern": "at the bookstore vs. in the bookstore",
+                "usage_level": "Core",
+                "notes_tr": "Türkçede her ikisi de 'kitapçıda' diye çevrilir ancak İngilizcede net bir bakış açısı farkı vardır. Alışveriş yapmak, çalışmak veya buluşmak gibi bir <b>mekân/etkinlik noktası</b> vurgulanıyorsa <b>at the bookstore</b> kullanılır. Binanın fiziksel <b>iç mekânı</b> (örneğin yağmurdan sığınmak, içerideki rafların arasında olmak) vurgulanıyorsa <b>in the bookstore</b> tercih edilir.",
+                "example": "I bought this atlas <b>at the bookstore</b>, and we stayed <b>in the bookstore</b> until the heavy rain stopped.",
+                "example_tr": "Bu atlası <b>kitapçıdan</b> (kitapçıda) aldım ve şiddetli yağmur dinene kadar <b>kitapçının içinde</b> kaldık."
+            },
+            {
+                "pattern": "bookstore (US) vs. bookshop (UK)",
+                "usage_level": "Core",
+                "notes_tr": "Amerikan ve Kanada İngilizcesinde <b>bookstore</b>, Britanya, İrlanda ve Avustralya İngilizcesinde ise <b>bookshop</b> standarttır. Her ikisi de sayılabilen tekil birleşik isimdir (çoğulları: <b>bookstores</b> / <b>bookshops</b>) ve modern İngilizcede ayrı değil, daima <b>bitişik</b> yazılır.",
+                "example": "In Boston you look for a <b>bookstore</b>, whereas in London you ask for the nearest <b>bookshop</b>.",
+                "example_tr": "Boston'da bir <b>bookstore</b> ararsınız; Londra'da ise en yakın <b>bookshop</b>'ı sorarsınız."
+            },
+            {
+                "pattern": "Compound Noun Stress (ˈBOOK-store) & Noun Adjuncts",
+                "usage_level": "Core",
+                "notes_tr": "İngilizcede <i>isim + isim</i> bileşiklerinde ana vurgu daima <b>birinci hecededir</b>: <b>ˈbʊk.stɔːr</b> (asla <i>*book-STORE</i> değil!). Ayrıca <b>bookstore</b> sözcüğü başka isimlerin önünde sıfat görevi (noun adjunct) yapabilir ve bu durumda daima <b>tekil</b> kalır: <b>bookstore owner</b> (kitapçı sahibi), <b>bookstore chain</b> (kitabevi zinciri), <b>bookstore café</b>.",
+                "example": "The independent <b>bookstore owner</b> recommended three translated novels from the new releases table.",
+                "example_tr": "Bağımsız <b>kitabevi sahibi</b>, yeni çıkanlar masasından üç çeviri roman önerdi."
+            },
+            {
+                "pattern": "browse / run / frequent / stop by a bookstore",
+                "usage_level": "Intermediate",
+                "notes_tr": "Kitapçı raflarına satın alma baskısı olmadan keyifle göz gezdirmek için en doğal fiil <b>browse</b>'dur (hem <i>browse a bookstore</i> hem de <i>browse in/around a bookstore</i> kullanılır). Bir kitapçıyı işletmek için <b>run a bookstore</b>, düzenli müdavimi olmak için <b>frequent a bookstore</b> kullanılır.",
+                "example": "Whenever I travel to a new city, I love to <b>browse a local bookstore</b> and chat with the person who <b>runs</b> it.",
+                "example_tr": "Ne zaman yeni bir şehre seyahat etsem yerel bir <b>kitapçıda gezinmeyi</b> ve orayı <b>işleten</b> kişiyle sohbet etmeyi severim."
+            }
+        ],
+        "tense_logic": {
+            "why_use_it": "Türkçe konuşan öğrencilerin <b>bookstore</b> kelimesinde yaptığı en büyük hata zaman çekiminden çok <b>anlamsal ve edatsal</b> eksendedir: Birincisi, Türkçedeki <i>kitapçı</i> (<b>bookstore</b>), <i>kütüphane</i> (<b>library</b>) ve <i>kırtasiye</i> (<b>stationery shop</b>) kavramlarının sıkça birbirine karıştırılmasıdır. İkincisi ise tekil '-da' bulunma ekinin İngilizcede <b>at the bookstore</b> (genel lokasyon/alışveriş) ve <b>in the bookstore</b> (kapalı alanın içi) biçiminde ayrılmasıdır.",
+            "critical_comparison": {
+                "context": "Büyük Türkçe Öğrenci Tuzağı: 'bookstore' (Kitapçı — Satın Alma) vs. 'library' (Kütüphane — Ödünç Alma)",
+                "rule": "Para ödeyerek kitap satın aldığınız ticari dükkân için mutlaka <b>bookstore</b> (ABD) veya <b>bookshop</b> (BK) kullanın. Ücretsiz ödünç kitap alıp okuyabileceğiniz kamu, okul ya da üniversite kurumu ise <b>library</b>'dir. 'Kütüphaneden kitap satın aldım' anlamına gelen <i>*bought a book from the library</i> ifadesi İngilizcede ciddi bir kavram hatasıdır!",
+                "example_wrong": "I went to the library yesterday and bought two detective novels for my holiday.",
+                "example_wrong_tr": "Dün kütüphaneye gittim ve tatilim için iki polisiye roman satın aldım. (Hatalı kelime: kütüphaneden kitap satın alınmaz, ödünç alınır!)",
+                "example_right": "I went to the <b>bookstore</b> yesterday and bought two detective novels for my holiday.",
+                "example_right_tr": "Dün <b>kitapçıya</b> gittim ve tatilim için iki polisiye roman satın aldım."
+            }
+        }
+    },
+    "sentence_progression": {
+        "description": "Kelimenin seviyelere göre kullanım karmaşıklığı",
+        "levels": [
+            {
+                "cefr": "A1",
+                "en": "Is there a <b>bookstore</b> in this neighbourhood?",
+                "tr": "Bu mahallede bir <b>kitapçı</b> var mı?",
+                "grammar_focus": "Existential question (Is there a...?) + location phrase"
+            },
+            {
+                "cefr": "A2",
+                "en": "After class, we stopped at the campus <b>bookstore</b> to buy our history textbooks and a few notebooks.",
+                "tr": "Dersten sonra tarih ders kitaplarımızı ve birkaç defter almak için kampüs <b>kitapçısına</b> uğradık.",
+                "grammar_focus": "Past Simple + 'at the bookstore' + infinitive of purpose (to buy)"
+            },
+            {
+                "cefr": "B1",
+                "en": "Even though ordering from an online <b>bookstore</b> is more convenient, I still prefer browsing wooden shelves in person.",
+                "tr": "Çevrimiçi bir <b>kitabevinden</b> sipariş vermek daha pratik olsa da ahşap raflar arasında bizzat gezinmeyi hâlâ tercih ediyorum.",
+                "grammar_focus": "Concessive clause (Even though...) + gerund comparison"
+            },
+            {
+                "cefr": "B2",
+                "en": "Many independent <b>bookstores</b> have weathered fierce e-commerce competition by transforming into community spaces with cafés and author talks.",
+                "tr": "Pek çok bağımsız <b>kitabevi</b>, kafe ve yazar söyleşileri barındıran topluluk alanlarına dönüşerek çetin e-ticaret rekabetine göğüs germeyi başardı.",
+                "grammar_focus": "Present Perfect + instrumental 'by + V-ing' structure"
+            },
+            {
+                "cefr": "C1",
+                "en": "Far from being rendered obsolete by algorithmic recommendation engines, curated neighborhood <b>bookstores</b> thrive precisely because they offer serendipitous discovery that no screen can replicate.",
+                "tr": "Algoritmik öneri motorları tarafından modası geçmiş hâle getirilmek bir yana, özenle seçki hazırlayan mahalle <b>kitabevleri</b> tam da hiçbir ekranın taklit edemeyeceği rastlantısal keşifler sundukları için serpilip gelişiyor.",
+                "grammar_focus": "Participial contrast phrase (Far from being...) + advanced causal clause"
+            }
+        ]
+    },
+    "collocations": {
+        "modifiers_adverbs": [
+            {
+                "turkish": "bağımsız kitabevi",
+                "word": "independent (indie)",
+                "strength": "strong",
+                "example": "Readers organized a weekend campaign to support their beloved <b>independent bookstore</b>.",
+                "example_tr": "Okurlar, çok sevdikleri <b>bağımsız kitabevini</b> desteklemek için bir hafta sonu kampanyası düzenledi."
+            },
+            {
+                "turkish": "ikinci el kitapçı / sahaf",
+                "word": "second-hand / used",
+                "strength": "strong",
+                "example": "He discovered a signed first edition buried in a dusty corner of a <b>second-hand bookstore</b>.",
+                "example_tr": "Bir <b>ikinci el kitapçının</b> (sahafın) tozlu köşesinde imzalı bir ilk baskı keşfetti."
+            },
+            {
+                "turkish": "çevrimiçi / online kitabevi",
+                "word": "online",
+                "strength": "strong",
+                "example": "Amazon began in 1994 as a modest <b>online bookstore</b> operating out of a suburban garage.",
+                "example_tr": "Amazon, 1994 yılında bir banliyö garajında faaliyet gösteren mütevazı bir <b>çevrimiçi kitabevi</b> olarak başladı."
+            },
+            {
+                "turkish": "kampüs / üniversite kitapçısı",
+                "word": "campus / university",
+                "strength": "strong",
+                "example": "Students can rent or sell back their semester textbooks at the <b>campus bookstore</b>.",
+                "example_tr": "Öğrenciler dönemlik ders kitaplarını <b>kampüs kitapçısından</b> kiralayabilir veya geri satabilir."
+            },
+            {
+                "turkish": "mahalle / yerel kitapçı",
+                "word": "local / neighborhood",
+                "strength": "medium",
+                "example": "Our <b>local bookstore</b> hosts a bilingual story hour for children every Sunday afternoon.",
+                "example_tr": "<b>Yerel kitabevimiz</b> her pazar öğleden sonra çocuklar için iki dilli masal saati düzenliyor."
+            }
+        ],
+        "verbs_preceding": [
+            {
+                "turkish": "rafları gezmek / göz gezdirmek",
+                "word": "browse",
+                "example": "She can easily spend two peaceful hours trying to <b>browse a bookstore</b> without checking her phone.",
+                "example_tr": "Telefonuna hiç bakmadan bir <b>kitapçıda gezinerek</b> rahatlıkla iki huzurlu saat geçirebilir."
+            },
+            {
+                "turkish": "işletmek / yönetmek",
+                "word": "run",
+                "example": "Her grandfather used to <b>run a bookstore</b> near the harbor for nearly forty years.",
+                "example_tr": "Büyükbabası neredeyse kırk yıl boyunca liman yakınında bir <b>kitapçı işletti</b>."
+            },
+            {
+                "turkish": "uğramak / ziyaret etmek",
+                "word": "stop by / visit",
+                "example": "Let's <b>stop by the bookstore</b> on our way home to grab a travel guide for Lisbon.",
+                "example_tr": "Eve dönerken Lizbon için bir gezi rehberi almak üzere <b>kitapçıya uğrayalım</b>."
+            },
+            {
+                "turkish": "açmak / kurmak",
+                "word": "open",
+                "example": "After retiring from journalism, he fulfilled his lifelong dream to <b>open a bookstore</b> by the sea.",
+                "example_tr": "Gazetecilikten emekli olduktan sonra deniz kenarında bir <b>kitabevi açma</b> hayalini gerçekleştirdi."
+            }
+        ]
+    },
+    "lexical_nuance": {
+        "synonym_scale": {
+            "concept": "Book-Selling Venues & Literary Retail Roles",
+            "turkishConcept": "Kitap Satış Mekânları ve Kitapçılık Ölçeği",
+            "description": "Sokak veya istasyon kenarındaki küçük açık kitap tezgâhından (bookstall), nostaljik ikinci el sahafa (second-hand bookshop), Britanya geleneğinin samimi kitabevine (bookshop), kapsamlı Amerikan ve küresel mağaza standardına (bookstore) ve hem kişi hem köklü ticari kurum anlamına gelen kitapçı kavramına (bookseller) uzanan yelpaze.",
+            "scale": [
+                {
+                    "value": 2,
+                    "word": "bookstall",
+                    "turkish": "kitap tezgâhı / açık kitap standı",
+                    "note": "Açık hava, istasyon veya fuar standı",
+                    "usage": "Neutral / British & Literary",
+                    "description_tr": "Kapalı büyük bir dükkândan ziyade tren istasyonlarında, meydanlarda, nehir kıyılarında (ör. Paris'in 'bouquinistes' tezgâhları) veya sokak pazarlarında kurulan küçük, açık kitap tezgâhını ifade eder.",
+                    "example_en": "He picked up a worn paperback from a riverside <b>bookstall</b> before catching the evening train.",
+                    "example_tr": "Akşam trenine yetişmeden önce nehir kenarındaki bir <b>kitap tezgâhından</b> yıpranmış bir karton kapaklı kitap aldı.",
+                    "strength": "Küçük / Açık"
+                },
+                {
+                    "value": 4,
+                    "word": "second-hand bookshop",
+                    "turkish": "sahaf / ikinci el kitapçı",
+                    "note": "Eski, nadir ve kullanılmış kitaplar",
+                    "usage": "Neutral / Cultural",
+                    "description_tr": "Daha önce okunmuş, baskısı tükenmiş veya koleksiyon değeri taşıyan kitapların satıldığı dükkândır. Amerikan İngilizcesinde <b>used bookstore</b>, akademik ve koleksiyonluk eserler için <b>antiquarian bookshop</b> olarak adlandırılır; Türkçedeki <i>sahaf</i> kavramının en yakın karşılığıdır.",
+                    "example_en": "Every corner of the <b>second-hand bookshop</b> smelled faintly of cedarwood and yellowed paper.",
+                    "example_tr": "<b>Sahafın</b> her köşesi hafifçe sedir ağacı ve sararmış kâğıt kokuyordu.",
+                    "strength": "Nostaljik / Nadir"
+                },
+                {
+                    "value": 7,
+                    "word": "bookshop",
+                    "turkish": "kitabevi (Britanya İngilizcesi)",
+                    "note": "BK standardı; samimi ve butik tını",
+                    "usage": "Core / British, Irish & Commonwealth English",
+                    "description_tr": "Birleşik Krallık, İrlanda ve Avustralya'da <b>bookstore</b> yerine kullanılan temel kelimedir. Amerika'da bile bazı bağımsız işletmeciler, daha sıcak, seçkin ve geleneksel bir atmosfer çağrıştırmak için mağaza adında <i>bookshop</i> kelimesini tercih eder.",
+                    "example_en": "Charing Cross Road in London has been famous for its independent <b>bookshops</b> for over a century.",
+                    "example_tr": "Londra'daki Charing Cross Yolu bir yüzyılı aşkın süredir bağımsız <b>kitabevleriyle</b> ünlüdür.",
+                    "strength": "Britanya Standardı"
+                },
+                {
+                    "value": 8,
+                    "word": "bookstore",
+                    "turkish": "kitapçı / kitabevi (Amerikan & Küresel)",
+                    "note": "ABD standardı; küçükten dev zincire ve online'a",
+                    "usage": "Core / North American & International English",
+                    "description_tr": "Kuzey Amerika'da ve küresel İngilizcede en yaygın terimdir. Hem mahalle ölçeğindeki samimi dükkânları hem çok katlı zincir mağazaları (chain bookstores) hem kampüs mağazalarını hem de dev çevrimiçi kitap platformlarını kapsar.",
+                    "example_en": "The flagship downtown <b>bookstore</b> spans three floors and carries over eighty thousand titles.",
+                    "example_tr": "Şehir merkezindeki ana <b>kitabevi</b> üç kata yayılıyor ve seksen binden fazla başlık barındırıyor.",
+                    "strength": "Küresel Standart"
+                },
+                {
+                    "value": 10,
+                    "word": "bookseller",
+                    "turkish": "kitapçı (kişi veya köklü kitapçılık kurumu)",
+                    "note": "Hem meslek sahibi kişi hem şirket/kurum",
+                    "usage": "Formal / Publishing & Trade",
+                    "description_tr": "İki yönlü bir sözcüktür: Birincil olarak kitap satan uzman kişiyi (kitapçıyı), sektörel ve resmi bağlamda ise köklü bir kitapçılık şirketini veya zincirini ifade eder (ör. <i>the nation's largest bookseller</i>).",
+                    "example_en": "An attentive <b>bookseller</b> can guess your next favorite author after hearing just two books you loved.",
+                    "example_tr": "Dikkatli bir <b>kitapçı</b>, yalnızca sevdiğiniz iki kitabı duyduktan sonra bir sonraki favori yazarınızı tahmin edebilir.",
+                    "strength": "Uzman / Kurumsal"
+                }
+            ]
+        },
+        "antonyms": []
+    },
+    "pragmatics": {
+        "idioms_and_phrases": [
+            {
+                "phrase": "brick-and-mortar bookstore",
+                "meaning_tr": "Fiziksel dükkânı olan geleneksel kitapçı (yalnızca internetten satış yapan e-ticaret sitelerinin karşıtı)",
+                "register": "neutral",
+                "example": "Despite rapid e-book growth, young readers are returning to <b>brick-and-mortar bookstores</b> in record numbers.",
+                "example_tr": "E-kitapların hızla büyümesine rağmen genç okurlar rekor sayılarda <b>fiziksel kitabevlerine</b> geri dönüyor."
+            },
+            {
+                "phrase": "hit the bookstores / hit the shelves",
+                "meaning_tr": "Yeni bir kitabın piyasaya çıkıp kitapçı raflarında satışa sunulması",
+                "register": "informal",
+                "example": "The historian's long-awaited biography will finally <b>hit the bookstores</b> next Tuesday.",
+                "example_tr": "Tarihçinin uzun zamandır beklenen biyografisi gelecek salı nihayet <b>kitapçı raflarındaki yerini alacak</b>."
+            },
+            {
+                "phrase": "independent (indie) bookstore",
+                "meaning_tr": "Büyük zincirlere veya holdinglere bağlı olmadan özgür seçki sunan bağımsız kitabevi",
+                "register": "neutral",
+                "example": "Every April, readers celebrate Independent <b>Bookstore</b> Day with limited-edition prints and author signings.",
+                "example_tr": "Okurlar her nisan ayında sınırlı basımlar ve yazar imza günleriyle Bağımsız <b>Kitabevi</b> Günü'nü kutlar."
+            },
+            {
+                "phrase": "browse the shelves",
+                "meaning_tr": "Belirli bir ürün aramadan, keşif keyfiyle kitapçı raflarına göz gezdirmek",
+                "register": "neutral",
+                "example": "You don't have to buy anything right away; feel free to <b>browse the shelves</b> as long as you like.",
+                "example_tr": "Hemen bir şey satın almak zorunda değilsiniz; dilediğiniz kadar <b>raflara göz gezdirebilirsiniz</b>."
+            },
+            {
+                "phrase": "bookstore café",
+                "meaning_tr": "Kitap satışı ile kahve ve okuma alanını birleştiren kitap-kafe",
+                "register": "neutral",
+                "example": "We met at a quiet <b>bookstore café</b> in Kadıköy to discuss the final chapter of our book club novel.",
+                "example_tr": "Kitap kulübü romanımızın son bölümünü tartışmak için Kadıköy'deki sakin bir <b>kitap-kafede</b> buluştuk."
+            }
+        ],
+        "sociolinguistics": {
+            "topic": "US 'Bookstore' vs. UK 'Bookshop' and the Sociology of 'Third Places'",
+            "note_en": "While 'bookstore' dominates American English and 'bookshop' dominates British and Commonwealth English, the distinction has acquired a subtle stylistic flavor: even in the United States, small independent retailers often name themselves 'bookshops' to evoke intimacy, craftsmanship, and literary curation, whereas 'bookstore' covers everything from neighborhood shops to massive retail chains and e-commerce giants. Sociologists also classify neighborhood bookstores as classic 'third places'—informal public gathering spots distinct from home and work that strengthen civic life.",
+            "note_tr": "<b>Bookstore</b> Amerikan İngilizcesinin, <b>bookshop</b> ise Britanya ve İngiliz Milletler Topluluğu İngilizcesinin standart kelimesi olsa da iki sözcük arasında ince bir üslup farkı da doğmuştur: ABD'de bile küçük bağımsız işletmeler daha sıcak, samimi ve butik bir edebiyat havası yaratmak için tabelalarında <i>bookshop</i> kelimesini seçebilmektedir; <i>bookstore</i> ise mahalle dükkânından dev zincirlere ve çevrimiçi platformlara kadar her ölçeği kucaklar. Kent sosyologları yerel kitabevlerini, ev ve iş yeri dışında toplumsal bağ kuran klasik <b>'üçüncü mekânlar'</b> (third places) arasında sayar."
+        }
+    },
+    "cultural_context": {
+        "register": {
+            "level": "neutral",
+            "description": "Gündelik yol tariflerinden ('Is there a bookstore nearby?') yayıncılık sektör raporlarına ve kent sosyolojisi makalelerine kadar her düzeyde doğal biçimde kullanılan nötr ve temel bir sözcüktür."
+        },
+        "inclusive_language": null,
+        "grammar_nuance": {
+            "title": "Bileşik İsim Vurgusu (ˈBOOK-store), Yazım Kuralı ve 'Üçlü Mekân Tuzağı'",
+            "content": "<b>Bookstore</b> sözcüğünü kusursuz kullanmak için üç altın kuralı birlikte hatırlayın:<br>1) <b>İlk Hece Vurgusu:</b> İngilizcede isim+isim bileşiklerinde vurgu ilk kelimededir: <b>ˈbʊk.stɔːr</b> (<i>book</i> yüksek ve güçlü, <i>store</i> daha hafif söylenir).<br>2) <b>Bitişik Yazım ve Tekil Sıfat Kullanımı:</b> Modern İngilizcede daima bitişik (<b>bookstore</b>) yazılır; başka bir ismin önüne geldiğinde asla çoğul ekini almaz (<b>bookstore chains</b>, <b>bookstore shelves</b> — ASLA <i>*bookstores chains</i> değil!).<br>3) <b>Üçlü Mekân Ayrımı:</b> Kitap <i>satın aldığınız</i> yer <b>bookstore / bookshop</b>; kitap <i>ödünç aldığınız</i> yer <b>library</b> (kütüphane); kalem, silgi, defter aldığınız yer ise <b>stationery shop</b> (kırtasiye) olarak ayrılır."
+        },
+        "business_english": {
+            "title": "Amazon'un 1994'teki Çıkışından Bağımsız Kitabevlerinin Küresel Dirilişine",
+            "content": "Modern e-ticaret tarihi kelimenin tam anlamıyla bir <b>online bookstore</b> ile başladı: Jeff Bezos 1994'te Amazon'u kurduğunda satılacak ilk ürün olarak kitapları seçti; çünkü kitaplar standart boyutlu, bozulmayan ve milyonlarca farklı çeşide sahip ideal kargo ürünleriydi. 2000'lerde e-ticaret ve e-kitap dalgası Borders gibi dev zincirleri iflasa sürüklerken pek çok uzman fiziksel kitabevlerinin yok olacağını öngördü. Ancak 2020'lerde tam tersi bir fenomen yaşandı: <b>'Indie Bookstore Renaissance'</b> (Bağımsız Kitabevi Dirilişi). Sosyal medyadaki <b>BookTok</b> dalgası, uzman kitapçı seçkileri (<b>curated selection</b>), kahve-etkinlik entegrasyonu ve bağımsız mağazalara pay aktaran hibrit platformlar (ör. Bookshop.org) sayesinde <b>brick-and-mortar bookstores</b> yeniden büyüme yakaladı.",
+            "keywords": [
+                "online bookstore",
+                "brick-and-mortar",
+                "e-commerce disruption",
+                "independent bookstore",
+                "retail curation"
+            ]
+        },
+        "trivia": {
+            "title": "Paris'teki Efsanevi 'Shakespeare and Company' ve İstanbul'un Asırlık Sahaflar Çarşısı",
+            "content": "Dünyanın en ünlü bağımsız kitabevlerinden biri olan Paris'teki <b>Shakespeare and Company</b>, 1951'de George Whitman tarafından Seine Nehri kıyısında açıldı. Dükkânın en büyüleyici geleneği, 'Tumbleweeds' (çalı otu gibi savrulan gezginler) adını verdiği genç yazar ve okurların rafların arasındaki yataklarda ücretsiz konaklayabilmesiydi — tek şart günde bir kitap okumak, dükkânda birkaç saat yardım etmek ve tek sayfalık bir otobiyografi bırakmaktı! Türkiye'de ise bu köklü kitapçılık mirasının kalbi 15. yüzyıldan beri Beyazıt'ta atan <b>Sahaflar Çarşısı</b>'dır. İngilizcede sahafları anlatırken yalnızca 'bookstore' demek yetmez; <b>second-hand bookstore</b> veya nadir eserler için <b>antiquarian bookshop</b> ifadeleri bu kültürel derinliği eksiksiz aktarır."
+        }
+    },
+    "exam_strategies": {
+        "frequency": {
+            "yds": 34,
+            "yokdil": 38,
+            "ydt": 64,
+            "description": "YDT'de günlük diyaloglar, yer-yön tarifi, edat soruları ve kültür/okuma alışkanlığı paragraflarında yüksek sıklıkla geçer; YDS ve YÖKDİL Sosyal Bilimler metinlerinde ise yayıncılık endüstrisi, dijitalleşme, e-ticaret ve basılı kitap kültürü temalı okuma parçalarında karşımıza çıkar."
+        },
+        "vocabulary": [
+            {
+                "title": "Bookstore vs. Library vs. Stationery Shop (Klasik YDT Çeldiricisi)",
+                "content": "YDT ve IELTS dinleme/okuma sorularında şıklar sıkça bu üç kelime arasında tuzak kurar. Parçada <b>borrow, return, due date, library card, fine</b> (ödünç alma, teslim tarihi, gecikme cezası) geçiyorsa cevap <b>library</b>; <b>buy, receipt, bestseller, discount, cash register</b> geçiyorsa cevap <b>bookstore / bookshop</b>; <b>envelopes, highlighters, folders, paper clips</b> geçiyorsa cevap <b>stationery shop</b> olur.",
+                "example": "I forgot to return my textbook to the <b>library</b>, so I went to the <b>bookstore</b> to buy my own copy instead.",
+                "example_tr": "Ders kitabımı <b>kütüphaneye</b> iade etmeyi unuttum; bu yüzden kendi kopyamı satın almak için <b>kitapçıya</b> gittim."
+            },
+            {
+                "title": "Bookseller / Bookstore vs. Publisher (Satıcı ve Yayınevi Ayrımı)",
+                "content": "Yayıncılık konulu YDS/YÖKDİL Sosyal parçalarında <b>bookstore / bookseller</b> kitapları okura satan <i>perakendeci</i> iken, <b>publisher / publishing house</b> kitabı basıp yayınlayan <i>yayınevidir</i>. Paragraf sorularında 'publishing houses' ile 'independent bookstores' rolleri bilinçli olarak karıştırılabilir.",
+                "example": "The <b>publisher</b> postponed the launch date, leaving local <b>bookstores</b> with hundreds of anxious pre-order customers.",
+                "example_tr": "<b>Yayınevi</b> çıkış tarihini erteleyince yerel <b>kitabevleri</b> yüzlerce sabırsız ön sipariş müşterisiyle baş başa kaldı."
+            },
+            {
+                "title": "Okuma Parçalarında Paraphrase (Yeniden İfade) Haritası",
+                "content": "Soru kökünde <b>bookstore</b> geçerken metinde şu eşdeğer ifadelerle karşılaşabilirsiniz: <b>brick-and-mortar bookshop, independent bookseller, physical book retailer, literary outlet</b>. Çevrimiçi bağlamda ise <b>e-tailer</b> veya <b>digital book platform</b> kullanılır.",
+                "example": "Physical <b>book retailers</b> now compete with global <b>e-tailers</b> by emphasizing personalized human curation.",
+                "example_tr": "Fiziksel <b>kitap perakendecileri</b> artık kişiselleştirilmiş insan seçkisini öne çıkararak küresel <b>e-ticaret siteleriyle</b> rekabet ediyor."
+            }
+        ],
+        "grammar": [
+            {
+                "title": "Edat Tuzağı: 'at the bookstore' vs. 'in the bookstore'",
+                "content": "Boşluk doldurma sorularında <b>work / shop / buy / meet</b> fiilleriyle konum ve işlev belirtilirken <b>at the bookstore</b>; binanın fiziksel iç ortamı, içerideki raflar, hava koşulları veya kapalı alan vurgulanırken <b>in the bookstore</b> seçilir.",
+                "example": "She works part-time <b>at the campus bookstore</b>, and you can usually find her shelving poetry books <b>in the back of the bookstore</b>.",
+                "example_tr": "<b>Kampüs kitapçısında</b> yarı zamanlı çalışıyor ve onu genellikle <b>kitapçının arka tarafında</b> şiir kitaplarını rafa dizerken bulabilirsiniz."
+            },
+            {
+                "title": "İsim Tamlaması Kuralı: Modifier Olan İsim Çoğul Olmaz!",
+                "content": "İngilizcede bir isim başka bir ismi niteliyorsa tekil kalır. <b>Bookstore owners</b> (kitabevi sahipleri), <b>bookstore clerks</b> (kitapçı çalışanları) ve <b>bookstore chains</b> (kitabevi zincirleri) ifadelerinde ilk isim asla '-s' eki almaz.",
+                "example": "Independent <b>bookstore owners</b> (NOT *bookstores owners) formed a national coalition to negotiate fair shipping rates.",
+                "example_tr": "Bağımsız <b>kitabevi sahipleri</b> adil kargo ücretleri müzakere etmek için ulusal bir birlik kurdu."
+            }
+        ],
+        "reading": [
+            {
+                "title": "Basılı Kitap vs. Dijital Ekran (Print vs. Digital Reading)",
+                "content": "YDS, YÖKDİL Sosyal ve IELTS okuma parçalarının favori temalarından biri basılı kitapların ve fiziksel kitabevlerinin dijital çağdaki geleceğidir. Bu metinlerde <b>tactile experience</b> (dokunsal deneyim), <b>screen fatigue</b> (ekran yorgunluğu), <b>deep reading</b> (derin okuma) ve <b>serendipity</b> (rastlantısal keşif) gibi anahtar kavramlar fiziksel <b>bookstores</b> lehine argümanlar olarak sunulur.",
+                "example": "Studies on <b>screen fatigue</b> help explain why university students continue to buy printed editions at local <b>bookstores</b>.",
+                "example_tr": "<b>Ekran yorgunluğu</b> üzerine yapılan araştırmalar, üniversite öğrencilerinin neden yerel <b>kitapçılardan</b> basılı baskılar almaya devam ettiğini açıklamaya yardımcı oluyor."
+            },
+            {
+                "title": "E-Ticaretin Küçük Esnafa Etkisi (Local Economy & Urban Vitality)",
+                "content": "Ekonomi ve sosyoloji metinlerinde <b>independent bookstores</b> sıklıkla küresel tekellerin yerel ekonomilere etkisini örnekleyen sembol işletmeler olarak kullanılır. Yazarın tutumunu <b>displacement, homogenization</b> (tekdüzeleşme) gibi olumsuz ifadeler ile <b>resilience, revival, community anchor</b> (direnç, canlanma, topluluk çıpası) gibi olumlu ifadelerden analiz edebilirsiniz.",
+                "example": "Urban planners warn that losing neighborhood <b>bookstores</b> accelerates cultural <b>homogenization</b> on historic high streets.",
+                "example_tr": "Şehir plancıları, mahalle <b>kitabevlerini</b> kaybetmenin tarihi ana caddelerdeki kültürel <b>tekdüzeleşmeyi</b> hızlandırdığı konusunda uyarıyor."
+            }
+        ]
+    },
+    "morphology_tree": {
+        "root": "book (Eski İngilizce: bōc — yazılı levha/kitap) + store (Eski Fransızca/Latince: instaurare — stoklamak/mağaza)",
+        "family_members": [
+            {
+                "pos": "noun",
+                "word": "bookstore",
+                "level": "A2",
+                "suffix": "book + store (bileşik isim)",
+                "note": "Kitapçı, kitabevi (Amerikan ve uluslararası standart; hem fiziksel hem online)",
+                "example": "The historic <b>bookstore</b> on the avenue has been serving local readers since 1954.",
+                "example_tr": "Caddedeki tarihi <b>kitabevi</b> 1954'ten beri yerel okurlara hizmet veriyor."
+            },
+            {
+                "pos": "noun",
+                "word": "bookshop",
+                "level": "A2",
+                "suffix": "book + shop (bileşik isim)",
+                "note": "Kitabevi (Britanya ve İngiliz Milletler Topluluğu standardı; butik ve sıcak tını)",
+                "example": "While visiting Edinburgh, we spent a rainy afternoon exploring a cozy second-hand <b>bookshop</b>.",
+                "example_tr": "Edinburgh'u ziyaret ederken yağmurlu bir öğleden sonrayı samimi bir ikinci el <b>kitabevini</b> keşfederek geçirdik."
+            },
+            {
+                "pos": "noun",
+                "word": "bookseller",
+                "level": "B1",
+                "suffix": "book + sell + -er (yapan kişi/kurum)",
+                "note": "Kitapçı (kitap satan kişi veya köklü kitapçılık kurumu/şirketi)",
+                "example": "The knowledgeable <b>bookseller</b> immediately located an out-of-print translation of the Ottoman travelogue.",
+                "example_tr": "Bilgili <b>kitapçı</b>, Osmanlı seyahatnamesinin baskısı tükenmiş çevirisini hemen bulup çıkardı."
+            },
+            {
+                "pos": "noun",
+                "word": "bookstall",
+                "level": "B2",
+                "suffix": "book + stall (tezgâh/stant)",
+                "note": "Açık hava, tren istasyonu veya sokak pazarındaki küçük kitap tezgâhı/standı",
+                "example": "Tourists gathered around the open-air <b>bookstall</b> along the Seine to browse vintage postcards and novels.",
+                "example_tr": "Turistler eski kartpostallara ve romanlara göz gezdirmek için Seine Nehri kıyısındaki açık hava <b>kitap tezgâhının</b> etrafında toplandı."
+            },
+            {
+                "pos": "noun / verb",
+                "word": "store",
+                "level": "A2",
+                "suffix": "kök bileşen (mağaza / depolamak)",
+                "note": "İsim olarak 'mağaza, dükkân, depo'; fiil olarak 'depolamak, saklamak' (grocery store, department store ailesi)",
+                "example": "The small corner <b>store</b> also has a dry basement where they <b>store</b> extra boxes of winter titles.",
+                "example_tr": "Köşedeki küçük <b>dükkânın</b> ayrıca kışlık kitap kolilerinin fazlasını <b>depoladıkları</b> kuru bir bodrumu var."
+            },
+            {
+                "pos": "noun",
+                "word": "bookworm",
+                "level": "B2",
+                "suffix": "book + worm (mecazi bileşik)",
+                "note": "Kitap kurdu; okumaya tutkuyla bağlı kişi (gerçek anlamda eski kitap kâğıdını yiyen böcekten mecaz)",
+                "example": "As a lifelong <b>bookworm</b>, she considers a well-stocked bookstore far more exciting than any shopping mall.",
+                "example_tr": "Ömür boyu <b>kitap kurdu</b> olan kadın, rafları dolu bir kitapçıyı herhangi bir alışveriş merkezinden çok daha heyecan verici buluyor."
+            },
+            {
+                "pos": "noun",
+                "word": "bookshelf",
+                "level": "A2",
+                "suffix": "book + shelf (raf)",
+                "note": "Kitap rafı, kitaplık (DİKKAT: düzensiz çoğulu -f → -ves ile 'bookshelves' olur!)",
+                "example": "Every <b>bookshelf</b> in his study bends slightly under the weight of encyclopedias and biographies.",
+                "example_tr": "Çalışma odasındaki her <b>kitap rafı</b> ansiklopedilerin ve biyografilerin ağırlığı altında hafifçe esniyor."
+            }
+        ]
+    },
+    "pedagogy_engine": {
+        "common_errors": [
+            {
+                "error_id": "err_library_vs_bookstore",
+                "incorrect": "I need to go to the library to buy a grammar workbook for my English class.",
+                "correction": "I need to go to the <b>bookstore</b> to buy a grammar workbook for my English class.",
+                "explanation": "Türkçedeki en yaygın anlam karışıklığıdır: <b>Library</b> (kütüphane) kitapların <i>ücretsiz ödünç alındığı</i> kurumdur; para ödeyerek kitap <i>satın alınan</i> dükkân ise <b>bookstore</b> (ABD) veya <b>bookshop</b>'tır (BK)."
+            },
+            {
+                "error_id": "err_stationery_vs_bookstore",
+                "incorrect": "Can you stop by the bookstore to buy some colored pencils, an eraser, and photocopy paper?",
+                "correction": "Can you stop by the <b>stationery shop</b> to buy some colored pencils, an eraser, and photocopy paper?",
+                "explanation": "Türkiye'de pek çok mahalle esnafı hem kitap hem kırtasiye sattığı için öğrenciler ikisini birleştirir. Oysa İngilizcede kalem, silgi, dosya ve kâğıt satılan yer <b>stationery shop</b> (veya <i>office supply store</i>), kitap satılan yer ise <b>bookstore</b>'dur. (Yazım uyarısı: kırtasiye <b>-ery</b> ile yazılır; <i>stationary</i> 'hareketsiz' demektir!)"
+            },
+            {
+                "error_id": "err_compound_plural_modifier",
+                "incorrect": "Many bookstores owners are collaborating to organize a city-wide reading festival.",
+                "correction": "Many <b>bookstore owners</b> are collaborating to organize a city-wide reading festival.",
+                "explanation": "İngilizcede bir isim başka bir ismi niteliyorsa (<i>noun adjunct</i>) daima tekil kalır. Çoğul eki yalnızca ana isme (<b>owners</b>) eklenir: <b>bookstore owners</b>, <b>bookstore shelves</b>, <b>bookstore chains</b>."
+            }
+        ],
+        "exam_prep": {
+            "ielts_tag": "IELTS Speaking Part 2, Writing Task 2 & YDT Reading",
+            "tip": "IELTS Speaking Part 2'de sıkça gelen <i>'Describe your favorite shop or a quiet place you like to visit'</i> sorusunda yalnızca 'I buy books there' demek yerine <b>independent bookstore</b>, <b>browse the wooden shelves</b>, <b>knowledgeable bookseller</b>, <b>second-hand gems</b> ve <b>tactile pleasure of print books</b> ifadelerini kullanmak Lexical Resource puanınızı belirgin biçimde Band 7.5+ seviyesine taşır.",
+            "keywords": [
+                "independent bookstore",
+                "browse the shelves",
+                "brick-and-mortar retail",
+                "second-hand bookshop",
+                "avid bookworm"
+            ]
+        },
+        "gamification": {
+            "challenge_type": "multiple_choice",
+            "question": "If you want to borrow a reference book for free, visit the university _______; if you want to buy a brand-new paperback to keep, head to the independent _______ across the street.",
+            "answer": "library / bookstore",
+            "distractors": [
+                "bookstore / library",
+                "stationery / library",
+                "library / bookshelf"
+            ]
+        }
+    },
+    "word_journey": {
+        "timeline": [
+            {
+                "era": "Eski İngilizce (MS ~700–1000)",
+                "word": "bōc",
+                "meaning": "Yazılı belge, ferman, kitap. Pek çok etimolog sözcüğü Proto-Germen '*bōkō' (kayın ağacı) köküyle ilişkilendirir; zira erken Germen halkları rünik yazıları kayın ağacı levhalarına kazırdı."
+            },
+            {
+                "era": "Orta İngilizce & Eski Fransızca (13.–14. yy)",
+                "word": "store (← Eski Fransızca estor ← Latince instaurare)",
+                "meaning": "Latince 'yenilemek, donatmak, stoklamak' fiilinden gelen 'store' başlangıçta yalnızca 'erzak, yedek stok, depo' anlamındaydı; 'mal satılan dükkân' anlamı 18. yüzyıl Kuzey Amerika İngilizcesinde gelişti."
+            },
+            {
+                "era": "16.–18. Yüzyıl (Britanya vs. Kuzey Amerika Ayrışması)",
+                "word": "bookseller (1520'ler) / bookshop (1710'lar) / bookstore (1760'lar)",
+                "meaning": "Britanya'da kitap satıcısı için 'bookseller' ve dükkânı için 'bookshop' yerleşirken, Amerikan kolonilerinde perakende dükkânlara 'store' denmesiyle 'bookstore' bileşiği doğdu."
+            },
+            {
+                "era": "Dijital Çağ ve Günümüz (1994–Günümüz)",
+                "word": "online bookstore & indie bookstore",
+                "meaning": "1994'te Amazon'un 'Dünyanın En Büyük Kitapçısı' sloganıyla çevrimiçi açılması kelimeye dijital ticaret boyutu kattı; 21. yüzyılda ise 'independent bookstore' yerel kültür ve edebi topluluğun simgesine dönüştü."
+            }
+        ],
+        "turkish_cognate_hint": {
+            "word": "Book + Store = Kitap Dükkânı (Kütüphane ve Kırtasiye ile Karıştırma!)",
+            "connection_type": "Compound Logic & Cultural Bridge",
+            "story": "<b>Bookstore</b> şeffaf bir iki parçalı bileşiktir: <b>book</b> (kitap) + <b>store</b> (mağaza/dükkân). Aynı mantıkla <b>grocery store</b> (market), <b>hardware store</b> (nalbur) ve <b>department store</b> (büyük mağaza) kelimelerini de kolayca çözersiniz; Britanya'da ise <b>store</b> yerine <b>shop</b> gelerek <b>bookshop</b> oluşur. Türkçe konuşanlar için en kritik hafıza köprüsü dörtlü kavram ayrımıdır: kitap <i>satın alınan</i> yer <b>bookstore</b>, eski/nadir kitap satılan <i>sahaf</i> <b>second-hand bookstore</b>, ücretsiz <i>ödünç alınan kütüphane</i> <b>library</b>, kalem-defter satılan <i>kırtasiye</i> ise <b>stationery shop</b>'tır.",
+            "example": "book + store → bookstore (ABD kitapçı) | book + shop → bookshop (BK kitabevi) | second-hand bookstore → sahaf | library → kütüphane"
+        }
+    },
+    "stories": {
+        "A1": {
+            "tr": "Okulumuzun hemen yanında küçük ve aydınlık bir <strong>kitapçı</strong> var. İçerideki her <strong>kitap rafı</strong> renkli hikâye kitaplarıyla dolu. Her cuma okuldan sonra bu <strong>kitapçıya</strong> gidiyorum. Güler yüzlü <strong>kitapçı</strong> bana yeni ve kolay İngilizce kitaplar gösteriyor. Eve dönünce yeni kitabımı kendi <strong>kitap rafıma</strong> koyup hemen okumaya başlıyorum.",
+            "en": "There is a small, bright <strong>bookstore</strong> right next to our school. Every <strong>bookshelf</strong> inside is full of colorful storybooks. Every Friday after school, I go to this <strong>bookstore</strong>. The friendly <strong>bookseller</strong> shows me new and easy English books. When I get home, I put my new book on my own <strong>bookshelf</strong> and start reading right away."
+        },
+        "A2": {
+            "tr": "Geçen hafta sonu yağmurlu bir öğleden sonra kuzenimle şehir merkezindeki yeni bir <strong>kitabevini</strong> gezdik. Kuzenim gerçek bir <strong>kitap kurdu</strong> olduğu için girişteki ilk <strong>kitap rafında</strong> bile yirmi dakika durdu. Bu <strong>kitapçıda</strong> sadece yeni romanlar değil, küçük bir kahve köşesi de vardı. Tezgâhın arkasındaki <strong>kitapçı</strong> bize kısa bir polisiye kitap önerdi. Yağmur dinince elimizde iki yeni kitapla <strong>dükkândan</strong> çok mutlu ayrıldık.",
+            "en": "Last weekend, on a rainy afternoon, my cousin and I explored a new <strong>bookshop</strong> in the city center. Because my cousin is a true <strong>bookworm</strong>, she spent twenty minutes standing at the very first <strong>bookshelf</strong> near the entrance. This <strong>bookstore</strong> had not only new novels, but also a cozy little coffee corner. The <strong>bookseller</strong> behind the counter recommended a short mystery novel to us. When the rain stopped, we left the <strong>store</strong> happily with two new books in our hands."
+        },
+        "B1": {
+            "tr": "Üniversitedeki ilk yılımda ders kitaplarımı almak için kampüs <strong>kitapçısına</strong> gitmiştim ama aradığım tarih kitabı tükenmişti. Çevrimiçi bir <strong>kitabevinden</strong> sipariş vermek yerine, eski tren istasyonunun yakınındaki ikinci el <strong>kitabevine</strong> uğramaya karar verdim. Kapıdan girer girmez tavana kadar uzanan ahşap <strong>kitap rafları</strong> ve eski kâğıt kokusu beni büyüledi. Yaşlı <strong>kitapçı</strong> sadece aradığım baskıyı bulmakla kalmadı, aynı zamanda kenarında öğrencilerin notları olan harika bir kaynak daha çıkardı. O günden beri benim gibi bir <strong>kitap kurdu</strong> için o küçük <strong>kitapçı</strong> şehrin en huzurlu durağı oldu.",
+            "en": "During my first year at university, I went to the campus <strong>bookstore</strong> to buy my textbooks, only to find that the history volume I needed was sold out. Instead of ordering from an online <strong>bookstore</strong>, I decided to stop by a second-hand <strong>bookshop</strong> near the old train station. The moment I stepped inside, the floor-to-ceiling wooden <strong>bookshelves</strong> and the scent of old paper captivated me. The elderly <strong>bookseller</strong> not only found the exact edition I wanted, but also pulled out a helpful companion volume filled with neat student notes. Ever since that day, for a <strong>bookworm</strong> like me, that quiet little <strong>bookstore</strong> has been the most peaceful spot in town."
+        },
+        "B2": {
+            "tr": "Büyük çevrimiçi platformlar indirimli fiyatlarla piyasayı domine etmeye başladığında, mahallemizdeki bağımsız <strong>kitabevinin</strong> uzun süre dayanamayacağından korkuyorduk. Ancak <strong>dükkânı</strong> otuz yıldır işleten deneyimli <strong>kitapçı</strong> pes etmek yerine cesur bir dönüşüm başlattı. Önce pencere kenarındaki eski <strong>kitap raflarını</strong> yenileyip okurların sohbet edebileceği sıcak bir okuma köşesi kurdu, ardından yerel yazarlarla haftalık söyleşiler düzenledi. Cumartesi günleri sokağın başına küçük bir açık hava <strong>kitap tezgâhı</strong> açarak yoldan geçenleri içeri davet etti. Kısa sürede hem sadık <strong>kitap kurtları</strong> hem de ilk kez bağımsız bir <strong>kitapçının</strong> atmosferini keşfeden gençler sayesinde mekân yeniden mahallenin kültür kalbine dönüştü.",
+            "en": "When massive online platforms began dominating the market with steep discounts, many of us feared that our neighborhood independent <strong>bookstore</strong> would not survive for long. Yet instead of giving up, the seasoned <strong>bookseller</strong> who had run the <strong>store</strong> for thirty years launched a bold reinvention. She renovated the aging wooden <strong>bookshelves</strong> by the window to create a warm reading nook and began hosting weekly discussions with local authors. On Saturdays, she set up a charming outdoor <strong>bookstall</strong> on the sidewalk to invite passersby inside. Before long, thanks to loyal <strong>bookworms</strong> and younger readers discovering the magic of a physical <strong>bookshop</strong> for the first time, the venue reclaimed its place as the cultural heart of the neighborhood."
+        },
+        "C1": {
+            "tr": "Çağdaş perakende ekonomisi sıklıkla hız ve algoritmik verimlilik üzerinden tanımlansa da, köklü bir bağımsız <strong>kitabevinin</strong> sunduğu entelektüel değer hiçbir veri tabanıyla ölçülemez. Çevrimiçi bir <strong>kitapçı</strong> size yalnızca geçmiş tercihlerinizin bir yankısını sunarken, işine tutkuyla bağlı bir <strong>kitapçı</strong> sizi hiç aramadığınız bir çeviri edebiyat hazinesine yönlendirebilir. Londra'nın dar sokaklarındaki tarihî bir <strong>kitabevinden</strong> İstanbul'un asırlık pasajlarındaki mütevazı bir <strong>kitap tezgâhına</strong> kadar bu mekânlar, yalnızca ticaret yapılan birer <strong>mağaza</strong> değil, kolektif hafızanın canlı arşivleridir. Her bir <strong>kitap rafı</strong> arasında dolaşmak, özellikle de ömür boyu <strong>kitap kurdu</strong> olmuş bir okur için, rastlantısal keşiflerin düşünceleri beklenmedik yönlere savurduğu benzersiz bir zihinsel yolculuktur.",
+            "en": "Although contemporary retail economics is routinely measured in terms of speed and algorithmic efficiency, the intellectual value of a well-curated independent <strong>bookstore</strong> defies any spreadsheet. Whereas an online <strong>bookstore</strong> mostly echoes your past clicks back at you, an insightful <strong>bookseller</strong> can steer you toward a translated literary gem you never knew to search for. From a historic <strong>bookshop</strong> tucked into a narrow London lane to a modest open-air <strong>bookstall</strong> in an Istanbul arcade, such venues function far beyond a conventional retail <strong>store</strong>; they act as living archives of collective memory. Wandering past each crowded <strong>bookshelf</strong> remains, especially for a lifelong <strong>bookworm</strong>, a rare intellectual ritual in which serendipity nudges thought down entirely unexpected paths."
+        },
+        "C2": {
+            "tr": "Ekranların dikkatimizi saniyelik parçalara böldüğü bir çağda, mahalledeki bağımsız <strong>kitabevinin</strong> ahşap kapısını itip içeri girmek neredeyse zamana karşı sessiz bir direniş eylemidir. Küresel e-ticaret devlerinin 1990'larda birer çevrimiçi <strong>kitapçı</strong> olarak başlattığı dönüşüm pek çok zincir <strong>mağazayı</strong> silip süpürmüş olsa da, dokunsal okuma deneyimine duyulan özlem fiziksel <strong>kitabevlerine</strong> beklenmedik bir canlılık kazandırdı. Eski bir <strong>kitap tezgâhında</strong> tesadüfen rastlanan sararmış bir deneme derlemesi ya da dikkatli bir <strong>kitapçının</strong> tek cümlelik notuyla işaretlediği bir <strong>kitap rafı</strong>, insana algoritmaların üretemeyeceği bir kültürel yakınlık hissi verir. Nitekim sosyologların kentsel demokrasinin 'üçüncü mekânları' diye andığı bu sığınaklar, yalnızca <strong>kitap kurtlarını</strong> değil, yavaşlamaya ve ortak bir anlam arayışına ihtiyaç duyan tüm kentlileri aynı çatı altında buluşturmaya devam ediyor.",
+            "en": "In an era when glowing screens fracture human attention into fleeting seconds, pushing open the wooden door of an independent neighborhood <strong>bookstore</strong> feels almost like a quiet act of defiance against haste. Even though the retail upheaval sparked in the 1990s by global e-commerce giants—ironically launched as a humble online <strong>bookstore</strong>—swept away countless chain <strong>stores</strong>, an enduring hunger for tactile reading has breathed unexpected vitality back into physical <strong>bookshops</strong>. A yellowed essay collection stumbled upon at a riverside <strong>bookstall</strong>, or a hand-written staff card tucked along a <strong>bookshelf</strong> by an observant <strong>bookseller</strong>, fosters a sense of cultural intimacy that no predictive algorithm can counterfeit. Indeed, these literary refuges—celebrated by urban sociologists as vital 'third places'—continue to gather not merely solitary <strong>bookworms</strong>, but anyone in the metropolis yearning to slow down and share in a common pursuit of meaning."
+        }
+    }
+}

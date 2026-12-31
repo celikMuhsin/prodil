@@ -17,57 +17,112 @@
     "definitions": [
         {
             "sense_id": "def_1",
-            "core_meaning_en": "a collection of recorded music",
-            "core_meaning_tr": "müzik albümü",
+            "core_meaning_en": "A collection of recorded songs or musical pieces released together as a single artistic work on vinyl, CD, or digital streaming platforms.",
+            "core_meaning_tr": "Plak, CD veya dijital platformlarda bütünsel bir eser olarak yayımlanan müzik albümü.",
             "context_tags": [
                 "music",
-                "entertainment"
+                "entertainment",
+                "media"
             ],
+            "grammar_pattern": "an + [modifier] + album | on an album (countable)",
             "example": {
-                "sentence": "Have you heard their new album?",
-                "translation": "Onların yeni albümünü duydun mu?"
+                "sentence": "Have you heard their new <b>album</b> yet? Every track on it blends Anatolian folk melodies with modern jazz.",
+                "translation": "Onların yeni <b>albümünü</b> duydun mu? İçindeki her parça Anadolu halk ezgilerini modern cazla harmanlıyor."
             }
         },
         {
             "sense_id": "def_2",
-            "core_meaning_en": "a book for keeping photographs or stamps",
-            "core_meaning_tr": "fotoğraf/pul albümü",
+            "core_meaning_en": "A bound book with blank, lined, or sleeved pages designed for collecting and preserving photographs, postage stamps, stickers, or autographs.",
+            "core_meaning_tr": "Fotoğraf, posta pulu, çıkartma veya imza saklamak ve düzenlemek için kullanılan ciltli albüm.",
             "context_tags": [
                 "hobby",
-                "memory"
+                "memory",
+                "daily_life"
             ],
+            "grammar_pattern": "a photo/stamp/wedding album | in an album (countable)",
             "example": {
-                "sentence": "I keep all my family photos in an album.",
-                "translation": "Tüm aile fotoğraflarımı bir albümde saklarım."
+                "sentence": "I keep all my childhood family photos neatly arranged in a cloth-bound <b>album</b>.",
+                "translation": "Tüm çocukluk aile fotoğraflarımı bez ciltli bir <b>albümde</b> düzenli biçimde saklıyorum."
+            }
+        },
+        {
+            "sense_id": "def_3",
+            "core_meaning_en": "A curated digital folder or online gallery on a smartphone, computer, or cloud service where photos and videos are grouped by event or theme.",
+            "core_meaning_tr": "Akıllı telefon, bilgisayar veya bulut servisinde fotoğraf ve videoların temaya göre toplandığı dijital albüm.",
+            "context_tags": [
+                "technology",
+                "digital_life",
+                "social_media"
+            ],
+            "grammar_pattern": "create/share an album | add photos to an album",
+            "example": {
+                "sentence": "After returning from Cappadocia, she created a shared <b>album</b> in the cloud so everyone could download the pictures.",
+                "translation": "Kapadokya'dan döndükten sonra herkesin fotoğrafları indirebilmesi için bulutta ortak bir <b>albüm</b> oluşturdu."
+            }
+        },
+        {
+            "sense_id": "def_4",
+            "core_meaning_en": "A published volume or illustrated anthology containing a curated selection of drawings, comic strips, architectural prints, or literary pieces.",
+            "core_meaning_tr": "Çizgi roman, gravür, illüstrasyon veya seçme eserlerin bir araya getirildiği basılı albüm.",
+            "context_tags": [
+                "art",
+                "publishing",
+                "literature"
+            ],
+            "grammar_pattern": "an illustrated/comic album | an album of + [plural noun]",
+            "example": {
+                "sentence": "The museum published a limited-edition <b>album</b> of nineteenth-century botanical watercolors.",
+                "translation": "Müze, on dokuzuncu yüzyıl botanik sulu boyalarından oluşan sınırlı sayıda bir <b>albüm</b> yayımladı."
             }
         }
     ],
     "grammar_profile": {
         "structures": [
             {
-                "pattern": "release an album",
+                "pattern": "an album / [modifier] + album (Countable Noun)",
                 "usage_level": "Core",
-                "notes_tr": "Müzisyenlerin albüm 'çıkarması' (yayınlaması) için kullanılır.",
-                "example": "The band will release a new album soon.",
-                "example_tr": "Grup yakında yeni bir albüm çıkaracak."
+                "notes_tr": "<b>Album</b> sayılabilir tekil bir isimdir ve ünlü /æ/ sesiyle başladığı için belirsiz tanımlık olarak mutlaka <b>an</b> alır (<i>an album</i>). Ancak önüne ünsüz sesle başlayan bir niteleyici gelirse <b>a</b> kullanılır (<i>a photo album</i>, <i>a new album</i>). Tek başına çıplak halde kullanılmaz.",
+                "example": "She brought <b>an album</b> of old black-and-white postcards to the family reunion.",
+                "example_tr": "Aile buluşmasına eski siyah-beyaz kartpostallardan oluşan <b>bir albüm</b> getirdi."
             },
             {
-                "pattern": "photo album",
+                "pattern": "on an album (music) vs. in an album (photos/stamps)",
                 "usage_level": "Core",
-                "notes_tr": "En sık kullanılan tamlamadır.",
-                "example": "She showed me her childhood photo album.",
-                "example_tr": "Bana çocukluk fotoğraf albümünü gösterdi."
+                "notes_tr": "Türkçede her ikisi de 'albümde' diye çevrildiği için en büyük edat tuzağıdır! Müzik albümündeki şarkılar, sözler veya konuk sanatçılar için mutlaka <b>on</b> (<i>the best song on the album</i>); fiziksel ya da dijital fotoğraf/pul albümündeki görseller için ise <b>in</b> (<i>a photo in the album</i>) kullanılır.",
+                "example": "My favorite ballad <b>on the album</b> reminds me of the seaside pictures <b>in our family album</b>.",
+                "example_tr": "<b>Albümdeki</b> en sevdiğim balad bana <b>aile albümümüzdeki</b> deniz kenarı fotoğraflarını hatırlatıyor."
+            },
+            {
+                "pattern": "release / launch / drop + an album",
+                "usage_level": "Core",
+                "notes_tr": "Türkçedeki 'albüm çıkarmak' ifadesi İngilizceye asla <i>take out an album</i> diye çevrilmez. Standart ve profesyonel bağlamda <b>release an album</b> veya <b>launch an album</b>, güncel müzik ve gençlik dilinde ise <b>drop an album</b> (özellikle merakla beklenen veya sürpriz yayınlarda) kullanılır.",
+                "example": "After a five-year silence, the composer surprised listeners by <b>dropping a new album</b> at midnight.",
+                "example_tr": "Beş yıllık sessizliğin ardından besteci, gece yarısı <b>yeni bir albüm çıkararak</b> dinleyicileri şaşırttı."
+            },
+            {
+                "pattern": "[noun / adjective] + album (Compound Patterns)",
+                "usage_level": "Core",
+                "notes_tr": "<b>Album</b> sözcüğü türünü ve içeriğini belirtmek için sıkça isim veya sıfat tamlamaları kurar: <b>photo album</b>, <b>stamp album</b>, <b>wedding album</b>, <b>debut album</b>, <b>studio album</b>, <b>live album</b> ve <b>solo album</b>. Tüm bu tamlamalar ayrı yazılır.",
+                "example": "We spent the entire rainy afternoon flipping through my grandparents' <b>wedding album</b>.",
+                "example_tr": "Yağmurlu öğleden sonranın tamamını büyükannemle büyükbabamın <b>düğün albümünü</b> karıştırarak geçirdik."
+            },
+            {
+                "pattern": "feature on an album / the album features + [noun]",
+                "usage_level": "Advanced",
+                "notes_tr": "Müzik eleştirileri ve kültür gazeteciliğinde <b>feature</b> fiili iki yönlü kullanılır: Konuk bir sanatçının albümde yer alması <i>feature on an album</i>, albümün belirli bir sanatçıya veya müzikal öğeye yer vermesi ise <i>the album features...</i> yapısıyla anlatılır.",
+                "example": "The acoustic <b>album features</b> a guest violin solo by a conservatory professor from Izmir.",
+                "example_tr": "Akustik <b>albümde</b> İzmirli bir konservatuvar profesörünün konuk keman solosu <b>yer alıyor</b>."
             }
         ],
         "tense_logic": {
-            "why_use_it": "Somut bir nesne (kitap) veya bir eser (müzik) için.",
+            "why_use_it": "Türkçe konuşan öğrenciler <b>album</b> sözcüğünü kullanırken üç noktada zorlanır: (1) Müzik albümüyle <b>on</b>, fotoğraf albümüyle <b>in</b> edatını ayırmak; (2) 'albüm çıkarmak' için <i>take out</i> yerine <b>release / drop</b> seçmek; (3) ünlülerle başlayan <b>an album</b> yapısında doğru tanımlığı kullanmak.",
             "critical_comparison": {
-                "context": "Album vs Record",
-                "rule": "'Album' bir koleksiyon/bütünlük ifade eder (dijital de olabilir). 'Record' ise genellikle fiziksel plak veya tek bir kayıt (single) anlamına gelebilir.",
-                "example_wrong": "I bought a Spotify record.",
-                "example_wrong_tr": "Spotify plağı aldım. (Modern bağlamda hatalı)",
-                "example_right": "I streamed the album on Spotify.",
-                "example_right_tr": "Albümü Spotify'dan dinledim. (Doğru kullanım)"
+                "context": "Edat Tuzağı: 'on the album' (Müzik) vs. 'in the album' (Fotoğraf/Pul)",
+                "rule": "İngilizcede ses kayıtları (plak, kaset, CD, dijital müzik albümü) bir yüzey/medya ortamı gibi düşünülür ve şarkılar o albümün <b>üzerinde (on)</b> yer alır. Fotoğraf veya pul albümü ise sayfaları olan bir kap/defter olarak algılandığından görseller onun <b>içinde (in)</b> bulunur.",
+                "example_wrong": "There are twelve original songs in their latest studio album.",
+                "example_wrong_tr": "Son stüdyo albümlerinde on iki özgün şarkı var. (Hatalı: müzik albümündeki şarkılar için 'in' değil 'on' kullanılır)",
+                "example_right": "There are twelve original songs on their latest studio album.",
+                "example_right_tr": "Son stüdyo albümlerinde on iki özgün şarkı var."
             }
         }
     },
@@ -75,125 +130,181 @@
         "description": "Kelimenin seviyelere göre kullanım karmaşıklığı",
         "levels": [
             {
+                "cefr": "A1",
+                "en": "This is my family photo album.",
+                "tr": "Bu benim aile fotoğraf albümüm.",
+                "grammar_focus": "Demonstrative Pronoun + Possessive Adjective + Compound Noun"
+            },
+            {
                 "cefr": "A2",
-                "en": "This is my wedding album.",
-                "tr": "Bu benim düğün albümüm.",
-                "grammar_focus": "Possessive Adjective"
+                "en": "My favorite band is going to release a new album next month.",
+                "tr": "En sevdiğim müzik grubu gelecek ay yeni bir albüm çıkaracak.",
+                "grammar_focus": "Future (be going to) + Core Verb Collocation (release)"
             },
             {
                 "cefr": "B1",
-                "en": "The band will record a new album next month.",
-                "tr": "Grup gelecek ay yeni bir albüm kaydedecek.",
-                "grammar_focus": "Future Tense"
+                "en": "Although I liked the first single, the other songs on the album were even better.",
+                "tr": "İlk tekliyi sevsem de albümdeki diğer şarkılar daha da iyiydi.",
+                "grammar_focus": "Subordinating Conjunction (Although) + Preposition (on the album)"
             },
             {
                 "cefr": "B2",
-                "en": "Their debut album was a huge success.",
-                "tr": "İlk (çıkış) albümleri büyük bir başarıydı.",
-                "grammar_focus": "Adjective (debut)"
+                "en": "Their debut studio album, which was recorded entirely live in Istanbul, topped the international charts within a week.",
+                "tr": "Tamamen İstanbul'da canlı kaydedilen ilk stüdyo albümleri, bir hafta içinde uluslararası listelerin zirvesine yerleşti.",
+                "grammar_focus": "Non-defining Relative Clause + Passive Voice"
             },
             {
                 "cefr": "C1",
-                "en": "The album features a collaboration with a famous jazz pianist.",
-                "tr": "Albüm, ünlü bir caz piyanistiyle yapılan bir işbirliğini içeriyor.",
-                "grammar_focus": "Verb (features) + Noun Phrase"
+                "en": "Critics praised the concept album not merely for its nostalgic orchestral arrangements, but for the cohesive narrative it sustains across twelve uninterrupted tracks.",
+                "tr": "Eleştirmenler bu konsept albümü yalnızca nostaljik orkestra düzenlemeleri için değil, kesintisiz on iki parça boyunca sürdürdüğü bütünlüklü anlatı için de övdü.",
+                "grammar_focus": "Correlative Conjunction (not merely... but for...) + Academic Noun Phrases"
             }
         ]
     },
     "collocations": {
         "modifiers_adverbs": [
             {
-                "turkish": "çıkış/ilk",
+                "turkish": "çıkış / ilk (albüm)",
                 "word": "debut",
                 "strength": "strong",
-                "example": "The debut album sold millions.",
-                "example_tr": "İlk albüm milyonlar sattı."
+                "example": "Her <b>debut album</b> earned two prestigious music awards in its first year.",
+                "example_tr": "<b>İlk çıkış albümü</b>, ilk yılında iki prestijli müzik ödülü kazandı."
             },
             {
-                "turkish": "solo",
+                "turkish": "stüdyo (albümü)",
+                "word": "studio",
+                "strength": "strong",
+                "example": "The quartet spent eight months perfecting their fourth <b>studio album</b>.",
+                "example_tr": "Dörtlü, dördüncü <b>stüdyo albümünü</b> kusursuzlaştırmak için sekiz ay harcadı."
+            },
+            {
+                "turkish": "fotoğraf (albümü)",
+                "word": "photo",
+                "strength": "strong",
+                "example": "My mother still prints her favorite travel shots for a physical <b>photo album</b>.",
+                "example_tr": "Annem hâlâ en sevdiği gezi karelerini basılı bir <b>fotoğraf albümü</b> için bastırıyor."
+            },
+            {
+                "turkish": "solo / tek başına (albüm)",
                 "word": "solo",
                 "strength": "strong",
-                "example": "He released his first solo album.",
-                "example_tr": "İlk solo albümünü çıkardı."
+                "example": "After leaving the band, the lead guitarist recorded an acoustic <b>solo album</b>.",
+                "example_tr": "Gruptan ayrıldıktan sonra baş gitarist akustik bir <b>solo albüm</b> kaydetti."
             },
             {
-                "turkish": "canlı",
+                "turkish": "listelerde zirveye yerleşen",
+                "word": "chart-topping",
+                "strength": "strong",
+                "example": "Few artists manage to produce three consecutive <b>chart-topping albums</b>.",
+                "example_tr": "Çok az sanatçı art arda üç kez <b>listelerin zirvesine yerleşen albüm</b> üretebilir."
+            },
+            {
+                "turkish": "canlı kayıt (albümü)",
                 "word": "live",
-                "strength": "standard",
-                "example": "They recorded a live album in London.",
-                "example_tr": "Londra'da canlı bir albüm kaydettiler."
+                "strength": "medium",
+                "example": "They captured the electric atmosphere of the amphitheater on a <b>live album</b>.",
+                "example_tr": "Amfitiyatronun büyüleyici atmosferini bir <b>canlı kayıt albümünde</b> ölümsüzleştirdiler."
             }
         ],
         "verbs_preceding": [
             {
-                "turkish": "çıkarmak/yayınlamak",
+                "turkish": "çıkarmak / yayımlamak",
                 "word": "release",
-                "example": "The singer released a new album.",
-                "example_tr": "Şarkıcı yeni bir albüm çıkardı."
+                "example": "The independent label plans to <b>release</b> the remastered album this autumn.",
+                "example_tr": "Bağımsız plak şirketi, yenilenmiş albümü bu sonbaharda <b>yayımlamayı</b> planlıyor."
+            },
+            {
+                "turkish": "piyasaya sürmek / sürpriz biçimde çıkarmak",
+                "word": "drop",
+                "example": "Without any prior announcement, the rapper <b>dropped</b> a surprise album on Friday night.",
+                "example_tr": "Hiçbir ön duyuru yapmadan rap sanatçısı cuma gecesi sürpriz bir albüm <b>çıkardı</b>."
             },
             {
                 "turkish": "kaydetmek",
                 "word": "record",
-                "example": "They are recording an album in the studio.",
-                "example_tr": "Stüdyoda albüm kaydediyorlar."
+                "example": "They rented a quiet farmhouse in the countryside to <b>record</b> the album without distractions.",
+                "example_tr": "Dikkatleri dağılmadan albümü <b>kaydetmek</b> için kırsalda sakin bir çiftlik evi kiraladılar."
             },
             {
-                "turkish": "imzalamak",
-                "word": "sign",
-                "example": "He signed my album after the concert.",
-                "example_tr": "Konserden sonra albümümü imzaladı."
+                "turkish": "derlemek / bir araya getirmek",
+                "word": "compile",
+                "example": "The archivist spent years <b>compiling</b> an album of rare regional folk recordings.",
+                "example_tr": "Arşivci, nadir yöresel halk müziği kayıtlarından oluşan bir albüm <b>derlemek</b> için yıllarını verdi."
+            },
+            {
+                "turkish": "sayfalarını karıştırmak",
+                "word": "flip through",
+                "example": "Whenever I visit my aunt, we drink coffee and <b>flip through</b> old family albums.",
+                "example_tr": "Teyzemi her ziyaret ettiğimde kahve içip eski aile albümlerinin <b>sayfalarını karıştırırız</b>."
+            },
+            {
+                "turkish": "tanıtımını yapmak",
+                "word": "promote",
+                "example": "The singer embarked on a twelve-city European tour to <b>promote</b> her latest album.",
+                "example_tr": "Şarkıcı, son albümünün <b>tanıtımını yapmak</b> için on iki şehirlik bir Avrupa turnesine çıktı."
             }
         ]
     },
     "lexical_nuance": {
         "synonym_scale": {
-            "concept": "Music Collections",
-            "turkishConcept": "Müzik Koleksiyonları",
-            "description": "Müzik yayın formatlarının kapsamı",
+            "concept": "Music Release Formats & Curated Collections",
+            "turkishConcept": "Müzik Yayın Formatları ve Derleme Kapsamı",
+            "description": "Tek bir şarkıdan mini albüme, tam uzunlukta albümden kariyer seçkisine ve bir sanatçının tüm külliyatına uzanan kapsam skalası.",
             "scale": [
                 {
                     "value": 2,
                     "word": "single",
-                    "turkish": "single (tekli)",
-                    "note": "Tek bir şarkı",
-                    "usage": "Radio hit",
-                    "description_tr": "Genellikle tanıtım amaçlı yayınlanan tek bir şarkıdır.",
-                    "example_en": "Their new single is catchy.",
-                    "example_tr": "Yeni teklileri (single'ları) akılda kalıcı.",
-                    "strength": "Minimal"
+                    "turkish": "tekli (single)",
+                    "note": "Yalnızca bir (veya B-yüzüyle iki) şarkıdan oluşan en küçük yayın birimidir.",
+                    "usage": "Radyo tanıtımı, dijital listeler ve tam albüm öncesi dinleyiciyi heyecanlandırmak için kullanılır.",
+                    "description_tr": "Genellikle bir albümün habercisi olarak veya bağımsız biçimde yayımlanan tek şarkılık çalışmadır.",
+                    "example_en": "The lead <b>single</b> reached ten million streams before the full record even arrived.",
+                    "example_tr": "Çıkış <b>teklisi</b>, tam albüm daha çıkmadan on milyon dinlenmeye ulaştı.",
+                    "strength": "En Düşük"
                 },
                 {
                     "value": 4,
                     "word": "EP",
-                    "turkish": "EP (Extended Play)",
-                    "note": "Mini albüm (3-5 şarkı)",
-                    "usage": "Band demo",
-                    "description_tr": "Single'dan uzun, albümden kısa (genelde 4-5 şarkılık) kayıttır.",
-                    "example_en": "They released an EP before the full album.",
-                    "example_tr": "Tam albümden önce bir EP yayınladılar.",
+                    "turkish": "mini albüm (Extended Play)",
+                    "note": "Single'dan uzun, tam albümden kısa (genellikle 3–6 şarkılık) orta ölçekli yayındır.",
+                    "usage": "Yeni grupların kendilerini tanıtmak veya iki büyük albüm arasında geçiş yapmak için seçtiği formattır.",
+                    "description_tr": "Yaklaşık 15–25 dakika süren, bir sanatçının yeni müzikal yönünü test etmesine imkân tanıyan mini albümdür.",
+                    "example_en": "Before funding a full-length project, the duo recorded a five-track acoustic <b>EP</b>.",
+                    "example_tr": "Tam uzunlukta bir projeyi finanse etmeden önce ikili, beş parçalık akustik bir <b>EP</b> kaydetti.",
                     "strength": "Orta"
                 },
                 {
-                    "value": 8,
+                    "value": 6,
                     "word": "album",
-                    "turkish": "albüm (LP)",
-                    "note": "Tam uzunlukta (Long Play - 10+ şarkı)",
-                    "usage": "Full work",
-                    "description_tr": "Sanatçının tam kapsamlı, genellikle 10-15 şarkıdan oluşan çalışmasıdır.",
-                    "example_en": "The album has 12 tracks.",
-                    "example_tr": "Albümde 12 parça var.",
-                    "strength": "Tam"
+                    "turkish": "albüm (LP / uzunçalar)",
+                    "note": "Genellikle 8–15 şarkıdan oluşan, sanatsal bütünlük taşıyan standart tam uzunlukta çalışmadır.",
+                    "usage": "Müzik endüstrisinin ana eseri olmasının yanı sıra fotoğraf, pul ve çizim koleksiyonlarını da kapsar.",
+                    "description_tr": "Hem tek bir temada birleşen tam kapsamlı müzik projesini hem de görsel anıların korunduğu koleksiyon defterini ifade eder.",
+                    "example_en": "Listeners praised the <b>album</b> for flowing effortlessly from the opening piano prelude to the finale.",
+                    "example_tr": "Dinleyiciler <b>albümü</b>, açılış piyano prelüdünden finale kadar zahmetsizce aktığı için övdü.",
+                    "strength": "Standart"
+                },
+                {
+                    "value": 8,
+                    "word": "anthology",
+                    "turkish": "antoloji / seçki derlemesi",
+                    "note": "Birden fazla albümden veya dönemden seçilmiş en önemli eserlerin özenli derlemesidir.",
+                    "usage": "Müzikte kapsamlı kariyer seçkileri, edebiyatta ise farklı yazarların seçme metinleri için kullanılır.",
+                    "description_tr": "Tek bir döneme ait albümün ötesinde, uzun yıllara yayılan eserlerden seçilmiş kapsamlı bir derlemeyi anlatır.",
+                    "example_en": "A three-disc <b>anthology</b> gathered the composer's finest film scores from 1980 to 2010.",
+                    "example_tr": "Üç disklik bir <b>antoloji</b>, bestecinin 1980'den 2010'a kadar en iyi film müziklerini bir araya getirdi.",
+                    "strength": "Yüksek"
                 },
                 {
                     "value": 10,
-                    "word": "anthology",
-                    "turkish": "antoloji / diskografi",
-                    "note": "Tüm eserlerin toplamı",
-                    "usage": "Career compilation",
-                    "description_tr": "Bir sanatçının kariyeri boyunca yaptığı tüm albümlerin bütünüdür.",
-                    "example_en": "Beatles anthology is massive.",
-                    "example_tr": "Beatles antolojisi devasadır.",
-                    "strength": "Kapsamlı"
+                    "word": "discography",
+                    "turkish": "diskografi (tüm müzik külliyatı)",
+                    "note": "Bir sanatçının veya grubun kariyeri boyunca yayımladığı tüm albüm, EP ve teklilerin eksiksiz listesidir.",
+                    "usage": "Müzik tarihçiliği, eleştiri yazıları ve sanatçı biyografilerinde en kapsamlı terimdir.",
+                    "description_tr": "Tek bir seçkiden ziyade bir sanatçının kaydettiği bütün eserlerin kronolojik bütününü ifade eder.",
+                    "example_en": "Her entire <b>discography</b> spans fourteen studio albums and covers four distinct musical eras.",
+                    "example_tr": "Tüm <b>diskografisi</b> on dört stüdyo albümünü ve dört farklı müzikal dönemi kapsıyor.",
+                    "strength": "En Üst"
                 }
             ]
         },
@@ -203,175 +314,292 @@
         "idioms_and_phrases": [
             {
                 "phrase": "concept album",
-                "meaning_tr": "tematik albüm (tüm şarkıların bir hikaye anlattığı)",
+                "meaning_tr": "konsept albüm (tüm şarkıların ortak bir hikâye, tema veya fikir etrafında birleştiği albüm)",
                 "register": "music terminology",
-                "example": "'The Wall' is a famous concept album.",
-                "example_tr": "'The Wall' ünlü bir konsept albümdür."
+                "example": "Pink Floyd's 'The Wall' remains one of the most celebrated <b>concept albums</b> in rock history.",
+                "example_tr": "Pink Floyd'un 'The Wall' çalışması rock tarihinin en çok övgü alan <b>konsept albümlerinden</b> biri olmayı sürdürüyor."
+            },
+            {
+                "phrase": "double album",
+                "meaning_tr": "çift albüm (tek bir plak veya CD'ye sığmayacak kadar uzun, iki diskli albüm)",
+                "register": "music terminology",
+                "example": "Because the band wrote twenty-six songs during lockdown, they decided to release a <b>double album</b>.",
+                "example_tr": "Grup kapanma sürecinde yirmi altı şarkı yazdığı için bir <b>çift albüm</b> çıkarmaya karar verdi."
+            },
+            {
+                "phrase": "greatest hits album",
+                "meaning_tr": "en iyiler albümü (sanatçının en sevilen ve en çok dinlenen şarkılarından oluşan derleme)",
+                "register": "neutral",
+                "example": "If you are new to her music, start with the <b>greatest hits album</b> before exploring earlier records.",
+                "example_tr": "Onun müziğine yeni başlıyorsan eski kayıtları keşfetmeden önce <b>en iyiler albümünden</b> başla."
+            },
+            {
+                "phrase": "drop an album",
+                "meaning_tr": "albüm çıkarmak / piyasaya sürmek (özellikle modern müzik dilinde veya sürpriz yayınlarda)",
+                "register": "informal",
+                "example": "Fans stayed awake until midnight waiting for the singer to <b>drop her new album</b>.",
+                "example_tr": "Hayranlar, şarkıcının <b>yeni albümünü çıkarmasını</b> beklerken gece yarısına kadar uyanık kaldı."
+            },
+            {
+                "phrase": "tribute album",
+                "meaning_tr": "saygı albümü (bir sanatçıyı onurlandırmak için başka müzisyenlerin onun eserlerini yorumladığı albüm)",
+                "register": "neutral",
+                "example": "Twenty Turkish musicians collaborated on a heartfelt <b>tribute album</b> honoring the legendary folk poet.",
+                "example_tr": "Yirmi Türk müzisyen, efsanevi halk ozanını onurlandıran samimi bir <b>saygı albümünde</b> bir araya geldi."
             }
         ],
         "sociolinguistics": {
-            "topic": "Digital Age",
-            "note_en": "The word 'album' persists even in the streaming era (Spotify/Apple Music), even though there is no physical 'book' or 'disc'.",
-            "note_tr": "Fiziksel bir 'kitap' veya 'disk' olmamasına rağmen 'albüm' kelimesi dijital çağda da (Spotify vb.) kullanılmaya devam etmektedir."
+            "topic": "Müzik Endüstrisi ve Dijital Çağda Nostalji Dili",
+            "note_en": "Although streaming platforms have eliminated physical vinyl sleeves and printed booklets, the word 'album' carries strong artistic prestige. Musicians still treat a full-length album as a career milestone rather than a casual playlist, while casual youth culture prefers the verb 'drop' ('drop an album') to convey excitement and immediacy. Meanwhile, in family contexts, 'photo album' evokes tactile nostalgia and permanence in contrast to disposable smartphone camera rolls.",
+            "note_tr": "Dijital yayın platformları fiziksel plak kapaklarını ve kitapçıkları büyük ölçüde ortadan kaldırmış olsa da <b>album</b> sözcüğü güçlü bir sanatsal prestij taşır. Müzisyenler hâlâ çalma listelerinin ötesinde bütünsel bir albümü kariyer dönüm noktası olarak görür; güncel kültürde ise heyecanı vurgulamak için <b>release</b> yerine <b>drop an album</b> sık kullanılır. Aile yaşamında ise <b>photo album</b> ifadesi, telefonlardaki binlerce geçici karenin aksine dokunsal nostalji ve kalıcılık duygusunu çağrıştırır."
         }
     },
     "cultural_context": {
         "register": {
             "level": "neutral",
-            "description": "Her seviyede kullanılır."
+            "description": "<b>Album</b> günlük sohbetten müzik eleştirmenliğine, müze kataloglarından yazılım arayüzlerine kadar her bağlamda rahatlıkla kullanılan nötr bir isimdir. Eşlik eden fiil seçimi tınıyı belirler: <b>release / curate an album</b> nötr-resmi iken, <b>drop an album</b> gündelik ve popüler kültür odaklıdır."
         },
         "inclusive_language": null,
-        "grammar_nuance": null,
+        "grammar_nuance": {
+            "title": "'Album' vs. 'Record' ve Edat Ayrımı ('on' vs. 'in')",
+            "content": "İngilizcede <b>album</b> bütünsel bir müzik koleksiyonunu (fiziksel veya dijital) ifade ederken, <b>record</b> tarihsel olarak vinil plağı ya da tek bir ses kaydını anlatır; bu yüzden dijital platformlar için <i>'I bought a Spotify record'</i> hatalı, <b>'I streamed the album on Spotify'</b> doğrudur. Edat kullanımında ise müzik albümündeki parçalar için <b>on the album</b>, fotoğraf veya pul albümündeki nesneler için <b>in the album</b> kuralı esastır."
+        },
         "business_english": {
-            "title": "Music Industry",
-            "content": "'Go platinum' (platin plak kazanmak), bir albümün 1 milyon (ülkeye göre değişir) satması demektir. Başarı ölçütüdür.",
+            "title": "Müzik Endüstrisi, Telif ve Yayın Stratejilerinde 'Album'",
+            "content": "Kültür ve eğlence sektöründe albüm başarısı belirli ticari ölçütlerle izlenir: Amerika ve İngiltere'de belirli satış/dinlenme eşiklerini aşan albümler <b>go gold</b> (altın plak) veya <b>go platinum</b> (platin plak) unvanı alır. Pazarlama planlarında <b>album cycle</b> (albüm tanıtım ve turne dönemi), <b>pre-order</b> (ön sipariş), <b>album sales</b> (albüm satışları) ve <b>streaming-equivalent albums</b> (dijital dinlenmelerin albüm satış karşılığı) temel performans göstergeleridir.",
             "keywords": [
                 "go platinum",
                 "go gold",
-                "sales figures"
+                "album cycle",
+                "album sales",
+                "streaming-equivalent albums"
             ]
         },
         "trivia": {
-            "title": "Album ne demek?",
-            "content": "Latince 'albus' (beyaz) kelimesinden gelir. Roma'da üzerine ilanların yazıldığı 'beyaz tablet' demekti. Sonra 'beyaz sayfalı defter' (fotoğraf albümü) ve en son 'plak/kaset kabı' anlamını kazandı."
+            "title": "Antik Roma'nın Beyaz İlan Tahtasından Plak Kılıfına Uzanan Yolculuk!",
+            "content": "<b>Album</b> kelimesi Latince 'beyaz' anlamına gelen <b>albus</b> sıfatından doğmuştur. Antik Roma'da kamu ilanlarının ve senato listelerinin yazıldığı beyaz alçılı levhalara <i>album</i> denirdi. 17. yüzyılda Avrupalı gezginlerin dostlarından imza ve şiir topladığı boş beyaz sayfalı hatıra defterleri (<i>album amicorum</i>) bu adı aldı. 19. yüzyılda fotoğraf albümleri ortaya çıktı; 20. yüzyıl başında ise kırılgan 78 devirlik taş plaklar tıpkı fotoğraf albümüne benzeyen kalın ciltli kapaklar içinde satılmaya başlayınca kelime bugünkü müzik anlamını kazandı!"
         }
     },
     "exam_strategies": {
         "frequency": {
-            "yds": 30,
-            "yokdil": 20,
-            "ydt": 40,
-            "description": "Genellikle hobi, sanat ve biyografi metinlerinde geçer."
+            "yds": 35,
+            "yokdil": 25,
+            "ydt": 55,
+            "description": "YDT'de özellikle kültür, sanat, biyografi ve günlük yaşam metinleri ile edat/eşdizim (<b>on the album</b>, <b>release an album</b>) sorularında sık görülür. YDS ve YÖKDİL'de ise müzik tarihi, dijital medya dönüşümü ve nostalji/hafıza temalı okuma parçalarında karşınıza çıkar."
         },
         "vocabulary": [
             {
-                "title": "Track vs Song",
-                "content": "Albümdeki şarkılara 'track' denir. 'The third track of the album' (Albümün üçüncü parçası).",
-                "example": "My favorite <b>track</b> on the album is the first one.",
-                "example_tr": "Albümdeki favori parçam ilki."
+                "title": "Track vs. Single vs. Compilation Ayrımı",
+                "content": "Sınav metinlerinde bir albümün içindeki herhangi bir parça için <b>track</b> (<i>the opening track on the album</i>), tanıtım amaçlı tekli için <b>single</b>, farklı albümlerden seçilen derleme için ise <b>compilation</b> kullanılır. Paraphrase sorularında bu ayrımları bilmek doğru seçeneği hızla yakalamanızı sağlar.",
+                "example": "Although the opening <b>track</b> on the album is instrumental, the rest feature heartfelt vocal harmonies.",
+                "example_tr": "Albümdeki açılış <b>parçası</b> enstrümantal olsa da geri kalanlar içten vokal armonileri barındırıyor."
+            },
+            {
+                "title": "Eşdizim Tuzağı: 'Release / Launch' vs. 'Take Out'",
+                "content": "YDT kelime ve cloze test sorularında Türkçedeki 'albüm çıkarmak' ifadesini test eden seçeneklerde <i>take out</i> veya <i>bring out</i> gibi yanıltıcı çeldiriciler bulunabilir. Doğru akademik ve standart fiil eşdizimi <b>release an album</b> veya <b>launch an album</b> şeklindedir.",
+                "example": "The orchestral composer is scheduled to <b>release</b> her seventh studio album early next spring.",
+                "example_tr": "Orkestra bestecisinin yedinci stüdyo albümünü gelecek baharın başında <b>yayımlaması</b> planlanıyor."
             }
         ],
-        "grammar": [],
+        "grammar": [
+            {
+                "title": "Cloze Test Edat Tuzağı: 'on the album' vs. 'in the album'",
+                "content": "Boşluk doldurma sorularında <b>album</b> kelimesinden önceki edatı seçerken bağlamı mutlaka kontrol edin: Cümlede <i>song, track, melody, lyrics, guitarist</i> gibi müzik öğeleri varsa <b>on the album</b>; <i>photograph, picture, stamp, memory, page</i> gibi görsel/basılı öğeler varsa <b>in the album</b> doğru yanıttır.",
+                "example": "Every guest musician <b>on the album</b> contributed to the charity concert, while backstage photos appeared <b>in the souvenir album</b>.",
+                "example_tr": "<b>Albümdeki</b> her konuk müzisyen yardım konserine katkıda bulunurken sahne arkası fotoğrafları <b>hatıra albümünde</b> yer aldı."
+            },
+            {
+                "title": "Tanımlık Kuralı: 'an album' vs. 'a debut album'",
+                "content": "<b>Album</b> ünlü /æ/ sesiyle başladığı için tek başına <b>an album</b> alır. Ancak isimle tanımlık arasına ünsüz sesle başlayan bir sıfat veya isim girerse tanımlık <b>a</b> olur (<i>a photo album</i>, <i>a solo album</i>). Yazım ve dilbilgisi testlerinde bu geçişe dikkat edin.",
+                "example": "Recording <b>an album</b> independently is far more affordable today than funding <b>a studio album</b> in the 1990s.",
+                "example_tr": "Bağımsız olarak <b>bir albüm</b> kaydetmek, bugün 1990'larda <b>bir stüdyo albümünü</b> finanse etmekten çok daha hesaplıdır."
+            }
+        ],
         "reading": [
             {
-                "title": "Biyografi Soruları",
-                "content": "Sanatçı biyografilerinde 'released/launched his album' ifadeleri kronolojik sıralama sorularında ipucudur.",
-                "example": "He <b>launched his debut album</b> in 2005.",
-                "example_tr": "İlk albümünü 2005 yılında piyasaya sürdü."
+                "title": "Biyografi ve Sanat Tarihi Parçalarında Kronoloji İpuçları",
+                "content": "Sanatçı biyografilerinde <b>debut album</b> (ilk albüm), <b>breakthrough album</b> (çıkış getiren albüm), <b>follow-up album</b> (devam albümü) ve <b>posthumous album</b> (ölümünden sonra yayımlanan albüm) ifadeleri olay sırasını ve çıkarım sorularını çözmede doğrudan zaman damgası işlevi görür.",
+                "example": "While her <b>debut album</b> went largely unnoticed, her <b>follow-up album</b> established her international reputation.",
+                "example_tr": "<b>İlk albümü</b> büyük ölçüde fark edilmese de <b>devam albümü</b> uluslararası ününü pekiştirdi."
+            },
+            {
+                "title": "Kültür ve Teknoloji Metinlerinde Karşıtlık Analizi",
+                "content": "YDS ve IELTS okuma parçaları sıklıkla fiziksel fotoğraf/plak albümleriyle dijital bulut galerileri veya streaming listeleri arasındaki kültürel dönüşümü karşılaştırır. <i>Whereas, despite, yet</i> gibi zıtlık bağlaçları yazarın bu değişime yönelik eleştirel veya nostaljik tutumunu ele verir.",
+                "example": "Whereas streaming algorithms favor isolated singles, many listeners still seek the immersive narrative of a complete <b>album</b>.",
+                "example_tr": "Dijital yayın algoritmaları tekil şarkıları öne çıkarsa da pek çok dinleyici hâlâ eksiksiz bir <b>albümün</b> sürükleyici anlatısını arıyor."
             }
         ]
     },
     "morphology_tree": {
-        "root": "albus (Latince - Beyaz)",
+        "root": "albus (Latince — 'beyaz')",
         "family_members": [
             {
-                "pos": "n",
+                "pos": "noun",
                 "word": "album",
                 "level": "A2",
-                "note": "albüm (beyaz defter -> koleksiyon)",
-                "example": "I bought their new <b>album</b> yesterday.",
-                "example_tr": "Dün yeni albümlerini aldım."
+                "suffix": "root (Lat. album)",
+                "note": "Temel isim: başlangıçta 'beyaz boş sayfalı defter', bugün müzik veya fotoğraf/pul albümü.",
+                "example": "She listened to the entire <b>album</b> from start to finish on the train.",
+                "example_tr": "Trende <b>albümün</b> tamamını baştan sona dinledi."
             },
             {
-                "pos": "n",
+                "pos": "noun",
+                "word": "photo album",
+                "level": "A2",
+                "suffix": "photo + album (compound)",
+                "note": "Fotoğrafları kronolojik veya tematik biçimde saklayan basılı ya da dijital albüm.",
+                "example": "We rescued the old family <b>photo albums</b> from the attic before the roof leaked.",
+                "example_tr": "Çatı akmadan önce eski aile <b>fotoğraf albümlerini</b> tavan arasından kurtardık."
+            },
+            {
+                "pos": "noun",
+                "word": "debut album",
+                "level": "B1",
+                "suffix": "debut + album (collocation)",
+                "note": "Bir sanatçının veya grubun piyasaya sürdüğü ilk tam uzunlukta albüm.",
+                "example": "The young pianist's <b>debut album</b> received glowing reviews from European critics.",
+                "example_tr": "Genç piyanistin <b>ilk çıkış albümü</b> Avrupalı eleştirmenlerden parlak yorumlar aldı."
+            },
+            {
+                "pos": "noun",
                 "word": "albino",
-                "level": "C2",
-                "note": "albino (beyaz pigment eksikliği)",
-                "example": "The white rabbit is an <b>albino</b>.",
-                "example_tr": "Beyaz tavşan bir albino."
+                "level": "C1",
+                "suffix": "alb- + -ino (etymological cousin)",
+                "note": "Aynı Latince 'albus' (beyaz) kökünden: melanin pigmenti eksikliği nedeniyle beyaz tüy/saç ve açık ten taşıyan canlı.",
+                "example": "Marine biologists spotted a rare <b>albino</b> dolphin swimming near the northern coast.",
+                "example_tr": "Deniz biyologları kuzey kıyısı yakınlarında yüzen nadir bir <b>albino</b> yunus gözlemledi."
             },
             {
-                "pos": "n",
+                "pos": "noun",
                 "word": "albumen",
-                "level": "medical",
-                "note": "albumen (yumurta akı)",
-                "example": "Egg white is known as <b>albumen</b>.",
-                "example_tr": "Yumurta akı albumen olarak bilinir."
+                "level": "C2",
+                "suffix": "alb- + -umen (etymological cousin)",
+                "note": "Aynı Latince 'albus' (beyaz) kökünden: yumurta akı; 19. yüzyıl fotoğraf baskılarında kâğıdı kaplamak için de kullanılmıştır.",
+                "example": "Early nineteenth-century photographers coated paper with <b>albumen</b> to create crisp sepia prints.",
+                "example_tr": "On dokuzuncu yüzyılın başındaki fotoğrafçılar net sepya baskılar elde etmek için kâğıdı <b>yumurta akıyla (albumen)</b> kaplardı."
+            },
+            {
+                "pos": "noun",
+                "word": "albumin",
+                "level": "C2",
+                "suffix": "alb- + -umin (etymological cousin)",
+                "note": "YÖKDİL Sağlık metinlerinde karşınıza çıkan kan plazması proteini; adını 'beyaz' kökünden alır.",
+                "example": "Doctors routinely measure serum <b>albumin</b> levels to evaluate liver and kidney health.",
+                "example_tr": "Doktorlar karaciğer ve böbrek sağlığını değerlendirmek için rutin olarak serum <b>albümin</b> düzeylerini ölçer."
+            },
+            {
+                "pos": "noun",
+                "word": "albedo",
+                "level": "C2",
+                "suffix": "alb- + -edo (etymological cousin)",
+                "note": "YÖKDİL Fen ve iklim bilimi metinlerinde: kar ve buz gibi beyaz yüzeylerin güneş ışığını yansıtma oranı.",
+                "example": "Melting polar ice caps lower the Earth's <b>albedo</b>, causing the oceans to absorb more heat.",
+                "example_tr": "Eriyen kutup buzulları Dünya'nın <b>albedosunu (yansıtma oranını)</b> düşürerek okyanusların daha fazla ısı emmesine yol açar."
             }
         ]
     },
     "pedagogy_engine": {
         "common_errors": [
             {
-                "error_id": "err_prep_on",
-                "incorrect": "in the album (for music)",
-                "correction": "on the album",
-                "explanation": "Müzik albümünden bahsederken 'on' kullanılır (song on the album). Fotoğraf albümü için 'in' kullanılır (photo in the album)."
+                "error_id": "err_prep_on_vs_in",
+                "incorrect": "My favorite song in the album is track three.",
+                "correction": "My favorite song on the album is track three.",
+                "explanation": "Türkçede hem müzik hem fotoğraf albümü için '-de/-da' eki kullanılır. Oysa İngilizcede müzik albümündeki şarkılar için mutlaka <b>on the album</b>, fotoğraf veya pul albümündeki nesneler için <b>in the album</b> kullanılır."
+            },
+            {
+                "error_id": "err_verb_take_out",
+                "incorrect": "The singer took out a new album last Friday.",
+                "correction": "The singer released a new album last Friday.",
+                "explanation": "'Albüm çıkarmak' ifadesi İngilizceye <i>take out</i> olarak çevrilmez. Standart kullanım <b>release an album</b> (veya <b>launch an album</b>), güncel konuşma dili ise <b>drop an album</b> şeklindedir."
+            },
+            {
+                "error_id": "err_article_a_an",
+                "incorrect": "The band recorded a album in a small studio near Izmir.",
+                "correction": "The band recorded an album in a small studio near Izmir.",
+                "explanation": "<b>Album</b> ünlü /æ/ sesiyle başladığı için belirsiz tanımlık olarak mutlaka <b>an</b> alır (<b>an album</b>). Yalnızca araya ünsüz sesli bir sözcük girerse <b>a</b> kullanılır (<i>a live album</i>)."
             }
         ],
         "exam_prep": {
-            "ielts_tag": "Arts & Media",
-            "tip": "Müzik zevkinizden bahsederken 'album' yerine 'compilation', 'soundtrack' veya 'EP' gibi terimler kullanmak kelime çeşitliliği (lexical resource) puanını artırır.",
+            "ielts_tag": "IELTS Speaking Part 2 (Music & Memories) & Writing Task 2",
+            "tip": "IELTS Speaking Part 2'de 'Describe a memorable song/album' veya 'Describe an old photograph' sorularında yalnızca <b>album</b> kelimesini tekrarlamak yerine <b>debut album</b>, <b>concept album</b>, <b>tracklist</b>, <b>vinyl sleeve</b> ve <b>flip through a photo album</b> gibi doğal eşdizimler kullanmak Lexical Resource puanınızı belirgin biçimde yükseltir.",
             "keywords": [
-                "genre",
-                "lyrics",
-                "melody"
+                "debut album",
+                "concept album",
+                "tracklist",
+                "streaming era",
+                "nostalgic value"
             ]
         },
         "gamification": {
-            "challenge_type": "association",
-            "question": "Which one belongs to a stamp collection?",
-            "answer": "Album",
+            "challenge_type": "multiple_choice",
+            "question": "Although the lead single became a radio hit, the acoustic ballad ______ the album is my personal favorite.",
+            "answer": "on",
             "distractors": [
-                "Playlist",
-                "Folder",
-                "Gallery"
+                "in",
+                "at",
+                "into"
             ]
         }
     },
     "word_journey": {
         "timeline": [
             {
-                "era": "Latin",
-                "word": "albus",
-                "meaning": "white tablet"
+                "era": "Classical Latin (M.Ö. 1. yy – M.S. 2. yy)",
+                "word": "albus / album",
+                "meaning": "Beyaz, mat beyaz; Antik Roma'da senato kararlarının ve kamu ilanlarının yazıldığı beyaz alçılı duyuru levhası."
             },
             {
-                "era": "17th Century",
-                "word": "album",
-                "meaning": "blank book for autographs"
+                "era": "17th Century (1600'ler)",
+                "word": "album (amicorum)",
+                "meaning": "Avrupalı gezginlerin ve üniversite öğrencilerinin dostlarından imza, şiir ve anı yazıları topladığı boş beyaz sayfalı defter."
             },
             {
-                "era": "19th Century",
-                "word": "album",
-                "meaning": "book for photos/stamps"
+                "era": "19th Century (1850'ler)",
+                "word": "photo / stamp album",
+                "meaning": "Fotoğrafçılığın ve posta pullarının yaygınlaşmasıyla aile fotoğraflarını, kartpostalları ve pulları koruyan ciltli koleksiyon kitabı."
             },
             {
-                "era": "20th Century",
-                "word": "album",
-                "meaning": "set of phonograph records (music)"
+                "era": "Early 20th Century (1909–1948)",
+                "word": "record album",
+                "meaning": "Birden fazla 78 devirlik taş plağın, fotoğraf albümünü andıran kalın ciltli kılıflar içinde set halinde satılmasıyla müzik terimine dönüşmesi."
+            },
+            {
+                "era": "Digital Era (2000–Günümüz)",
+                "word": "digital / streaming album",
+                "meaning": "Fiziksel kılıf veya disk olmasa da Spotify, Apple Music ve bulut galerilerinde hem bütünsel müzik projelerini hem dijital fotoğraf klasörlerini adlandırması."
             }
         ],
         "turkish_cognate_hint": {
-            "connection_type": "Direct Loan",
-            "story": "Türkçedeki 'Albüm' kelimesi doğrudan Fransızca/İngilizceden alınmıştır. Ve o da Latince 'Albus' (Beyaz) kökünden gelir. Harry Potter'daki 'Albus Dumbledore' (Beyaz saçlı büyücü) isminden aklınıza gelebilir.",
-            "example": "Albus (Beyaz) -> Albüm (Beyaz Sayfalı Defter)."
+            "word": "Albüm & Albus (Beyaz Tablet)",
+            "connection_type": "Direct Loan & Etymological Root",
+            "story": "Türkçedeki <b>albüm</b> kelimesi Fransızca üzerinden doğrudan ödünçlenmiştir; kökeni ise Latince <b>'beyaz'</b> anlamına gelen <b>albus</b> sözcüğüdür. Aynı kökten doğan kuzenlerini görünce unutmanız imkânsız: pigment eksikliğiyle bembeyaz olan <b>albino</b>, yumurta akı demek olan <b>albumen</b> ve hatta Harry Potter'daki ak sakallı bilge büyücü <b>Albus Dumbledore</b> hep bu 'beyaz' kökünü taşır!",
+            "example": "<b>Albus</b> (beyaz) → Beyaz boş sayfalı defter → <b>Albüm</b> (fotoğraf & müzik koleksiyonu); aynı kökten <b>albino</b> ve <b>albumen</b>!"
         }
     },
     "stories": {
         "A1": {
-            "tr": "Bu benim fotoğraf <strong>albüm</strong>üm. Bak, bu bebeklik fotoğrafım. Annem ve babam gülüyor. <strong>Albüm</strong>de çok güzel anılar var. Ben sayfaları çevirmeyi seviyorum.",
-            "en": "This is my photo <strong>album</strong>. Look, this is my baby photo. My mom and dad are smiling. There are many beautiful memories in the <strong>album</strong>. I like turning the pages."
+            "tr": "Pazar günü öğleden sonra Defne, büyükannesinin evine gitti. Büyükannesi ona mavi kapaklı eski bir <strong>fotoğraf albümü</strong> gösterdi. <strong>Albüm</strong>de dedesinin gençlik fotoğrafları ve annesinin bebeklik kareleri vardı. Defne sayfalara dikkatle baktı ve gülümsedi. 'Bu <strong>albüm</strong> çok güzel anılarla dolu,' dedi. Birlikte sıcak çay içtiler ve <strong>albüm</strong>ün son sayfasına yeni bir aile fotoğrafı koydular.",
+            "en": "On Sunday afternoon, Defne visited her grandmother's house. Her grandmother showed her an old blue <strong>photo album</strong>. There were pictures of her grandfather as a young man and baby photos of her mother in the <strong>album</strong>. Defne looked closely at the pages and smiled. 'This <strong>album</strong> is full of wonderful memories,' she said. They drank warm tea together and placed a new family picture on the last page of the <strong>album</strong>."
         },
         "A2": {
-            "tr": "En sevdiğim şarkıcı yeni bir <strong>albüm</strong> çıkardı. <strong>Albüm</strong>ün adı 'Mavi Gökyüzü'. İçinde on şarkı var. Tüm şarkıları her gün dinliyorum. Doğum günümde arkadaşım bana bu <strong>albüm</strong>ü hediye etti.",
-            "en": "My favorite singer released a new <strong>album</strong>. The name of the <strong>album</strong> is 'Blue Sky'. There are ten songs in it. I listen to all the songs every day. On my birthday, my friend gifted me this <strong>album</strong>."
+            "tr": "Kerem'in en sevdiği genç müzisyen geçen cuma <strong>ilk çıkış albümünü</strong> çıkardı. <strong>Albüm</strong>ün adı 'Sonbahar Treni'ydi ve içinde on akustik şarkı vardı. Kerem doğum gününde arkadaşı Can'dan bu <strong>albüm</strong>ün plağını hediye olarak aldı. Akşam odasında plağı dinlerken <strong>albüm</strong>deki dördüncü şarkıya hayran kaldı. Ertesi gün arkadaşlarına mesaj attı ve hafta sonu konserine gitmek için bilet baktılar.",
+            "en": "Kerem's favorite young musician released her <strong>debut album</strong> last Friday. The <strong>album</strong> was called 'Autumn Train,' and there were ten acoustic songs on it. On his birthday, Kerem received a vinyl copy of the <strong>album</strong> as a gift from his friend Can. While listening to it in his room that evening, he fell in love with the fourth track on the <strong>album</strong>. The next day, he texted his friends, and they looked for tickets to her weekend concert."
         },
         "B1": {
-            "tr": "Eskiden insanlar pul (stamp) biriktirirdi. Dedemin büyük bir pul <strong>albüm</strong>ü var. İçinde dünyanın her yerinden pullar var. Bana 'Her pul bir hikaye anlatır' derdi. Şimdi o <strong>albüm</strong> bana kaldı. Ona baktığımda dedemi hatırlıyorum.",
-            "en": "In the past, people used to collect stamps. My grandfather has a big stamp <strong>album</strong>. It has stamps from all over the world. He used to tell me 'Every stamp tells a story.' Now I have that <strong>album</strong>. When I look at it, I remember my grandfather."
+            "tr": "Eski sandığı düzenlerken Emre, dedesinden kalma kalın bir pul <strong>albümü</strong> buldu. <strong>Albüm</strong>ün içinde 1950'lerden kalma onlarca renkli posta pulu özenle sıralanmıştı. Dedesi hayattayken her pulun uzak bir ülkenin hikâyesini anlattığını söylerdi. Emre bu değerli <strong>albüm</strong>ün sayfalarının zamanla yıpranmasından endişe etti. Bu yüzden her sayfayı dikkatlice tarayıp bulutta ortak bir dijital <strong>albüm</strong> oluşturdu; böylece dünyanın farklı şehirlerinde yaşayan kuzenleri de dedelerinin koleksiyonunu görebildi.",
+            "en": "While sorting through an old wooden trunk, Emre found a thick stamp <strong>album</strong> that had belonged to his grandfather. Inside the <strong>album</strong>, dozens of colorful postage stamps from the 1950s were neatly arranged. When his grandfather was alive, he used to say that every stamp told the story of a distant country. Worried that the pages of this precious <strong>album</strong> might wear out over time, Emre carefully scanned every page and created a shared digital <strong>album</strong> in the cloud so his cousins living in different cities around the world could enjoy their grandfather's collection too."
         },
         "B2": {
-            "tr": "Müzik grubu stüdyoya girdi. Üçüncü stüdyo <strong>albüm</strong>lerini kaydetmek istiyorlardı. Ancak grup üyeleri arasında anlaşmazlık çıktı. Şarkıcı daha rock bir tarz isterken, gitarist pop istiyordu. Bu gerginlik <strong>albüm</strong>ün çıkışını geciktirdi. Sonunda anlaştılar ve ortaya harika bir iş çıktı.",
-            "en": "The band entered the studio. They wanted to record their third studio <strong>album</strong>. However, a disagreement arose among the band members. The singer wanted a more rock style, while the guitarist wanted pop. This tension delayed the release of the <strong>album</strong>. Finally, they agreed, and a great work emerged."
+            "tr": "İstanbul'da kurulan bağımsız rock grubu, beklentilerin çok ötesinde başarı kazanan <strong>ilk çıkış albümlerinin</strong> ardından ikinci stüdyo <strong>albüm</strong>leri için hazırlıklara başladı. Ancak kayıt sürecinde plak şirketi hızlıca listelere girecek pop tarzı tekliler isterken, grup üyeleri daha derin ve canlı kaydedilmiş bir sound peşindeydi. Haftalar süren tartışmalar <strong>albüm</strong>ün çıkış tarihini iki kez erteledi. Sonunda uzlaşmayı başardılar ve eski bir tiyatro salonunda kaydettikleri <strong>albüm</strong>ü hiçbir büyük reklam kampanyası yapmadan gece yarısı piyasaya sürdüler. Sabah olduğunda <strong>albüm</strong>deki neredeyse her parça müzik eleştirmenlerinden tam not almıştı.",
+            "en": "Following the unexpected success of their <strong>debut album</strong>, an independent rock band from Istanbul began preparing for their second studio <strong>album</strong>. During recording, however, the record label pushed for catchy pop singles aimed at the charts, whereas the musicians wanted a deeper, live-recorded sound. Weeks of disagreement delayed the release of the <strong>album</strong> twice. In the end, they found common ground and dropped the <strong>album</strong>—recorded inside a historic theater hall—at midnight without a massive advertising campaign. By morning, nearly every track on the <strong>album</strong> had earned rave reviews from music critics."
         },
         "C1": {
-            "tr": "Dijital çağda 'albüm' kavramı değişiyor. Eskiden bir <strong>albüm</strong>, sanatçının anlattığı bütünsel bir hikayeydi. Şimdi ise insanlar sadece tekli şarkıları (singles) dinliyor. Sanatçılar artık bütün bir <strong>albüm</strong> yapmak yerine, ayda bir şarkı yayınlamayı tercih ediyor. Müzik eleştirmenleri, bu durumun müziğin derinliğini öldürdüğünü, 'konsept <strong>albüm</strong>' devrinin bittiğini söylüyor.",
-            "en": "In the digital age, the concept of the 'album' is changing. In the past, an <strong>album</strong> was a holistic story told by the artist. Now, people just listen to singles. Artists now prefer releasing one song a month instead of making a whole <strong>album</strong>. Music critics say this situation kills the depth of music and that the era of the 'concept <strong>album</strong>' is over."
+            "tr": "Dijital yayın algoritmalarının dinleyicileri saniyeler içinde tekil şarkılara yönlendirdiği günümüzde, pek çok eleştirmen bütünsel <strong>albüm</strong> kültürünün gerilediğini savunuyor. Ne var ki geçen hafta Beyoğlu'ndaki küçük bir plak dükkânında düzenlenen dinleme gecesi bu karamsar tezi sarsmaya yetti. Genç bir besteci, göç ve aidiyet üzerine kurguladığı yeni <strong>konsept albümünü</strong> baştan sona kesintisiz olarak dinleyicilere sundu. İlk piyano notasından son parçaya kadar salonda tek bir telefon ekranı bile yanmadı. Gece sonunda yapılan söyleşide besteci, ustalarından ilham alan eski bir <strong>saygı albümünün</strong> kendisine müzikte sabırla hikâye anlatmayı öğrettiğini söyledi; salondakiler ise iyi kurgulanmış bir <strong>albüm</strong>ün geçici çalma listelerinin asla veremeyeceği bir duygusal derinlik sunduğu konusunda hemfikirdi.",
+            "en": "In an era when streaming algorithms steer listeners toward isolated singles within seconds, many critics argue that the culture of the cohesive <strong>album</strong> is in decline. Yet a vinyl listening session held last week at a small record shop in Beyoğlu was enough to challenge that pessimistic claim. A young composer presented her new <strong>concept album</strong>—built around themes of migration and belonging—from start to finish without interruption. From the opening piano note to the closing track, not a single phone screen lit up in the room. During the discussion afterward, the composer noted that an old <strong>tribute album</strong> honoring her mentors had taught her the patience of musical storytelling, and everyone in the room agreed that a thoughtfully crafted <strong>album</strong> offers an emotional depth that fleeting playlists can never replicate."
         },
         "C2": {
-            "tr": "Bir fotoğraf <strong>albüm</strong>üne bakmak, zaman tünelinde yolculuk yapmak gibidir. Sadece görüntüleri değil, o anki duyguları da dondurur. Sayfalar arasında gezinirken, geçmiş benliğinizle karşılaşırsınız. Bu, melankolik ama terapötik bir süreçtir. Dijital galeriler binlerce fotoğraf saklayabilir, ancak fiziksel bir <strong>albüm</strong>ün sayfalarına dokunmanın yarattığı duygusal rezonansı asla veremez.",
-            "en": "Looking at a photo <strong>album</strong> is like traveling through a time tunnel. It freezes not just images, but also the emotions of that moment. As you flip through the pages, you encounter your past self. This is a melancholic yet therapeutic process. Digital galleries store thousands of photos, but they can never provide the emotional resonance created by touching the pages of a physical <strong>album</strong>."
+            "tr": "Boğaz kıyısındaki sakin müze arşivinde küratör Dr. Selin Aksoy, on dokuzuncu yüzyıldan kalma nadir bir botanik <strong>albüm</strong>ünü sergiye hazırlıyordu. El yapımı pamuk kâğıtları arasında, neredeyse <strong>albino</strong> denebilecek denli pigmentten yoksun, soluk beyaz bir dağ orkidesinin çizimi hemen dikkatini çekti; dönemin fotoğraf ustaları da aynı yüzyılda buna benzer sepya baskıları keskinleştirmek için kâğıtları yumurta akı yani <strong>albumen</strong> ile kaplamıştı. Dr. Aksoy, sayfaların dokusunu incelerken Latince 'beyaz levha' anlamına gelen 'albus' kökünün yüzyıllar boyunca nasıl hem görsel anı <strong>albüm</strong>lerine hem de modern müzik <strong>albüm</strong>lerine adını verdiğini düşündü. İster sararmış bir fotoğraf <strong>albümü</strong> ister on iki parçalık bir başyapıt olsun, her gerçek <strong>albüm</strong> dağınık zaman kırıntılarını tek bir anlamlı çerçevede toplayarak unutulmaya karşı zarif bir direniş sergiliyordu.",
+            "en": "Inside a quiet museum archive overlooking the Bosphorus, curator Dr. Selin Aksoy was preparing a rare nineteenth-century botanical <strong>album</strong> for exhibition. Between sheets of handmade cotton paper, a remarkably pale mountain orchid—almost <strong>albino</strong> in its absence of pigment—immediately caught her eye; in that same century, early photographers had coated prints with egg-white <strong>albumen</strong> to achieve comparable clarity. Studying the grain of the pages, Dr. Aksoy reflected on how the Latin root 'albus', once denoting a blank white tablet, had lent its name across centuries both to visual keepsake <strong>albums</strong> and to modern musical <strong>albums</strong>. Whether taking the form of a faded <strong>photo album</strong> or a twelve-track masterpiece, every enduring <strong>album</strong> mounts a quiet resistance against forgetting by gathering scattered fragments of time into a single, resonant frame."
         }
     }
 }
