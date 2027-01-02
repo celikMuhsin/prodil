@@ -3,3 +3,5 @@
 ~*.tmp
 *.docx
 liste*.xlsx
+data/ydt_radar_premium.json
+

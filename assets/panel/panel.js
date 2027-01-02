@@ -130,6 +130,7 @@
         kalem: '<path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/>',
         mail: '<rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>',
         menu: '<line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>',
+        kelime: '<path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>',
         kapat: '<line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>',
         tv: '<rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/>',
         whatsapp: '<path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>'
@@ -1463,6 +1464,10 @@
                     <ol class="slayt-listesi" id="slayt-listesi"></ol>
                     <div class="yan-arac-bolum">
                         <div class="yan-baslik" style="margin:0 6px 8px">Kurumsal Araçlar</div>
+                        <button type="button" class="yan-arac-btn" id="yan-kelime-btn" data-eylem="kelimePanel" aria-current="false">
+                            ${ikon('kelime')}
+                            <span>Eğitim Portalı Yönetimi</span>
+                        </button>
                         <button type="button" class="yan-arac-btn" id="yan-wp-btn" data-eylem="wpPanel" aria-current="false">
                             ${ikon('whatsapp')}
                             <span>WhatsApp &amp; Arama Takibi</span>
@@ -1487,17 +1492,19 @@
             <header class="ust">
                 <button type="button" class="ust-btn menu-btn" data-eylem="menu" aria-label="Menü">${ikon('menu')}</button>
                 <div class="ust-baslik"><strong id="ust-baslik"></strong><span id="ust-alt"></span></div>
-                <button type="button" class="ust-btn" id="wp-btn" data-eylem="wpPanel" title="WhatsApp &amp; Arama Takip Paneli (W)">${ikon('whatsapp')}<span class="yazi">WhatsApp</span></button>
+                <a class="ust-btn" id="anasayfa-btn" href="index.html" title="Prodil.net Ana Sayfasına Git"><img src="assets/img/png_arsiv/favicon.png" alt="Prodil" style="width:16px;height:16px;border-radius:4px;object-fit:contain"><span class="yazi">Ana Sayfa</span></a>
                 <button type="button" class="ust-btn gizli-simge" id="fiyat-btn" data-eylem="fiyat" title="Fiyat kilidi (P)" aria-label="Fiyat kilidi"></button>
                 <button type="button" class="ust-btn gizli-simge" data-eylem="itiraz" title="Görüşmeci hazırlık kartları (İ)" aria-label="Görüşmeci notları">İ</button>
                 <button type="button" class="ust-btn gizli-simge" data-eylem="not" title="Görüşme notu al / gönder (N)" aria-label="Görüşme notu">${ikon('kalem')}</button>
                 <button type="button" class="ust-btn" id="tv-btn" data-eylem="tvAc" title="Duvardaki TV için 2. ekran penceresi aç (T)">${ikon('tv')}<span class="yazi">TV Ekranı</span></button>
-                <button type="button" class="ust-btn birincil" data-eylem="sunum">${ikon('ekran')}<span class="yazi">Sunum Modu</span></button>
+                <button type="button" class="ust-btn" data-eylem="sunum">${ikon('ekran')}<span class="yazi">Sunum Modu</span></button>
                 <button type="button" class="ust-btn" data-eylem="kilitle" title="Oturumu kilitle">${ikon('cikis')}<span class="yazi">Kilitle</span></button>
             </header>
             <main class="sahne-alan">
                 <div class="sahne" id="sahne" aria-live="polite"></div>
                 <div class="wp-alan" id="wp-alan" hidden></div>
+                <div class="wp-alan" id="kelime-alan" hidden></div>
+                <button type="button" class="arac-tam-cikis" data-eylem="sunum" title="Tam ekrandan çık (Esc)">Tam Ekrandan Çık (Esc)</button>
             </main>
             <nav class="mobil-nav" aria-label="Mobil slayt gezinme">
                 <button type="button" data-eylem="geri">${ikon('sol')} Önceki</button>
@@ -2443,6 +2450,9 @@
             window.KurumsalWpAraci?.tumModallariKapat();
             wpButonDurumuGuncelle();
         }
+        if (durum.kelimeModu) {
+            kelimePanelKapat(true);
+        }
         const toplam = slaytlar().length;
         durum.slayt = Math.max(0, Math.min(toplam - 1, i));
         ciz();
@@ -2462,6 +2472,7 @@
 
     function wpPanelAc() {
         if (!durum.veri) return;
+        if (durum.kelimeModu) kelimePanelKapat(true);
         sunumModundanCik();
         durum.wpModu = true;
         document.body.classList.add('wp-modu');
@@ -2492,8 +2503,47 @@
         durum.wpModu ? wpPanelKapat() : wpPanelAc();
     }
 
+    function kelimePanelAc() {
+        if (!durum.veri) return;
+        if (durum.wpModu) {
+            durum.wpModu = false;
+            const wpAlan = $('#wp-alan');
+            if (wpAlan) wpAlan.hidden = true;
+            window.KurumsalWpAraci?.tumModallariKapat();
+            wpButonDurumuGuncelle();
+        }
+        sunumModundanCik();
+        durum.kelimeModu = true;
+        document.body.classList.add('wp-modu');
+        document.body.classList.remove('menu-acik');
+        const kAlan = $('#kelime-alan');
+        if (kAlan) {
+            kAlan.hidden = false;
+            window.ProdilKelimeAdmin?.mount(kAlan);
+        }
+        const kBtn = $('#yan-kelime-btn');
+        if (kBtn) kBtn.setAttribute('aria-current', 'true');
+        document.querySelectorAll('#slayt-listesi button[aria-current="true"]').forEach((b) => b.setAttribute('aria-current', 'false'));
+        $('#ust-baslik').textContent = 'Eğitim Portalı Yönetimi';
+        $('#ust-alt').textContent = 'Öğrenci kilitleri, roller, onay kutulu yetkiler ve Tam Röntgen takibi';
+    }
+
+    function kelimePanelKapat(sessiz) {
+        if (!durum.kelimeModu) return;
+        durum.kelimeModu = false;
+        if (!durum.wpModu) document.body.classList.remove('wp-modu');
+        const kAlan = $('#kelime-alan');
+        if (kAlan) kAlan.hidden = true;
+        const kBtn = $('#yan-kelime-btn');
+        if (kBtn) kBtn.setAttribute('aria-current', 'false');
+        if (!sessiz) ciz();
+    }
+
+    function kelimePanelDegistir() {
+        durum.kelimeModu ? kelimePanelKapat(false) : kelimePanelAc();
+    }
+
     function sunumModunaGir() {
-        if (durum.wpModu) wpPanelKapat();
         document.body.classList.add('sunum-modu');
         document.body.classList.remove('cekmece-acik', 'not-acik', 'menu-acik');
         document.documentElement.requestFullscreen?.().catch(() => {});
@@ -2619,6 +2669,10 @@
 
         document.addEventListener('click', (e) => {
             if (!durum.veri) return;
+            // Klavye kısayolları dışarı tıklayınca kapansın
+            if (!e.target.closest('details.kisayollar')) {
+                document.querySelectorAll('details.kisayollar[open]').forEach((d) => d.removeAttribute('open'));
+            }
             // Yan menüdeki kurum açılır listeleri
             if (!e.target.closest('.kurum-menu')) {
                 document.querySelectorAll('.kurum-menu.acik').forEach((m) => m.classList.remove('acik'));
@@ -2754,6 +2808,7 @@
                     },
                     katilimciAc: () => $('#katilimci-secici')?.classList.toggle('acik'),
                     wpPanel: wpPanelDegistir,
+                    kelimePanel: kelimePanelDegistir,
                     tvAc: tvPencereAc,
                     sunum: sunumModuDegistir,
                     kilitle,

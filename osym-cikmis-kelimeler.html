@@ -243,12 +243,12 @@ tailwind.config = {
 <!-- Kompakt & Modern Hero -->
 <section class="hero-mesh text-white pt-20">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-7">
-    <div class="flex items-center justify-between gap-3 text-xs font-semibold tracking-wide text-sky-200/90 mb-2">
-      <span class="inline-flex items-center gap-2">
-        <span class="w-2 h-2 rounded-full bg-crimson-500"></span>
-        <span>Prodil Kelime Laboratuvarı</span>
+    <div class="flex items-center justify-between gap-2 text-[10.5px] sm:text-xs font-semibold tracking-wide text-sky-200/90 mb-2">
+      <span class="inline-flex items-center gap-1.5 min-w-0">
+        <span class="px-1.5 py-0.5 rounded-md bg-white/15 border border-white/20 text-[10px] font-bold tracking-wider text-white shrink-0">ÖSYM</span>
+        <span class="truncate">Kelime Laboratuvarı</span>
       </span>
-      <span class="px-2.5 py-0.5 rounded-md bg-white/15 border border-white/20 text-[11px] font-bold tracking-wider text-white shrink-0">ÖSYM</span>
+      <div id="prodilAuthSlot" class="shrink-0"></div>
     </div>
 
     <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4">
@@ -257,7 +257,7 @@ tailwind.config = {
           ÇIKMIŞ SINAV KELİMELERİ
         </h1>
         <p class="mt-1.5 text-[13px] sm:text-sm text-blue-100/85 leading-relaxed">
-          2000 yılından günümüze kadar YDT, LYS-5 ve YDS (eski YDT) kitapçıklarındaki her kelime.
+          2000 yılından günümüze kadar YDT, LYS-5 ve YDS (eski YDT) kitapçıklarındaki her kelimenin analizi.
         </p>
       </div>
 
@@ -315,8 +315,12 @@ tailwind.config = {
           <span class="flex items-center gap-2.5"><i class="fa-solid fa-link text-xs w-4 text-center"></i><span>Bağlaçlar</span></span>
           <i class="mobile-nav-check fa-solid fa-check text-xs text-brand-900 hidden"></i>
         </button>
-        <button type="button" class="mobile-nav-item w-full flex items-center justify-between gap-2 px-3 py-2.5 rounded-xl text-sm font-medium text-slate-600 hover:bg-slate-50 transition" data-tab="test" data-icon="fa-solid fa-pen-to-square" data-label="Çıkmış Kelime Çalışması">
-          <span class="flex items-center gap-2.5"><i class="fa-solid fa-pen-to-square text-xs w-4 text-center"></i><span>Çıkmış Kelime Çalışması</span></span>
+        <button type="button" class="mobile-nav-item w-full flex items-center justify-between gap-2 px-3 py-2.5 rounded-xl text-sm font-medium text-slate-600 hover:bg-slate-50 transition" data-tab="test" data-icon="fa-solid fa-pen-to-square" data-label="Test Oluştur">
+          <span class="flex items-center gap-2.5"><i class="fa-solid fa-pen-to-square text-xs w-4 text-center"></i><span>Test Oluştur</span></span>
+          <i class="mobile-nav-check fa-solid fa-check text-xs text-brand-900 hidden"></i>
+        </button>
+        <button type="button" class="mobile-nav-item w-full flex items-center justify-between gap-2 px-3 py-2.5 rounded-xl text-sm font-medium text-slate-600 hover:bg-slate-50 transition" data-tab="hocam" data-icon="fa-solid fa-chalkboard-user" data-label="Hocamın Kelimeleri">
+          <span class="flex items-center gap-2.5"><i class="fa-solid fa-chalkboard-user text-xs w-4 text-center text-crimson-600"></i><span>Hocamın Kelimeleri</span></span>
           <i class="mobile-nav-check fa-solid fa-check text-xs text-brand-900 hidden"></i>
         </button>
         <button type="button" class="mobile-nav-item w-full flex items-center justify-between gap-2 px-3 py-2.5 rounded-xl text-sm font-medium text-slate-600 hover:bg-slate-50 transition" data-tab="puan" data-icon="fa-regular fa-circle-question" data-label="Bilgi">
@@ -350,7 +354,11 @@ tailwind.config = {
       </button>
       <button class="nav-tab shrink-0 px-3.5 sm:px-4 py-3.5 text-sm font-medium text-slate-500 hover:text-brand-900 flex items-center gap-2" data-tab="test">
         <i class="fa-solid fa-pen-to-square text-xs"></i>
-        <span>Çıkmış Kelime Çalışması</span>
+        <span>Test Oluştur</span>
+      </button>
+      <button class="nav-tab shrink-0 px-3.5 sm:px-4 py-3.5 text-sm font-medium text-slate-500 hover:text-brand-900 flex items-center gap-2" data-tab="hocam">
+        <i class="fa-solid fa-chalkboard-user text-xs text-crimson-600"></i>
+        <span>Hocamın Kelimeleri</span>
       </button>
       <button class="nav-tab ml-auto shrink-0 px-3.5 py-3.5 text-sm font-medium text-slate-500 hover:text-brand-900 flex items-center justify-center" data-tab="puan" title="Bilgi &amp; Puanlama Rehberi" aria-label="Bilgi ve Puanlama Rehberi">
         <i class="fa-regular fa-circle-question text-base"></i>
@@ -722,6 +730,14 @@ tailwind.config = {
         </div>
       </div>
 
+      <!-- 2D. Hocamın Kelimeleri Kapsam Seçici -->
+      <div id="vHocamWrap" class="hidden grid grid-cols-[70px_1fr] sm:grid-cols-[92px_1fr] items-center gap-1.5 sm:gap-2 pt-1.5 border-t border-slate-200/70">
+        <span class="text-right font-bold text-slate-800 whitespace-nowrap">Set / Blok :</span>
+        <div>
+          <select id="vHocamSel" class="w-full px-2.5 py-1 rounded-lg border border-slate-200 bg-white text-[11px] sm:text-xs font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-brand-900/15"></select>
+        </div>
+      </div>
+
       <!-- 3. Görünüm -->
       <div class="grid grid-cols-[70px_1fr] sm:grid-cols-[92px_1fr] items-center gap-1.5 sm:gap-2 pt-1.5 border-t border-slate-200/70">
         <span class="text-right font-bold text-slate-800 whitespace-nowrap">Görünüm :</span>
@@ -902,6 +918,7 @@ tailwind.config = {
 <section id="tab-baglac" class="hidden space-y-4"></section>
 <section id="tab-edat" class="hidden space-y-4"></section>
 <section id="tab-pv" class="hidden space-y-4"></section>
+<section id="tab-hocam" class="hidden space-y-4"></section>
 
 <!-- ================= TAB 5: BİLGİ & PUANLAMA ================= -->
 <section id="tab-puan" class="hidden max-w-4xl mx-auto space-y-5">
@@ -1008,7 +1025,14 @@ tailwind.config = {
   <span>Veri kaynağı: ÖSYM sınav kitapçıkları (2000–2026)</span>
 </footer>
 
-<script src="data/ydt_radar_data.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="data/ydt_radar_free.js?v=20270102b"></script>
+<script src="assets/js/prodil-kelime-extras.js?v=20270102b"></script>
+<script src="assets/js/prodil-kelime-profile.js?v=20270102b"></script>
+<script src="assets/js/prodil-kelime-arena.js?v=20270102b"></script>
+<script src="assets/js/prodil-kelime-admin.js?v=20270102b"></script>
+<script src="assets/js/prodil-kelime-auth.js?v=20270102b"></script>
+<script src="data/hocamin_kelimeleri.js?v=20270102b"></script>
 <script>
 
 function toggleSiteMobileMenu() {
@@ -1162,7 +1186,10 @@ function setTab(tabId) {
   const prevTab = currentTab;
   currentTab = tabId;
   $$('.nav-tab').forEach(x => x.classList.toggle('active', x.dataset.tab === currentTab));
-  ['radar', 'paket', 'baglac', 'edat', 'pv', 'test', 'puan'].forEach(t => $('#tab-' + t).classList.toggle('hidden', t !== currentTab));
+  ['radar', 'paket', 'hocam', 'baglac', 'edat', 'pv', 'test', 'puan'].forEach(t => {
+    const el = $('#tab-' + t);
+    if (el) el.classList.toggle('hidden', t !== currentTab);
+  });
   $$('.mobile-nav-item').forEach(item => {
     const active = item.dataset.tab === currentTab;
     item.classList.toggle('bg-brand-50', active);
@@ -1819,7 +1846,10 @@ const packState = { mode: 'b2s', pos: 'all', no: 1, view: 'list' };
 let pack = [], ci = 0;
 const store = {
   get: () => JSON.parse(localStorage.getItem('ydtKnown') || '{}'),
-  set: o => localStorage.setItem('ydtKnown', JSON.stringify(o))
+  set: o => {
+    localStorage.setItem('ydtKnown', JSON.stringify(o));
+    if (window.ProdilAuth && window.ProdilAuth.syncKnown) window.ProdilAuth.syncKnown(o);
+  }
 };
 
 function renderPackMenus() {
@@ -1869,13 +1899,25 @@ function buildPack() {
   let list = W.filter(w => !w.sw && (pos === 'all' || w.p === pos) && (mode !== 'q4' || w.q4) && (mode !== 'b2s' || w.b2) && w[sortKey] > 0);
   list.sort((a, b) => (b[sortKey] - a[sortKey]) || (b.t - a.t) || a.l.localeCompare(b.l));
   const chunkSize = mode === 'q4' ? 50 : 100;
-  const totalPacks = Math.max(1, Math.ceil(list.length / chunkSize));
-  packState.no = Math.min(packState.no, totalPacks);
+  const unlockedPacks = Math.max(1, Math.ceil(list.length / chunkSize));
+  const fullTotalPacks = (R.isFreePreview && R.totalPackCounts && R.totalPackCounts[`${mode}:${pos}`])
+    ? Math.max(unlockedPacks, R.totalPackCounts[`${mode}:${pos}`])
+    : unlockedPacks;
+  packState.no = Math.min(packState.no, unlockedPacks);
 
   const k = store.get();
-  // Kompakt 2 satırlı yatay paket şeridi
-  $('#packStrip').innerHTML = Array.from({ length: totalPacks }, (_, i) => {
+  // Kompakt 2 satırlı yatay paket şeridi (açık + kilitli paketler)
+  $('#packStrip').innerHTML = Array.from({ length: fullTotalPacks }, (_, i) => {
     const idx = i + 1;
+    const isLocked = idx > unlockedPacks;
+    if (isLocked) {
+      const title = mode === 'q4' ? 'Altın 50' : `P${idx}`;
+      const range = `${i * chunkSize + 1}–${idx * chunkSize}`;
+      return `<button type="button" data-locked-pno="${idx}" title="Öğrenci girişi ile açılır" class="shrink-0 min-w-[62px] px-2 py-1.5 rounded-xl border border-dashed border-slate-300 bg-slate-100/80 hover:border-crimson-400 hover:bg-red-50/40 text-slate-400 hover:text-crimson-700 text-center transition cursor-pointer">
+        <div class="text-xs font-bold leading-tight inline-flex items-center justify-center gap-1"><i class="fa-solid fa-lock text-[9px] text-amber-600"></i>${title}</div>
+        <div class="text-[9.5px] tabular-nums leading-tight mt-0.5 text-slate-400">${range}</div>
+      </button>`;
+    }
     const slice = list.slice(i * chunkSize, idx * chunkSize);
     const knownCnt = slice.filter(w => k[w.l]).length;
     const act = idx === packState.no;
@@ -1889,10 +1931,14 @@ function buildPack() {
   }).join('');
 
   // Hızlı atlama popover'ı (8+ pakette görünür)
-  $('#packJumpDrop').classList.toggle('hidden', totalPacks <= 8);
-  if (totalPacks > 8) {
-    $('#packJumpGrid').innerHTML = Array.from({ length: totalPacks }, (_, i) => {
+  $('#packJumpDrop').classList.toggle('hidden', fullTotalPacks <= 8);
+  if (fullTotalPacks > 8) {
+    $('#packJumpGrid').innerHTML = Array.from({ length: fullTotalPacks }, (_, i) => {
       const idx = i + 1;
+      const isLocked = idx > unlockedPacks;
+      if (isLocked) {
+        return `<button type="button" data-locked-pno="${idx}" title="Öğrenci girişi ile açılır" class="py-1 rounded-lg border border-dashed border-slate-200 bg-slate-100/70 hover:border-crimson-400 text-slate-400 hover:text-crimson-700 text-xs font-semibold tabular-nums transition inline-flex items-center justify-center gap-0.5"><i class="fa-solid fa-lock text-[8px] text-amber-600"></i>P${idx}</button>`;
+      }
       const act = idx === packState.no;
       return `<button type="button" data-jpno="${idx}" class="py-1 rounded-lg border text-xs font-bold tabular-nums transition ${act ? 'bg-brand-900 border-brand-900 text-white' : 'bg-slate-50 border-slate-200 hover:border-brand-700 text-slate-700'}">P${idx}</button>`;
     }).join('');
@@ -1903,7 +1949,15 @@ function buildPack() {
       const targetBtn = $(`#packStrip [data-pno="${packState.no}"]`);
       if (targetBtn) targetBtn.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
     });
+    $$('#packJumpGrid [data-locked-pno]').forEach(btn => btn.onclick = () => {
+      closeAllDrops();
+      if (window.ProdilAuth && window.ProdilAuth.openAuthModal) window.ProdilAuth.openAuthModal();
+    });
   }
+
+  $$('#packStrip [data-locked-pno]').forEach(btn => btn.onclick = () => {
+    if (window.ProdilAuth && window.ProdilAuth.openAuthModal) window.ProdilAuth.openAuthModal();
+  });
 
   $$('#packStrip [data-pno]').forEach(btn => btn.onclick = () => {
     packState.no = +btn.dataset.pno;
@@ -2199,13 +2253,36 @@ function buildLexQuizItems(arr, group, labelFn) {
     group
   })).filter(x => x.qtr.length >= 2);
 }
+const HOCAM_PACKS = (window.HOCAMIN_KELIMELERI && window.HOCAMIN_KELIMELERI.packs) ? window.HOCAMIN_KELIMELERI.packs : [];
+const HOCAM_ALL_ITEMS = HOCAM_PACKS.flatMap(p => (p.words || []).map(item => ({
+  key: `hocam:${item.id}`,
+  word: item.en,
+  packCode: p.code,
+  blockNo: item.block,
+  hocam: item,
+  m: {
+    expr: item.en,
+    tr: item.tr,
+    s: (item.osym && item.osym.score) || 10,
+    total: (item.osym && item.osym.total) || 0,
+    correct: 0,
+    distractor: 0,
+    year_spread: (item.osym && item.osym.years) || 0
+  },
+  qtr: item.tr ? quizTr(item.tr) : '',
+  posKey: item.posKey || 'Fiil',
+  posLabel: item.pos || (POS_LABEL[item.posKey] || 'Kelime'),
+  group: 'hocam'
+}))).filter(x => x.qtr.length >= 2);
+
 const LEX_POOLS = {
   conj: buildLexQuizItems(R.conj, 'conj', m => m.dual ? 'Bağlaç / Edat' : 'Bağlaç'),
   prep: buildLexQuizItems(R.prep, 'prep', m => m.dual ? 'Edat / Bağlaç' : 'Edat'),
-  pv: buildLexQuizItems(R.pv, 'pv', () => 'Phrasal Verb')
+  pv: buildLexQuizItems(R.pv, 'pv', () => 'Phrasal Verb'),
+  hocam: HOCAM_ALL_ITEMS
 };
 const LEX_TR_MAP = new Map();
-[...LEX_POOLS.conj, ...LEX_POOLS.prep, ...LEX_POOLS.pv].forEach(it => {
+[...LEX_POOLS.conj, ...LEX_POOLS.prep, ...LEX_POOLS.pv, ...LEX_POOLS.hocam].forEach(it => {
   const k = it.word.toLowerCase();
   if (!LEX_TR_MAP.has(k)) LEX_TR_MAP.set(k, it.m.tr);
 });
@@ -2214,13 +2291,52 @@ const VOCAB_SOURCE_META = [
   { id: 'b2', label: 'B2–C1 Çekirdek', count: B2_SORTED_WORDS.length },
   { id: 'all', label: 'Tüm Kelimeler', count: VALID_QUIZ_ITEMS.length },
   { id: 'paket', label: "100'lük Ezber Paketi", count: PACKET_TOTAL, unit: 'paket' },
+  ...(HOCAM_ALL_ITEMS.length ? [{ id: 'hocam', label: 'Hocamın Kelimeleri', count: HOCAM_ALL_ITEMS.length }] : []),
   { id: 'conj', label: 'Bağlaçlar', count: LEX_POOLS.conj.length },
   { id: 'prep', label: 'Edatlar', count: LEX_POOLS.prep.length },
   { id: 'pv', label: 'Phrasal Verbs', count: LEX_POOLS.pv.length }
 ];
 
 let vocabSources = new Set(['b2']);
+let vocabSourcesPristine = true;
 let vocabPacketNo = 1;
+let hocamScopeKey = HOCAM_PACKS.length ? `${HOCAM_PACKS[0].code}:0` : 'ALL:0';
+
+function getHocamScopedItems() {
+  if (!HOCAM_ALL_ITEMS.length) return [];
+  const [code, blkStr] = String(hocamScopeKey || 'ALL:0').split(':');
+  const blk = Number(blkStr) || 0;
+  return HOCAM_ALL_ITEMS.filter(it => {
+    if (code && code !== 'ALL' && it.packCode !== code) return false;
+    if (blk > 0 && it.blockNo !== blk) return false;
+    return true;
+  });
+}
+
+function isHocamOnlySource() {
+  return vocabSources.has('hocam') && vocabSources.size === 1 && HOCAM_ALL_ITEMS.length > 0;
+}
+
+function getSpecialTestWordPool() {
+  if (!isHocamOnlySource()) return W;
+  return getHocamScopedItems().map(it => {
+    const h = it.hocam;
+    return {
+      l: h.en.toLowerCase(),
+      tr: h.tr,
+      p: POS_LABEL[h.posKey] ? h.posKey : 'Fiil',
+      sw: 0,
+      q4: {
+        syn: (h.synonyms || []).join(', '),
+        ant: (h.antonyms || []).join(', '),
+        col: h.col || '',
+        wf: h.wf || '',
+        ex: (h.example_en || '').replace(/\*\*/g, ''),
+        tip: h.trap || ''
+      }
+    };
+  });
+}
 let vocabDir = 'ing2tr'; // 'ing2tr' | 'tr2ing' | 'mixed'
 let vocabCount = 10;
 let studyMode = 'vocab'; // 'cloze' | 'vocab'
@@ -2243,6 +2359,7 @@ function getVocabScopePool() {
     const start = (vocabPacketNo - 1) * 100;
     addItems(B2_SORTED_WORDS.slice(start, start + 100));
   }
+  if (vocabSources.has('hocam')) addItems(getHocamScopedItems());
   if (vocabSources.has('conj')) addItems(LEX_POOLS.conj);
   if (vocabSources.has('prep')) addItems(LEX_POOLS.prep);
   if (vocabSources.has('pv')) addItems(LEX_POOLS.pv);
@@ -2252,6 +2369,11 @@ function getVocabScopePool() {
 function renderVocabSourceMenu() {
   const selLabels = VOCAB_SOURCE_META.filter(s => vocabSources.has(s.id)).map(s => {
     if (s.id === 'paket') return `P${vocabPacketNo}`;
+    if (s.id === 'hocam') {
+      const [code, blkStr] = String(hocamScopeKey || 'ALL:0').split(':');
+      const blk = Number(blkStr) || 0;
+      return blk > 0 ? `Hocam ${code}·B${blk}` : (code === 'ALL' ? 'Hocam (Tümü)' : `Hocam ${code}`);
+    }
     return s.label;
   });
   const summary = selLabels.length <= 2 ? selLabels.join(' + ') : `${selLabels[0]} +${selLabels.length - 1} kaynak`;
@@ -2277,10 +2399,15 @@ function renderVocabSourceMenu() {
           return;
         }
         if (chk.checked) {
+          if (vocabSourcesPristine && id !== 'b2') {
+            vocabSources.clear();
+          }
+          vocabSourcesPristine = false;
           vocabSources.add(id);
           if (id === 'all') vocabSources.delete('b2');
           if (id === 'b2') vocabSources.delete('all');
         } else {
+          vocabSourcesPristine = false;
           vocabSources.delete(id);
         }
         renderVocabSourceMenu();
@@ -2289,19 +2416,66 @@ function renderVocabSourceMenu() {
     });
   }
   if ($('#vPacketWrap')) $('#vPacketWrap').classList.toggle('hidden', !vocabSources.has('paket'));
+  if ($('#vHocamWrap')) $('#vHocamWrap').classList.toggle('hidden', !vocabSources.has('hocam'));
 }
+
+function initVocabHocamSelect() {
+  const sel = $('#vHocamSel');
+  if (!sel || !HOCAM_PACKS.length) return;
+  const opts = [];
+  if (HOCAM_PACKS.length > 1) {
+    opts.push(`<option value="ALL:0">Tüm Paketler (${HOCAM_ALL_ITEMS.length} kelime)</option>`);
+  }
+  HOCAM_PACKS.forEach(p => {
+    opts.push(`<option value="${esc(p.code)}:0">${esc(p.code)} — Tümü (${p.word_count} kelime)</option>`);
+    for (let b = 1; b <= (p.block_count || 10); b++) {
+      opts.push(`<option value="${esc(p.code)}:${b}">${esc(p.code)} · Blok ${b} (${(b - 1) * 10 + 1}–${b * 10})</option>`);
+    }
+  });
+  sel.innerHTML = opts.join('');
+  sel.value = hocamScopeKey;
+  sel.onchange = () => {
+    hocamScopeKey = sel.value;
+    renderVocabSourceMenu();
+    loadTestSource(studyMode);
+  };
+}
+
+window.openHocamInTestStudio = function ({ packCode, blockNo = 0, testType = 'vocab' } = {}) {
+  setTab('test');
+  vocabSources = new Set(['hocam']);
+  hocamScopeKey = `${packCode || (HOCAM_PACKS[0] && HOCAM_PACKS[0].code) || 'K1'}:${blockNo || 0}`;
+  if ($('#vHocamSel')) $('#vHocamSel').value = hocamScopeKey;
+  renderVocabSourceMenu();
+  testStarted = true;
+  loadTestSource(testType || 'vocab');
+  if ($('#testBuilderPanel')) $('#testBuilderPanel').classList.add('hidden');
+  if ($('#btnToggleBuilder')) $('#btnToggleBuilder').setAttribute('aria-expanded', 'false');
+  if ($('#builderChevron')) $('#builderChevron').classList.remove('rotate-180');
+};
 
 function initVocabPacketSelect() {
   const sel = $('#vPacketSel');
   if (!sel) return;
-  sel.innerHTML = Array.from({ length: PACKET_TOTAL }, (_, i) => {
+  const fullTotal = (R.isFreePreview && R.totalPackCounts && R.totalPackCounts['b2s:all'])
+    ? Math.max(PACKET_TOTAL, R.totalPackCounts['b2s:all'])
+    : PACKET_TOTAL;
+  sel.innerHTML = Array.from({ length: fullTotal }, (_, i) => {
     const no = i + 1;
+    if (no > PACKET_TOTAL) {
+      return `<option value="locked:${no}">P${no} (${i * 100 + 1}–${no * 100}) 🔒</option>`;
+    }
     const s = i * 100 + 1;
     const e = Math.min(B2_SORTED_WORDS.length, no * 100);
     return `<option value="${no}">P${no} (${s}–${e})</option>`;
   }).join('');
   sel.value = String(vocabPacketNo);
   sel.onchange = () => {
+    if (String(sel.value).startsWith('locked:')) {
+      sel.value = String(vocabPacketNo);
+      if (window.ProdilAuth && window.ProdilAuth.openAuthModal) window.ProdilAuth.openAuthModal();
+      return;
+    }
     vocabPacketNo = +sel.value;
     renderVocabSourceMenu();
     loadTestSource(studyMode);
@@ -2420,7 +2594,9 @@ function buildVocabTest(dirMode) {
       const trapSummary = allOpts.filter(o => !o.isAns).map(o => `${o.word} (${o.tag})`).join(' · ');
       const statsTxt = group === 'word'
         ? `${targetItem.w.t}× geçiş, ${targetItem.w.c} doğru, ${targetItem.w.d} çeldirici.${targetItem.w.q4 ? ` Eş anlam: ${targetItem.w.q4.syn}.` : ''}`
-        : `${targetItem.m.total}× geçiş, ${targetItem.m.correct} doğru, ${targetItem.m.distractor} çeldirici.`;
+        : (group === 'hocam'
+          ? `Hocamın Kelimeleri ${targetItem.packCode} · Blok ${targetItem.blockNo}${targetItem.m.year_spread ? ` · ÖSYM ${targetItem.m.year_spread} yıl` : ''}${targetItem.hocam && targetItem.hocam.trap ? ` · İpucu: ${targetItem.hocam.trap}` : ''}`
+          : `${targetItem.m.total}× geçiş, ${targetItem.m.correct} doğru, ${targetItem.m.distractor} çeldirici.`);
       questions.push({
         id: questions.length + 1,
         pos: posLabel,
@@ -2445,7 +2621,9 @@ function buildVocabTest(dirMode) {
       const trapSummary = allOpts.filter(o => !o.isAns).map(o => `${o.val} = "${o.tr}" (${o.tag})`).join(' · ');
       const statsTxt = group === 'word'
         ? `${targetItem.w.t}× geçiş, ${targetItem.w.ys} farklı yılda çıktı.${targetItem.w.q4 ? ` ÖSYM eşdizimliliği: ${targetItem.w.q4.col}.` : ''}`
-        : `${targetItem.m.total}× geçiş, ${targetItem.m.year_spread} farklı yılda çıktı.`;
+        : (group === 'hocam'
+          ? `Hocamın Kelimeleri ${targetItem.packCode} · Blok ${targetItem.blockNo}${targetItem.m.year_spread ? ` · ÖSYM ${targetItem.m.year_spread} yıl` : ''}${targetItem.hocam && targetItem.hocam.col ? ` · Kalıp: ${targetItem.hocam.col}` : ''}`
+          : `${targetItem.m.total}× geçiş, ${targetItem.m.year_spread} farklı yılda çıktı.`);
       questions.push({
         id: questions.length + 1,
         pos: posLabel,
@@ -2564,7 +2742,7 @@ function makeOpts(ansVal, distractorVals, letters = ['A', 'B', 'C', 'D', 'E']) {
 function buildSynTest() {
   const pairSeen = new Set();
   const pairs = [];
-  for (const w of W) {
+  for (const w of getSpecialTestWordPool()) {
     if (!w.q4 || !w.q4.syn || w.sw) continue;
     const wTr = quizTr(w.tr);
     const syns = w.q4.syn.split(/[,;/]+/).map(s => s.trim().toLowerCase()).filter(s => s && !s.includes(' ') && !isSpellingTwin(w.l, s));
@@ -2627,7 +2805,7 @@ function buildSynTest() {
 function buildAntTest() {
   const pairSeen = new Set();
   const pairs = [];
-  for (const w of W) {
+  for (const w of getSpecialTestWordPool()) {
     if (!w.q4 || !w.q4.ant || w.sw) continue;
     const wTr = quizTr(w.tr);
     const ants = w.q4.ant.split(/[,;/]+/).map(s => s.trim().toLowerCase()).filter(s => s && !s.includes(' ') && !isSpellingTwin(w.l, s));
@@ -2759,6 +2937,9 @@ function saveWeakMap(m) {
   try { localStorage.setItem(WEAK_KEY, JSON.stringify(m)); } catch {}
 }
 function trackAnswerOutcome(q, isRight) {
+  if (window.ProdilAuth && window.ProdilAuth.recordTestAnswer) {
+    window.ProdilAuth.recordTestAnswer(typeof studyMode !== 'undefined' ? studyMode : 'vocab', q, !!isRight);
+  }
   if (!q || !q.trackKey) return;
   const m = getWeakMap();
   const k = q.trackKey.word;
@@ -2870,7 +3051,8 @@ function buildConjDirTest() {
 
 function buildWordFamTest() {
   const wfGroups = [];
-  for (const w of W) {
+  const srcW = getSpecialTestWordPool();
+  for (const w of srcW) {
     if (!w.q4 || !w.q4.wf || w.sw) continue;
     const members = w.q4.wf.split('·').map(s => {
       const m = s.trim().match(/^([a-z-]+)\s*\(([^)]+)\)/i);
@@ -2880,6 +3062,7 @@ function buildWordFamTest() {
     wfGroups.push({ w, members });
   }
   const suffixFams = new Map();
+  if (!isHocamOnlySource()) {
   for (const w of VALID_QUIZ_ITEMS) {
     const l = w.w.l;
     if (l.length < 5) continue;
@@ -2887,6 +3070,7 @@ function buildWordFamTest() {
     if (stem.length < 4) continue;
     if (!suffixFams.has(stem)) suffixFams.set(stem, []);
     suffixFams.get(stem).push(w.w);
+  }
   }
   for (const [stem, arr] of suffixFams.entries()) {
     if (wfGroups.some(g => g.w.l.startsWith(stem))) continue;
@@ -2993,7 +3177,7 @@ function buildWordFamTest() {
 function buildCollocTest() {
   const PREPS = ['about','of','to','on','in','for','from','with','by','into','at','between','against'];
   const colItems = [];
-  for (const w of W) {
+  for (const w of getSpecialTestWordPool()) {
     if (!w.q4 || !w.q4.col) continue;
     const trHint = quizTr(w.tr);
     for (const rawC of w.q4.col.split('·')) {
@@ -3269,6 +3453,7 @@ let sprintTimer = null;
 let sprintRunning = false;
 let sprintDone = false;
 let sprintStreak = 0;
+let sprintBestStreak = 0;
 let sprintAdvanceTimer = null;
 
 let testTimerEnabled = false;
@@ -3345,6 +3530,7 @@ function startSprintClockIfNeeded() {
       const right = activeTestQs.filter(q => testAns[q.id] === q.answer).length;
       const best = Math.max(right, +(localStorage.getItem(SPRINT_BEST_KEY) || 0));
       try { localStorage.setItem(SPRINT_BEST_KEY, String(best)); } catch {}
+      if (window.ProdilAuth && window.ProdilAuth.recordSprint) window.ProdilAuth.recordSprint(right, sprintBestStreak);
     }
     renderTest();
   }, 1000);
@@ -3390,6 +3576,7 @@ function loadTestSource(modeOrSrc) {
   sprintSec = 60;
   sprintDone = false;
   sprintStreak = 0;
+  sprintBestStreak = 0;
 
   if (studyMode === 'cloze') {
     activeTestQs = clozeSet === 'curated'
@@ -3538,7 +3725,7 @@ function updateTestControls() {
   $$('.cset-btn').forEach(b => setRadioState(b, b.dataset.cset === clozeSet));
 
   const isCloze = studyMode === 'cloze';
-  const hasSource = studyMode === 'vocab' || studyMode === 'spell' || isSprint;
+  const hasSource = studyMode === 'vocab' || studyMode === 'spell' || isSprint || studyMode === 'syn' || studyMode === 'ant' || studyMode === 'wordfam' || studyMode === 'colloc';
   const hasDir = studyMode === 'vocab' || studyMode === 'spell' || isSprint || studyMode === 'weak';
   const hideExtras = isCloze || isSprint;
 
@@ -3546,6 +3733,7 @@ function updateTestControls() {
   if ($('#btnQuickNewTest')) $('#btnQuickNewTest').classList.toggle('hidden', isCloze && clozeSet === 'curated');
   $('#vocabSourceRow').classList.toggle('hidden', !hasSource);
   $('#vPacketWrap').classList.toggle('hidden', !hasSource || !vocabSources.has('paket'));
+  if ($('#vHocamWrap')) $('#vHocamWrap').classList.toggle('hidden', !hasSource || !vocabSources.has('hocam'));
   $('#vocabTestOpts').classList.toggle('hidden', !hasDir);
   $('#vocabExtraOpts').classList.toggle('hidden', hideExtras);
   if ($('#testTimerOptRow')) $('#testTimerOptRow').classList.toggle('hidden', isSprint);
@@ -3761,6 +3949,7 @@ function bindTestOptionClicks(root = $('#testWrap')) {
     if (studyMode === 'sprint') {
       startSprintClockIfNeeded();
       sprintStreak = isOk ? sprintStreak + 1 : 0;
+      if (sprintStreak > sprintBestStreak) sprintBestStreak = sprintStreak;
       renderTest();
       if (sprintAdvanceTimer) clearTimeout(sprintAdvanceTimer);
       sprintAdvanceTimer = setTimeout(() => {
@@ -3775,6 +3964,7 @@ function bindTestOptionClicks(root = $('#testWrap')) {
           const r = activeTestQs.filter(q => testAns[q.id] === q.answer).length;
           const b = Math.max(r, +(localStorage.getItem(SPRINT_BEST_KEY) || 0));
           try { localStorage.setItem(SPRINT_BEST_KEY, String(b)); } catch {}
+          if (window.ProdilAuth && window.ProdilAuth.recordSprint) window.ProdilAuth.recordSprint(r, sprintBestStreak);
           renderTest();
         }
       }, 1000);
@@ -3898,6 +4088,7 @@ function renderTest() {
 }
 
 initVocabPacketSelect();
+initVocabHocamSelect();
 renderVocabSourceMenu();
 renderTestTypeMenu();
 function resetTestTabToInitial() {
@@ -4199,7 +4390,10 @@ function setupLexTab(cfg) {
   let view = 'list', idx = 0, filteredList = [];
   const storeObj = {
     get: () => JSON.parse(localStorage.getItem(cfg.storeKey) || '{}'),
-    set: o => localStorage.setItem(cfg.storeKey, JSON.stringify(o))
+    set: o => {
+      localStorage.setItem(cfg.storeKey, JSON.stringify(o));
+      if (window.ProdilAuth && window.ProdilAuth.recordLexChange) window.ProdilAuth.recordLexChange(cfg.id, o);
+    }
   };
 
   function getList() {
@@ -4440,5 +4634,6 @@ $('#sc-list').innerHTML = R.scoring.weights.map(w => {
   </div>`;
 }).join('');
 </script>
+<script src="assets/js/ingilizce/hocamin-kelimeleri.js?v=20270102b"></script>
 </body>
 </html>

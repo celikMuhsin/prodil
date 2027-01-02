@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Öğrenci Gelişim Karnesi | Prodil</title>
+  <link rel="icon" type="image/png" href="assets/img/png_arsiv/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    body{margin:0;background:#f1f5f9;font-family:Inter,system-ui,-apple-system,sans-serif;color:#0f172a}
+    .wrap{max-width:860px;margin:24px auto;padding:0 16px 40px}
+    .card{background:#fff;border:1px solid #e2e8f0;border-radius:18px;box-shadow:0 8px 30px rgba(15,23,42,.06);overflow:hidden}
+    .head{background:#07264D;color:#fff;padding:22px 24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px}
+    .brand{font-size:11px;font-weight:800;letter-spacing:1.2px;color:#bfdbfe;text-transform:uppercase}
+    .name{font-size:22px;font-weight:900;margin:4px 0 2px}
+    .sub{font-size:12.5px;color:#dbeafe}
+    .btn{border:none;border-radius:10px;padding:9px 14px;font-size:12.5px;font-weight:700;cursor:pointer;background:#fff;color:#07264D}
+    .body{padding:20px 24px}
+    .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-bottom:18px}
+    .kpi{background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:12px}
+    .kpi .l{font-size:11px;color:#64748b;font-weight:600}
+    .kpi .v{font-size:20px;font-weight:800;color:#07264D;margin-top:3px}
+    .kpi .s{font-size:10.5px;color:#64748b;margin-top:2px}
+    .panel{border:1px solid #e2e8f0;border-radius:14px;padding:16px;margin-bottom:14px}
+    .panel h3{margin:0 0 12px;font-size:14px;font-weight:800;color:#07264D}
+    .bar-row{margin-bottom:10px}
+    .bar-top{display:flex;justify-content:space-between;font-size:12px;font-weight:600;margin-bottom:4px;color:#334155}
+    .bar-bg{height:8px;background:#e2e8f0;border-radius:999px;overflow:hidden}
+    .bar-fill{height:100%;border-radius:999px}
+    .site-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px}
+    .site-box{background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:11px;font-size:12px}
+    .badges{display:flex;flex-wrap:wrap;gap:7px}
+    .badge{background:#fffbeb;border:1px solid #fcd34d;color:#78350f;padding:5px 10px;border-radius:999px;font-size:11.5px;font-weight:700}
+    .center{text-align:center;padding:42px 20px;color:#64748b;font-size:14px}
+    @media print{.no-print{display:none!important}body{background:#fff}.card{box-shadow:none;border:none}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card" id="karneCard">
+      <div class="center">Karne yükleniyor...</div>
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="assets/js/prodil-kelime-extras.js?v=20270102b"></script>
+  <script src="assets/js/prodil-kelime-profile.js?v=20270102b"></script>
+  <script>
+    (async function () {
+      const card = document.getElementById('karneCard');
+      const token = new URLSearchParams(location.search).get('t');
+      const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+      const MODE_LABELS = { cloze:'Sınav (Cloze)', vocab:'Kelime', syn:'Eş Anlam', ant:'Zıt Anlam', spell:'Benzer Yazım', pvprep:'Phrasal Verb Edatı', conjdir:'Bağlaç & Edat Yönü', wordfam:'Kelime Ailesi', colloc:'ÖSYM Kalıp', sprint:'60 Sn Hız Testi', weak:'Yanlışlarım' };
+
+      if (!token) {
+        card.innerHTML = '<div class="center"><strong>Geçersiz veya eksik karne bağlantısı.</strong><br>Lütfen öğretmeninizden güncel veli karne linkini isteyin.</div>';
+        return;
+      }
+
+      const client = window.supabase.createClient('https://pcmrtzhopgmgipkztbyv.supabase.co', 'sb_publishable_t2KAWMvkEEJfFmti4We8KQ_j_7ep75G');
+      const { data: r, error } = await client.rpc('get_parent_report_by_token', { p_token: token });
+
+      if (error || !r) {
+        card.innerHTML = `<div class="center"><strong>Karne bulunamadı.</strong><br><span style="font-size:12px">${esc(error ? error.message : 'Bağlantı geçersiz olabilir.')}</span></div>`;
+        return;
+      }
+
+      const st = r.stats || {};
+      const secs = st.sections || {};
+      const site = st.site || {};
+      const tests = st.tests || {};
+      const byMode = tests.by_mode || {};
+      const known = Number(r.known_count || 0);
+      const verified = Number(st.verified_count || 0);
+      const totalQ = Number(tests.total_q || 0);
+      const totalOk = Number(tests.total_ok || 0);
+      const acc = totalQ ? Math.round((totalOk / totalQ) * 100) : 0;
+      const cov = window.ProdilExtras ? window.ProdilExtras.calcOsymCoverage(null, known) : { pct: 0 };
+      const badgeInfo = window.ProdilExtras ? window.ProdilExtras.computeBadges(st, known, r.duel_wins || 0) : { earned: [], all: [] };
+      const av = window.ProdilProfile ? window.ProdilProfile.renderAvatarHtml(r, 56) : '';
+      const lastTxt = r.last_active_at ? new Date(r.last_active_at).toLocaleDateString('tr-TR') : 'Henüz yok';
+
+      const secItems = [
+        { label: "100'lük Çekirdek Kelime", cur: known, tot: 7626, color: '#07264D' },
+        { label: 'Phrasal Verbs', cur: Number(secs.pv || 0), tot: 140, color: '#ea580c' },
+        { label: 'Bağlaçlar', cur: Number(secs.conj || 0), tot: 60, color: '#c026d3' },
+        { label: 'Edatlar', cur: Number(secs.prep || 0), tot: 64, color: '#0d9488' },
+        { label: 'Hocamın Kelimeleri', cur: Number(secs.hocam || 0), tot: Number(secs.hocam_total || 0), color: '#2563eb' }
+      ];
+
+      const modeRows = Object.keys(byMode).map(k => {
+        const q = Number(byMode[k]?.q) || 0;
+        const ok = Number(byMode[k]?.ok) || 0;
+        return { label: MODE_LABELS[k] || k, q, ok, pct: q ? Math.round((ok / q) * 100) : 0 };
+      }).filter(x => x.q > 0).sort((a, b) => a.pct - b.pct);
+
+      const barCol = p => p >= 80 ? '#10b981' : (p >= 60 ? '#f59e0b' : '#ef4444');
+
+      card.innerHTML = `
+        <div class="head">
+          <div style="display:flex;align-items:center;gap:14px">
+            ${av}
+            <div>
+              <div class="brand">PRODİL Language Center • Online Gelişim Karnesi</div>
+              <div class="name">${esc(r.ad_soyad)}</div>
+              <div class="sub">${r.sinif ? `Sınıf: ${esc(r.sinif)} • ` : ''}Son çalışma: ${esc(lastTxt)}</div>
+            </div>
+          </div>
+          <button type="button" class="btn no-print" onclick="window.print()">🖨️ Yazdır / PDF</button>
+        </div>
+        <div class="body">
+          <div class="panel" style="background:linear-gradient(90deg,#eff6ff,#f0fdf4);border-color:#bfdbfe">
+            <div class="bar-top" style="font-size:13px">
+              <span>📊 ÖSYM Sınav Metin Kapsama Oranı (Tahmini)</span>
+              <strong style="color:#059669;font-size:16px">~%${cov.pct}</strong>
+            </div>
+            <div class="bar-bg" style="height:10px"><div class="bar-fill" style="width:${Math.min(100, cov.pct)}%;background:linear-gradient(90deg,#1d4ed8,#10b981)"></div></div>
+          </div>
+
+          <div class="kpis">
+            <div class="kpi"><div class="l">Öğrenilen Kelime</div><div class="v">${known.toLocaleString('tr-TR')}</div><div class="s">/ 7.626</div></div>
+            <div class="kpi"><div class="l">Testte Doğrulanan</div><div class="v" style="color:#059669">${verified.toLocaleString('tr-TR')}</div><div class="s">farklı kelime</div></div>
+            <div class="kpi"><div class="l">Çözülen Soru</div><div class="v">${totalQ.toLocaleString('tr-TR')}</div><div class="s">${totalQ ? `%${acc} başarı` : '—'}</div></div>
+            <div class="kpi"><div class="l">Günlük Seri</div><div class="v">🔥 ${Number(r.streak_days || 0)}</div><div class="s">kesintisiz gün</div></div>
+            <div class="kpi"><div class="l">Aktif Süre</div><div class="v">${Number(st.active_min || 0)} dk</div><div class="s">tüm site</div></div>
+            <div class="kpi"><div class="l">60 Sn Sprint</div><div class="v">⚡ ${Number(r.sprint_best || 0)}</div><div class="s">kişisel rekor</div></div>
+          </div>
+
+          <div class="panel">
+            <h3>🌐 Tüm Site Çalışma Aktivitesi</h3>
+            <div class="site-grid">
+              <div class="site-box"><strong>⏱️ Sınav Sayacı</strong><br>${Number(site.sayac?.mins || 0)} dk • ${Number(site.sayac?.days || 0)} gün<br><span style="color:#64748b">${Number(site.sayac?.exams || 0)} deneme${site.sayac?.last_exam ? ` (${esc(site.sayac.last_exam)})` : ''}</span></div>
+              <div class="site-box"><strong>🎓 Dersler</strong><br>${Number(site.dersler?.mins || 0)} dk • ${Number(site.dersler?.visits || 0)} ziyaret<br><span style="color:#64748b">${Number(site.dersler?.interactions || 0)} etkileşim</span></div>
+              <div class="site-box"><strong>🧩 Egzersiz</strong><br>${Number(site.egzersiz?.mins || 0)} dk • ${Number(site.egzersiz?.visits || 0)} ziyaret<br><span style="color:#64748b">${Number(site.egzersiz?.interactions || 0)} alıştırma</span></div>
+              <div class="site-box"><strong>📝 Testler</strong><br>${Number(site.testler?.mins || 0)} dk • ${Number(site.testler?.tests_done || 0)} test<br><span style="color:#64748b">${site.testler?.last_score ? `Son: ${esc(site.testler.last_score)}` : 'Henüz skor yok'}</span></div>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h3>📚 5 Bölüm Tamamlanma Haritası</h3>
+            ${secItems.map(it => {
+              const p = it.tot > 0 ? Math.min(100, Math.round((it.cur / it.tot) * 100)) : 0;
+              return `<div class="bar-row"><div class="bar-top"><span>${esc(it.label)}</span><span>${it.cur.toLocaleString('tr-TR')}${it.tot > 0 ? ` / ${it.tot.toLocaleString('tr-TR')} (%${p})` : ''}</span></div><div class="bar-bg"><div class="bar-fill" style="width:${p}%;background:${it.color}"></div></div></div>`;
+            }).join('')}
+          </div>
+
+          ${modeRows.length ? `
+            <div class="panel">
+              <h3>🎯 Test Türlerine Göre Başarı Analizi</h3>
+              ${modeRows.map(m => `<div class="bar-row"><div class="bar-top"><span>${esc(m.label)}</span><span style="color:${barCol(m.pct)}">%${m.pct} (${m.ok}/${m.q})</span></div><div class="bar-bg"><div class="bar-fill" style="width:${m.pct}%;background:${barCol(m.pct)}"></div></div></div>`).join('')}
+            </div>
+          ` : ''}
+
+          ${badgeInfo.earned.length ? `
+            <div class="panel">
+              <h3>🏅 Kazanılan Rozetler (${badgeInfo.earned.length} / ${badgeInfo.all.length})</h3>
+              <div class="badges">${badgeInfo.earned.map(b => `<span class="badge">${b.icon} ${esc(b.label)}</span>`).join('')}</div>
+            </div>
+          ` : ''}
+        </div>
+      `;
+    })();
+  </script>
+</body>
+</html>
